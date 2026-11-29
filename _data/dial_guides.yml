@@ -39,6 +39,16 @@ ja:
       title: GLP-1注射の記録に残す項目
     - url: /ja/dial/side-effects-weight-log/
       title: 副作用と体重の記録
+    - url: /ja/dial/storage/
+      title: 保管方法と冷蔵庫の外に置ける日数
+    - url: /ja/dial/travel/
+      title: 飛行機に持ち込むとき
+    - url: /ja/dial/injection-site-reactions/
+      title: 注射部位のかゆみ、赤み、腫れ
+    - url: /ja/dial/pen-and-needles/
+      title: ペンと注射針
+    - url: /ja/dial/sharps-disposal/
+      title: 使用済みのペンと注射針の捨て方
 
 ko:
   byline:
@@ -63,6 +73,20 @@ ko:
       title: 주사 요일을 바꿀 때
     - url: /ko/dial/medication-log/
       title: 투여 기록에 적을 것
+    - url: /ko/dial/storage/
+      title: 보관방법과 보관기간
+    - url: /ko/dial/travel/
+      title: 비행기와 해외여행
+    - url: /ko/dial/injection-site-reactions/
+      title: 주사 부위 가려움과 발진
+    - url: /ko/dial/pen-and-needles/
+      title: 펜과 바늘
+    - url: /ko/dial/sharps-disposal/
+      title: 다 쓴 펜과 바늘 버리기
+    - url: /ko/dial/eppe/
+      title: 에페 주사 주기와 기록
+    - url: /ko/dial/contraception/
+      title: 피임약과 임신 준비
 
 zh-hant:
   byline:
@@ -87,6 +111,20 @@ zh-hant:
       title: 忘記打針時的仿單寫法
     - url: /zh-hant/dial/change-injection-day/
       title: 更改每週打針日
+    - url: /zh-hant/dial/storage/
+      title: 保存溫度和室溫天數
+    - url: /zh-hant/dial/travel/
+      title: 帶藥出國搭飛機
+    - url: /zh-hant/dial/injection-site-reactions/
+      title: 注射部位紅腫、發癢
+    - url: /zh-hant/dial/pen-and-needles/
+      title: 注射筆卡住與針頭規格
+    - url: /zh-hant/dial/sharps-disposal/
+      title: 用過的針頭和注射筆怎麼丟
+    - url: /zh-hant/dial/side-effects-log/
+      title: 副作用怎麼記
+    - url: /zh-hant/dial/surgery/
+      title: 手術、麻醉前的仿單寫法
 
 pt:
   byline:
@@ -103,6 +141,20 @@ pt:
       title: Esqueci de aplicar a caneta
     - url: /pt/dial/change-injection-day/
       title: Mudar o dia da aplicação semanal
+    - url: /pt/dial/storage/
+      title: Como guardar a caneta
+    - url: /pt/dial/travel/
+      title: Viajar de avião com a caneta
+    - url: /pt/dial/sharps-disposal/
+      title: Descarte da caneta e das agulhas
+    - url: /pt/dial/pen-and-needles/
+      title: Doses por caneta e agulhas
+    - url: /pt/dial/medication-log/
+      title: O que anotar em cada aplicação
+    - url: /pt/dial/printable-dose-log/
+      title: Planilha de aplicações para imprimir
+    - url: /pt/dial/side-effects-log/
+      title: Efeitos colaterais na bula e como anotar
 
 es-es:
   byline:
@@ -121,3 +173,13 @@ es-es:
       title: Dosis olvidada y cambio de día
     - url: /es-es/dial/printable-dose-log/
       title: Registro de inyecciones para imprimir
+    - url: /es-es/dial/storage/
+      title: Conservación de la pluma y tiempo fuera de la nevera
+    - url: /es-es/dial/travel/
+      title: Viajar en avión con la pluma
+    - url: /es-es/dial/pen-and-needles/
+      title: Dosis por pluma y agujas compatibles
+    - url: /es-es/dial/medication-log/
+      title: Qué anotar en cada inyección semanal
+    - url: /es-es/dial/side-effects-log/
+      title: Efectos adversos según el prospecto y cómo anotarlos

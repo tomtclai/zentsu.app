@@ -22,7 +22,7 @@ lang: <zh-hant | ko | ja | pt | es-es>
 # es-es only:
 # locale: es-ES
 # resource_lang: es
-alternate_group: <dial-medication-log | dial-missed-dose | dial-change-injection-day | dial-side-effects-log | dial-dose-log | dial-site-rotation>
+alternate_group: <dial-medication-log | dial-missed-dose | dial-change-injection-day | dial-side-effects-log | dial-dose-log | dial-site-rotation | dial-storage | dial-travel | dial-pen-needles | dial-sharps-disposal | dial-site-reactions | dial-eppe | dial-contraception | dial-surgery>
 favicon: /assets/dial-icon.png
 og_site_name: Dial
 og_image: https://zentsu.app/assets/dial-og.png
@@ -43,8 +43,19 @@ citations:
 
 - `store_campaign` is the App Store Connect campaign token, 30 characters or fewer, letters, digits, `.`, `_` and `-` only. Leave it out to use `site-dial-blog`.
 - `store_ppid` is a custom product page id. Leave it out for the default product page.
-- `last_modified_at` writes `<lastmod>` for the page in `sitemap.xml`. Set it to `reviewed_on`.
+- `last_modified_at` writes `<lastmod>` for the page in `sitemap.xml`. Set it to `reviewed_on` on a new page, and to the day of the change when a live page gets a correction.
 - `scripts/validate-site.mjs` checks every guide in the groups above: the store link built from these fields, the banner, `Article`, two dates, description length and dashes.
+
+## Page opening
+
+After the H1 and the byline come the boundary paragraph (`<p class="dial-guide-boundary">`: what the page
+covers and that it is not medical advice) and then the answer paragraph
+(`<p class="dial-guide-answer">`): two or three sentences that answer the title's question, each
+fact attributed in the sentence to the named source. It restates facts the page body carries and
+adds none. The class has no style rule.
+
+A guide that is live is not reworded. A live page changes only for a correction of fact, a broken
+link, or the lists the data files render.
 
 ## Label rules data
 
@@ -70,7 +81,7 @@ products:
 ```
 
 - `name`: the product as the local label names it. It is the row header.
-- `rules.<topic>.text`: the rule, in the page language. `topic` is `missed_dose`, `change_day` or `rotation`. A product without that topic is left out of that table.
+- `rules.<topic>.text`: the rule, in the page language. `topic` is `missed_dose`, `change_day`, `rotation`, `storage`, `site_reaction` or `transport`. A product without that topic is left out of that table.
 - `rules.<topic>.section`: the label section, written with its own brackets and wording. Optional.
 - `source_url`, `source_revised`: the link in the source column and its text. List the same label in the page's `citations` too.
 
