@@ -17,7 +17,11 @@
         </h1>
         <p class="note-text">{{ page.text | escape | newline_to_br }}</p>
         <p class="note-links">
+          {%- if page.sources and page.sources.size > 0 -%} {%- for note_source in page.sources %}
+          <a href="{{ note_source | escape }}" rel="noopener">{{ notes_section.source }}</a>
+          {%- endfor -%} {%- else %}
           <a href="{{ page.source | escape }}" rel="noopener">{{ notes_section.source }}</a>
+          {%- endif %}
           <a href="{% include dial-guide/store-url.html %}" rel="noopener noreferrer"
             >{{ notes_section.store_link }}</a
           >

@@ -43,6 +43,7 @@ module ZentsuNotes
       reject(note, "lang must be one of #{@settings["languages"].keys.join(", ")}, ignoring case") unless language
       reject(note, "market must be one of #{@settings["campaigns"].keys.join(", ")}") unless campaign
       reject(note, "source must be an http or https URL") unless SOURCE_URL.match?(note.data["source"].to_s)
+      reject(note, "sources must be a list of http or https URLs") unless valid_sources?(note.data["sources"])
       reject(note, "date must be ISO 8601 with seconds and a UTC offset") unless posted
       reject(note, "the body holds no text") if text.empty?
 
@@ -60,6 +61,12 @@ module ZentsuNotes
         "posted_on" => posted.strftime(language["date_format"]),
         "posted_rfc822" => posted.rfc2822
       )
+    end
+
+    def valid_sources?(sources)
+      return true if sources.nil?
+
+      sources.is_a?(Array) && !sources.empty? && sources.all? { |url| SOURCE_URL.match?(url.to_s) }
     end
 
     def withhold_unpublished(collection)
