@@ -1,0 +1,80 @@
+main {
+  padding: 3rem 1.5rem;
+}
+
+article .note-date {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0 0 0.9rem;
+}
+
+article .note-date a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+article .note-date a:hover {
+  color: var(--accent);
+}
+
+article .note-text {
+  font-size: 1.1875rem;
+  line-height: 1.75;
+  color: var(--ink);
+  margin-bottom: 0;
+}
+
+article .note-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0 0;
+  padding-top: 0.85rem;
+  font-size: 0.9375rem;
+}
+
+article .note-links a {
+  padding-block: 0.4rem;
+  text-decoration: underline;
+}
+
+.note-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.note-list li {
+  padding: 1.35rem 0;
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+
+.note-list li:first-child {
+  border-top: none;
+  padding-top: 0.5rem;
+}
+
+.note-list li:last-child {
+  padding-bottom: 0;
+}
+
+.note-list .note-date {
+  margin-bottom: 0.45rem;
+}
+
+.note-list p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 1.25rem 0.75rem;
+  }
+}

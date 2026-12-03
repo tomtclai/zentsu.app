@@ -1,0 +1,7 @@
+{%- assign notes_section = site.data.notes.languages[page.lang] -%}
+<link
+  rel="alternate"
+  type="application/rss+xml"
+  title="{{ notes_section.feed_title | escape }}"
+  href="{{ notes_section.path | append: 'feed.xml' | absolute_url }}"
+/>

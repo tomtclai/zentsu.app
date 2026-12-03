@@ -71,6 +71,10 @@ include:
   - _redirects
   - _headers
 
+collections:
+  notes:
+    output: true
+
 # Public pages use extensionless URLs. Folder defaults keep app-support
 # routes consistent without repeating a permalink in every source file.
 defaults:

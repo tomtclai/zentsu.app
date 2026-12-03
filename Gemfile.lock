@@ -1,3 +1,9 @@
+PATH
+  remote: _gems/zentsu-notes
+  specs:
+    zentsu-notes (1.0.0)
+      jekyll (>= 3.10, < 5)
+
 GEM
   remote: https://rubygems.org/
   specs:
@@ -308,6 +314,7 @@ PLATFORMS
 
 DEPENDENCIES
   github-pages
+  zentsu-notes!
 
 BUNDLED WITH
    2.6.8

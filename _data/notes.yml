@@ -1,0 +1,29 @@
+campaigns:
+  en: notes-en
+  jp: notes-jp
+  tw: notes-tw
+languages:
+  en:
+    path: /notes/
+    date_format: '%B %-d, %Y'
+    title: Notes
+    feed_title: Zentsu notes
+    description: 'Short notes from Zentsu about Dial, our GLP-1 dose tracker for iPhone and Apple Watch.'
+    source: Source
+    store_link: Download Dial on the App Store
+  ja:
+    path: /ja/notes/
+    date_format: '%Y年%-m月%-d日'
+    title: ノート
+    feed_title: Zentsuのノート
+    description: 'iPhoneとApple Watch向けのGLP-1薬の記録アプリ、Dialについての短いノートです。'
+    source: 出典
+    store_link: App StoreでDialをダウンロード
+  zh-hant:
+    path: /zh-hant/notes/
+    date_format: '%Y年%-m月%-d日'
+    title: 短文
+    feed_title: Zentsu 短文
+    description: '關於 Dial 的短文。Dial 是 iPhone 和 Apple Watch 上的 GLP-1 用藥紀錄 app。'
+    source: 來源
+    store_link: 在 App Store 下載 Dial

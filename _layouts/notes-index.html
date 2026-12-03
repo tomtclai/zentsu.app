@@ -1,0 +1,31 @@
+{%- assign notes_section = site.data.notes.languages[page.lang] -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+  <head>
+    {% include head-common.html %} {% include notes/feed-link.html %}
+    <style>
+      {% include notes/styles.css %}
+    </style>
+  </head>
+  <body>
+    {% include nav.html %}
+    <main id="main-content" tabindex="-1">
+      <article>
+        <h1>{{ notes_section.title }}</h1>
+        <ul class="note-list">
+          {%- for note in page.notes %}
+          <li>
+            <p class="note-date">
+              <a href="{{ note.url }}"
+                ><time datetime="{{ note.posted_at }}">{{ note.posted_on }}</time></a
+              >
+            </p>
+            <p>{{ note.text | escape | newline_to_br }}</p>
+          </li>
+          {%- endfor %}
+        </ul>
+      </article>
+    </main>
+    {% include footer.html %}
+  </body>
+</html>

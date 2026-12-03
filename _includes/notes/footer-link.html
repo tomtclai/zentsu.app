@@ -1,0 +1,5 @@
+{%- assign notes_lang = page.lang | default: 'en' -%} {%- assign notes_section =
+site.data.notes.languages[notes_lang] -%} {%- assign notes_in_lang = site.notes | where: 'lang',
+notes_lang -%} {%- if notes_section and notes_in_lang.size > 0 %}
+<a href="{{ notes_section.path }}">{{ notes_section.title }}</a>
+{%- endif -%}

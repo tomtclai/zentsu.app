@@ -1,0 +1,20 @@
+{%- assign notes_section = site.data.notes.languages[page.lang] -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ notes_section.feed_title | xml_escape }}</title>
+    <link>{{ notes_section.path | absolute_url }}</link>
+    <atom:link href="{{ page.url | absolute_url }}" rel="self" type="application/rss+xml" />
+    <description>{{ notes_section.description | xml_escape }}</description>
+    <language>{{ page.lang }}</language>
+    <lastBuildDate>{{ page.notes.first.posted_rfc822 }}</lastBuildDate>
+    {%- for note in page.notes %}
+    <item>
+      <guid isPermaLink="true">{{ note.url | absolute_url }}</guid>
+      <link>{{ note.url | absolute_url }}</link>
+      <pubDate>{{ note.posted_rfc822 }}</pubDate>
+      <description>{{ note.text | escape | newline_to_br | xml_escape }}</description>
+    </item>
+    {%- endfor %}
+  </channel>
+</rss>

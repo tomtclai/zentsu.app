@@ -30,6 +30,24 @@ Zentsu workspace and deploys to Cloudflare Pages.
 - Shared metadata and resource links live in `_includes/head-common.html`.
 - Customer-facing copy follows `../brandVoice.md`.
 
+## Notes
+
+- `_notes/<id>.md` holds one short text post, for example `_notes/2026-12-07-jp-1.md`. Front matter:
+  `post_id` (equal to the file name), `lang` (`en`, `ja` or `zh-Hant`), `market` (`en`, `jp` or
+  `tw`), `date` (ISO 8601 with seconds and a UTC offset) and `source` (the URL the facts came from).
+  The body is plain text and is published exactly as written, with its line breaks. Markdown and
+  Liquid in it are not interpreted.
+- The `zentsu-notes` gem in `_gems/zentsu-notes/` renders them. The site builds in the github-pages
+  gem's safe mode, which ignores `_plugins/`, so the plugin loads through the Gemfile's
+  `jekyll_plugins` group. It gives each note its URL (`/notes/<id>/`, `/ja/notes/<id>/`,
+  `/zh-hant/notes/<id>/`) and gives each language that has a note an index and an RSS feed
+  (`feed.xml` beside the index). A language with no notes has no index, feed, sitemap entry or footer
+  link.
+- A note that breaks the contract fails the build with the file name and the reason. A note dated
+  later than the build is left out with a warning and appears in the first build after its date.
+- Interface words, URL prefixes, date formats and the App Store campaign token for each market live
+  in `_data/notes.yml`. The store link is built by `dial-guide/store-url.html`.
+
 ## Privacy and external resources
 
 - Do not make a blanket claim that every app stores data only on-device. Coil uses the user's
