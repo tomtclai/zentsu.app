@@ -50,3 +50,44 @@ test('english App Store links and JSON-LD stay untagged', async ({ page }) => {
     expect(url.searchParams.get('ct')).toBeNull();
   }
 });
+
+const storeLinkSelector = 'a[href*="apps.apple.com"]';
+
+async function storeHrefs(page, path) {
+  await page.goto(path, { waitUntil: 'networkidle' });
+  return page.locator(storeLinkSelector).evaluateAll((nodes) => nodes.map((node) => node.href));
+}
+
+async function expectCampaign(hrefs, token) {
+  expect(hrefs.length).toBeGreaterThan(0);
+  for (const href of hrefs) {
+    const url = new URL(href);
+    expect(url.searchParams.get('ct')).toBe(token);
+    expect(url.searchParams.get('pt')).toBe(providerToken);
+    expect(url.searchParams.get('mt')).toBe(String(campaign.media_type));
+  }
+}
+
+test('a tagged visit from the English X profile carries x-en', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/dial/?from=x-en'), 'x-en');
+});
+
+test('a tagged visit from the Japanese X profile carries x-jp', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/ja/dial/?from=x-jp'), 'x-jp');
+});
+
+test('no parameter and unknown values leave store links as built', async ({ page }) => {
+  for (const path of ['/dial/', '/ja/dial/']) {
+    const built = await storeHrefs(page, path);
+    for (const query of ['?from=other', '?from=', '?from=X-EN', '?from=constructor', '?ct=x-en']) {
+      expect(await storeHrefs(page, `${path}${query}`)).toEqual(built);
+    }
+  }
+});
+
+test('the referrer script sends no request of its own', async ({ page }) => {
+  const requests = [];
+  page.on('request', (request) => requests.push(new URL(request.url()).pathname));
+  await storeHrefs(page, '/dial/?from=x-en');
+  expect(requests.filter((path) => /referrer/.test(path))).toEqual(['/dial-referrer.js']);
+});

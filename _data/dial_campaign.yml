@@ -4,3 +4,6 @@ campaigns:
   landing: site-dial
   blog: site-dial-blog
   banner: site-dial-banner
+referrers:
+  x-en: x-en
+  x-jp: x-jp

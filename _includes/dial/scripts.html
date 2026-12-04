@@ -14,3 +14,5 @@
     </script>
     <script src="/dial-currency.js?v={{ site.time | date: '%s' }}"></script>
     <script src="/dial-sticky.js?v={{ site.time | date: '%s' }}" defer></script>
+    <script type="application/json" id="dial-referrers">{{ site.data.dial_campaign.referrers | jsonify }}</script>
+    <script src="/dial-referrer.js?v={{ site.time | date: '%s' }}" defer></script>
