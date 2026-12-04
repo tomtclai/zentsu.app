@@ -40,17 +40,10 @@ description: 'Software for Apple platforms, built by Zentsu LLC.'
 #
 # Per-app prices are keyed so the apps data (_data/apps.yml) can reference them
 # via `price_key` without hardcoding a "$" figure. Add a new app's price here,
-# then point its apps.yml entry's `price_key` at it (e.g. price_key: price_coil_lifetime).
-
-# Coil: one-time lifetime purchase (currently TestFlight; not yet on the App Store).
-price_coil_lifetime: '14.99'
+# then point its apps.yml entry's `price_key` at it (e.g. price_key: price_press_lifetime).
 
 # Press: one-time Pro unlock, sold as a non-consumable in-app purchase.
 price_press_lifetime: '14.99'
-
-# Overload: paid download (iPhone app with its Apple Watch app). Shown only once
-# _data/apps.yml has its App Store URL.
-price_overload: '0.99'
 
 # Dial amounts are not here. Each marketing page reads the customer price for
 # its primary storefront from _data/dial_prices.yml. Refresh with

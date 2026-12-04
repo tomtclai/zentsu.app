@@ -21,7 +21,7 @@ Zentsu workspace and deploys to Cloudflare Pages.
 
 ## Sources of truth
 
-- Coil, Press, and Overload prices live in `_config.yml`. Never hardcode a price in page copy.
+- Press prices live in `_config.yml`. Never hardcode a price in page copy.
 - Dial prices live in `_data/dial_prices.yml`, keyed by site language. The
   language-to-storefront map and price notes live in `_data/dial_storefronts.yml`.
   After an App Store Connect price change, run `npm run sync:dial-prices` (or

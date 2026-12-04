@@ -37,6 +37,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 
+- The Coil and Overload pages, which are not on the App Store, with their app cards, `llms.txt` entries, prices, screenshots, icons, Playwright and visual specs and `validate-overload.mjs`. `/coil` and `/overload` redirect to `/` with a 301. `/coil/privacy` stays at its URL for Coil's App Store Connect record, out of the sitemap. The app-visibility check now requires both cards to be absent.
 - Removed a retired app's pages, tool landing pages, assets and validation checks. Its old URLs redirect with a 301: the privacy page to `/privacy` and the rest to `/`. The app-visibility check now requires the Press card, and `validate-site.mjs` keeps the hash check on the Mac App Store badge that the Press page uses.
 
 ### Fixed

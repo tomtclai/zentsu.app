@@ -3,6 +3,12 @@
 /dial/titration-record /dial/printable-dose-log/ 301
 /dial/titration-record/ /dial/printable-dose-log/ 301
 /japanese2k/ /japanese2k 301
+/coil / 301
+/coil/ / 301
+/coil.html / 301
+/overload / 301
+/overload/ / 301
+/overload.html / 301
 /bench/privacy /privacy 301
 /bench/privacy/ /privacy 301
 /bench/privacy.html /privacy 301

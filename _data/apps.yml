@@ -8,7 +8,7 @@
 # 2. Add its price to _config.yml (see the pricing block there) and point
 #    `price_key` at that config key. NEVER hardcode a "$" figure here or in
 #    copy. The "$" and the number both come from the template + config.
-# 3. Drop an icon at the `icon` path (e.g. assets/coil-icon.png). If the file
+# 3. Drop an icon at the `icon` path (e.g. assets/press-icon.png). If the file
 #    is missing, the card falls back to a monogram tile (no broken image)
 #    so you can ship the data entry before the art lands.
 # 4. Rebuild. The homepage card and any listing auto-include the new app.
@@ -60,21 +60,6 @@
 #   accent         brand color for the card's monogram tile / hover accent.
 # ─────────────────────────────────────────────────────────────────────────
 apps:
-  - name: Coil
-    slug: coil
-    visible: false
-    tagline: >-
-      Track every subscription in one place. It runs on your device and never
-      links to your bank.
-    status: coming_soon
-    platforms: iOS · macOS # v1 is iPhone + Mac; native iPad deferred (runs on iPad in compatibility mode).
-    price_key: price_coil_lifetime
-    price_suffix: one-time
-    app_store_url: null # In TestFlight; not yet on the App Store.
-    page_url: /coil
-    icon: /assets/coil-icon.png
-    accent: '#b84e1a'
-
   - name: Dial
     slug: dial
     visible: true
@@ -118,19 +103,3 @@ apps:
     page_url: /japanese2k
     icon: /assets/japanese2k-icon.png
     accent: '#3e7064'
-
-  - name: Overload
-    slug: overload
-    visible: true
-    tagline: >-
-      Log your lifts and see the next target for every set. Add reps at the same
-      weight, then add weight once every set reaches the top of its range.
-    status: not_on_store
-    platforms: iPhone · Apple Watch
-    price_key: price_overload
-    # In App Review. After approval, set status: live and the store URL; that
-    # turns on the /overload download link, price, Smart App Banner and Offer data.
-    app_store_url: null
-    page_url: /overload
-    icon: /assets/overload-icon.png
-    accent: '#d9602a'
