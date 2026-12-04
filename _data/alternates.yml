@@ -195,6 +195,10 @@ dial-eppe:
 
 dial-contraception:
   ko: /ko/dial/contraception/
+  pt: /pt/dial/contraception/
 
 dial-surgery:
   zh-hant: /zh-hant/dial/surgery/
+
+dial-injection-time:
+  zh-hant: /zh-hant/dial/injection-time/

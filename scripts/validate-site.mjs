@@ -231,6 +231,7 @@ const dialGuideGroups = [
   'dial-eppe',
   'dial-contraception',
   'dial-surgery',
+  'dial-injection-time',
 ];
 const dialGuideGroupRoutes = dialGuideGroups.flatMap((group) =>
   Object.entries(alternateGroups[group] ?? {}).map(([lang, route]) => ({ group, lang, route })),
