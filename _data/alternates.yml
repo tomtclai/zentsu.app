@@ -186,6 +186,7 @@ dial-sharps-disposal:
   ko: /ko/dial/sharps-disposal/
 
 dial-site-reactions:
+  es-ES: /es-es/dial/injection-site-reactions/
   ja: /ja/dial/injection-site-reactions/
   zh-hant: /zh-hant/dial/injection-site-reactions/
   ko: /ko/dial/injection-site-reactions/
@@ -194,11 +195,14 @@ dial-eppe:
   ko: /ko/dial/eppe/
 
 dial-contraception:
+  es-ES: /es-es/dial/contraception/
   ko: /ko/dial/contraception/
   pt: /pt/dial/contraception/
 
 dial-surgery:
+  es-ES: /es-es/dial/surgery/
   zh-hant: /zh-hant/dial/surgery/
 
 dial-injection-time:
+  es-ES: /es-es/dial/injection-time/
   zh-hant: /zh-hant/dial/injection-time/

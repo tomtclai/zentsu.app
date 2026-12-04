@@ -15,6 +15,9 @@ products:
       storage:
         text: Antes de abrir, en nevera (entre 2 °C y 8 °C), alejada del componente de enfriamiento y con el capuchón puesto para protegerla de la luz. Después de la primera apertura, la pluma de 4 dosis se puede conservar 6 semanas y la de 8 dosis, 8 semanas, por debajo de 30 °C o en nevera. No congelar y no usar si se ha congelado.
         section: (prospecto, apartado 5)
+      site_reaction:
+        text: Poco frecuentes (hasta 1 de cada 100 personas). Reacciones en el lugar de la inyección, como hematomas, dolor, irritación, picor y erupción cutánea. La ficha técnica dice que, por lo general, han sido leves.
+        section: (prospecto, apartado 4; ficha técnica, apartado 4.8)
   - name: Wegovy (semaglutida), plumas FlexTouch y pluma de 7,2 mg
     source_url: https://cima.aemps.es/cima/dochtml/p/1211608006/P_1211608006.html
     source_revised: Prospectos en CIMA, consultados el 24 de noviembre de 2026
@@ -25,6 +28,9 @@ products:
       change_day:
         text: Se puede cambiar el día de la inyección semanal si han pasado al menos 3 días desde la última inyección (más de 72 horas, según la ficha técnica). Después se sigue con una dosis a la semana desde el nuevo día.
         section: (prospecto, apartado 3; ficha técnica, apartado 4.2)
+      site_reaction:
+        text: Frecuentes (hasta 1 de cada 10 personas). Reacciones en el lugar de la inyección, sin más detalle en el prospecto.
+        section: (prospecto, apartado 4)
   - name: Wegovy FlexTouch (semaglutida), de 0,25 a 2,4 mg
     source_url: https://cima.aemps.es/cima/dochtml/p/1211608006/P_1211608006.html
     source_revised: Prospecto en CIMA, consultado el 24 de noviembre de 2026
@@ -61,6 +67,9 @@ products:
       storage:
         text: En nevera (entre 2 °C y 8 °C). No congelar, y no usar la pluma si se ha congelado. Después del primer uso se puede guardar sin refrigerar, por debajo de 30 °C, hasta un máximo de 30 días, y después hay que desecharla. Las instrucciones de uso piden desecharla 30 días después del primer uso aunque todavía contenga medicamento, y también después de 4 dosis semanales.
         section: (prospecto, apartado 5, e instrucciones de uso)
+      site_reaction:
+        text: Frecuentes (hasta 1 de cada 10 personas). Reacciones en la zona de inyección, por ejemplo picor o enrojecimiento. Poco frecuentes (hasta 1 de cada 100 personas). Dolor en la zona de inyección. Según la ficha técnica, los signos más frecuentes fueron eritema y prurito, y ninguna reacción en la zona de inyección fue grave.
+        section: (prospecto, apartado 4; ficha técnica, apartado 4.8)
   - name: Trulicity (dulaglutida), pluma precargada
     source_url: https://cima.aemps.es/cima/dochtml/p/114956002/P_114956002.html
     source_revised: Prospecto en CIMA, consultado el 24 de noviembre de 2026
@@ -77,3 +86,6 @@ products:
       storage:
         text: En nevera (entre 2 °C y 8 °C), en el envase original para protegerla de la luz. No congelar, y no usar la pluma si se ha congelado. Puede estar fuera de la nevera hasta 14 días a una temperatura por debajo de 30 °C.
         section: (prospecto, apartado 5, e instrucciones de uso)
+      site_reaction:
+        text: Poco frecuentes (hasta 1 de cada 100 personas). Reacciones en el lugar de la inyección, por ejemplo erupción o enrojecimiento. La ficha técnica las recoge en el 1,9 % de los pacientes.
+        section: (prospecto, apartado 4; ficha técnica, apartado 4.8)
