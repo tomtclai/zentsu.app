@@ -91,3 +91,7 @@ test('the referrer script sends no request of its own', async ({ page }) => {
   await storeHrefs(page, '/dial/?from=x-en');
   expect(requests.filter((path) => /referrer/.test(path))).toEqual(['/dial-referrer.js']);
 });
+
+test('a tagged visit from the Taiwan X profile carries x-tw', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/zh-hant/dial/?from=x-tw'), 'x-tw');
+});
