@@ -48,8 +48,10 @@ citations:
 
 ## Page opening
 
-After the H1 and the byline come the boundary paragraph (`<p class="dial-guide-boundary">`: what the page
-covers and that it is not medical advice) and then the answer paragraph
+After the H1 and the byline come the opening paragraph (`<p class="dial-guide-boundary">`: one
+sentence naming what the page covers, in the reader's words; its first mention of the official
+document gives the everyday word with the formal name in brackets, such as `藥品說明書（仿單）` or
+`설명서(식약처 허가사항)`) and then the answer paragraph
 (`<p class="dial-guide-answer">`): two or three sentences that answer the title's question, each
 fact attributed in the sentence to the named source. It restates facts the page body carries and
 adds none. The class has no style rule.
@@ -90,10 +92,10 @@ Usage on a page. Every heading string comes from the page, so the include holds 
 ```liquid
 {%- include dial-guide/label-table.html
   topic='missed_dose'
-  caption='各藥品仿單的漏打規定'
+  caption='各藥品說明書的漏打規定'
   product_heading='藥品'
-  rule_heading='仿單寫法'
-  source_heading='仿單版本' %}
+  rule_heading='說明書寫法'
+  source_heading='說明書版本' %}
 ```
 
 `id` is optional (default `label-<topic>`); set it when one page shows the same topic twice.
