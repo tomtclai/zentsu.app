@@ -32,12 +32,9 @@ reviewed_label: Updated
         <p>
           You can bring an existing GLP-1 dose log into Dial without entering every dose again. CSV
           import is free on iPhone in Dial 1.3.4 and later. A preview shows the records Dial can
-          read before you save them. You do not need a Dial account or Dial Pro to import.
+          read before you save them.
         </p>
-        <p>
-          Keep the original export. Importing transfers records that Dial recognizes; it does not
-          promise to reproduce every field or setting from the app that created the file.
-        </p>
+        <p>Keep the original export.</p>
 
         <h2>Open the file and check the preview</h2>
         <ol>
@@ -61,15 +58,15 @@ reviewed_label: Updated
         </ol>
         <p>
           Dial needs a date column and at least one readable record before Import becomes available.
-          The preview shows the first five rows containing records, not the whole file. Review your
-          history after the import as well.
+          The preview shows the first five rows containing records, so review your full history
+          after the import as well.
         </p>
 
         <h2>Which CSV fields can Dial read?</h2>
         <p>
           Dial recognizes headings such as Date, Time, Medication, Dose, Unit, Site, Taken, Weight,
           Side effects, Severity, and Notes. Uppercase and lowercase headings work, and you can
-          correct the column mapping in the preview. Not every field is required for every record. A
+          correct the column mapping in the preview. Each record uses only the fields it needs. A
           dose needs a readable medication and amount; weight and side-effect entries use their own
           fields.
         </p>
@@ -85,8 +82,7 @@ reviewed_label: Updated
           and day-first formats. Dial also reads common numeric date formats and ISO 8601
           timestamps. For ambiguous dates, it uses clues from the file, then your device's locale
           when those clues are absent. Check the preview against the original log. A date without a
-          readable time is placed at noon; that is a placeholder, not evidence of when you took a
-          dose.
+          readable time is placed at noon as a placeholder.
         </p>
         <p>
           Doses recorded in mg or mcg import in those units. Entries in units or mL keep their
@@ -106,8 +102,7 @@ reviewed_label: Updated
         <p>
           Rows without a readable date are left out. Check the completion summary for the result,
           including duplicates or unsupported records. If an entry is missing, compare it with the
-          original file before adding or correcting anything. An import is a record transfer, not
-          advice about taking a missed dose.
+          original file before adding or correcting anything.
         </p>
 
         <h2>Undo an import</h2>
@@ -115,8 +110,7 @@ reviewed_label: Updated
           The completion summary offers Undo Import. Use it before closing that summary if you want
           to remove the records this import added. It removes the medications, doses, side effects,
           reminders, and weights added by that import, while keeping records that were already
-          present. This is an immediate undo action, not a saved backup or a permanent
-          import-history screen.
+          present.
         </p>
         <p>
           Once you have checked your imported history, continue with the
@@ -134,12 +128,11 @@ reviewed_label: Updated
         <p>
           Dial reads the file on your device. Optional medication-record sync uses your own private
           iCloud database. Weight records use separate local storage. The
-          <a href="/dial/privacy/">privacy policy</a> explains those boundaries.
+          <a href="/dial/privacy/">privacy policy</a> explains how Dial stores them.
         </p>
         <p>
-          Dial records what you enter. It does not prescribe medication or recommend a dose. For a
-          problem with the file or preview, contact <a href="/dial/support/">Dial support</a>
-          without sending health details you do not want to share.
+          For a problem with the file or preview, contact <a href="/dial/support/">Dial support</a>
+          with a description of the file.
         </p>
         {%- capture guide_app_store_url -%}{% include dial-guide/store-url.html %}{%- endcapture %}
         <p>

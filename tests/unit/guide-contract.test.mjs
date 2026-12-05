@@ -18,8 +18,8 @@ test('the landing guide points to the article and states the product boundary', 
   assert.match(landing, /href="\/dial\/medication-log\/"/);
   assert.match(landing, /free phone log/);
   assert.match(landing, /Apple Watch logging/);
-  assert.match(guide, /does not calculate a\s+dose/);
-  assert.match(guide, /not a medical record or treatment\s+plan/);
+  assert.match(guide, /Use the terms and schedule from your prescriber or\s+pharmacy/);
+  assert.match(guide, /The report reflects the entries you\s+made/);
 });
 
 test('English plan copy keeps the free phone log separate from Pro tools', () => {
