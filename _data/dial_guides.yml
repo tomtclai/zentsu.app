@@ -54,7 +54,7 @@ ko:
   byline:
     by: 작성
     published: 게시
-    reviewed: 허가사항 대조
+    reviewed: 설명서 대조
     date_format: '%Y년 %-m월 %-d일'
   sources:
     after_name: '. '
