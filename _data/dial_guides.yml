@@ -92,7 +92,7 @@ zh-hant:
   byline:
     by: 撰文
     published: 發布
-    reviewed: 依仿單核對
+    reviewed: 依藥品說明書核對
     date_format: '%Y年%-m月%-d日'
   sources:
     after_name: '。'
@@ -108,7 +108,7 @@ zh-hant:
     - url: /zh-hant/dial/medication-log/
       title: 注射紀錄怎麼記
     - url: /zh-hant/dial/missed-dose/
-      title: 忘記打針時的仿單寫法
+      title: 忘記打針怎麼辦
     - url: /zh-hant/dial/change-injection-day/
       title: 更改每週打針日
     - url: /zh-hant/dial/storage/
@@ -124,7 +124,7 @@ zh-hant:
     - url: /zh-hant/dial/side-effects-log/
       title: 副作用怎麼記
     - url: /zh-hant/dial/surgery/
-      title: 手術、麻醉前的仿單寫法
+      title: 手術、麻醉前要停藥嗎
     - url: /zh-hant/dial/injection-time/
       title: 打針時間與飯前飯後
 
