@@ -95,3 +95,15 @@ test('the referrer script sends no request of its own', async ({ page }) => {
 test('a tagged visit from the Taiwan X profile carries x-tw', async ({ page }) => {
   await expectCampaign(await storeHrefs(page, '/zh-hant/dial/?from=x-tw'), 'x-tw');
 });
+
+test('a tagged visit from the Taiwan Instagram profile carries ig-tw', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/zh-hant/dial/?from=ig-tw'), 'ig-tw');
+});
+
+test('a tagged visit from the Korean Instagram profile carries ig-kr', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/ko/dial/?from=ig-kr'), 'ig-kr');
+});
+
+test('a tagged visit from the Spanish Instagram profile carries ig-es', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/es-es/dial/?from=ig-es'), 'ig-es');
+});
