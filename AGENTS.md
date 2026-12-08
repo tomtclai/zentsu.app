@@ -5,6 +5,8 @@ Zentsu workspace and deploys to Cloudflare Pages.
 
 ## Validation and deployment
 
+- After a push, run `npm run verify:live`. It waits for the deploy run that ships HEAD, then checks status, canonical, title, sitemap entry and App Store link on the changed and core pages (`--help`).
+- Register a new Dial guide with `python3 scripts/register-dial-guide.py --lang <lang> --slug <slug> --title <list title>`; it edits `_data/dial_guides.yml`, `_data/alternates.yml` and `dialGuideGroups`, then builds and runs `validate:site`.
 - Run `npm test` before committing. It builds the site, validates generated HTML, checks internal
   links and fragments, verifies app visibility, and checks sitemap invariants. `npm test` also runs
   the Node unit tests, the 33-locale Dial validator, and the Playwright functional and axe suites
