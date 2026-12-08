@@ -107,3 +107,7 @@ test('a tagged visit from the Korean Instagram profile carries ig-kr', async ({ 
 test('a tagged visit from the Spanish Instagram profile carries ig-es', async ({ page }) => {
   await expectCampaign(await storeHrefs(page, '/es-es/dial/?from=ig-es'), 'ig-es');
 });
+
+test('a tagged visit from the US Instagram profile carries ig-us', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/dial/?from=ig-us'), 'ig-us');
+});
