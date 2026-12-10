@@ -4,6 +4,13 @@ campaigns:
   landing: site-dial
   blog: site-dial-blog
   banner: site-dial-banner
+guide_campaigns:
+  en: g-en
+  zh-hant: g-tw
+  ko: g-kr
+  pt: g-br
+  ja: g-jp
+  es-es: g-es
 referrers:
   x-en: x-en
   x-jp: x-jp
@@ -12,3 +19,14 @@ referrers:
   ig-kr: ig-kr
   ig-es: ig-es
   ig-us: ig-us
+  ig-tw-c: ig-tw-c
+  ig-kr-c: ig-kr-c
+  ig-es-c: ig-es-c
+  ig-us-c: ig-us-c
+  llms-txt: llms-txt
+  ai-chatgpt: ai-chatgpt
+  ai-perplexity: ai-perplexity
+  ai-claude: ai-claude
+  ai-gemini: ai-gemini
+  seo-naver: seo-naver
+  seo-google: seo-google

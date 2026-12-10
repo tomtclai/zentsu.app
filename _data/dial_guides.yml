@@ -12,11 +12,22 @@ en:
     after_name: '. '
     between: ', '
     end: '.'
+  cta:
+    title: 'Track your doses privately with Dial'
+    body: 'Free core log on iPhone and Apple Watch. No account, no ads, optional iCloud sync.'
+    badge_alt: 'Download Dial on the App Store'
+    learn_more: 'See all Dial features'
+    dial_url: /dial/
+    badge: /assets/badges/download-on-the-app-store-en.svg
   links:
     - url: /dial/printable-dose-log/
       title: Printable dose log
     - url: /dial/injection-site-rotation/
       title: Injection-site rotation chart
+    - url: /dial/medication-log/
+      title: GLP-1 medication log guide
+    - url: /dial/import-dose-history/
+      title: CSV import guide
 
 ja:
   byline:
@@ -28,6 +39,13 @@ ja:
     after_name: '。'
     between: '、'
     end: '。'
+  cta:
+    title: 'Dialで投与記録をプライベートに残す'
+    body: 'iPhone・Apple Watchの基本記録は無料。アカウント不要・広告なし、自分のiCloud同期に対応。'
+    badge_alt: 'App StoreからDialをダウンロード'
+    learn_more: 'Dialの機能を見る'
+    dial_url: /ja/dial/
+    badge: /assets/badges/download-on-the-app-store-ja.svg
   links:
     - url: /ja/dial/printable-dose-log/
       title: 印刷用の投与記録表
@@ -60,6 +78,13 @@ ko:
     after_name: '. '
     between: ', '
     end: '.'
+  cta:
+    title: 'Dial로 투여 기록을 안전하게 관리하세요'
+    body: 'iPhone과 Apple Watch 기본 기록 무료. 계정 불필요, 광고 없음, 내 iCloud로 선택 동기화.'
+    badge_alt: 'App Store에서 Dial 다운로드'
+    learn_more: 'Dial 기능 보기'
+    dial_url: /ko/dial/
+    badge: /assets/badges/download-on-the-app-store-ko.svg
   links:
     - url: /ko/dial/import-dose-history/
       title: CSV 가져오기 안내
@@ -98,6 +123,13 @@ zh-hant:
     after_name: '。'
     between: '，'
     end: '。'
+  cta:
+    title: '用 Dial 私密記錄每一劑'
+    body: 'iPhone 與 Apple Watch 免費核心紀錄。免註冊帳號、無廣告，可選擇透過自己的 iCloud 同步。'
+    badge_alt: '在 App Store 下載 Dial'
+    learn_more: '查看 Dial 功能'
+    dial_url: /zh-hant/dial/
+    badge: /assets/badges/download-on-the-app-store-zh-hant.svg
   links:
     - url: /zh-hant/dial/import-dose-history/
       title: CSV 匯入指南
@@ -134,6 +166,13 @@ pt:
     published: Publicado
     reviewed: Conferido com as bulas
     date_format: '%d/%m/%Y'
+  cta:
+    title: 'Registre suas doses com privacidade no Dial'
+    body: 'Registro essencial grátis no iPhone e Apple Watch. Sem conta, sem anúncios, sincronização opcional pelo seu iCloud.'
+    badge_alt: 'Baixar Dial na App Store'
+    learn_more: 'Ver recursos do Dial'
+    dial_url: /pt/dial/
+    badge: /assets/badges/download-on-the-app-store-pt.svg
   links:
     - url: /pt/dial/import-dose-history/
       title: Guia de importação CSV
@@ -170,6 +209,13 @@ es-es:
     after_name: '. '
     between: ', '
     end: '.'
+  cta:
+    title: 'Lleva tu registro de dosis en privado con Dial'
+    body: 'Registro básico gratis en iPhone y Apple Watch. Sin cuenta ni anuncios, con sincronización opcional en tu iCloud.'
+    badge_alt: 'Descargar Dial en el App Store'
+    learn_more: 'Ver funciones de Dial'
+    dial_url: /es-es/dial/
+    badge: /assets/badges/download-on-the-app-store-es.svg
   links:
     - url: /es-es/dial/injection-site-rotation/
       title: Dónde pincharse según cada prospecto

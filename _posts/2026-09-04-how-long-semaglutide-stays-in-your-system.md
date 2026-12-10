@@ -43,7 +43,7 @@ Dial explains the method in the app. The landing page states the boundary plainl
 
 Many people use the curve to see rhythm, not to read an absolute number. Did the modeled level dip sharply before your last injection? Does a late log change the shape you expected? When you change medications or amounts, does the timeline match what you remember? Those comparisons stay inside your record.
 
-The chart also pairs with the dose log on Today: the cycle ring counts down to your next reminder, and the level card sits beside the entries that built it. Change the range to a week, a month, or six months when you want a longer view of your own history.
+The chart also pairs with the dose log on Today: the cycle ring counts down to your next dose, and the level card sits beside the entries that built it. Change the range to a week, a month, or six months when you want a longer view of your own history.
 
 If you share data with a clinic, the PDF report (Dial Pro) lists dose dates, amounts, and injection sites separately from the modeled curve. The report summarizes entries. It is not a treatment plan.
 

@@ -1,4 +1,8 @@
 {%- assign strings = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
+{%- assign footer_is_dial = false -%}
+{%- if page.alternate_group == 'dial' or page.permalink contains '/dial/' or page.url contains '/dial/' -%}
+  {%- assign footer_is_dial = true -%}
+{%- endif -%}
 <footer>
   <div class="footer-links">
     <a href="/">{{ strings.footer.home }}</a>
@@ -11,17 +15,22 @@
     <a href="/privacy">{{ strings.footer.privacy }}</a>
     <a href="/terms">{{ strings.footer.terms }}</a>
   </div>
-  {%- if page.alternate_group == 'dial' %}
+  {%- if footer_is_dial %}
+  {%- assign dial_guide_links = site.data.dial_guides[page.lang].links -%}
+  {%- if page.lang == 'en' or page.lang == nil or dial_guide_links %}
   <div class="footer-links">
     <span>{{ strings.footer.learn | default: site.data.i18n.en.footer.learn }}</span>
+    {%- if page.lang == 'en' or page.lang == nil %}
     <a href="/blog/2026/how-long-semaglutide-stays-in-your-system/">Semaglutide &amp; tirzepatide half-life</a>
     <a href="/blog/2026/missed-glp-1-dose-what-to-record/">Missed dose: what to record</a>
     <a href="/blog/2026/bring-your-glp-1-log-to-your-doctor/">GLP-1 log for your doctor</a>
-    {%- assign dial_guide_links = site.data.dial_guides[page.lang].links | default: site.data.dial_guides.en.links %}
+    {%- assign dial_guide_links = site.data.dial_guides.en.links -%}
+    {%- endif %}
     {%- for guide in dial_guide_links %}
     <a href="{{ guide.url }}">{{ guide.title }}</a>
     {%- endfor %}
   </div>
+  {%- endif %}
   {%- endif %}
   {%- if page.footer_indie %}
   <p class="indie-line">{{ strings.footer.indie_line }} <span class="indie-name">&nbsp;</span></p>
@@ -30,3 +39,7 @@
   {%- endif %}
   <p>&copy; 2026 Zentsu LLC</p>
 </footer>
+{%- if footer_is_dial and page.alternate_group != 'dial' %}
+<script type="application/json" id="dial-referrers">{{ site.data.dial_campaign.referrers | jsonify }}</script>
+<script src="/dial-referrer.js?v={{ site.time | date: '%s' }}" defer></script>
+{%- endif %}

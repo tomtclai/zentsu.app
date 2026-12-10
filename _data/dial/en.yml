@@ -73,7 +73,7 @@ hero:
 proof:
   label: Why Dial
   points:
-    - Cycle ring and next reminder on Apple Watch
+    - Cycle ring and next dose on Apple Watch
     - Opens without a Dial account
     - Lifetime option, a single purchase
     - Estimated level between doses (Dial Pro)
@@ -131,7 +131,7 @@ watch:
     reminder fires. Dial Pro logs from that screen. Set the amount with the Digital Crown,
     pick an injection site, and confirm. The entry syncs to your iPhone.
   checklist:
-    - Cycle ring, dose status, and next reminder at a glance (free)
+    - Cycle ring, dose status, and next dose at a glance (free)
     - Log a dose from the wrist with the Digital Crown (Dial Pro)
     - Estimated-level and next-dose widgets on your watch face, plus Smart Stack quick
       logging (Dial Pro)

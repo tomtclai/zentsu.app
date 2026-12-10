@@ -4,7 +4,13 @@
 <!doctype html>
 <html lang="en">
   <head>
-    {% include head-common.html seo_managed_externally=true %} {% seo %} {% feed_meta %}
+    {% include head-common.html seo_managed_externally=true %} {% seo %} {% feed_meta %} {%- if
+    page.url contains 'glp-1' or page.url contains 'semaglutide' %}
+    <meta
+      name="apple-itunes-app"
+      content="app-id=6789408903, affiliate-data=ct={{ site.data.dial_campaign.campaigns.banner }}&amp;pt={{ site.data.dial_campaign.provider_token }}"
+    />
+    {%- endif %}
     <meta property="og:image:type" content="image/png" />
     <style>
       main {

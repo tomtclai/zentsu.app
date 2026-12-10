@@ -30,7 +30,7 @@ Open Dial and check Today first. The cycle ring and dose status reflect your mos
 
 For the full timeline, open History. The dose list shows each entry with date, time, amount, and injection site. Taken and skipped doses are distinct: skipped entries stay in the export but do not count toward days-since or the estimated level chart. If you intentionally skipped, log it that way so the record matches what happened.
 
-On Apple Watch, the glance shows the countdown ring, your next reminder, and dose status without opening the phone. Widgets on iPhone and Watch faces can surface days since the last dose or the next reminder, depending on which widgets you added.
+On Apple Watch, the glance shows the countdown ring, your next dose, and dose status without opening the phone. Widgets on iPhone and Watch faces can surface days since the last dose or the next dose, depending on which widgets you added.
 
 Before you call, note three fields from the app: date and time of the last taken dose, the amount on that entry, and today's date relative to your usual injection day. If you use multiple medications in Dial Pro, confirm you are looking at the correct medication's history.
 

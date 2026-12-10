@@ -1,0 +1,28 @@
+{%- assign guide_cta = site.data.dial_guides[page.lang].cta | default: site.data.dial_guides.en.cta
+-%} {%- if guide_cta %} {%- capture guide_cta_url -%}{% include dial-guide/store-url.html %}{%-
+endcapture -%}
+<aside class="dial-guide-cta-card">
+  <div class="dial-guide-cta-head">
+    <picture class="dial-guide-cta-icon" aria-hidden="true">
+      <source type="image/avif" srcset="/assets/dial-icon.avif" />
+      <source type="image/webp" srcset="/assets/dial-icon.webp" />
+      <img src="/assets/dial-icon@1x.png" width="44" height="44" alt="" />
+    </picture>
+    <div class="dial-guide-cta-copy">
+      <p class="dial-guide-cta-title">{{ guide_cta.title }}</p>
+      <p class="dial-guide-cta-body">{{ guide_cta.body }}</p>
+    </div>
+  </div>
+  <div class="dial-guide-cta-actions">
+    <a
+      class="app-store-badge-link"
+      href="{{ guide_cta_url | strip }}"
+      rel="noopener noreferrer"
+      data-dial-store-link
+    >
+      <img src="{{ guide_cta.badge }}" alt="{{ guide_cta.badge_alt }}" height="40" />
+    </a>
+    <a class="dial-guide-cta-more" href="{{ guide_cta.dial_url }}">{{ guide_cta.learn_more }}</a>
+  </div>
+</aside>
+{%- endif %}

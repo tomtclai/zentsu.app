@@ -113,7 +113,7 @@ def run(command: list[str], site: Path) -> None:
 
 
 def register(site: Path, lang: str, slug: str, title: str, group: str | None) -> list[str]:
-    page = site / lang / "dial" / f"{slug}.html"
+    page = site / "dial" / f"{slug}.html" if lang == "en" else site / lang / "dial" / f"{slug}.html"
     if not page.exists():
         raise RegisterError(f"no page at {page.relative_to(site)}")
     page_group = front_matter_group(page)

@@ -17,6 +17,72 @@
   margin: 0.25rem 0 1.75rem;
 }
 
+.dial-guide-answer {
+  padding: 0.9rem 1.05rem;
+  border-inline-start: 3px solid var(--spot);
+  background: var(--bg-alt);
+  border-radius: 0 10px 10px 0;
+  color: var(--ink);
+  font-size: 0.975rem;
+}
+
+.dial-guide-cta-card {
+  margin: 1.75rem 0 1.25rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.dial-guide-cta-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.dial-guide-cta-icon img {
+  display: block;
+  border-radius: 10px;
+}
+
+.dial-guide-cta-copy {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.dial-guide-cta-title {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 1rem;
+}
+
+.dial-guide-cta-body {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.dial-guide-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.1rem;
+}
+
+.dial-guide-cta-actions .app-store-badge-link img {
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
+.dial-guide-cta-more {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
 .dial-guide-boundary {
   padding: 0.85rem 1rem;
   border-inline-start: 3px solid var(--spot);
@@ -281,6 +347,7 @@ article .dial-guide-boundary {
   footer,
   .skip-link,
   .dial-guide-print,
+  .dial-guide-cta-card,
   .dial-guide-screen-only {
     display: none !important;
   }

@@ -217,6 +217,7 @@ check(
 );
 const alternateGroups = loadYaml('_data/alternates.yml');
 const dialGuideGroups = [
+  'dial-import',
   'dial-dose-log',
   'dial-site-rotation',
   'dial-medication-log',
@@ -458,7 +459,8 @@ for (const { group, lang, route } of dialGuideGroupRoutes.filter(({ route }) => 
   check(source !== '', `${route} has no source page with that permalink`);
   const country = dialStorefronts[storefrontKey(lang)]?.country;
   check(Boolean(country), `${route} has no Dial storefront for hreflang ${lang}`);
-  const campaign = frontMatterScalar(source, 'store_campaign') ?? dialCampaign.campaigns.blog;
+  const pageLang = frontMatterScalar(source, 'lang') ?? storefrontKey(lang);
+  const campaign = dialCampaign.guide_campaigns?.[pageLang] ?? frontMatterScalar(source, 'store_campaign') ?? dialCampaign.campaigns.blog;
   const productPageId = frontMatterScalar(source, 'store_ppid');
   check(
     campaign.length <= campaignTokenLimit && /^[A-Za-z0-9._-]+$/.test(campaign),

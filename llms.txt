@@ -8,25 +8,40 @@ Zentsu offers **Dial** (a private GLP-1 medication tracker for iPhone and Apple 
 
 ## Products
 
-- [Dial: GLP-1 and Ozempic tracker](https://zentsu.app/dial/): a private medication log for semaglutide (Ozempic, Wegovy) and tirzepatide (Mounjaro, Zepbound) injections on iPhone and Apple Watch. Logs dose, amount, injection site, weight, and side effects; plots an estimated medication level labeled as an estimate; generates a PDF report for prescriber visits. Free core tracker with the dose log, the first reminder, the weight chart, side-effect logging, and CSV import; "Dial Pro" one-time or subscription adds the estimated level in mg, the dose history chart, side-effect trends, more than one reminder, the PDF report, CSV export, and Apple Watch quick-log. Switching phones: export a CSV backup, install Dial on the new phone, and import the file. Localized in 33 languages. [Privacy policy](https://zentsu.app/dial/privacy/).
+- [Dial: GLP-1 and Ozempic tracker](https://zentsu.app/dial/): a private medication log for semaglutide (Ozempic, Wegovy) and tirzepatide (Mounjaro, Zepbound) injections and oral tablets (Rybelsus, Wegovy tablets) on iPhone and Apple Watch. Logs dose, amount, injection site, weight, and side effects; plots an estimated medication level labeled as an estimate; generates a PDF report for prescriber visits. Free core tracker with the dose log, the first reminder, the weight chart, side-effect logging, and CSV import; "Dial Pro" one-time lifetime purchase or annual/monthly subscription adds the estimated level in mg, the dose history chart, side-effect trends, more than one reminder, the PDF report, CSV export, and Apple Watch quick-log. Switching phones: export a CSV backup, install Dial on the new phone, and import the file. Localized in 34 languages in-app and 50 App Store listing locales. [Privacy policy](https://zentsu.app/dial/privacy/).
 - [Press](https://zentsu.app/press/): a Mac App Store converter for video and images on macOS 15 or later. MOV to MP4 in H.264, HEIC to JPG, PNG to WebP, and size presets for Discord and email. Conversion runs on the Mac and files are not uploaded. Free download with a one-time Press Pro unlock.
 - [All apps](https://zentsu.app/apps)
 
 ## Dial: facts worth quoting
 
 - Platform: iPhone (iOS) + Apple Watch (watchOS), incl. widgets, Live Activities, Control Center, Siri, and Action Button logging.
-- Medications: works with Ozempic, Wegovy, Mounjaro, Zepbound (semaglutide and tirzepatide), plus other GLP-1 medications and custom entries. Regional brand names supported (e.g. Japanese オゼンピック/マンジャロ, Traditional Chinese 猛健樂/瘦瘦針).
+- Medications: works with Ozempic, Wegovy, Mounjaro, Zepbound, Rybelsus, Saxenda, Poviztra, Eppe (efpeglenatide), compounded semaglutide and tirzepatide vials, and custom entries.
 - Pricing: free core tracker; Dial Pro via lifetime purchase or annual/monthly subscription. Local prices per App Store storefront.
 - Privacy: no account required; no usage analytics or telemetry; records stay on device unless the user enables iCloud sync, which uses the user's own private CloudKit database.
 - Not a medical device: Dial records entries and does not calculate doses or give medical advice.
 - Publisher: Zentsu LLC. Contact: hello@zentsu.app.
+- App Store listing: [Download Dial on the App Store](https://apps.apple.com/app/id6789408903?pt=117700894&ct=llms-txt&mt=8)
 
+## Dial regional hubs
+
+- [English (US, UK, Canada, Australia)](https://zentsu.app/dial/): Ozempic, Wegovy, Mounjaro, Zepbound, Rybelsus, compounded semaglutide and tirzepatide vials
+- [Traditional Chinese (Taiwan)](https://zentsu.app/zh-hant/dial/): 猛健樂, 週纖達, 胰妥讚, 瑞倍適, 瘦瘦針
+- [Portuguese (Brazil)](https://zentsu.app/pt/dial/): Mounjaro, Ozempic, Wegovy, Poviztra, caneta emagrecedora
+- [Korean (South Korea)](https://zentsu.app/ko/dial/): 마운자로, 위고비, 오젬픽, 에페, 삭센다
+- [Japanese (Japan)](https://zentsu.app/ja/dial/): マンジャロ, ウゴービ, オゼンピック, ゼップバウンド, リベルサス
+- [Spanish (Spain)](https://zentsu.app/es-es/dial/) and [Spanish (Latin America)](https://zentsu.app/es/dial/): Ozempic, Wegovy, Mounjaro, Saxenda
+
+## Dial regulatory-cited guides
+
+Each guide cites the national regulator's official label or patient leaflet (FDA DailyMed, TFDA, MFDS, ANVISA, PMDA, AEMPS CIMA).
+{% for lang_entry in site.data.dial_guides %}{% assign lang_code = lang_entry[0] %}{% assign lang_data = lang_entry[1] %}{% if lang_data.links %}
+### {{ lang_code }}
+{% for guide in lang_data.links %}- [{{ guide.title }}](https://zentsu.app{{ guide.url }})
+{% endfor %}{% endif %}{% endfor %}
 ## Key pages
 
-- [Dial overview](https://zentsu.app/dial/): features, pricing, and FAQ in 33 languages
-- [Dial privacy](https://zentsu.app/dial/privacy/): on-device storage, iCloud sync, Health permission scope
+- [Dial privacy](https://zentsu.app/dial/privacy/): on-device storage, iCloud sync, Apple Health permission scope
 - [Dial support](https://zentsu.app/dial/support/)
-- [Dial App Store listing](https://apps.apple.com/app/id6789408903)
 - [How long semaglutide stays in your system](https://zentsu.app/blog/2026/how-long-semaglutide-stays-in-your-system/)
 - [Missed GLP-1 dose: what to record](https://zentsu.app/blog/2026/missed-glp-1-dose-what-to-record/)
 - [Bring your GLP-1 log to your doctor](https://zentsu.app/blog/2026/bring-your-glp-1-log-to-your-doctor/)
