@@ -29,6 +29,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- The Dial film now loads its video, poster and captions after you open the player so Chrome can start playback on the first click.
+
 - Traditional Chinese Dial guides cite the current Wegovy single-dose pen label (衛部菌疫輸字第001219號), version 15 of 2026-07-31, in place of version 14 of 2026-05-05. The facts each page and `_data/dial_label_rules/zh-hant.yml` take from that label were re-read against version 15 and are unchanged. Pages: `medication-log`, `missed-dose`, `storage`, `side-effects-log`, `sharps-disposal`, `change-injection-day`, `injection-site-reactions`, `travel`; each sets `last_modified_at` to 2026-12-04.
 - The Traditional Chinese `missed-dose` and `change-injection-day` guides told readers to set the reminder's 「重複」 to 「每週」. That label is read only by VoiceOver; the screen shows the segmented 每天 / 每週 / 自訂 control. Both pages now say to choose 「每週」 in the segmented control, and set `last_modified_at` to 2026-12-04.
 - Nine Korean Dial guides (`storage`, `eppe`, `injection-site-reactions`, `medication-log`, `missed-dose`, `pen-and-needles`, `sharps-disposal`, `import-dose-history`, `printable-dose-log`) call the dose form 투여 기록 and the Pro chart 투여 기록 차트, the names Dial now shows. Each carries `last_modified_at` 2026-11-27.

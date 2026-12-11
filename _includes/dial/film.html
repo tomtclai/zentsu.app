@@ -1,8 +1,8 @@
 <dialog id="dial-film" aria-label="Dial product film">
   <button type="button" class="dial-close">Close ×</button>
   <template>
-    <video controls playsinline preload="none" poster="/assets/dial-arc-poster.jpg" src="/assets/Dial-Arc.mp4" aria-label="Dial on iPhone" aria-describedby="dial-transcript">
-      <track kind="captions" srclang="en" label="English" src="/assets/dial-arc.vtt">
+    <video controls playsinline preload="none" data-poster="/assets/dial-arc-poster.jpg" aria-label="Dial on iPhone" aria-describedby="dial-transcript">
+      <track kind="captions" srclang="en" label="English" data-src="/assets/dial-arc.vtt">
     </video>
   </template>
   <p class="dial-sr-only" id="dial-transcript">When was my last shot? Dial shows a sample dose of 0.5 mg logged November 10 in the upper left abdomen. Checking that entry is free on iPhone. Dial Pro estimates levels between supported injections using the same log. The model cannot measure blood levels or recommend a dose.</p>
@@ -12,4 +12,4 @@
   </div>
   <p><a href="https://www.scottbuckley.com.au/library/life-in-silico/" target="_blank" rel="noopener">Life in Silico by Scott Buckley</a> under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Edited for length and volume.</p>
 </dialog>
-<script defer src="/dial-film.js"></script>
+<script defer src="/dial-film.js?v={{ site.time | date: '%s' }}"></script>

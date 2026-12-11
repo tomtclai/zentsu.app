@@ -2,11 +2,22 @@
   const dialog = document.querySelector('#dial-film');
   if (!dialog?.showModal) return;
   const template = dialog.querySelector('template');
-  const video = template.content.querySelector('video');
   const opener = document.querySelector('.dial-play');
+  let video;
   let fetching = false;
-  video.addEventListener('error', async () => {
-    if (!dialog.open || fetching || video.src.startsWith('blob:')) return;
+  function prepareVideo() {
+    const fragment = document.importNode(template.content, true);
+    video = fragment.querySelector('video');
+    template.replaceWith(fragment);
+    video.addEventListener('error', recoverPlayback);
+    video.poster = video.dataset.poster;
+    const captions = video.querySelector('track');
+    captions.src = captions.dataset.src;
+    video.src = opener.href;
+    video.load();
+  }
+  async function recoverPlayback() {
+    if (!dialog.open || fetching || !video.src || video.src.startsWith('blob:')) return;
     if (!video.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"')) return;
     fetching = true;
     try {
@@ -20,7 +31,7 @@
     } finally {
       fetching = false;
     }
-  });
+  }
   function restart() {
     video.currentTime = 0;
     video.play().catch(() => video.focus());
@@ -28,8 +39,8 @@
   opener.addEventListener('click', (event) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    if (!video.isConnected) template.replaceWith(video);
     dialog.showModal();
+    if (!video) prepareVideo();
     restart();
   });
   dialog.querySelector('.dial-replay').addEventListener('click', restart);
@@ -38,7 +49,7 @@
     if (event.target === dialog) dialog.close();
   });
   dialog.addEventListener('close', () => {
-    video.pause();
+    video?.pause();
     opener.focus({ preventScroll: true });
   });
 })();
