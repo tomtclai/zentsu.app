@@ -7,7 +7,7 @@ const schemes = [
 ];
 
 async function prepareDialPage(page, lang, colorScheme) {
-  await page.emulateMedia({ colorScheme });
+  await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
   await page.addInitScript((language) => {
     localStorage.setItem('zentsu-locale', language);
   }, lang);

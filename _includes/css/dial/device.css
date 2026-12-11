@@ -1,0 +1,167 @@
+.phone {
+  width: 100%;
+  aspect-ratio: 1440/2988;
+  position: relative;
+  isolation: isolate;
+  border-radius: 18.2% / 8.77%;
+  background: conic-gradient(
+    from 0deg,
+    #6c6967 0deg,
+    #959493 13deg,
+    #faf9f6 16deg,
+    #666567 21deg,
+    #242427 24deg,
+    #afadae 25deg,
+    #e7e6e6 27deg,
+    #686768 31deg,
+    #393738 38deg,
+    #818080 94deg,
+    #414142 139deg,
+    #78797b 151deg,
+    #fefefe 154deg,
+    #48474a 157deg,
+    #77797a 162deg,
+    #d9d8d7 165deg,
+    #514f4f 168deg,
+    #7a7979 190deg,
+    #bbb 195deg,
+    #515152 199deg,
+    #1c1c1e 202deg,
+    #faf9f8 205deg,
+    #828183 209deg,
+    #363535 219deg,
+    #858689 275deg,
+    #545456 319deg,
+    #aaa9a8 332deg,
+    #fcfcfd 336deg,
+    #585759 339deg,
+    #afadae 342deg,
+    #fcfcfc 344deg,
+    #7a7977 349deg,
+    #6c6967
+  );
+  box-shadow:
+    inset 0 0 0 0.6px #222326,
+    inset 0 0 0 1.4px #ffffff4d,
+    inset 0 0 3px 1.8px #1112149c;
+}
+.phone::before,
+.phone::after,
+.phone .island::after {
+  content: '';
+  position: absolute;
+}
+.phone::before {
+  inset: 0.72% 1.5%;
+  background: linear-gradient(115deg, #121214 0%, #030305 21%, #020204 74%, #141416 100%);
+  border-radius: 17.35% / 8.19%;
+  box-shadow:
+    0 0 0 0.65px #000,
+    0 0 0 1.45px #ddd9,
+    inset 0 0 1px 0.6px #ffffff21;
+}
+.phone::after {
+  left: 40%;
+  width: 20%;
+  top: 0.73%;
+  height: 0.33%;
+  border-radius: 999px;
+  background: #101012;
+  box-shadow:
+    inset 0 1px 1px #000,
+    0 0.5px 0.5px #fff4;
+}
+.phone .rails span {
+  position: absolute;
+  left: -0.91%;
+  top: 18.9%;
+  height: 3.5%;
+  width: 1.1%;
+  border-radius: 50% 0 0 50% / 6% 0 0 6%;
+  background: linear-gradient(
+    #141414,
+    #eee 3%,
+    #737477 7%,
+    #343435 55%,
+    #545557 93%,
+    #afafaf 97%,
+    #121212
+  );
+  box-shadow: inset -1px 0 1px #0007;
+  z-index: -1;
+}
+.phone .rails span:nth-child(2) {
+  top: 26%;
+  height: 7.4%;
+}
+.phone .rails span:nth-child(3) {
+  top: 35%;
+  height: 7.4%;
+}
+.phone .rails span:nth-child(4) {
+  top: 30.3%;
+  height: 11.4%;
+  left: 99.81%;
+  transform: scaleX(-1);
+}
+.phone .glass {
+  position: absolute;
+  inset: 2.008032% 4.166667%;
+  border-radius: 15.45% / 7.11%;
+  overflow: hidden;
+  background: #0b0b0c;
+}
+.phone .glass img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+.phone .island {
+  position: absolute;
+  top: 1.23%;
+  left: 35.9%;
+  width: 28.2%;
+  height: 3.92%;
+  background: black;
+  border-radius: 999px;
+  box-shadow: 0 0 0 0.5px #ffffff0a;
+}
+.phone .island::after {
+  width: 15.5%;
+  aspect-ratio: 1;
+  right: 7.5%;
+  top: 24.4%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 60% 35%,
+    #4e5676 0%,
+    #171833 15%,
+    #070910 33%,
+    #11172b 50%,
+    #050505 67%
+  );
+  box-shadow: 0 0 0 0.5px #121216;
+}
+canvas.today-ribbon {
+  position: absolute;
+  left: 1.856061%;
+  top: 15.70781%;
+  width: 40.909091%;
+  height: auto;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+[dir='rtl'] canvas.today-ribbon {
+  left: auto;
+  right: 1.856061%;
+  transform: rotate(180deg);
+}
+:lang(vi) canvas.today-ribbon,
+:lang(ar) canvas.today-ribbon {
+  top: 16.16109%;
+}
+:lang(hi) canvas.today-ribbon,
+:lang(th) canvas.today-ribbon {
+  top: 16.61437%;
+}

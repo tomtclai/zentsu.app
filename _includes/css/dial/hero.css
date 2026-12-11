@@ -1,31 +1,3 @@
-.dial-hero {
-  position: relative;
-  overflow: hidden;
-  padding: clamp(2.5rem, 5vw, 4.75rem) 0;
-  border-bottom: 1px solid var(--border);
-  background: var(--dial-cream);
-}
-
-.dial-hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
-  align-items: center;
-}
-
-.dial-brandline {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  margin-bottom: 1.6rem;
-}
-
-.dial-brand-icon {
-  width: 48px;
-  height: 48px;
-}
-
-.dial-brand-icon img,
 .dial-availability-icon img {
   display: block;
   width: 100%;
@@ -33,18 +5,6 @@
   border-radius: 24%;
 }
 
-.dial-brandline strong,
-.dial-brandline span {
-  display: block;
-}
-
-.dial-brandline strong {
-  color: var(--ink);
-  font-size: 1.1rem;
-  letter-spacing: -0.02em;
-}
-
-.dial-brandline span,
 .dial-kicker {
   color: var(--dial-kicker);
   font-size: 0.7rem;
@@ -52,32 +12,6 @@
   letter-spacing: 0.035em;
   line-height: 1.5;
   text-transform: none;
-}
-
-.dial-hero-copy {
-  display: flex;
-  flex-direction: column;
-}
-
-.dial-hero h1 {
-  max-width: 15ch;
-  margin-bottom: 1.25rem;
-  color: var(--ink);
-  font-size: clamp(2.6rem, 5.4vw, 4.4rem);
-  font-weight: 720;
-  letter-spacing: -0.03em;
-  line-height: 1.06;
-  text-wrap: balance;
-}
-
-.dial-category {
-  max-width: 47ch;
-  margin-bottom: 0.85rem;
-  color: var(--ink-soft);
-  font-size: clamp(1.1rem, 1.8vw, 1.3rem);
-  font-weight: 600;
-  line-height: 1.45;
-  text-wrap: pretty;
 }
 
 .dial-quick-answer {
@@ -111,44 +45,6 @@
   margin-top: 1.8rem;
 }
 
-.dial-actions-primary {
-  align-items: center;
-  gap: 1.1rem;
-}
-
-.dial-actions-primary .app-store-badge-link,
-.dial-actions-primary .dial-button-secondary,
-.dial-hero-qr {
-  flex-shrink: 0;
-}
-
-.dial-hero-qr {
-  display: none;
-}
-
-.dial-hero-qr-plate {
-  padding: 4px;
-  border-radius: 6px;
-  background: #fff;
-  line-height: 0;
-}
-
-.dial-hero-qr-plate img {
-  display: block;
-  width: 88px;
-  height: 88px;
-}
-
-@media (min-width: 761px) and (hover: hover) and (pointer: fine) {
-  .dial-actions-primary {
-    flex-wrap: nowrap;
-  }
-
-  .dial-hero-qr {
-    display: flex;
-  }
-}
-
 .app-store-badge-link {
   display: inline-flex;
   padding: 10px;
@@ -159,56 +55,6 @@
 .app-store-badge-link img {
   display: block;
   height: 40px;
-}
-
-.dial-hero-free {
-  max-width: 52ch;
-  margin-top: 0.85rem;
-  color: var(--body-text);
-  font-size: 1.02rem;
-  line-height: 1.6;
-}
-
-/* .dial-hero-copy is a flex column, so every child needs an explicit order.
-   A child left at the initial order 0 jumps ahead of the whole hero. */
-@media (min-width: 761px) {
-  .dial-hero-copy .dial-brandline {
-    order: 1;
-  }
-
-  .dial-hero-copy h1 {
-    order: 2;
-  }
-
-  .dial-hero-copy .dial-category {
-    order: 3;
-  }
-
-  .dial-hero-copy .dial-quick-answer {
-    order: 4;
-  }
-
-  .dial-hero-copy .dial-hero-free {
-    order: 5;
-    margin-top: 0;
-  }
-
-  .dial-hero-copy .dial-actions-primary {
-    order: 6;
-    margin-top: 1.1rem;
-  }
-
-  .dial-hero-copy .dial-hero-detail {
-    order: 7;
-  }
-
-  .dial-hero-copy .dial-platforms {
-    order: 8;
-  }
-
-  .dial-hero-copy .dial-hero-legal {
-    order: 9;
-  }
 }
 
 .dial-button {
@@ -293,32 +139,6 @@
   color: var(--muted);
 }
 
-.dial-hero-visual {
-  position: relative;
-  display: grid;
-  justify-items: center;
-  padding: 2rem 1.25rem;
-  border: 1px solid color-mix(in srgb, var(--dial-coral) 24%, var(--border));
-  border-radius: 40px;
-  background: var(--dial-panel);
-}
-
-.dial-orbit {
-  position: absolute;
-  inset: 12% -18%;
-  border: 1px solid color-mix(in srgb, var(--dial-coral) 28%, transparent);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.dial-orbit::after {
-  content: '';
-  position: absolute;
-  inset: 12%;
-  border: 1px solid color-mix(in srgb, var(--dial-coral) 22%, transparent);
-  border-radius: 50%;
-}
-
 .dial-phone {
   position: relative;
   z-index: 1;
@@ -355,110 +175,374 @@
   height: auto;
 }
 
-.dial-phone-hero {
-  width: min(100%, 300px);
-  align-self: center;
-  transform: rotate(0deg);
+.dial-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100svh - 61px);
+  background: #f6f2ec;
+  color: #161214;
+  --quiet: #544c49;
+  --link: #ac3042;
 }
-
+.dial-intro {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: clamp(26px, 5vh, 70px) 5vw 0;
+  min-width: 0;
+}
+.dial-brandline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dial-brandline strong {
+  display: flex;
+  align-items: center;
+  gap: 0.31em;
+  font-weight: 660;
+  letter-spacing: -0.055em;
+  font-size: clamp(26px, 2.3vw, 42px);
+  line-height: 1;
+}
+.dial-brandline img {
+  width: 1.29em;
+  height: auto;
+  border-radius: 24%;
+  box-shadow: 0 2px 5px #32101b13;
+}
+.dial-brandline a {
+  display: flex;
+  align-items: center;
+  gap: 0.26em;
+  color: var(--quiet);
+  font-size: clamp(14px, 1.03vw, 18px);
+  font-weight: 500;
+  min-height: 44px;
+  text-decoration: none;
+}
+.dial-brandline svg {
+  width: 1em;
+  height: 1em;
+}
+.dial-pitch {
+  align-self: center;
+  padding: clamp(46px, 7vh, 110px) 0 clamp(70px, 13vh, 190px);
+  min-width: 0;
+}
+.dial-pitch h1 {
+  font-size: clamp(2rem, 4.1vw, 6rem);
+  font-weight: 545;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  margin: 0 0 0.5em;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+:lang(en) .dial-pitch h1 {
+  font-size: min(6.38vw, 12.5vh, 155px);
+  line-height: 0.99;
+  letter-spacing: -0.055em;
+  margin: 0.29em 0 0.53em -0.038em;
+}
+:lang(en) .dial-pitch h1 span {
+  display: block;
+}
+:lang(ar) .dial-pitch h1,
+:lang(he) .dial-pitch h1,
+:lang(hi) .dial-pitch h1,
+:lang(th) .dial-pitch h1 {
+  letter-spacing: normal;
+  line-height: 1.3;
+}
+.dial-category,
+.dial-hero-free {
+  font-size: clamp(17px, 1.48vw, 27px);
+  font-weight: 410;
+  line-height: 1.43;
+  color: var(--quiet);
+  letter-spacing: -0.012em;
+  max-width: 26em;
+  text-wrap: pretty;
+}
+.dial-category {
+  margin-bottom: 0.55em;
+}
+:lang(en) .dial-hero-free {
+  max-width: 21em;
+}
+:lang(en) .dial-category,
+.dial-sample,
+.dial-story-label {
+  font:
+    500 clamp(11px, 0.91vw, 15px)/1.35 'JetBrains Mono',
+    monospace;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  color: var(--link);
+  margin: 0;
+}
+.dial-actions-primary {
+  align-items: center;
+  gap: clamp(22px, 2.3vw, 52px);
+  margin-top: clamp(28px, 4.6vh, 64px);
+}
+.dial-actions-primary .app-store-badge-link {
+  padding: 0;
+  border-radius: 9px;
+}
+.dial-actions-primary img {
+  display: block;
+  width: auto;
+  height: clamp(44px, 3.85vw, 66px);
+}
+.dial-play {
+  display: flex;
+  align-items: center;
+  gap: 0.62em;
+  font-size: clamp(15px, 1.21vw, 22px);
+  font-weight: 560;
+  line-height: 1.2;
+  letter-spacing: -0.018em;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+}
+.dial-play svg {
+  width: 1.8em;
+  height: 1.8em;
+  color: var(--link);
+  flex: none;
+}
+.dial-play:hover,
+.dial-brandline a:hover {
+  color: var(--link);
+}
+.dial-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: #c52e46 url(/assets/dial-arc-paper.webp) center/cover no-repeat;
+  isolation: isolate;
+  overflow: hidden;
+  min-width: 0;
+}
+.dial-phone-hero {
+  width: min(54%, 36.4vh);
+  transform: rotate(8deg);
+  border-radius: 16.5% / 8%;
+  box-shadow:
+    1px 2px 2px #20000caa,
+    4px 7px 9px #30041566,
+    12px 21px 22px #39051552,
+    26px 50px 51px #37061954,
+    45px 95px 95px #4304164a;
+}
+.dial-sample {
+  position: absolute;
+  bottom: clamp(22px, 4vh, 55px);
+  right: 3vw;
+  color: white;
+  letter-spacing: 0.06em;
+  font-size: clamp(10px, 0.8vw, 14px);
+  text-shadow: 0 1px 4px #32000b73;
+}
+.dial-details,
+.dial-example {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 6vw, 90px);
+  padding-block: clamp(32px, 4vw, 70px);
+}
+.dial-example {
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+.dial-example h2 {
+  font-size: clamp(2rem, 3.4vw, 4rem);
+  line-height: 1.05;
+  font-weight: 570;
+  letter-spacing: -0.04em;
+  margin-block: 0.45em;
+}
+.dial-example p {
+  color: var(--body-text);
+  line-height: 1.55;
+}
+.dial-example p.dial-story-label {
+  color: var(--dial-kicker);
+}
+.dial-example p + p {
+  margin-top: 0.8em;
+}
+.dial-example picture {
+  display: block;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 1200/922;
+  border-radius: 6.1% / 8%;
+  background: #151516;
+}
+.dial-example img {
+  display: block;
+  position: absolute;
+  width: 110%;
+  height: auto;
+  left: -5%;
+  top: -175.27%;
+}
+#dial-film {
+  margin: auto;
+  padding: 0;
+  background: transparent;
+  max-width: none;
+  width: min(94vw, calc((100dvh - 180px) * 1.77));
+  min-width: min(90vw, 340px);
+  border: 0;
+  overflow: visible;
+  color: #fff;
+  text-align: center;
+}
+#dial-film::backdrop {
+  background: #170911f5;
+  backdrop-filter: blur(18px);
+}
+#dial-film video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: #140f11;
+  box-shadow: 0 16px 64px #0006;
+}
+#dial-film button {
+  min-height: 44px;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  color: white;
+  font:
+    500 16px 'Inter Tight',
+    sans-serif;
+}
+#dial-film :focus-visible {
+  outline-color: white;
+  outline-offset: 1px;
+}
+#dial-film .dial-close {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+}
+.dial-film-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 6px auto;
+}
+#dial-film p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #efdbdb;
+}
+#dial-film a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+body:has(#dial-film[open]) {
+  overflow: hidden;
+}
+@media (max-height: 450px) {
+  #dial-film {
+    overflow: auto;
+    max-height: 96dvh;
+  }
+  #dial-film .dial-close {
+    position: static;
+    display: block;
+    margin-inline-start: auto;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dial-phone-hero {
+    animation: dial-arrive 1s cubic-bezier(0.17, 0.78, 0.22, 1) both;
+  }
+  @keyframes dial-arrive {
+    from {
+      transform: translateY(8%) rotate(14deg) scale(0.935);
+    }
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .dial-hero {
+    background: var(--bg);
+    color: var(--ink);
+    --quiet: var(--body-text);
+    --link: var(--dial-kicker);
+  }
+  .dial-actions-primary .app-store-badge-link {
+    outline: 1px solid #bbb;
+  }
+}
 @media (max-width: 760px) {
   .dial-hero {
-    padding: 2rem 0 2.25rem;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
   }
-
-  .dial-brandline {
-    margin-bottom: 1rem;
+  .dial-intro {
+    padding: 20px 6.6vw 0;
   }
-
-  .dial-hero h1 {
-    margin-bottom: 0.85rem;
-    font-size: clamp(2.15rem, 9.5vw, 2.5rem);
+  .dial-pitch {
+    padding: clamp(35px, 6svh, 56px) 0 36px;
   }
-
+  .dial-pitch h1 {
+    font-size: min(9vw, 60px);
+  }
+  :lang(en) .dial-pitch h1 {
+    font-size: min(13.7vw, 80px);
+    margin-top: 0.31em;
+    margin-bottom: 0.56em;
+  }
+  .dial-hero-free,
   .dial-category {
-    margin-bottom: 0.65rem;
-    font-size: clamp(1rem, 4.2vw, 1.1rem);
+    max-width: 25em;
+    font-size: clamp(16px, 4.26vw, 20px);
   }
-
   .dial-actions-primary {
-    margin-top: 1rem;
-    gap: 0.65rem;
+    margin-top: 24px;
+    gap: clamp(14px, 6vw, 34px);
   }
-
-  .dial-hero-free {
-    margin-top: 0.65rem;
-    font-size: 0.94rem;
-    line-height: 1.55;
+  .dial-actions-primary img {
+    height: clamp(40px, 11.7vw, 52px);
   }
-
-  .dial-hero-detail {
-    font-size: 0.94rem;
-    line-height: 1.6;
+  .dial-play {
+    font-size: 15px;
+    gap: 0.48em;
   }
-
-  .app-store-badge-link img {
-    height: 44px;
+  .dial-stage {
+    min-height: min(119vw, 720px);
   }
-
-  .dial-page .dial-hero-grid .dial-brandline {
-    order: 1;
+  .dial-phone-hero {
+    width: min(46%, 276px);
   }
-
-  .dial-page .dial-hero-grid h1 {
-    order: 2;
-    max-width: 18ch;
+  .dial-sample {
+    bottom: 16px;
+    right: 5vw;
+    font-size: 10px;
   }
-
-  .dial-page .dial-hero-grid .dial-category {
-    order: 3;
+  .dial-details,
+  .dial-example {
+    grid-template-columns: 1fr;
   }
-
-  .dial-page .dial-hero-grid .dial-actions-primary {
-    order: 4;
-  }
-
-  .dial-page .dial-hero-grid .dial-hero-free {
-    order: 5;
-  }
-
-  .dial-page .dial-hero-grid .dial-phone-hero {
-    order: 6;
-    width: min(72vw, 320px);
-    margin-top: 1rem;
-  }
-
-  /* The quick answer runs long on a phone, so it follows the action and the
-     screenshot instead of separating the headline from the download. */
-  .dial-page .dial-hero-grid .dial-quick-answer {
-    order: 7;
-    margin-top: 1rem;
-    font-size: 0.94rem;
-  }
-
-  .dial-page .dial-hero-grid .dial-hero-detail {
-    order: 8;
-  }
-
-  .dial-page .dial-hero-grid .dial-platforms {
-    order: 9;
-  }
-
-  .dial-page .dial-hero-grid .dial-hero-legal {
-    order: 10;
-  }
-
-  .dial-page .dial-hero-grid .dial-orbit {
-    order: 11;
+  .dial-quick-answer {
+    margin-bottom: 0;
   }
 }
-
-html[lang='es'] .dial-hero h1 {
-  max-width: 18ch;
-  font-size: clamp(2.15rem, 6vw, 4.2rem);
-}
-
-@media (max-width: 760px) {
-  html[lang='es'] .dial-hero h1 {
-    max-width: 18ch;
+@media (max-width: 350px) {
+  .dial-actions-primary {
+    gap: 13px;
+  }
+  .dial-play {
+    font-size: 14px;
   }
 }

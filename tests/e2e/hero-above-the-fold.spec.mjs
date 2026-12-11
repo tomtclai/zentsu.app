@@ -1,31 +1,11 @@
 import { test, expect } from '@playwright/test';
 import { DialPage } from '../support/dial-page.mjs';
 
-// The hero is a flex column with explicit `order` on every child, so a child
-// that loses its order rule silently jumps to the top of the hero.
-const mobileOrder = [
+const introOrder = (lang) => [
   '.dial-brandline',
-  '#dial-title',
-  '.dial-category',
-  '.dial-actions-primary',
-  '.dial-hero-free',
-  '.dial-phone-hero',
-  '.dial-quick-answer',
-  '.dial-hero-detail',
-  '.dial-platforms',
-  '.dial-hero-legal',
-];
-
-const desktopOrder = [
-  '.dial-brandline',
-  '#dial-title',
-  '.dial-category',
-  '.dial-quick-answer',
+  ...(lang === 'en' ? ['.dial-category', '#dial-title'] : ['#dial-title', '.dial-category']),
   '.dial-hero-free',
   '.dial-actions-primary',
-  '.dial-hero-detail',
-  '.dial-platforms',
-  '.dial-hero-legal',
 ];
 
 async function heroTops(page, selectors) {
@@ -76,11 +56,20 @@ for (const lang of ['en', 'de', 'ar', 'ja']) {
     const dial = new DialPage(page);
     await dial.goto(lang);
 
-    assertAscending(await heroTops(page, mobileOrder));
+    assertAscending(
+      await heroTops(page, [
+        ...introOrder(lang),
+        '.dial-phone-hero',
+        '.dial-quick-answer',
+        '.dial-hero-detail',
+        '.dial-platforms',
+        '.dial-hero-legal',
+      ]),
+    );
   });
 }
 
-test('desktop hero keeps the quick answer between the headline and the download', async ({
+test('desktop hero presents the question and download before the detailed answer', async ({
   page,
   browserName,
 }) => {
@@ -89,5 +78,73 @@ test('desktop hero keeps the quick answer between the headline and the download'
   const dial = new DialPage(page);
   await dial.goto('en');
 
-  assertAscending(await heroTops(page, desktopOrder));
+  assertAscending(await heroTops(page, [...introOrder('en'), '.dial-quick-answer']));
+});
+
+test('the film plays, replays, and pauses when dismissed', async ({ page }) => {
+  const dial = new DialPage(page);
+  await dial.goto();
+  const opener = page.getByRole('link', { name: 'See it in Dial' });
+  const film = page.getByRole('dialog', { name: 'Dial product film' });
+  const video = page.locator('#dial-film video');
+  await expect(film).toBeHidden();
+  await expect(video).toHaveCount(0);
+  await opener.click();
+  await expect(film).toBeVisible();
+  await expect(film.getByRole('link', { name: 'Watch on YouTube' })).toHaveAttribute(
+    'href',
+    /^https:\/\/(www\.youtube\.com\/watch\?v=|youtu\.be\/)[\w-]{11}$/,
+  );
+  await expect(film.getByRole('link', { name: 'Life in Silico by Scott Buckley' })).toHaveAttribute(
+    'href',
+    'https://www.scottbuckley.com.au/library/life-in-silico/',
+  );
+  const supportsFilm = await video.evaluate((el) =>
+    el.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'),
+  );
+  if (supportsFilm) {
+    await expect.poll(() => video.evaluate((el) => el.currentTime)).toBeGreaterThan(0);
+    await expect.poll(() => video.evaluate((el) => el.duration)).toBeCloseTo(20, 1);
+    await video.evaluate((el) => {
+      el.pause();
+      el.currentTime = 10;
+    });
+    await expect.poll(() => video.evaluate((el) => el.currentTime)).toBeCloseTo(10, 1);
+    await film.getByRole('button', { name: 'Replay' }).click();
+    await expect.poll(() => video.evaluate((el) => !el.paused && el.currentTime < 5)).toBe(true);
+  } else {
+    await expect(video).toHaveAttribute('src', '/assets/Dial-Arc.mp4');
+    await expect(film.locator('#dial-transcript')).toContainText('November 10');
+  }
+  await page.keyboard.press('Escape');
+  await expect(film).toBeHidden();
+  await expect(video).toHaveJSProperty('paused', true);
+  await expect(opener).toBeFocused();
+  await opener.click();
+  await film.getByRole('button', { name: /Close/ }).click();
+  await expect(film).toBeHidden();
+});
+
+test('the live ring yields to the still capture when reduced motion is enabled', async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  const dial = new DialPage(page);
+  await dial.goto();
+  const ring = page.locator('canvas.today-ribbon');
+  await ring.scrollIntoViewIfNeeded();
+  const painted = () =>
+    ring.evaluate((el) =>
+      el
+        .getContext('2d')
+        .getImageData(0, 0, el.width, el.height)
+        .data.some((value) => value > 0),
+    );
+  await expect.poll(painted).toBe(true);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await expect.poll(painted).toBe(false);
+  await expect(page.locator('.dial-phone-hero')).toHaveCSS('animation-name', 'none');
+  await expect(page.locator('.dial-phone-hero img')).toBeVisible();
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await expect.poll(painted).toBe(true);
 });

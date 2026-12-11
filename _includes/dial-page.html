@@ -6,7 +6,6 @@
 {%- capture app_store_url_landing -%}{% include dial-store-url.html campaign=site.data.dial_campaign.campaigns.landing %}{%- endcapture -%}
 {%- assign app_store_badge = '/assets/badges/download-on-the-app-store-' | append: resource_lang | append: '.svg' -%}
 {%- assign badge_dims = site.data.dial_badges[resource_lang] | default: site.data.dial_badges.en -%}
-{%- assign hero_sizes = '(max-width: 760px) 72vw, 300px' -%}
 {%- assign stage_sizes = '(max-width: 380px) 76vw, 280px' -%}
 {%- assign card_sizes = '(max-width: 680px) 76vw, 360px' -%}
 {%- assign report_sizes = '(max-width: 760px) 78vw, 420px' -%}

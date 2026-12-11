@@ -9,7 +9,7 @@ images:
     base: dial-web-today
     width: 1290
     height: 2160
-    alt: 'Dial Today screen showing the next and last dose, the estimated medication level, and a Log dose button'
+    alt: 'Dial Today on iPhone. The last dose was logged November 10, 0.5 mg, upper left abdomen.'
   level:
     base: dial-web-level
     width: 1290
@@ -54,13 +54,13 @@ images:
 
 hero:
   availability: Available now on the App Store
-  headline_lead: "Your GLP-1 dose log, in one place."
-  headline_accent: ""
-  category: Dial is a GLP‑1 dose tracker for iPhone and Apple Watch.
+  headline_lead: "When was my"
+  headline_accent: "last shot?"
+  category: GLP-1 dose tracker
   quick_answer: "Dial logs GLP-1 injections and pills, including Ozempic, Wegovy, Rybelsus, Mounjaro, Zepbound and prescribed compounded semaglutide or tirzepatide. Each entry keeps the dose, time, injection site, weight and side effects. The phone log is free with no account. Dial Pro adds an estimated level chart, Apple Watch logging and a PDF or CSV export."
   detail: "Medication records can sync through your own iCloud. Weight and progress photos stay local."
-  free_line: Free to download, with no account to create. The phone log has no cap on entries.
-  secondary_cta: See how Dial works
+  free_line: Check the date, amount and injection site of your last logged dose. Free on iPhone, with no account required.
+  secondary_cta: See it in Dial
   qr_caption: Scan to open Dial in the App Store on your iPhone.
   platforms_label: Dial platforms and storage
   platforms:

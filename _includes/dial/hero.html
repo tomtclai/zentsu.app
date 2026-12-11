@@ -1,70 +1,62 @@
-      <section class="dial-hero" aria-labelledby="dial-title">
-        <div class="dial-wrap dial-hero-grid">
-          <div class="dial-hero-copy">
-            <div class="dial-brandline">
-              <picture class="dial-brand-icon">
-                <source type="image/avif" srcset="/assets/dial-icon.avif" />
-                <source type="image/webp" srcset="/assets/dial-icon.webp" />
-                <img src="/assets/dial-icon@1x.png" width="96" height="96" alt="" />
-              </picture>
-              <div>
-                <strong>Dial</strong>
-                <span>{{ copy.hero.availability }}</span>
-              </div>
-            </div>
-            <h1 id="dial-title">
-              {{- copy.hero.headline_lead -}}
-              {%- if copy.hero.headline_accent != "" -%}
-              <span>{{ copy.hero.headline_accent }}</span>
-              {%- endif -%}
-            </h1>
-            <p class="dial-category">{{ copy.hero.category }}</p>{%- if copy.hero.quick_answer %}
-            <p class="dial-quick-answer">{{ copy.hero.quick_answer }}</p>{%- endif %}
-            <div class="dial-actions dial-actions-primary">
-              <a
-                class="app-store-badge-link"
-                href="{{ app_store_url_landing | strip }}"
-                rel="noopener noreferrer"
-                id="hero-primary-cta"
-                data-dial-store-link
-              >
-                <img
-                  src="{{ app_store_badge }}"
-                  alt="{{ copy.app_store_badge_alt }}"
-                  width="{{ badge_dims.width }}"
-                  height="{{ badge_dims.height }}"
-                />
-              </a>
-              <a class="dial-button dial-button-secondary" href="#how-it-works">{{
-                copy.hero.secondary_cta
-              }}</a>
-              <div class="dial-hero-qr">
-                <div class="dial-hero-qr-plate">
-                  <img
-                    src="/assets/dial-qr.svg"
-                    width="88"
-                    height="88"
-                    alt=""
-                    decoding="async"
-                  />
-                </div>
-              </div>
-            </div>{%- if copy.hero.free_line %}
-            <p class="dial-hero-free">{{ copy.hero.free_line }}</p>{%- endif %}
-            <p class="dial-hero-detail">{{ copy.hero.detail }}</p>
-            <ul class="dial-platforms" aria-label="{{ copy.hero.platforms_label }}">
-              {%- for platform in copy.hero.platforms %}
-              <li>{{ platform }}</li>
-              {%- endfor %}
-            </ul>
-            <p class="dial-hero-legal">{{ copy.hero.legal }}</p>
-          </div>
-
-          <div class="dial-hero-visual">
-            <div class="dial-orbit" aria-hidden="true"></div>
-            <figure class="dial-phone dial-phone-hero">
-              {% include dial-shot.html image=copy.images.today sizes=hero_sizes priority=true %}
-            </figure>
-          </div>
+<section class="dial-hero" aria-labelledby="dial-title">
+  <div class="dial-intro">
+    <div class="dial-brandline">
+      <strong><img src="/assets/dial-icon-180.webp" width="48" height="48" alt="">Dial</strong>
+      <a href="{{ copy.privacy.policy_url }}">{{ strings.nav.privacy }}<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+    </div>
+    <div class="dial-pitch">
+      {%- if page.lang == 'en' %}
+      <p class="dial-category">{{ copy.hero.category }}</p>
+      {%- endif %}
+      <h1 id="dial-title">{{ copy.hero.headline_lead }}{% if copy.hero.headline_accent != "" %} <span>{{ copy.hero.headline_accent }}</span>{% endif %}</h1>
+      {%- unless page.lang == 'en' %}
+      <p class="dial-category">{{ copy.hero.category }}</p>
+      {%- endunless %}
+      <p class="dial-hero-free">{{ copy.hero.free_line }}</p>
+      <div class="dial-actions dial-actions-primary">
+        <a class="app-store-badge-link" href="{{ app_store_url_landing | strip }}" rel="noopener noreferrer" id="hero-primary-cta" data-dial-store-link>
+          <img src="{{ app_store_badge }}" alt="{{ copy.app_store_badge_alt }}" width="{{ badge_dims.width }}" height="{{ badge_dims.height }}">
+        </a>
+        {%- if page.lang == 'en' %}
+        <a class="dial-play" href="/assets/Dial-Arc.mp4" aria-haspopup="dialog" aria-controls="dial-film"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13 10.9Q13 9.9 14 10.45L22 15.35Q23 16 22 16.65L14 21.55Q13 22.1 13 21.1Z" fill="currentColor"/></svg>{{ copy.hero.secondary_cta }}</a>
+        {%- else %}
+        <a class="dial-play" href="#how-it-works">{{ copy.hero.secondary_cta }}</a>
+        {%- endif %}
+      </div>
+    </div>
+  </div>
+  <div class="dial-stage">
+    <div class="dial-phone-hero">
+      <div class="phone">
+        <div class="rails" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <div class="glass">
+          <picture>
+            <source type="image/avif" srcset="/assets/dial-web-today-arc-{{ page.lang }}.avif">
+            <img src="/assets/dial-web-today-arc-{{ page.lang }}.webp" width="1320" height="2868" alt="{{ copy.images.today.alt | escape }}" fetchpriority="high">
+          </picture>
+          <canvas class="today-ribbon" width="540" height="540" aria-hidden="true"></canvas>
+          <div class="island" aria-hidden="true"></div>
         </div>
-      </section>
+      </div>
+    </div>
+    {%- if page.lang == 'en' %}
+    <span class="dial-sample">Sample data</span>
+    {%- endif %}
+  </div>
+</section>
+{%- if page.lang == 'en' %}
+{% include dial/film.html %}
+{% include dial/example.html %}
+{%- endif %}
+<div class="dial-wrap dial-details">
+  <p class="dial-quick-answer">{{ copy.hero.quick_answer }}</p>
+  <div>
+    <p class="dial-hero-detail">{{ copy.hero.detail }}</p>
+    <ul class="dial-platforms" aria-label="{{ copy.hero.platforms_label }}">
+      {%- for platform in copy.hero.platforms %}
+      <li>{{ platform }}</li>
+      {%- endfor %}
+    </ul>
+    <p class="dial-hero-legal">{{ copy.hero.legal }}</p>
+  </div>
+</div>

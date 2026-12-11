@@ -1,36 +1,11 @@
-@media (max-width: 1000px) {
-  .dial-hero-grid {
-    grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
-  }
-}
-
 @media (max-width: 760px) {
   .dial-wrap {
     width: min(100% - 2rem, 620px);
   }
 
-  .dial-hero-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-  }
-
-  .dial-hero-copy,
-  .dial-hero-visual {
-    display: contents;
-  }
-
   .dial-story-grid,
   .dial-privacy-card {
     grid-template-columns: 1fr;
-  }
-
-  .dial-hero {
-    padding-top: 2rem;
-  }
-
-  .dial-orbit {
-    display: none;
   }
 
   .dial-story-reverse .dial-story-copy {

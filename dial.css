@@ -3,6 +3,7 @@
 {% include css/dial/tokens.css %}
 {% include css/dial/layout.css %}
 {% include css/dial/hero.css %}
+{% include css/dial/device.css %}
 {% include css/dial/proof.css %}
 {% include css/dial/stories.css %}
 {% include css/dial/history.css %}
