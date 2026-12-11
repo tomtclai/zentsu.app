@@ -157,6 +157,7 @@ dial-side-effects-log:
   ja: /ja/dial/side-effects-weight-log/
   zh-hant: /zh-hant/dial/side-effects-log/
   pt: /pt/dial/side-effects-log/
+  ko: /ko/dial/side-effects-log/
 
 dial-storage:
   es-ES: /es-es/dial/storage/
