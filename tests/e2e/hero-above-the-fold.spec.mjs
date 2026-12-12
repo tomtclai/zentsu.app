@@ -84,6 +84,22 @@ test('desktop hero presents the question and download before the detailed answer
 });
 
 async function verifyFilm(page, requirePlayback = false) {
+  const bytes = await readFile(`${process.env.SITE_DIR ?? '_site'}/assets/Dial-Arc.mp4`);
+  await page.route('**/assets/Dial-Arc.mp4', async (route) => {
+    const range = /^bytes=(\d+)-(\d*)$/.exec(route.request().headers().range || '');
+    if (!range) return route.continue();
+    const start = Number(range[1]);
+    const end = Math.min(Number(range[2] || bytes.length - 1), bytes.length - 1);
+    await route.fulfill({
+      status: 206,
+      contentType: 'video/mp4',
+      headers: {
+        'Accept-Ranges': 'bytes',
+        'Content-Range': `bytes ${start}-${end}/${bytes.length}`,
+      },
+      body: bytes.subarray(start, end + 1),
+    });
+  });
   const dial = new DialPage(page);
   await dial.goto();
   await page.locator('#dial-film template').evaluate((template) => {
@@ -140,9 +156,23 @@ async function verifyFilm(page, requirePlayback = false) {
   await expect(video).toHaveJSProperty('paused', true);
   await expect(opener).toBeFocused();
   await opener.click();
+  await expect(film).toBeVisible();
   if (supportsFilm) {
     await expect
-      .poll(() => video.evaluate((el) => !el.paused && el.currentTime > 0 && el.currentTime < 5))
+      .poll(() =>
+        video.evaluate((el) => {
+          if (!el.paused && el.currentTime > 0 && el.currentTime < 5) return true;
+          return {
+            paused: el.paused,
+            time: el.currentTime,
+            readyState: el.readyState,
+            networkState: el.networkState,
+            seeking: el.seeking,
+            error: el.error?.message ?? null,
+            src: el.currentSrc,
+          };
+        }),
+      )
       .toBe(true);
     await expect(video).toHaveJSProperty('error', null);
   }
@@ -164,22 +194,6 @@ if (existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')) 
     const chrome = await chromium.launch({ channel: 'chrome', args: ['--mute-audio'] });
     try {
       const page = await chrome.newPage({ baseURL });
-      const bytes = await readFile('assets/Dial-Arc.mp4');
-      await page.route('**/assets/Dial-Arc.mp4', async (route) => {
-        const range = /^bytes=(\d+)-(\d*)$/.exec(route.request().headers().range || '');
-        if (!range) return route.continue();
-        const start = Number(range[1]);
-        const end = Math.min(Number(range[2] || bytes.length - 1), bytes.length - 1);
-        await route.fulfill({
-          status: 206,
-          contentType: 'video/mp4',
-          headers: {
-            'Accept-Ranges': 'bytes',
-            'Content-Range': `bytes ${start}-${end}/${bytes.length}`,
-          },
-          body: bytes.subarray(start, end + 1),
-        });
-      });
       await verifyFilm(page, true);
       await expect(page.locator('#dial-film video')).toHaveJSProperty(
         'currentSrc',
