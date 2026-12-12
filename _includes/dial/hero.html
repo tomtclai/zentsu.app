@@ -18,11 +18,14 @@
           <img src="{{ app_store_badge }}" alt="{{ copy.app_store_badge_alt }}" width="{{ badge_dims.width }}" height="{{ badge_dims.height }}">
         </a>
         {%- if page.lang == 'en' %}
-        <a class="dial-play" href="/assets/Dial-Arc.mp4" aria-haspopup="dialog" aria-controls="dial-film"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13 10.9Q13 9.9 14 10.45L22 15.35Q23 16 22 16.65L14 21.55Q13 22.1 13 21.1Z" fill="currentColor"/></svg>{{ copy.hero.secondary_cta }}</a>
+        <a class="dial-play" href="/assets/dial-watch.mp4" aria-haspopup="dialog" aria-controls="dial-film"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13 10.9Q13 9.9 14 10.45L22 15.35Q23 16 22 16.65L14 21.55Q13 22.1 13 21.1Z" fill="currentColor"/></svg>{{ copy.hero.secondary_cta }}</a>
         {%- else %}
         <a class="dial-play" href="#how-it-works">{{ copy.hero.secondary_cta }}</a>
         {%- endif %}
       </div>
+      {%- if page.converter_link %}
+      <a class="dial-converter-hero" href="/dial/unit-converter/">{{ page.converter_question }} <span>{{ page.converter_link }}</span></a>
+      {%- endif %}
     </div>
   </div>
   <div class="dial-stage">

@@ -8,11 +8,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- The US unit converter screenshot switches between light and dark mode with the page.
+- Dial’s English homepage links to the free unit converter below the download button. The converter page shows the matching light or dark iPhone screen and a 15-second demonstration. The site and Instagram Reel use separate App Store campaign tags.
 
-- Dial’s English logging section now links to a US page showing the free unit converter for compounded GLP-1 medication. The site and Instagram Reel use separate App Store campaign tags.
-
-- Dial opens with a full Today screen in each language. The countdown ring follows the app’s animation and stays still with Reduce Motion. The English page includes a 20-second film with sample data. The Arc icon appears throughout the site.
+- Dial opens with a full Today screen in each language. The countdown ring follows the app’s animation and stays still with Reduce Motion. The English page includes a 15-second film showing how to log a shot and check an estimated level on Apple Watch with Dial Pro. The Arc icon appears throughout the site.
 
 - A Brazilian Portuguese Dial guide on surgery, endoscopy and anaesthesia, checked against the patient and professional bulas of Mounjaro (single-use pen), Ozempic (both presentations), Wegovy and Poviztra approved by Anvisa and the official Anvisa alert on `gov.br/anvisa`: `/pt/dial/surgery/`. It compares the patient and professional warnings on pulmonary aspiration under general anaesthesia or deep sedation, notes that no bula or alert sets a stop period or fasting duration, and shows where Dial logs doses, skipped doses, side effects and PDF reports. `_data/alternates.yml` adds `pt` to the `dial-surgery` group and `_data/dial_guides.yml` lists the page in the Portuguese guide list.
 - A Korean Dial guide on side effects, reporting and logging, checked against the MFDS labels and patient leaflets for Mounjaro (KwikPen, prefilled pen and vial), Wegovy, Ozempic and Eppe, the 2026-09-30 MFDS safety notice and the KIDS ADR reporting pages: `/ko/dial/side-effects-log/`. It sets out each label's frequency categories, trial rates, serious reaction warnings and product differences, lists KIDS online and phone reporting paths, and shows where Dial logs side effects and exports records. `_data/alternates.yml` adds `ko` to the `dial-side-effects-log` group and `_data/dial_guides.yml` lists the page in the Korean guide list.

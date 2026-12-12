@@ -1,0 +1,261 @@
+.dial-converter {
+  --accent: #00776e;
+  --converter-edge: #a2e4d8;
+  --converter-middle: #f4fffc;
+  --converter-base: #fff;
+  --converter-divider: #b8d7cf;
+  --converter-detail: #2b575a;
+  --converter-film: #063c40;
+  color: #063c40;
+  color-scheme: light dark;
+  font:
+    16px 'Helvetica Neue',
+    Arial,
+    sans-serif;
+  letter-spacing: -0.018em;
+}
+
+.dial-converter-layout {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  min-height: calc(100svh - 61px);
+  overflow: hidden;
+  background: linear-gradient(
+    115deg,
+    var(--converter-edge),
+    var(--converter-middle) 51%,
+    var(--converter-base) 75%
+  );
+}
+
+.dial-converter-copy {
+  grid-area: 1 / 2;
+  align-self: center;
+  padding: 5vw 4vw 5vw 5vw;
+}
+
+.dial-converter-intro,
+.dial-converter-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.6vw;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: clamp(15px, 1.25vw, 24px);
+}
+
+.dial-converter-layout a {
+  color: inherit;
+  text-underline-offset: 0.24em;
+}
+
+.dial-converter h1 {
+  font-size: clamp(48px, 6.24vw, 125px);
+  letter-spacing: -0.075em;
+  line-height: 1;
+  margin: 22px 0 25px;
+}
+
+.dial-converter h1 span {
+  color: var(--accent);
+}
+
+.dial-converter-copy p {
+  font-size: clamp(18px, 1.53vw, 29px);
+  letter-spacing: -0.022em;
+  color: var(--converter-detail);
+  line-height: 1.45;
+  max-width: 37ch;
+}
+
+.dial-converter-links {
+  margin: 2.3vw 0;
+  font-weight: 550;
+  font-size: clamp(15px, 1.15vw, 19px);
+}
+
+.dial-converter-links a:not(:hover) {
+  text-decoration: none;
+}
+
+.dial-converter-links .app-store-badge-link {
+  padding: 0;
+}
+
+.dial-converter-links img {
+  width: clamp(140px, 12vw, 196px);
+  height: auto;
+}
+
+.dial-converter-boundary {
+  border-top: 1px solid var(--converter-divider);
+  padding-top: 23px;
+  font-size: clamp(15px, 1.15vw, 21px);
+  line-height: 1.5;
+  max-width: 47ch;
+}
+
+.dial-converter-boundary strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.dial-converter-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  padding: 48px 0;
+}
+
+.dial-converter-stage::before,
+.dial-converter-stage::after {
+  content: '';
+  position: absolute;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #62b2a863;
+  z-index: -1;
+}
+
+.dial-converter-stage::before {
+  width: 112%;
+  background: repeating-conic-gradient(#14897b77 0 0.22deg, transparent 0.22deg 2.5deg);
+  mask: radial-gradient(
+    closest-side,
+    transparent 91%,
+    black 91.1% 97.9%,
+    transparent 98% 99.7%,
+    black 99.8%
+  );
+}
+
+.dial-converter-stage::after {
+  width: 98%;
+  background: repeating-conic-gradient(#14897b88 0 0.33deg, transparent 0.33deg 15deg);
+  mask: radial-gradient(closest-side, transparent 89%, black 89.2%);
+}
+
+.dial-converter .dial-phone {
+  width: min(70%, 55vh, 630px);
+  aspect-ratio: 1206 / 1414;
+  border: none;
+  border-radius: 9.5% / 8.1%;
+  box-shadow:
+    0 0 0 3px #fff,
+    0 12px 26px #004d4920,
+    0 30px 72px #004d4938;
+}
+
+.dial-converter .dial-phone::before {
+  content: none;
+}
+
+.dial-converter .dial-phone img {
+  position: absolute;
+  top: -13.154%;
+  left: 0;
+}
+
+.dial-converter-film {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 1.75fr);
+  align-items: center;
+  gap: 4vw;
+  background: var(--converter-film);
+  color: white;
+  padding: 6vw;
+  scroll-margin-top: 70px;
+}
+
+.dial-converter-film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.3vw;
+  aspect-ratio: 16 / 9;
+}
+
+.dial-converter-film h2 {
+  font-size: clamp(32px, 3.7vw, 74px);
+  line-height: 1.03;
+  letter-spacing: -0.06em;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 760px) {
+  .dial-converter-layout {
+    grid-template-columns: 100%;
+    background: linear-gradient(
+      175deg,
+      var(--converter-base) 25%,
+      var(--converter-middle) 50%,
+      var(--converter-edge)
+    );
+  }
+
+  .dial-converter-copy {
+    grid-area: 1 / 1;
+    padding: 34px 6vw 0;
+  }
+
+  .dial-converter h1 {
+    font-size: 12.6vw;
+    margin: 16px 0 20px;
+  }
+
+  .dial-converter-intro,
+  .dial-converter-links {
+    gap: 15px;
+  }
+
+  .dial-converter-links {
+    margin: 22px 0;
+  }
+
+  .dial-converter-boundary {
+    padding-top: 18px;
+  }
+
+  .dial-converter-stage {
+    padding: 15vw 0;
+    margin-top: 28px;
+    overflow: hidden;
+  }
+
+  .dial-converter .dial-phone {
+    width: 72%;
+  }
+
+  .dial-converter-film {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 42px 6vw;
+    gap: 26px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .dial-converter {
+    --accent: #74e8d4;
+    --converter-edge: #0e524c;
+    --converter-middle: #0b2425;
+    --converter-base: #091819;
+    --converter-divider: #375655;
+    --converter-detail: #c3dddb;
+    --converter-film: #103131;
+    color: #f2fffc;
+  }
+
+  .dial-converter-stage::before,
+  .dial-converter-stage::after {
+    filter: brightness(1.9);
+  }
+
+  .dial-converter .dial-phone {
+    box-shadow:
+      0 0 0 2px #55988f,
+      0 12px 32px #0005,
+      0 30px 72px #012e29aa;
+  }
+}

@@ -21,21 +21,19 @@ footer_apple_badge: true
   </head>
   <body class="dial-page">
     {% include nav.html %}
-    <main id="main-content" class="dial-story dial-story-tint" tabindex="-1">
-      <div class="dial-wrap dial-story-grid">
-        <div class="dial-story-copy">
-          <p class="dial-kicker">Dial for iPhone · United States</p>
-          <h1>Taking a compounded GLP-1 medication?</h1>
-          <p>
-            If you use a vial and a U-100 syringe, open the free unit converter while you log a
-            shot. Enter your prescribed dose in mg and the concentration in mg/mL from your vial
-            label. Dial shows the equivalent in U-100 syringe units.
-          </p>
-          <div class="dial-boundary">
-            <strong>Dial does the arithmetic. Your prescriber sets the dose.</strong>
-            Check with your pharmacist or prescriber before preparing medication.
+    <main id="main-content" class="dial-converter" tabindex="-1">
+      <div class="dial-converter-layout">
+        <div class="dial-converter-copy">
+          <div class="dial-converter-intro">
+            <span>Free on iPhone</span>
+            <a href="#film">See it in 15s</a>
           </div>
-          <div class="dial-actions">
+          <h1>Convert mg<br />to <span>U-100 units.</span></h1>
+          <p>
+            For compounded GLP-1 shots, enter your prescribed dose in mg and the concentration in
+            mg/mL from your vial label.
+          </p>
+          <div class="dial-converter-links">
             <a
               class="app-store-badge-link"
               href="{% include dial-guide/store-url.html %}"
@@ -49,13 +47,17 @@ footer_apple_badge: true
                 height="{{ site.data.dial_badges.en.height }}"
               />
             </a>
-            <a class="dial-button dial-button-secondary" href="/dial/#how-it-works"
-              >See how Dial logs a shot</a
+            <a href="/dial/#how-it-works"
+              >See how Dial logs a shot <span aria-hidden="true">↗</span></a
             >
           </div>
+          <div class="dial-converter-boundary">
+            <strong>Your prescriber sets the dose.</strong>
+            Check with your pharmacist or prescriber before preparing medication.
+          </div>
         </div>
-        <div class="dial-product-stage dial-product-stage-coral">
-          <figure class="dial-phone dial-phone-section">
+        <div class="dial-converter-stage">
+          <figure class="dial-phone">
             <picture>
               <source
                 media="(prefers-color-scheme: dark)"
@@ -72,6 +74,22 @@ footer_apple_badge: true
           </figure>
         </div>
       </div>
+      <section id="film" class="dial-converter-film" aria-labelledby="converter-film-heading">
+        <h2 id="converter-film-heading">Inside the unit converter</h2>
+        <video
+          aria-label="15-second tour of the Dial unit converter"
+          controls
+          playsinline
+          preload="none"
+          poster="/assets/dial-converter-poster.jpg"
+          src="/assets/dial-converter.mp4"
+          width="1920"
+          height="1080"
+        >
+          <track kind="captions" src="/assets/dial-converter.vtt" srclang="en" label="English" />
+          <a href="/assets/dial-converter.mp4">Watch the Dial unit converter tour</a>
+        </video>
+      </section>
     </main>
     {% include footer.html %}
   </body>

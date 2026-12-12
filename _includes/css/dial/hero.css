@@ -295,6 +295,28 @@
   width: auto;
   height: clamp(44px, 3.85vw, 66px);
 }
+.dial-converter-hero {
+  display: block;
+  width: fit-content;
+  margin-top: clamp(17px, 2.6vh, 32px);
+  font-size: clamp(16px, 1.22vw, 22px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.55;
+  color: inherit;
+  text-decoration: none;
+}
+.dial-converter-hero span {
+  display: inline-block;
+  color: var(--link);
+  font-weight: 610;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.dial-converter-hero:hover span {
+  text-decoration-thickness: 2px;
+}
 .dial-play {
   display: flex;
   align-items: center;

@@ -33,3 +33,5 @@
     outline-color: #ff8d7d;
   }
 }
+
+{% include css/dial/converter.css %}
