@@ -140,8 +140,11 @@
         if (value) node.textContent = value;
       });
     }
-    const note = document.querySelector('[data-dial-price-note]');
-    if (note && resolved.note) note.textContent = resolved.note;
+    if (resolved.note) {
+      document.querySelectorAll('[data-dial-price-note]').forEach((note) => {
+        note.textContent = resolved.note;
+      });
+    }
 
     const summary = document.querySelector('[data-dial-currency-summary]');
     if (summary) {

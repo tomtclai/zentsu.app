@@ -1,7 +1,9 @@
 {%- assign resource_lang = page.resource_lang | default: page.lang -%}
 {%- assign faq = site.data.dial_faq[page.lang] | default: site.data.dial_faq[resource_lang] | default: site.data.dial_faq.en -%}
 {%- assign faq_items = faq.items | default: site.data.dial_faq.en.items -%}
-{%- capture pricing_answer -%}{{ prices.annual_display }} {{ copy.plans.annual_terms | default: site.data.dial.en.plans.annual_terms }} ({{ copy.plans.annual_name | default: site.data.dial.en.plans.annual_name }}). {{ prices.lifetime_display }} {{ copy.plans.lifetime_terms | default: site.data.dial.en.plans.lifetime_terms }} ({{ copy.plans.lifetime_name | default: site.data.dial.en.plans.lifetime_name }}), {{ prices.monthly_display }} {{ copy.plans.monthly_terms | default: site.data.dial.en.plans.monthly_terms }} ({{ copy.plans.monthly_name | default: site.data.dial.en.plans.monthly_name }}). {{ storefront.note }}{%- endcapture -%}
+{%- capture pricing_answer -%}
+  <span data-dial-price="annual">{{ prices.annual_display }}</span> {{ copy.plans.annual_terms | default: site.data.dial.en.plans.annual_terms }} ({{ copy.plans.annual_name | default: site.data.dial.en.plans.annual_name }}). <span data-dial-price="lifetime">{{ prices.lifetime_display }}</span> {{ copy.plans.lifetime_terms | default: site.data.dial.en.plans.lifetime_terms }} ({{ copy.plans.lifetime_name | default: site.data.dial.en.plans.lifetime_name }}), <span data-dial-price="monthly">{{ prices.monthly_display }}</span> {{ copy.plans.monthly_terms | default: site.data.dial.en.plans.monthly_terms }} ({{ copy.plans.monthly_name | default: site.data.dial.en.plans.monthly_name }}). <span data-dial-price-note>{{ storefront.note }}</span>
+{%- endcapture -%}
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -10,7 +12,7 @@
     "mainEntity": [
       {%- for item in faq_items -%}
         {%- if item.type == "pricing" -%}
-          {%- assign answer = pricing_answer | strip -%}
+          {%- assign answer = pricing_answer | strip_html | strip -%}
         {%- else -%}
           {%- assign answer = item.a -%}
         {%- endif -%}

@@ -61,6 +61,15 @@ test.describe('country picker', () => {
       await expect(page.locator('[data-dial-price="lifetime"]').first()).toHaveText(
         territoryPrices.CAN.lifetime_display,
       );
+      const faq = page.locator('.dial-faq');
+      for (const plan of ['annual', 'monthly', 'lifetime']) {
+        await expect(faq.locator(`[data-dial-price="${plan}"]`)).toHaveText(
+          territoryPrices.CAN[`${plan}_display`],
+        );
+      }
+      await expect(faq.locator('[data-dial-price-note]')).toHaveText(
+        await page.locator('.dial-plans [data-dial-price-note]').textContent(),
+      );
     }
     await expect(page.locator('#hero-primary-cta')).toHaveAttribute('href', /apps\.apple\.com\/ca\//);
   });

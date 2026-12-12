@@ -35,6 +35,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- The Dial pricing FAQ now follows the selected currency and App Store region, including after a reload.
+
 - Dial’s floating download bar stays clear of the footer on short screens, even when the last App Store badge has scrolled out of view.
 
 - The Dial film now loads its video, poster and captions after you open the player so Chrome can start playback on the first click.

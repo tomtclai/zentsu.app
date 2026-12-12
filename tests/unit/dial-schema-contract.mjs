@@ -67,10 +67,15 @@ test('reordering questions keeps localized prices attached to the semantic prici
       const actual = faq.mainEntity[index];
       assert.equal(actual.name, item.q);
       if (item.type === 'pricing') {
+        const paragraph = [...rendered.faq.matchAll(/<p>([\s\S]*?)<\/p>/g)][index][1];
         for (const plan of ['lifetime', 'annual', 'monthly']) {
-          assert.ok(actual.acceptedAnswer.text.includes(prices[`${plan}_display`]), `${lang}: ${plan}`);
+          const amount = prices[`${plan}_display`];
+          assert.ok(actual.acceptedAnswer.text.includes(amount), `${lang}: ${plan}`);
+          assert.ok(paragraph.includes(`<span data-dial-price="${plan}">${amount}</span>`), lang);
         }
-        assert.ok(rendered.faq.includes(`<p>${actual.acceptedAnswer.text}</p>`));
+        assert.ok(paragraph.includes('<span data-dial-price-note>'), lang);
+        const text = paragraph.replace(/<span data-dial-price(?:-note|="[a-z]+")>([^<]*)<\/span>/g, '$1');
+        assert.equal(text.trim(), actual.acceptedAnswer.text, lang);
       } else {
         assert.equal(actual.acceptedAnswer.text, item.a, `${lang}: ${item.q}`);
       }
