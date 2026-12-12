@@ -143,7 +143,8 @@
   );
   box-shadow: 0 0 0 0.5px #121216;
 }
-canvas.today-ribbon {
+canvas.today-ribbon,
+video.today-recording {
   position: absolute;
   left: 1.856061%;
   top: 15.70781%;
@@ -152,9 +153,20 @@ canvas.today-ribbon {
   aspect-ratio: 1;
   pointer-events: none;
 }
-canvas.today-ribbon[data-elapsed-days] {
+video.today-recording {
+  opacity: 0;
+  mask-image: radial-gradient(closest-side, black 92%, transparent 100%);
+}
+canvas.today-ribbon[data-elapsed-days],
+video.today-recording {
   left: 1.818182%;
   top: 15.062762%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .today-ribbon,
+  .today-recording {
+    visibility: hidden;
+  }
 }
 [dir='rtl'] canvas.today-ribbon {
   left: auto;

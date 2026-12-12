@@ -73,41 +73,89 @@
     let frame = 0;
     let last = -Infinity;
     let video;
-    if (current) {
-      const player = document.createElement('video');
-      if (player.canPlayType('video/mp4; codecs="avc1.64001f"')) {
-        video = player;
-        video.muted = true;
-        video.loop = true;
-        video.playsInline = true;
-        video.preload = 'none';
-        canvas.append(video);
-        canvas.style.maskImage = 'radial-gradient(closest-side, black 92%, transparent 100%)';
+    let recordingUrl;
+    async function loadRecording(url) {
+      recordingUrl = url;
+      video.style.opacity = '0';
+      video.pause();
+      if (video.src) {
+        URL.revokeObjectURL(video.src);
+        video.removeAttribute('src');
+        video.load();
       }
+      const response = await fetch(url);
+      if (!response.ok) return;
+      const movie = await response.blob();
+      if (!video || recordingUrl !== url) return;
+      if (video.src) return;
+      video.src = URL.createObjectURL(movie);
+      if (active()) await video.play();
+    }
+    const active = () => visible && !motion.matches && !document.hidden;
+    async function prepareRecording() {
+      if (!current || !navigator.mediaCapabilities?.decodingInfo) return;
+      const result = await navigator.mediaCapabilities.decodingInfo({
+        type: 'file',
+        video: {
+          contentType: 'video/mp4; codecs="avc1.64001f"',
+          width: 540,
+          height: 540,
+          bitrate: 500000,
+          framerate: 60,
+        },
+      });
+      if (!result.supported || !result.smooth || !result.powerEfficient) return;
+      video = document.createElement('video');
+      video.className = 'today-recording';
+      video.setAttribute('aria-hidden', 'true');
+      video.muted = video.loop = video.playsInline = true;
+      video.preload = 'none';
+      video.addEventListener('playing', () => {
+        if (!active()) return;
+        cancelAnimationFrame(frame);
+        video.style.opacity = '1';
+      });
+      video.addEventListener(
+        'error',
+        () => {
+          if (video.src) URL.revokeObjectURL(video.src);
+          video.remove();
+          video = undefined;
+          update();
+        },
+        { once: true },
+      );
+      canvas.after(video);
+      update();
     }
     function tick(ms) {
+      if (!active()) {
+        update();
+        return;
+      }
       if (ms - last > 15) {
-        if (video && !video.paused && !video.error && video.readyState >= 2) {
-          ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
-        } else {
-          draw(ms / 1000);
-        }
+        draw(ms / 1000);
         last = ms;
       }
       frame = requestAnimationFrame(tick);
     }
     function update() {
       cancelAnimationFrame(frame);
-      if (motion.matches || !visible || document.hidden) {
-        video?.pause();
+      if (!active()) {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
+        if (video) {
+          video.style.opacity = '0';
+          video.pause();
+        }
         return;
       }
+      draw(performance.now() / 1000);
       if (video) {
         const theme = light.matches ? 'light' : 'dark';
         const url = new URL(`assets/dial-ring-${theme}.mp4`, scriptUrl).href;
-        if (video.src !== url) video.src = url;
-        video.play().catch(() => {});
+        if (recordingUrl !== url) loadRecording(url).catch(() => {});
+        else if (video.style.opacity === '1' && !video.paused) return;
+        else if (video.src) video.play().catch(() => {});
       }
       frame = requestAnimationFrame(tick);
     }
@@ -118,5 +166,6 @@
     motion.addEventListener('change', update);
     if (current) light.addEventListener('change', update);
     document.addEventListener('visibilitychange', update);
+    prepareRecording().catch(() => {});
   }
 })();

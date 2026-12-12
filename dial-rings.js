@@ -23,7 +23,7 @@
   }
   addEventListener('scroll', request, { passive: true });
   addEventListener('resize', request);
-  reduce.addEventListener('change', request);
+  reduce.addEventListener('change', paint);
   new ResizeObserver(request).observe(stage);
   paint();
 })();
