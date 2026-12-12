@@ -204,6 +204,199 @@ fn slice_between<'a>(haystack: &'a str, start_pat: &str, end_pat: &str) -> &'a s
 }
 
 fn main() -> ExitCode {
+    if std::env::args().nth(1).as_deref() == Some("press-visibility") {
+        return validate_press_visibility();
+    }
+    validate_site()
+}
+
+fn query_param<'a>(url: &'a str, key: &str) -> Option<&'a str> {
+    let query = url.split_once('?')?.1.split('#').next().unwrap_or("");
+    for pair in query.split('&') {
+        if let Some((k, v)) = pair.split_once('=') {
+            if k == key {
+                return Some(v);
+            }
+        }
+    }
+    None
+}
+
+fn validate_press_visibility() -> ExitCode {
+    let live_routes_while_dark = ["/press/privacy", "/press/support"];
+    let mut v = Validator::new();
+
+    let config = v.load_yaml("_config.yml");
+    let press_live = config
+        .get("press_live")
+        .and_then(|val| val.as_bool())
+        .unwrap_or(false);
+
+    let pairs_yaml = v.load_yaml("_data/press_pairs.yml");
+    let pairs = pairs_yaml.as_sequence().cloned().unwrap_or_default();
+
+    let store_campaign = v.load_yaml("_data/press_campaign.yml");
+    let camp_landing = yaml_str(&store_campaign, "landing").unwrap_or("").to_string();
+    let provider_token = store_campaign
+        .get("provider_token")
+        .and_then(yaml_to_string)
+        .unwrap_or_default();
+    let media_type = store_campaign
+        .get("media_type")
+        .and_then(yaml_to_string)
+        .unwrap_or_default();
+
+    let mut campaign_by_route: Vec<(String, String)> = vec![("/press/".to_string(), camp_landing)];
+    let mut all_routes: Vec<String> = vec![
+        "/press/".to_string(),
+        "/press/privacy".to_string(),
+        "/press/support".to_string(),
+    ];
+    for pair in &pairs {
+        if let Some(slug) = yaml_str(pair, "slug") {
+            let route = format!("/press/convert/{slug}");
+            let token = yaml_str(pair, "campaign")
+                .map(|s| s.to_string())
+                .unwrap_or_else(|| format!("press-{slug}"));
+            campaign_by_route.push((route.clone(), token));
+            all_routes.push(route);
+        }
+    }
+
+    let campaign_map: HashMap<&str, &str> = campaign_by_route
+        .iter()
+        .map(|(r, t)| (r.as_str(), t.as_str()))
+        .collect();
+
+    for (route, token) in &campaign_by_route {
+        v.check(
+            !token.is_empty() && token.len() <= 30,
+            format!(
+                "{route} campaign token \"{token}\" must be 1 to 30 characters (App Store Connect limit)"
+            ),
+        );
+    }
+
+    let route_output_path = |route: &str| -> PathBuf {
+        let trimmed = route.trim_start_matches('/');
+        if route.ends_with('/') {
+            Path::new(OUTPUT_DIR).join(trimmed).join("index.html")
+        } else {
+            Path::new(OUTPUT_DIR).join(format!("{trimmed}.html"))
+        }
+    };
+
+    let expected_live_paths: HashSet<PathBuf> = all_routes
+        .iter()
+        .filter(|route| press_live || live_routes_while_dark.contains(&route.as_str()))
+        .map(|r| route_output_path(r))
+        .collect();
+
+    let sitemap = fs::read_to_string(Path::new(OUTPUT_DIR).join("sitemap.xml")).unwrap_or_default();
+    let re_store_href = Regex::new(r#"href="(https://apps\.apple\.com/[^"]*)""#).unwrap();
+
+    for route in &all_routes {
+        let path = route_output_path(route);
+        let url = format!("{SITE_ORIGIN}{route}");
+        let should_be_live = expected_live_paths.contains(&path);
+
+        if should_be_live {
+            v.check(
+                path.exists(),
+                format!("Expected {route} to be live, but {} was not built", path.display()),
+            );
+            if let Ok(html) = fs::read_to_string(&path) {
+                v.check(
+                    html.contains(&format!(r#"<link rel="canonical" href="{url}""#)),
+                    format!("{route} is live but has no self-canonical to {url}"),
+                );
+                if press_live {
+                    if let Some(&expected_campaign) = campaign_map.get(route.as_str()) {
+                        let hrefs: Vec<String> = re_store_href
+                            .captures_iter(&html)
+                            .map(|c| c[1].replace("&amp;", "&"))
+                            .collect();
+                        v.check(
+                            !hrefs.is_empty(),
+                            format!("{route} is live but has no App Store link"),
+                        );
+                        for href in hrefs {
+                            let pt = query_param(&href, "pt").unwrap_or("");
+                            let ct = query_param(&href, "ct").unwrap_or("");
+                            let mt = query_param(&href, "mt").unwrap_or("");
+                            v.check(
+                                pt == provider_token && ct == expected_campaign && mt == media_type,
+                                format!(
+                                    "{route} App Store link {href} must carry pt={provider_token}, ct={expected_campaign}, mt={media_type}"
+                                ),
+                            );
+                        }
+                    }
+                }
+            }
+            v.check(
+                sitemap.contains(&format!("<loc>{url}</loc>")),
+                format!("{route} is live but missing from the sitemap"),
+            );
+        } else {
+            v.check(
+                !path.exists(),
+                format!("{route} must stay dark, but {} was built", path.display()),
+            );
+            v.check(
+                !sitemap.contains(&format!("<loc>{url}</loc>")),
+                format!("{route} must stay dark but is in the sitemap"),
+            );
+        }
+    }
+
+    for file in files_under(&Path::new(OUTPUT_DIR).join("press")) {
+        v.check(
+            expected_live_paths.contains(&file),
+            format!("Unexpected file under _site/press/ while dark: {}", file.display()),
+        );
+    }
+
+    let index_html =
+        fs::read_to_string(Path::new(OUTPUT_DIR).join("index.html")).unwrap_or_default();
+    let apps_html =
+        fs::read_to_string(Path::new(OUTPUT_DIR).join("apps.html")).unwrap_or_default();
+    if press_live {
+        v.check(
+            index_html.contains(r#"data-app="press""#),
+            "index.html should list Press once press_live is true",
+        );
+        v.check(
+            apps_html.contains(r#"data-app="press""#),
+            "apps.html should list Press once press_live is true",
+        );
+    } else {
+        v.check(
+            !index_html.contains(r#"data-app="press""#),
+            "index.html must not mention Press while press_live is false",
+        );
+        v.check(
+            !apps_html.contains(r#"data-app="press""#),
+            "apps.html must not mention Press while press_live is false",
+        );
+    }
+
+    if !v.errors.is_empty() {
+        for err in &v.errors {
+            eprintln!("- {err}");
+        }
+        return ExitCode::FAILURE;
+    }
+
+    println!(
+        "Press visibility OK (press_live={press_live}, {} route(s) allowlisted while dark, {} routes checked).",
+        live_routes_while_dark.len(),
+        all_routes.len()
+    );
+    ExitCode::SUCCESS
+}
+
+fn validate_site() -> ExitCode {
     let mut v = Validator::new();
 
     let html_files: Vec<PathBuf> = files_under(Path::new(OUTPUT_DIR))
