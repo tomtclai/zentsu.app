@@ -82,8 +82,10 @@ test('@visual dial en light privacy', async ({ page }) => {
   await expectFullPageScreenshot(page, 'en-light-privacy.png');
 });
 
-test('@visual dial en light unit converter', async ({ page }) => {
-  await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
-  await page.goto('/dial/unit-converter/', { waitUntil: 'networkidle' });
-  await expectFullPageScreenshot(page, 'en-light-unit-converter.png');
-});
+for (const scheme of schemes) {
+  test(`@visual dial en ${scheme.name} unit converter`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme.colorScheme, reducedMotion: 'reduce' });
+    await page.goto('/dial/unit-converter/', { waitUntil: 'networkidle' });
+    await expectFullPageScreenshot(page, `en-${scheme.name}-unit-converter.png`);
+  });
+}

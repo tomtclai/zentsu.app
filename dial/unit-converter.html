@@ -56,13 +56,19 @@ footer_apple_badge: true
         </div>
         <div class="dial-product-stage dial-product-stage-coral">
           <figure class="dial-phone dial-phone-section">
-            <img
-              src="/assets/dial-unit-converter-us.png"
-              width="1206"
-              height="2622"
-              alt="Dial’s unit converter with empty dose and concentration fields and a U-100 units result area."
-              fetchpriority="high"
-            />
+            <picture>
+              <source
+                media="(prefers-color-scheme: dark)"
+                srcset="/assets/dial-unit-converter-us-dark.png"
+              />
+              <img
+                src="/assets/dial-unit-converter-us.png"
+                width="1206"
+                height="2622"
+                alt="Dial’s unit converter with empty dose and concentration fields and a U-100 units result area."
+                fetchpriority="high"
+              />
+            </picture>
           </figure>
         </div>
       </div>

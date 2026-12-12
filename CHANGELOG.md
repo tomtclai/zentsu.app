@@ -8,6 +8,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- The US unit converter screenshot switches between light and dark mode with the page.
+
 - Dial’s English logging section now links to a US page showing the free unit converter for compounded GLP-1 medication. The site and Instagram Reel use separate App Store campaign tags.
 
 - Dial opens with a full Today screen in each language. The countdown ring follows the app’s animation and stays still with Reduce Motion. The English page includes a 20-second film with sample data. The Arc icon appears throughout the site.
