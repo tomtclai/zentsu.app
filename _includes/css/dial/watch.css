@@ -2,6 +2,19 @@
   background: var(--surface);
 }
 
+.dial-watch-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem clamp(0.5rem, 1.5vw, 1.5rem);
+  margin-top: 1.5rem;
+  --link: var(--dial-coral-dark);
+}
+
+.dial-watch-band .dial-watch-actions .app-store-badge-link {
+  margin-top: 0;
+}
+
 .dial-watch-visual {
   display: flex;
   align-items: flex-start;

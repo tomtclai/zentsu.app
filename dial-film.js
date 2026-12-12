@@ -1,23 +1,24 @@
 (() => {
   const dialog = document.querySelector('#dial-film');
-  const opener = document.querySelector('.dial-play');
-  if (!dialog?.showModal || !opener) return;
+  if (!dialog?.showModal) return;
 
   const player = dialog.querySelector('.dial-film-player');
   const youtube = dialog.querySelector('.dial-youtube');
   const mp4 = dialog.querySelector('.dial-mp4');
   const close = dialog.querySelector('.dial-close');
-  const videoId = new URL(youtube.href).searchParams.get('v');
+  const details = dialog.querySelector('.dial-film-details');
+  let opener;
+  let film;
   const modified = (event) => event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
 
   function playYouTube() {
     const frame = document.createElement('iframe');
-    frame.title = 'Dial Pro on Apple Watch';
+    frame.title = film.dataset.title;
     frame.setAttribute('aria-describedby', 'dial-transcript');
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     frame.allowFullscreen = true;
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    frame.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0`;
+    frame.src = `https://www.youtube-nocookie.com/embed/${film.dataset.youtube}?autoplay=1&playsinline=1&rel=0`;
     player.replaceChildren(frame);
   }
 
@@ -29,8 +30,18 @@
   }
 
   function prepareLocal() {
-    const fragment = document.importNode(dialog.querySelector('template').content, true);
+    const fragment = document.importNode(dialog.querySelector('#dial-local-player').content, true);
     const video = fragment.querySelector('video');
+    video.setAttribute('aria-label', film.dataset.title);
+    video.setAttribute('aria-describedby', 'dial-transcript');
+    const asset = `dial-${opener.dataset.film}`;
+    video.poster = new URL(`${asset}-poster.jpg`, mp4.href).href;
+    const captions = document.createElement('track');
+    captions.kind = 'captions';
+    captions.srclang = 'en';
+    captions.label = 'English';
+    captions.src = new URL(`${asset}.vtt`, mp4.href).href;
+    video.append(captions);
     const controller = new AbortController();
     video.addEventListener(
       'error',
@@ -64,13 +75,25 @@
     playLocal(video);
   }
 
-  opener.addEventListener('click', (event) => {
-    if (modified(event)) return;
-    event.preventDefault();
-    dialog.showModal();
-    close.focus({ preventScroll: true });
-    playYouTube();
-  });
+  for (const link of document.querySelectorAll('.dial-play[data-film]')) {
+    link.addEventListener('click', (event) => {
+      if (modified(event)) return;
+      const template = document.getElementById(`dial-film-${link.dataset.film}`);
+      if (!template) return;
+      event.preventDefault();
+      opener = link;
+      film = template;
+      youtube.href = `https://www.youtube.com/watch?v=${film.dataset.youtube}`;
+      youtube.target = '_blank';
+      youtube.rel = 'noopener';
+      mp4.setAttribute('href', opener.getAttribute('href'));
+      details.replaceChildren(document.importNode(film.content, true));
+      details.querySelector('.dial-sr-only').id = 'dial-transcript';
+      dialog.showModal();
+      close.focus({ preventScroll: true });
+      playYouTube();
+    });
+  }
   mp4.addEventListener('click', (event) => {
     if (modified(event)) return;
     const video = player.querySelector('video');
@@ -91,6 +114,7 @@
   dialog.addEventListener('close', () => {
     if (dialog.open) return;
     player.replaceChildren();
-    opener.focus({ preventScroll: true });
+    details.replaceChildren();
+    opener?.focus({ preventScroll: true });
   });
 })();

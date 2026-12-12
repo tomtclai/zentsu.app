@@ -152,6 +152,10 @@ canvas.today-ribbon {
   aspect-ratio: 1;
   pointer-events: none;
 }
+canvas.today-ribbon[data-elapsed-days] {
+  left: 1.818182%;
+  top: 15.062762%;
+}
 [dir='rtl'] canvas.today-ribbon {
   left: auto;
   right: 1.856061%;

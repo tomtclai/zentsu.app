@@ -473,10 +473,12 @@
   line-height: 1.5;
   color: #efdbdb;
 }
-#dial-film a {
+.dial-film-actions a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+}
+#dial-film a {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -484,7 +486,7 @@
 body:has(#dial-film[open]) {
   overflow: hidden;
 }
-@media (max-height: 450px) {
+@media (max-height: 540px) {
   #dial-film {
     overflow: auto;
     max-height: 96dvh;

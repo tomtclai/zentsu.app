@@ -8,7 +8,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- The Apple Watch film on the English Dial page loads YouTube on request. A captioned MP4 is available in the same player.
+- The English Dial homepage plays “When was my last shot?” at the top and the Apple Watch film in its own section. Both films and the unit converter demonstration share a player that loads YouTube on request and offers captioned MP4 playback.
+- The English Today screen follows light and dark mode. Its estimated level chart and the Watch controls now use the app’s red accent.
+- Scroll to expand the rings on the English Dial homepage. The countdown plays a recording from the app. Drag across the sample chart or use the arrow keys to explore estimated levels. The small Progress phone has a thinner frame and smaller corners.
 
 - Dial’s English homepage links to the free unit converter below the download button. The converter page shows the matching light or dark iPhone screen and a 15-second demonstration. The site and Instagram Reel use separate App Store campaign tags.
 

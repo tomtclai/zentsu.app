@@ -110,14 +110,51 @@ async function serveFilmRanges(page, path) {
   });
 }
 
-async function verifyFilm(page, requirePlayback = false) {
-  const path = '/assets/dial-watch.mp4';
+const films = [
+  {
+    name: 'See it in Dial',
+    section: '.dial-hero .dial-actions-primary',
+    title: 'Dial on iPhone',
+    id: 'P96crWinfRI',
+    path: '/assets/Dial-Arc.mp4',
+    asset: 'dial-arc',
+    credit: 'Life in Silico by Scott Buckley',
+    transcript: 'When was my last shot?',
+    duration: 20,
+  },
+  {
+    name: 'See it on Watch',
+    section: '.dial-watch-band .dial-watch-actions',
+    title: 'Dial Pro on Apple Watch',
+    id: '5LLzdcIlo3w',
+    path: '/assets/dial-watch.mp4',
+    asset: 'dial-watch',
+    credit: 'Deep Techno Ambience by Alejandro Magaña via Mixkit',
+    transcript: 'calculated from your dose history',
+    duration: 15,
+  },
+  {
+    name: 'See it in 15s',
+    section: '.dial-converter-links',
+    url: '/dial/unit-converter/',
+    title: 'Dial unit converter',
+    id: 'EazQRcejK3k',
+    path: '/assets/dial-converter.mp4',
+    asset: 'dial-converter',
+    credit: 'Digital Clouds via Mixkit',
+    transcript: 'Your prescriber sets the dose.',
+    duration: 15,
+  },
+];
+
+async function verifyFilm(page, expected, requirePlayback = false) {
+  const { path, id, asset } = expected;
   const requests = [];
   page.on('request', (request) => {
     const url = new URL(request.url());
     if (
       /(^|\.)(youtube(-nocookie)?\.com|ytimg\.com|googlevideo\.com)$/.test(url.hostname) ||
-      /^\/assets\/dial-watch(?:\.(?:mp4|vtt)|-poster\.jpg)$/.test(url.pathname)
+      /^\/assets\/dial-(watch|arc|converter)(?:\.(?:mp4|vtt)|-poster\.jpg)$/i.test(url.pathname)
     )
       requests.push(url.href);
   });
@@ -125,10 +162,15 @@ async function verifyFilm(page, requirePlayback = false) {
     route.fulfill({ contentType: 'text/html', body: '<title>Embedded player</title>' }),
   );
   await serveFilmRanges(page, path);
-  const dial = new DialPage(page);
-  await dial.goto();
+  if (expected.url) {
+    await page.goto(expected.url);
+    await expect(page.locator('.dial-converter a[href="/dial/#how-it-works"]')).toBeVisible();
+    await expect(page.locator('main video')).toHaveCount(0);
+  } else {
+    await new DialPage(page).goto();
+  }
   expect(requests).toEqual([]);
-  await page.locator('#dial-film template').evaluate((template) => {
+  await page.locator('#dial-local-player').evaluate((template) => {
     template.content.querySelector('video').setAttribute('muted', '');
     document.addEventListener(
       'play',
@@ -138,7 +180,9 @@ async function verifyFilm(page, requirePlayback = false) {
       true,
     );
   });
-  const opener = page.getByRole('link', { name: 'See it in Dial' });
+  const section = page.locator(expected.section);
+  const opener = section.getByRole('link', { name: expected.name });
+  await expect(section.locator('.app-store-badge-link')).toBeVisible();
   const film = page.getByRole('dialog', { name: 'Dial product film' });
   const video = page.locator('#dial-film video');
   const frame = film.locator('iframe');
@@ -153,13 +197,10 @@ async function verifyFilm(page, requirePlayback = false) {
   await expect(film).toBeVisible();
   await expect(film.getByRole('button', { name: 'Close film' })).toBeFocused();
   await expect(frame).toBeVisible();
-  await expect(frame).toHaveAttribute('title', 'Dial Pro on Apple Watch');
+  await expect(frame).toHaveAttribute('title', expected.title);
+  await expect(frame).toHaveAttribute('aria-describedby', 'dial-transcript');
   await expect(frame).toHaveAttribute('allow', /autoplay/);
-  await expect(youtube).toHaveAttribute(
-    'href',
-    /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/,
-  );
-  const id = new URL(await youtube.getAttribute('href')).searchParams.get('v');
+  await expect(youtube).toHaveAttribute('href', `https://www.youtube.com/watch?v=${id}`);
   const embed = new URL(await frame.getAttribute('src'));
   expect(embed.origin).toBe('https://www.youtube-nocookie.com');
   expect(embed.pathname).toBe(`/embed/${id}`);
@@ -179,14 +220,21 @@ async function verifyFilm(page, requirePlayback = false) {
   await local.click();
   await expect(frame).toHaveCount(0);
   await expect(video).toHaveJSProperty('muted', true);
-  await expect(film).toContainText('Deep Techno Ambience by Alejandro Magaña via Mixkit');
-  await expect(video).toHaveAttribute('poster', '/assets/dial-watch-poster.jpg');
-  await expect(video.locator('track[kind="captions"][srclang="en"]')).toHaveAttribute(
-    'src',
-    '/assets/dial-watch.vtt',
+  await expect(video).toHaveJSProperty('controls', true);
+  await expect(video).toHaveJSProperty('playsInline', true);
+  await expect(video).toHaveJSProperty('autoplay', false);
+  await expect(film).toContainText(expected.credit);
+  await expect(video).toHaveJSProperty(
+    'poster',
+    new URL(`/assets/${asset}-poster.jpg`, page.url()).href,
   );
-  await expect(film.locator('#dial-transcript')).toContainText('Apple Watch');
-  await expect(film.locator('#dial-transcript')).toContainText('calculated from your dose history');
+  await expect(video).toHaveAttribute('aria-label', expected.title);
+  await expect(video).toHaveAttribute('aria-describedby', 'dial-transcript');
+  await expect(video.locator('track[kind="captions"][srclang="en"]')).toHaveJSProperty(
+    'src',
+    new URL(`/assets/${asset}.vtt`, page.url()).href,
+  );
+  await expect(film.locator('#dial-transcript')).toContainText(expected.transcript);
   const supportsFilm = await video.evaluate((el) =>
     el.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'),
   );
@@ -195,7 +243,7 @@ async function verifyFilm(page, requirePlayback = false) {
     await expect.poll(() => video.evaluate((el) => el.currentTime)).toBeGreaterThan(0);
     await expect(video).toHaveJSProperty('error', null);
     await expect.poll(() => video.evaluate((el) => el.currentSrc)).not.toBe('');
-    await expect.poll(() => video.evaluate((el) => el.duration)).toBeCloseTo(15, 1);
+    await expect.poll(() => video.evaluate((el) => el.duration)).toBeCloseTo(expected.duration, 1);
     await expect
       .poll(() => video.evaluate((el) => el.seekable.length && el.seekable.end(0)))
       .toBeGreaterThan(10);
@@ -243,64 +291,27 @@ async function verifyFilm(page, requirePlayback = false) {
   await expect(video).toHaveCount(0);
 }
 
-test('the film loads YouTube only on demand, replays, supports local playback and removes players on close', async ({
-  page,
-}) => {
-  await verifyFilm(page);
-});
-
-async function verifyConverterFilm(page, requirePlayback = false) {
-  const path = '/assets/dial-converter.mp4';
-  await serveFilmRanges(page, path);
-  await page.goto('/dial/unit-converter/');
-  const video = page.locator('#film video');
-  await expect(video).toHaveAttribute('src', path);
-  await expect(video).toHaveAttribute('poster', '/assets/dial-converter-poster.jpg');
-  await expect(video).toHaveJSProperty('controls', true);
-  await expect(video).toHaveJSProperty('playsInline', true);
-  await expect(video).toHaveJSProperty('autoplay', false);
-  await expect(video.locator('track[kind="captions"][srclang="en"]')).toHaveAttribute(
-    'src',
-    '/assets/dial-converter.vtt',
-  );
-  await page.locator('a[href="#film"]').click();
-  await expect(video).toBeInViewport();
-  await expect(video).toHaveJSProperty('paused', true);
-  const supported = await video.evaluate((el) =>
-    el.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'),
-  );
-  if (requirePlayback) expect(supported).toBeTruthy();
-  if (!supported) return;
-  await video.evaluate((el) => {
-    el.muted = true;
-    return el.play();
+for (const film of films) {
+  test(`${film.title} loads YouTube only on demand, replays, supports local playback and removes players on close`, async ({
+    page,
+  }) => {
+    await verifyFilm(page, film);
   });
-  await expect.poll(() => video.evaluate((el) => el.currentTime)).toBeGreaterThan(0);
-  await expect(video).toHaveJSProperty('currentSrc', new URL(path, page.url()).href);
-  await expect.poll(() => video.evaluate((el) => el.duration)).toBeCloseTo(15, 1);
-  await expect(video).toHaveJSProperty('error', null);
-  await video.evaluate((el) => el.pause());
 }
 
-test('the converter links to a captioned, user-initiated native film', async ({ page }) => {
-  await verifyConverterFilm(page);
-});
-
 if (existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')) {
-  test('the film supports native Chrome playback after switching players and reopening', async ({
-    baseURL,
-    browserName,
-  }) => {
-    test.skip(browserName !== 'chromium', 'Desktop Chrome only');
-    const chrome = await chromium.launch({ channel: 'chrome', args: ['--mute-audio'] });
-    try {
-      const page = await chrome.newPage({ baseURL });
-      await verifyFilm(page, true);
-      await verifyConverterFilm(page, true);
-    } finally {
-      await chrome.close();
-    }
-  });
+  for (const film of films) {
+    test(`${film.title} supports native Chrome playback`, async ({ baseURL, browserName }) => {
+      test.skip(browserName !== 'chromium', 'Desktop Chrome only');
+      const chrome = await chromium.launch({ channel: 'chrome', args: ['--mute-audio'] });
+      try {
+        const page = await chrome.newPage({ baseURL });
+        await verifyFilm(page, film, true);
+      } finally {
+        await chrome.close();
+      }
+    });
+  }
 }
 
 test('the live ring yields to the still capture when reduced motion is enabled', async ({

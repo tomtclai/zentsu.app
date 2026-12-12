@@ -70,6 +70,13 @@
 
 .dial-grid-card-screenshot .dial-phone-card {
   width: 128px;
+  border-width: 4px;
+  border-radius: 20px;
+}
+
+.dial-grid-card-screenshot .dial-phone-card::before {
+  top: 4px;
+  height: 9px;
 }
 
 .dial-grid-card-paper .dial-paper-card {

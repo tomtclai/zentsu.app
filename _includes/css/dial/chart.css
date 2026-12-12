@@ -1,0 +1,76 @@
+dial-sample-chart {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  --dial-chart-ink: #121211;
+  --dial-chart-muted: #55514d;
+  --dial-chart-glass: rgba(255, 255, 255, 0.97);
+  --dial-chart-edge: rgba(32, 30, 22, 0.14);
+  --dial-chart-accent: #d74658;
+}
+.dial-example picture > dial-sample-chart {
+  inset: -175.27% auto auto -5%;
+  width: 110%;
+  aspect-ratio: 1320/2868;
+}
+dial-sample-chart > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+dial-sample-chart [role='slider'] {
+  pointer-events: all;
+  cursor: crosshair;
+  touch-action: pan-y pinch-zoom;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+dial-sample-chart [role='slider']:focus-visible {
+  stroke: var(--dial-chart-accent);
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+dial-sample-chart .chart-rule {
+  stroke: var(--dial-chart-ink);
+  stroke-opacity: 0.35;
+  stroke-width: 3;
+}
+dial-sample-chart .chart-point {
+  fill: var(--dial-chart-accent);
+}
+dial-sample-chart .chart-glass {
+  fill: var(--dial-chart-glass);
+  stroke: var(--dial-chart-edge);
+  stroke-width: 2;
+  filter: drop-shadow(0 7px 15px rgb(0 0 0 / 0.15));
+}
+dial-sample-chart text {
+  fill: var(--dial-chart-ink);
+  font-size: 39px;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+}
+dial-sample-chart .chart-number {
+  font-size: 62px;
+  font-weight: 650;
+  letter-spacing: -1.9px;
+}
+dial-sample-chart .chart-unit,
+dial-sample-chart .chart-future {
+  fill: var(--dial-chart-muted);
+}
+@media (prefers-color-scheme: dark) {
+  dial-sample-chart {
+    --dial-chart-ink: #f7f5f1;
+    --dial-chart-muted: #d1cfca;
+    --dial-chart-glass: rgba(36, 36, 39, 0.97);
+    --dial-chart-edge: rgba(255, 255, 255, 0.2);
+  }
+}

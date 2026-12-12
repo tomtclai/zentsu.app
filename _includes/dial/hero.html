@@ -18,7 +18,7 @@
           <img src="{{ app_store_badge }}" alt="{{ copy.app_store_badge_alt }}" width="{{ badge_dims.width }}" height="{{ badge_dims.height }}">
         </a>
         {%- if page.lang == 'en' %}
-        <a class="dial-play" href="/assets/dial-watch.mp4" aria-haspopup="dialog" aria-controls="dial-film"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13 10.9Q13 9.9 14 10.45L22 15.35Q23 16 22 16.65L14 21.55Q13 22.1 13 21.1Z" fill="currentColor"/></svg>{{ copy.hero.secondary_cta }}</a>
+        {% include dial/play.html film="arc" path="/assets/Dial-Arc.mp4" label=copy.hero.secondary_cta %}
         {%- else %}
         <a class="dial-play" href="#how-it-works">{{ copy.hero.secondary_cta }}</a>
         {%- endif %}
@@ -34,10 +34,14 @@
         <div class="rails" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
         <div class="glass">
           <picture>
+            {%- if page.lang == 'en' %}
+            <source media="(prefers-color-scheme: light)" type="image/avif" srcset="/assets/dial-web-today-arc-en-light.avif">
+            <source media="(prefers-color-scheme: light)" type="image/webp" srcset="/assets/dial-web-today-arc-en-light.webp">
+            {%- endif %}
             <source type="image/avif" srcset="/assets/dial-web-today-arc-{{ page.lang }}.avif">
             <img src="/assets/dial-web-today-arc-{{ page.lang }}.webp" width="1320" height="2868" alt="{{ copy.images.today.alt | escape }}" fetchpriority="high">
           </picture>
-          <canvas class="today-ribbon" width="540" height="540" aria-hidden="true"></canvas>
+          <canvas class="today-ribbon" width="540" height="540" aria-hidden="true"{% if page.lang == 'en' %} data-elapsed-days="5"{% endif %}></canvas>
           <div class="island" aria-hidden="true"></div>
         </div>
       </div>

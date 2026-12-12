@@ -9,7 +9,7 @@ images:
     base: dial-web-today
     width: 1290
     height: 2160
-    alt: 'Dial Today on iPhone. The last dose was logged November 10, 0.5 mg, upper left abdomen.'
+    alt: 'Dial Today on iPhone. The last dose was 0.5 mg, logged five days ago in the upper left abdomen.'
   level:
     base: dial-web-level
     width: 1290

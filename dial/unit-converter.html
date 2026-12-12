@@ -12,6 +12,7 @@ page_stylesheet: /dial.css
 favicon: /assets/dial-icon-64.png
 apple_touch_icon: /assets/dial-icon-180.png
 footer_apple_badge: true
+mp4: /assets/dial-converter.mp4
 ---
 
 <!doctype html>
@@ -24,10 +25,7 @@ footer_apple_badge: true
     <main id="main-content" class="dial-converter" tabindex="-1">
       <div class="dial-converter-layout">
         <div class="dial-converter-copy">
-          <div class="dial-converter-intro">
-            <span>Free on iPhone</span>
-            <a href="#film">See it in 15s</a>
-          </div>
+          <div class="dial-converter-intro">Free on iPhone</div>
           <h1>Convert mg<br />to <span>U-100 units.</span></h1>
           <p>
             For compounded GLP-1 shots, enter your prescribed dose in mg and the concentration in
@@ -47,14 +45,15 @@ footer_apple_badge: true
                 height="{{ site.data.dial_badges.en.height }}"
               />
             </a>
-            <a href="/dial/#how-it-works"
-              >See how Dial logs a shot <span aria-hidden="true">↗</span></a
-            >
+            {% include dial/play.html film="converter" path=page.mp4 label="See it in 15s" %}
           </div>
           <div class="dial-converter-boundary">
             <strong>Your prescriber sets the dose.</strong>
             Check with your pharmacist or prescriber before preparing medication.
           </div>
+          <a class="dial-converter-back" href="/dial/#how-it-works"
+            >See how Dial logs a shot <span aria-hidden="true">↗</span></a
+          >
         </div>
         <div class="dial-converter-stage">
           <figure class="dial-phone">
@@ -74,23 +73,7 @@ footer_apple_badge: true
           </figure>
         </div>
       </div>
-      <section id="film" class="dial-converter-film" aria-labelledby="converter-film-heading">
-        <h2 id="converter-film-heading">Inside the unit converter</h2>
-        <video
-          aria-label="15-second tour of the Dial unit converter"
-          controls
-          playsinline
-          preload="none"
-          poster="/assets/dial-converter-poster.jpg"
-          src="/assets/dial-converter.mp4"
-          width="1920"
-          height="1080"
-        >
-          <track kind="captions" src="/assets/dial-converter.vtt" srclang="en" label="English" />
-          <a href="/assets/dial-converter.mp4">Watch the Dial unit converter tour</a>
-        </video>
-      </section>
     </main>
-    {% include footer.html %}
+    {% include dial/film.html converter=true %} {% include footer.html %}
   </body>
 </html>

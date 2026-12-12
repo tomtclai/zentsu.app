@@ -17,6 +17,9 @@
               <li>{{ item }}</li>
               {%- endfor %}
             </ul>
+            {%- if page.lang == 'en' %}
+            <div class="dial-watch-actions">
+            {%- endif %}
             <a
               class="app-store-badge-link"
               href="{{ app_store_url_landing | strip }}"
@@ -31,6 +34,10 @@
                 height="{{ badge_dims.height }}"
               />
             </a>
+            {%- if page.lang == 'en' %}
+              {% include dial/play.html film="watch" path="/assets/dial-watch.mp4" label="See it on Watch" %}
+            </div>
+            {%- endif %}
           </div>
         </div>
       </section>

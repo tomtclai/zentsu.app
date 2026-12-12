@@ -1,8 +1,11 @@
     <meta name="apple-itunes-app" content="app-id=6789408903, affiliate-data=ct={{ site.data.dial_campaign.campaigns.banner }}&amp;pt={{ site.data.dial_campaign.provider_token }}" />
     <meta name="theme-color" content="#fffaf6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#14110f" media="(prefers-color-scheme: dark)" />
+    {%- if page.lang == 'en' %}
+    <link rel="preload" as="image" type="image/avif" media="(prefers-color-scheme: light)" href="/assets/dial-web-today-arc-en-light.avif" />
+    {%- endif %}
     <link
-      rel="preload"
+      rel="preload"{% if page.lang == 'en' %} media="(prefers-color-scheme: dark)"{% endif %}
       as="image"
       type="image/avif"
       imagesrcset="/assets/dial-web-today-arc-{{ page.lang }}.avif 1320w"

@@ -1,0 +1,15 @@
+.dial-stage > dial-paper-waves {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  display: block;
+  background: inherit;
+  transform-origin: 50% 50%;
+  transform: scale(var(--paper-scale, 1));
+}
+@media (prefers-reduced-motion: reduce) {
+  .dial-stage > dial-paper-waves {
+    display: none;
+  }
+}
