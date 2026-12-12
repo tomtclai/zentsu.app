@@ -29,6 +29,7 @@
   color: var(--dial-kicker, var(--accent));
 }
 
+.dial-story-copy h1,
 .dial-story-copy h2,
 .dial-section-heading h2 {
   margin: 0.7rem 0 1.2rem;

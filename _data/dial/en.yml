@@ -90,7 +90,7 @@ level:
 boundary:
   kicker: What Dial does not do
   heading: Dial keeps the record. Your prescriber sets the dose.
-  body: "Dial does not calculate doses, recommend a dose change, or tell you what to do after a missed dose. The estimated level is a one-compartment model estimate of absorption and elimination for each logged dose, not a measurement. The unit converter for compounded vials is arithmetic on the mg and mg/mL you enter and does not suggest an amount. Ask your prescriber or pharmacist about medication decisions."
+  body: "Dial does not calculate doses, recommend a dose change, or tell you what to do after a missed dose. The estimated level is a one-compartment model estimate of absorption and elimination for each logged dose, not a measurement. For compounded medication, Dial converts the dose in mg and the concentration in mg/mL you enter to U-100 syringe units. It does not suggest a dose. Ask your prescriber or pharmacist about medication decisions."
 
 logging:
   kicker: Quick logging

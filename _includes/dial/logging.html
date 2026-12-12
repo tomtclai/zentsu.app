@@ -9,6 +9,9 @@
               <li>{{ item }}</li>
               {%- endfor %}
             </ul>
+            {%- if page.converter_link %}
+            <a class="dial-text-link" href="/dial/unit-converter/">{{ page.converter_link }}</a>
+            {%- endif %}
           </div>
           <div class="dial-product-stage dial-product-stage-coral">
             <figure class="dial-phone dial-phone-section">

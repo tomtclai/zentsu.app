@@ -53,6 +53,10 @@ function initDialReferrer() {
   var referrers = JSON.parse(data.textContent);
   var storageKey = 'dial_referrer_ct';
   var campaign = referrerCampaign(window.location.search, referrers);
+  if (data.hasAttribute('data-placement')) {
+    if (campaign) tagStoreLinks(document.querySelectorAll('a[href*="apps.apple.com"]'), campaign);
+    return;
+  }
   var preserveGuide = false;
   if (campaign) {
     try {

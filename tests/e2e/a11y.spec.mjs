@@ -44,3 +44,14 @@ for (const lang of locales) {
     });
   }
 }
+
+for (const scheme of schemes) {
+  test(`axe US unit converter ${scheme.name}`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme.colorScheme });
+    await page.goto('/dial/unit-converter/', { waitUntil: 'networkidle' });
+    const results = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      .analyze();
+    expect(results.violations).toEqual([]);
+  });
+}

@@ -1,0 +1,72 @@
+---
+title: 'U-100 unit converter for compounded GLP-1 medication | Dial'
+description: 'Dial’s free iPhone unit converter shows U-100 syringe units from your prescribed dose in mg and the concentration in mg/mL on your vial label.'
+canonical: https://zentsu.app/dial/unit-converter/
+permalink: /dial/unit-converter/
+lang: en
+store_campaign_key: converter_us
+og_site_name: Dial
+og_image: https://zentsu.app/assets/dial-og.png
+og_image_alt: 'Dial, a GLP-1 dose tracker for iPhone and Apple Watch'
+page_stylesheet: /dial.css
+favicon: /assets/dial-icon-64.png
+apple_touch_icon: /assets/dial-icon-180.png
+footer_apple_badge: true
+---
+
+<!doctype html>
+<html lang="en-US">
+  <head>
+    {% include head-common.html %}
+  </head>
+  <body class="dial-page">
+    {% include nav.html %}
+    <main id="main-content" class="dial-story dial-story-tint" tabindex="-1">
+      <div class="dial-wrap dial-story-grid">
+        <div class="dial-story-copy">
+          <p class="dial-kicker">Dial for iPhone · United States</p>
+          <h1>Taking a compounded GLP-1 medication?</h1>
+          <p>
+            If you use a vial and a U-100 syringe, open the free unit converter while you log a
+            shot. Enter your prescribed dose in mg and the concentration in mg/mL from your vial
+            label. Dial shows the equivalent in U-100 syringe units.
+          </p>
+          <div class="dial-boundary">
+            <strong>Dial does the arithmetic. Your prescriber sets the dose.</strong>
+            Check with your pharmacist or prescriber before preparing medication.
+          </div>
+          <div class="dial-actions">
+            <a
+              class="app-store-badge-link"
+              href="{% include dial-guide/store-url.html %}"
+              rel="noopener noreferrer"
+              data-dial-store-link
+            >
+              <img
+                src="/assets/badges/download-on-the-app-store-en.svg"
+                alt="{{ site.data.dial.en.app_store_badge_alt }}"
+                width="{{ site.data.dial_badges.en.width }}"
+                height="{{ site.data.dial_badges.en.height }}"
+              />
+            </a>
+            <a class="dial-button dial-button-secondary" href="/dial/#how-it-works"
+              >See how Dial logs a shot</a
+            >
+          </div>
+        </div>
+        <div class="dial-product-stage dial-product-stage-coral">
+          <figure class="dial-phone dial-phone-section">
+            <img
+              src="/assets/dial-unit-converter-us.png"
+              width="1206"
+              height="2622"
+              alt="Dial’s unit converter with empty dose and concentration fields and a U-100 units result area."
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+      </div>
+    </main>
+    {% include footer.html %}
+  </body>
+</html>

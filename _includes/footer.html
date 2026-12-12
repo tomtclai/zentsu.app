@@ -40,6 +40,10 @@
   <p>&copy; 2026 Zentsu LLC</p>
 </footer>
 {%- if footer_is_dial and page.alternate_group != 'dial' %}
+{%- if page.store_campaign_key %}
+<script type="application/json" id="dial-referrers" data-placement>{{ site.data.dial_campaign.placement_referrers[page.store_campaign_key] | jsonify }}</script>
+{%- else %}
 <script type="application/json" id="dial-referrers">{{ site.data.dial_campaign.referrers | jsonify }}</script>
+{%- endif %}
 <script src="/dial-referrer.js?v={{ site.time | date: '%s' }}" defer></script>
 {%- endif %}

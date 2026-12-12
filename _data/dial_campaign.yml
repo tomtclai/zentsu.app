@@ -4,6 +4,10 @@ campaigns:
   landing: site-dial
   blog: site-dial-blog
   banner: site-dial-banner
+  converter_us: site-us-01
+placement_referrers:
+  converter_us:
+    ig-us-01: ig-us-01
 guide_campaigns:
   en: g-en
   zh-hant: g-tw

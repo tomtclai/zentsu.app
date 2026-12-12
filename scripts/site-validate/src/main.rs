@@ -891,6 +891,10 @@ fn validate_site() -> ExitCode {
             );
 
             let html = v.read(output_path_for(&format!("{SITE_ORIGIN}{route}")));
+            v.check(
+                html.contains(r#"href="/dial/unit-converter/""#) == (route == "/dial/"),
+                format!("{route} must link to the US unit converter only on the English landing page"),
+            );
             for field in ["lifetime_display", "annual_display", "monthly_display"] {
                 if let Some(display) = yaml_str(prices, field) {
                     v.check(

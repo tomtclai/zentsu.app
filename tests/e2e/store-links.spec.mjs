@@ -111,3 +111,15 @@ test('a tagged visit from the Spanish Instagram profile carries ig-es', async ({
 test('a tagged visit from the US Instagram profile carries ig-us', async ({ page }) => {
   await expectCampaign(await storeHrefs(page, '/dial/?from=ig-us'), 'ig-us');
 });
+
+test('US converter keeps web and Reel campaigns separate from the session', async ({ page }) => {
+  const path = '/dial/unit-converter/';
+  await storeHrefs(page, '/dial/?from=x-en');
+  await expect(page.locator(`#how-it-works a[href="${path}"]`)).toBeVisible();
+  await expectCampaign(await storeHrefs(page, path), 'site-us-01');
+  await expectCampaign(await storeHrefs(page, `${path}?from=ig-us-01`), 'ig-us-01');
+  await expectCampaign(await storeHrefs(page, `${path}?from=other`), 'site-us-01');
+  await expectCampaign(await storeHrefs(page, '/dial/'), 'x-en');
+  await page.goto('/ja/dial/');
+  await expect(page.locator(`a[href="${path}"]`)).toHaveCount(0);
+});

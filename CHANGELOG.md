@@ -8,6 +8,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Dial’s English logging section now links to a US page showing the free unit converter for compounded GLP-1 medication. The site and Instagram Reel use separate App Store campaign tags.
+
 - Dial opens with a full Today screen in each language. The countdown ring follows the app’s animation and stays still with Reduce Motion. The English page includes a 20-second film with sample data. The Arc icon appears throughout the site.
 
 - A Brazilian Portuguese Dial guide on surgery, endoscopy and anaesthesia, checked against the patient and professional bulas of Mounjaro (single-use pen), Ozempic (both presentations), Wegovy and Poviztra approved by Anvisa and the official Anvisa alert on `gov.br/anvisa`: `/pt/dial/surgery/`. It compares the patient and professional warnings on pulmonary aspiration under general anaesthesia or deep sedation, notes that no bula or alert sets a stop period or fasting duration, and shows where Dial logs doses, skipped doses, side effects and PDF reports. `_data/alternates.yml` adds `pt` to the `dial-surgery` group and `_data/dial_guides.yml` lists the page in the Portuguese guide list.
