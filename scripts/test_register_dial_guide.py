@@ -18,7 +18,7 @@ PAGE = "---\ntitle: x\nalternate_group: {group}\n---\n<p>x</p>\n"
 
 @pytest.fixture
 def site(tmp_path):
-    for relative in ("_data/dial_guides.yml", "_data/alternates.yml", "scripts/validate-site.mjs"):
+    for relative in ("_data/dial_guides.yml", "_data/alternates.yml", "scripts/dial-guide-groups.json"):
         target = tmp_path / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(SITE / relative, target)
@@ -53,7 +53,7 @@ def test_new_group_registers_list_link_alternate_and_validator(site):
     assert guides["ja"] == before["ja"]
     alternates = load_yaml(site / "_data/alternates.yml")
     assert alternates["dial-fasting-test"] == {"ko": "/ko/dial/fasting-test/"}
-    assert "  'dial-fasting-test',\n];" in (site / "scripts/validate-site.mjs").read_text()
+    assert "dial-fasting-test" in json.loads((site / "scripts/dial-guide-groups.json").read_text())
 
 
 def test_joining_an_existing_group_uses_the_hreflang_code(site):
@@ -62,7 +62,7 @@ def test_joining_an_existing_group_uses_the_hreflang_code(site):
     alternates = load_yaml(site / "_data/alternates.yml")
     assert alternates["dial-eppe"]["es-ES"] == "/es-es/dial/eppe-test/"
     assert alternates["dial-eppe"]["ko"] == "/ko/dial/eppe/"
-    assert (site / "scripts/validate-site.mjs").read_text().count("'dial-eppe'") == 1
+    assert json.loads((site / "scripts/dial-guide-groups.json").read_text()).count("dial-eppe") == 1
     guides = load_yaml(site / "_data/dial_guides.yml")
     assert guides["es-es"]["links"][-1]["url"] == "/es-es/dial/eppe-test/"
 
@@ -70,7 +70,7 @@ def test_joining_an_existing_group_uses_the_hreflang_code(site):
 def test_second_run_changes_nothing(site, capsys):
     page(site, "pt", "new-guide", "dial-new-guide")
     assert run(site, "--lang", "pt", "--slug", "new-guide", "--title", "Guia novo") == 0
-    snapshot = {p: (site / p).read_text() for p in ("_data/dial_guides.yml", "_data/alternates.yml", "scripts/validate-site.mjs")}
+    snapshot = {p: (site / p).read_text() for p in ("_data/dial_guides.yml", "_data/alternates.yml", "scripts/dial-guide-groups.json")}
     assert run(site, "--lang", "pt", "--slug", "new-guide", "--title", "Guia novo") == 0
     assert "already registered" in capsys.readouterr().out
     assert snapshot == {p: (site / p).read_text() for p in snapshot}

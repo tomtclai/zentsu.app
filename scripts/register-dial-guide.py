@@ -16,6 +16,7 @@ Usage: register-dial-guide.py --lang zh-hant --slug injection-time --title æ‰“é‡
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import subprocess
@@ -25,7 +26,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 GUIDES = Path("_data/dial_guides.yml")
 ALTERNATES = Path("_data/alternates.yml")
-VALIDATOR = Path("scripts/validate-site.mjs")
+VALIDATOR = Path("scripts/dial-guide-groups.json")
 HREFLANG = {"es-es": "es-ES"}
 GUIDE_LANGS = ("ja", "ko", "zh-hant", "pt", "es-es", "en")
 
@@ -95,13 +96,13 @@ def add_alternate(text: str, group: str, hreflang: str, url: str) -> tuple[str, 
 
 
 def add_validator_group(text: str, group: str) -> tuple[str, bool]:
-    match = re.search(r"const dialGuideGroups = \[\n(.*?)\n\];", text, re.S)
-    if not match:
-        raise RegisterError("scripts/validate-site.mjs has no `const dialGuideGroups = [` array")
-    if f"'{group}'" in match.group(1):
+    groups = json.loads(text)
+    if not isinstance(groups, list):
+        raise RegisterError("scripts/dial-guide-groups.json must be a JSON array")
+    if group in groups:
         return text, False
-    insert_at = match.end(1)
-    return text[:insert_at] + f"\n  '{group}'," + text[insert_at:], True
+    groups.append(group)
+    return json.dumps(groups, indent=2) + "\n", True
 
 
 def run(command: list[str], site: Path) -> None:

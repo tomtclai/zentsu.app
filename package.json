@@ -10,7 +10,7 @@
     "validate:press-visibility": "node scripts/validate-press-visibility.mjs",
     "validate:sitemap": "test -f _site/sitemap.xml && ! grep -q '/pages/' _site/sitemap.xml && test \"$(grep -c '<loc>https://zentsu.app/' _site/sitemap.xml)\" = \"$(grep -c '<loc>' _site/sitemap.xml)\" && grep -q '<loc>https://zentsu.app/dial/</loc>' _site/sitemap.xml && grep -q '<link rel=\"canonical\" href=\"https://zentsu.app/dial/\"' _site/dial/index.html && test -f _site/_redirects && grep -q '^/dial.html /dial/ 301$' _site/_redirects && npm run validate:sitemap:es",
     "validate:sitemap:es": "for route in /es-es/dial/ /es/dial/ /es/dial/support/ /es/dial/privacy/; do grep -q \"<loc>https://zentsu.app$route</loc>\" _site/sitemap.xml || { echo \"Sitemap is missing $route\"; exit 1; }; grep -q \"<link rel=\\\"canonical\\\" href=\\\"https://zentsu.app$route\\\"\" \"_site${route}index.html\" || { echo \"$route has no self-canonical\"; exit 1; }; grep -q '<html lang=\"es' \"_site${route}index.html\" || { echo \"$route is not marked Spanish\"; exit 1; }; done",
-    "validate:site": "node scripts/validate-site.mjs",
+    "validate:site": "scripts/validate-site.sh",
     "sync:dial-prices": "python3 scripts/sync-dial-prices.py",
     "submit:indexnow": "node scripts/submit-indexnow.mjs",
     "verify:live": "node scripts/verify-live.mjs",
