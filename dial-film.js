@@ -3,8 +3,9 @@
   if (!dialog?.showModal) return;
 
   const player = dialog.querySelector('.dial-film-player');
-  const youtube = dialog.querySelector('.dial-youtube');
-  const mp4 = dialog.querySelector('.dial-mp4');
+  const links = dialog.querySelector('.dial-film-actions template');
+  const youtube = links.content.querySelector('.dial-youtube');
+  const mp4 = links.content.querySelector('.dial-mp4');
   const close = dialog.querySelector('.dial-close');
   const details = dialog.querySelector('.dial-film-details');
   let opener;
@@ -87,6 +88,7 @@
       youtube.target = '_blank';
       youtube.rel = 'noopener';
       mp4.setAttribute('href', opener.getAttribute('href'));
+      if (!mp4.isConnected) links.replaceWith(links.content);
       details.replaceChildren(document.importNode(film.content, true));
       details.querySelector('.dial-sr-only').id = 'dial-transcript';
       dialog.showModal();
