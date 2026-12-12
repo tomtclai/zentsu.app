@@ -112,9 +112,22 @@ async function serveFilmRanges(page, path) {
 
 async function verifyFilm(page, requirePlayback = false) {
   const path = '/assets/dial-watch.mp4';
+  const requests = [];
+  page.on('request', (request) => {
+    const url = new URL(request.url());
+    if (
+      /(^|\.)(youtube(-nocookie)?\.com|ytimg\.com|googlevideo\.com)$/.test(url.hostname) ||
+      /^\/assets\/dial-watch(?:\.(?:mp4|vtt)|-poster\.jpg)$/.test(url.pathname)
+    )
+      requests.push(url.href);
+  });
+  await page.route('https://www.youtube-nocookie.com/embed/**', (route) =>
+    route.fulfill({ contentType: 'text/html', body: '<title>Embedded player</title>' }),
+  );
   await serveFilmRanges(page, path);
   const dial = new DialPage(page);
   await dial.goto();
+  expect(requests).toEqual([]);
   await page.locator('#dial-film template').evaluate((template) => {
     template.content.querySelector('video').setAttribute('muted', '');
     document.addEventListener(
@@ -128,13 +141,44 @@ async function verifyFilm(page, requirePlayback = false) {
   const opener = page.getByRole('link', { name: 'See it in Dial' });
   const film = page.getByRole('dialog', { name: 'Dial product film' });
   const video = page.locator('#dial-film video');
+  const frame = film.locator('iframe');
+  const replay = film.getByRole('button', { name: 'Replay' });
+  const local = film.getByRole('link', { name: 'Play MP4' });
+  const youtube = film.getByRole('link', { name: 'Watch on YouTube' });
   await expect(film).toBeHidden();
+  await expect(page.locator('#dial-film iframe')).toHaveCount(0);
   await expect(video).toHaveCount(0);
   await expect(opener).toHaveAttribute('href', path);
   await opener.click();
   await expect(film).toBeVisible();
+  await expect(film.getByRole('button', { name: 'Close film' })).toBeFocused();
+  await expect(frame).toBeVisible();
+  await expect(frame).toHaveAttribute('title', 'Dial Pro on Apple Watch');
+  await expect(frame).toHaveAttribute('allow', /autoplay/);
+  await expect(youtube).toHaveAttribute(
+    'href',
+    /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/,
+  );
+  const id = new URL(await youtube.getAttribute('href')).searchParams.get('v');
+  const embed = new URL(await frame.getAttribute('src'));
+  expect(embed.origin).toBe('https://www.youtube-nocookie.com');
+  expect(embed.pathname).toBe(`/embed/${id}`);
+  expect(embed.searchParams.get('autoplay')).toBe('1');
+  expect(embed.searchParams.get('playsinline')).toBe('1');
+  await expect.poll(() => requests).toEqual([embed.href]);
+  await replay.click();
+  await expect.poll(() => requests).toEqual([embed.href, embed.href]);
+  await expect(frame).toHaveCount(1);
+  await page.keyboard.press('Escape');
+  await expect(film).toBeHidden();
+  await expect(page.locator('#dial-film iframe')).toHaveCount(0);
+  await expect(opener).toBeFocused();
+  await opener.click();
+  await expect(frame).toBeVisible();
+  await expect(local).toHaveAttribute('href', path);
+  await local.click();
+  await expect(frame).toHaveCount(0);
   await expect(video).toHaveJSProperty('muted', true);
-  await expect(film.getByRole('link', { name: 'Open video' })).toHaveAttribute('href', path);
   await expect(film).toContainText('Deep Techno Ambience by Alejandro Magaña via Mixkit');
   await expect(video).toHaveAttribute('poster', '/assets/dial-watch-poster.jpg');
   await expect(video.locator('track[kind="captions"][srclang="en"]')).toHaveAttribute(
@@ -142,6 +186,7 @@ async function verifyFilm(page, requirePlayback = false) {
     '/assets/dial-watch.vtt',
   );
   await expect(film.locator('#dial-transcript')).toContainText('Apple Watch');
+  await expect(film.locator('#dial-transcript')).toContainText('calculated from your dose history');
   const supportsFilm = await video.evaluate((el) =>
     el.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'),
   );
@@ -159,17 +204,21 @@ async function verifyFilm(page, requirePlayback = false) {
       el.currentTime = 10;
     });
     await expect.poll(() => video.evaluate((el) => el.currentTime)).toBeCloseTo(10, 1);
-    await film.getByRole('button', { name: 'Replay' }).click();
+    await replay.click();
     await expect.poll(() => video.evaluate((el) => !el.paused && el.currentTime < 5)).toBe(true);
   } else {
     await expect(video).toHaveJSProperty('src', new URL(path, page.url()).href);
   }
   await page.keyboard.press('Escape');
   await expect(film).toBeHidden();
-  await expect(video).toHaveJSProperty('paused', true);
+  await expect(video).toHaveCount(0);
   await expect(opener).toBeFocused();
   await opener.click();
   await expect(film).toBeVisible();
+  await expect(frame).toBeVisible();
+  await local.click();
+  if (requirePlayback)
+    await expect(video).toHaveJSProperty('currentSrc', new URL(path, page.url()).href);
   if (supportsFilm) {
     await expect
       .poll(() =>
@@ -191,10 +240,12 @@ async function verifyFilm(page, requirePlayback = false) {
   }
   await film.getByRole('button', { name: /Close/ }).click();
   await expect(film).toBeHidden();
-  await expect(video).toHaveJSProperty('paused', true);
+  await expect(video).toHaveCount(0);
 }
 
-test('the film plays, replays, and pauses when dismissed', async ({ page }) => {
+test('the film loads YouTube only on demand, replays, supports local playback and removes players on close', async ({
+  page,
+}) => {
   await verifyFilm(page);
 });
 
@@ -236,7 +287,7 @@ test('the converter links to a captioned, user-initiated native film', async ({ 
 });
 
 if (existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')) {
-  test('the film plays in native Chrome on first click and after reopening', async ({
+  test('the film supports native Chrome playback after switching players and reopening', async ({
     baseURL,
     browserName,
   }) => {
@@ -245,10 +296,6 @@ if (existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')) 
     try {
       const page = await chrome.newPage({ baseURL });
       await verifyFilm(page, true);
-      await expect(page.locator('#dial-film video')).toHaveJSProperty(
-        'currentSrc',
-        new URL('/assets/dial-watch.mp4', baseURL).href,
-      );
       await verifyConverterFilm(page, true);
     } finally {
       await chrome.close();

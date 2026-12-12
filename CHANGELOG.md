@@ -8,6 +8,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- The Apple Watch film on the English Dial page loads YouTube on request. A captioned MP4 is available in the same player.
+
 - Dial’s English homepage links to the free unit converter below the download button. The converter page shows the matching light or dark iPhone screen and a 15-second demonstration. The site and Instagram Reel use separate App Store campaign tags.
 
 - Dial opens with a full Today screen in each language. The countdown ring follows the app’s animation and stays still with Reduce Motion. The English page includes a 15-second film showing how to log a shot and check an estimated level on Apple Watch with Dial Pro. The Arc icon appears throughout the site.

@@ -1,14 +1,16 @@
 <dialog id="dial-film" aria-label="Dial product film">
-  <button type="button" class="dial-close">Close ×</button>
+  <button type="button" class="dial-close" aria-label="Close film">Close <span aria-hidden="true">×</span></button>
+  <div class="dial-film-player"></div>
   <template>
-    <video controls playsinline preload="none" data-poster="/assets/dial-watch-poster.jpg" aria-label="Dial Pro on Apple Watch" aria-describedby="dial-transcript">
-      <track kind="captions" srclang="en" label="English" data-src="/assets/dial-watch.vtt">
+    <video controls playsinline preload="none" poster="/assets/dial-watch-poster.jpg" aria-label="Dial Pro on Apple Watch" aria-describedby="dial-transcript">
+      <track kind="captions" srclang="en" label="English" src="/assets/dial-watch.vtt">
     </video>
   </template>
-  <p class="dial-sr-only" id="dial-transcript">Dial Pro. Log your GLP-1 shot from your wrist. The watch confirms the saved dose and injection site. The watch face shows an estimated level. Download Dial Pro for Apple Watch on the App Store.</p>
+  <p class="dial-sr-only" id="dial-transcript">Just took your GLP-1 shot? Log it from your wrist with Dial Pro. Tap Log on Apple Watch, choose an injection site and confirm. A checkmark shows the saved dose and site. The watch face shows an estimated level calculated from your dose history. Download Dial on the App Store.</p>
   <div class="dial-film-actions">
-    <button class="dial-replay" type="button">Replay</button>
-    <a href="/assets/dial-watch.mp4" rel="noopener" target="_blank">Open video</a>
+    <button type="button" class="dial-replay">Replay</button>
+    <a class="dial-youtube" href="https://www.youtube.com/watch?v=5LLzdcIlo3w" rel="noopener" target="_blank">Watch on YouTube</a>
+    <a class="dial-mp4" href="/assets/dial-watch.mp4">Play MP4</a>
   </div>
   <p>Deep Techno Ambience by Alejandro Magaña via Mixkit</p>
 </dialog>

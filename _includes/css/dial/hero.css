@@ -428,12 +428,18 @@
   background: #170911f5;
   backdrop-filter: blur(18px);
 }
-#dial-film video {
+#dial-film video,
+#dial-film iframe {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 16/9;
+  border: 0;
   background: #140f11;
   box-shadow: 0 16px 64px #0006;
+}
+#dial-film iframe {
+  min-height: 200px;
 }
 #dial-film button {
   min-height: 44px;
@@ -456,9 +462,10 @@
 }
 .dial-film-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 1.5rem;
+  gap: 0 clamp(12px, 4vw, 24px);
   margin: 6px auto;
 }
 #dial-film p {
@@ -467,6 +474,9 @@
   color: #efdbdb;
 }
 #dial-film a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 3px;
