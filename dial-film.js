@@ -34,7 +34,9 @@
   }
   function restart() {
     video.currentTime = 0;
-    video.play().catch(() => video.focus());
+    video.play().catch(() => {
+      if (dialog.open) video.focus();
+    });
   }
   opener.addEventListener('click', (event) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -49,6 +51,7 @@
     if (event.target === dialog) dialog.close();
   });
   dialog.addEventListener('close', () => {
+    if (dialog.open) return;
     video?.pause();
     opener.focus({ preventScroll: true });
   });

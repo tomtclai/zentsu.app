@@ -1,5 +1,5 @@
-function stickyBarVisible(heroVisible, closerVisible) {
-  return !heroVisible && !closerVisible;
+function stickyBarVisible(heroVisible, closerVisible, footerVisible) {
+  return !heroVisible && !closerVisible && !footerVisible;
 }
 
 function initDialSticky() {
@@ -8,10 +8,12 @@ function initDialSticky() {
   var bar = document.querySelector('.dial-sticky-cta');
   var hero = document.getElementById('hero-primary-cta');
   var closer = document.getElementById('closer-primary-cta');
+  var footer = document.querySelector('body > footer');
   if (!bar || !hero || !closer) return;
 
   var heroVisible = true;
   var closerVisible = false;
+  var footerVisible = false;
   var measured = false;
 
   function measureBar() {
@@ -24,7 +26,7 @@ function initDialSticky() {
 
   function updateBar() {
     measureBar();
-    var show = stickyBarVisible(heroVisible, closerVisible);
+    var show = stickyBarVisible(heroVisible, closerVisible, footerVisible);
     bar.hidden = !show;
     document.body.classList.toggle('dial-sticky-visible', show);
   }
@@ -34,14 +36,16 @@ function initDialSticky() {
       entries.forEach(function (entry) {
         if (entry.target === hero) heroVisible = entry.isIntersecting;
         if (entry.target === closer) closerVisible = entry.isIntersecting;
-        updateBar();
+        if (entry.target === footer) footerVisible = entry.isIntersecting;
       });
+      updateBar();
     },
     { threshold: 0.01 },
   );
 
   observer.observe(hero);
   observer.observe(closer);
+  if (footer) observer.observe(footer);
 }
 
 if (typeof document !== 'undefined') {

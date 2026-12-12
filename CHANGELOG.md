@@ -31,6 +31,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Dial’s floating download bar stays clear of the footer on short screens, even when the last App Store badge has scrolled out of view.
+
 - The Dial film now loads its video, poster and captions after you open the player so Chrome can start playback on the first click.
 
 - Traditional Chinese Dial guides cite the current Wegovy single-dose pen label (衛部菌疫輸字第001219號), version 15 of 2026-07-31, in place of version 14 of 2026-05-05. The facts each page and `_data/dial_label_rules/zh-hant.yml` take from that label were re-read against version 15 and are unchanged. Pages: `medication-log`, `missed-dose`, `storage`, `side-effects-log`, `sharps-disposal`, `change-injection-day`, `injection-site-reactions`, `travel`; each sets `last_modified_at` to 2026-12-04.

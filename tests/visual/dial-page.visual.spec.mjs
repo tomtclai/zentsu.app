@@ -38,7 +38,11 @@ async function prepareDialPage(page, lang, colorScheme) {
         };
         const heroVisible = intersectsViewport(document.getElementById('hero-primary-cta'));
         const closerVisible = intersectsViewport(document.getElementById('closer-primary-cta'));
-        return document.querySelector('.dial-sticky-cta').hidden === (heroVisible || closerVisible);
+        const footerVisible = intersectsViewport(document.querySelector('body > footer'));
+        return (
+          document.querySelector('.dial-sticky-cta').hidden ===
+          (heroVisible || closerVisible || footerVisible)
+        );
       }),
     )
     .toBe(true);

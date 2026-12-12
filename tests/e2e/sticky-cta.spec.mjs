@@ -97,6 +97,32 @@ test('mobile sticky bar keeps every control inside the viewport', async ({ page,
   expect(documentOverflow).toBeLessThanOrEqual(0);
 });
 
+test('sticky bar clears a footer taller than the remaining viewport', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 480 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const dial = new DialPage(page);
+  await dial.goto('en');
+  await scrollPastHeroAndCloser(page, dial);
+  await expectStickyVisible(dial);
+
+  await page.evaluate(() =>
+    window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }),
+  );
+  await expect(page.locator('footer')).toBeInViewport();
+  await expect(dial.closerPrimaryCta).not.toBeInViewport();
+  await expectStickyHidden(dial);
+
+  await dial.closerPrimaryCta.evaluate((link) =>
+    link.scrollIntoView({ block: 'center', behavior: 'instant' }),
+  );
+  await expect(dial.closerPrimaryCta).toBeInViewport();
+  await expectStickyHidden(dial);
+  await page.evaluate(() => window.scrollBy({ top: -window.innerHeight, behavior: 'instant' }));
+  await expect(page.locator('footer')).not.toBeInViewport();
+  await expect(dial.closerPrimaryCta).not.toBeInViewport();
+  await expectStickyVisible(dial);
+});
+
 test('mobile sticky badge keeps its aspect ratio', async ({ page, browserName }) => {
   test.skip(browserName !== 'webkit', 'mobile layout check runs on mobile-webkit only');
 
