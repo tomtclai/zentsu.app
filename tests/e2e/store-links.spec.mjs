@@ -124,23 +124,53 @@ test('US converter keeps web and Reel campaigns separate from the session', asyn
   await expect(page.locator(`a[href="${path}"]`)).toHaveCount(0);
 });
 
-test('all five rings are free and the Dial Pro ad keeps its campaign', async ({ page }) => {
+test('the ring gallery keeps its web and YouTube campaigns separate from the session', async ({
+  page,
+}) => {
+  await expectCampaign(await storeHrefs(page, '/dial/?from=x-en'), 'x-en');
+  const path = '/dial/ring-styles/';
+  await expect(
+    page.getByRole('link', { name: 'Preview free and Pro countdown rings' }),
+  ).toHaveAttribute('href', path);
+  await expectCampaign(await storeHrefs(page, path), campaign.campaigns.ring_styles);
+  await expectCampaign(await storeHrefs(page, `${path}?from=yt-rings`), 'yt-rings');
   await expectCampaign(
-    await storeHrefs(page, '/dial/ring-styles/'),
+    await storeHrefs(page, `${path}?from=other`),
     campaign.campaigns.ring_styles,
   );
-  await expect(page.locator('#ring-ad-title')).toHaveText(
-    'Five new ring styles are coming to Dial Pro',
-  );
+  await expectCampaign(await storeHrefs(page, '/dial/'), 'x-en');
+});
+
+test('the ring gallery separates free, current Pro and upcoming Pro previews', async ({ page }) => {
+  await page.goto('/dial/ring-styles/');
+  await expect(page.locator('#ring-ad-title')).toHaveText('Coming to Dial Pro in 1.6.1');
+  const groups = [
+    ['Free', ['Radial dot matrix', 'Wedges', 'Harmonic halo', 'Liquid reservoir', 'Liquid ribbon']],
+    ['Dial Pro', ['Mercury', 'Tide', 'Prism', 'Loom', 'Ember']],
+    ['Coming in 1.6.1 · Dial Pro', ['Frost', 'Bloom', 'Dunes']],
+  ];
+  await expect(page.locator('.ring-group')).toHaveText(groups.map(([label]) => label));
+  const styles = groups.flatMap(([label, names]) => names.map((name) => ({ name, label })));
   const choices = page.getByRole('radio');
-  await expect(choices).toHaveCount(5);
-  await expect(page.locator('.ring-offer')).toContainText('All five rings are free.');
-  await expect(page.locator('.ring-gallery figcaption')).toHaveCount(0);
+  await expect(choices).toHaveCount(styles.length);
+  await expect(choices.first()).toBeChecked();
   for (const [index, choice] of (await choices.all()).entries()) {
-    await expect(choice).toHaveAccessibleName(new RegExp(`^Preview ${index + 1} of 5, .+`));
+    const { name, label } = styles[index];
+    await expect(choice).toHaveAccessibleName(new RegExp(`^${name}, ${label}, .+`));
     await choice.check();
+    await expect(page.locator('.ring-gallery figure:visible figcaption')).toHaveText(
+      `${name} ${label}`,
+    );
     const selected = page.locator('.ring-gallery figure:visible img');
     const thumbnail = page.locator('.ring-gallery label img').nth(index);
     await expect(selected).toHaveAttribute('src', await thumbnail.getAttribute('src'));
+    await expect(selected).toHaveJSProperty('naturalWidth', 780);
   }
+  await page.emulateMedia({ colorScheme: 'dark' });
+  await expect
+    .poll(() =>
+      page.locator('.ring-gallery figure:visible img').evaluate((image) => image.currentSrc),
+    )
+    .toMatch(/Dunes\.dark\.png$/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });

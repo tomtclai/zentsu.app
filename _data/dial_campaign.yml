@@ -7,6 +7,8 @@ campaigns:
   converter_us: site-us-01
   ring_styles: site-dial-rings
 placement_referrers:
+  ring_styles:
+    yt-rings: yt-rings
   converter_us:
     ig-us-01: ig-us-01
 guide_campaigns:

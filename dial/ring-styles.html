@@ -1,6 +1,6 @@
 ---
-title: 'Preview five free countdown ring styles | Dial'
-description: 'Choose one of five free styles for your GLP-1 dose countdown on iPhone. Five new ring styles are coming to Dial Pro.'
+title: 'Preview Dial’s countdown rings | Dial'
+description: 'Preview five free countdown rings and five Dial Pro rings for your next GLP-1 dose. Frost, Bloom and Dunes are coming to Dial Pro in 1.6.1.'
 canonical: https://zentsu.app/dial/ring-styles/
 permalink: /dial/ring-styles/
 lang: en
@@ -12,12 +12,34 @@ page_stylesheet: /dial.css
 favicon: /assets/dial-icon-64.png
 apple_touch_icon: /assets/dial-icon-180.png
 footer_apple_badge: true
-rings:
-  - { image: RadialDotMatrix, description: three rows of dots }
-  - { image: KineticWedges, description: a circle split into seven segments }
-  - { image: HarmonicHalo, description: fine overlapping lines around a thick arc }
-  - { image: LiquidReservoir, description: a circle filling from the bottom }
-  - { image: LiquidRibbon, description: a rounded arc with a small dot at the tip }
+groups:
+  - label: Free
+    rings:
+      - { image: RadialDotMatrix, name: Radial dot matrix, description: three rows of dots }
+      - { image: KineticWedges, name: Wedges, description: a circle split into seven segments }
+      - { image: HarmonicHalo, name: Harmonic halo, description: fine overlapping curves }
+      - {
+          image: LiquidReservoir,
+          name: Liquid reservoir,
+          description: a circle filling from the bottom,
+        }
+      - {
+          image: LiquidRibbon,
+          name: Liquid ribbon,
+          description: a rounded arc with a dot at the tip,
+        }
+  - label: Dial Pro
+    rings:
+      - { image: Mercury, description: a band of liquid silver }
+      - { image: Tide, description: a blue wave }
+      - { image: Prism, description: a spectrum of colored bars }
+      - { image: Loom, description: woven strands of gold and violet }
+      - { image: Ember, description: a glowing orange arc }
+  - label: Coming in 1.6.1 · Dial Pro
+    rings:
+      - { image: Frost, description: delicate ice crystals }
+      - { image: Bloom, description: a green vine with pink blossoms }
+      - { image: Dunes, description: ripples of golden sand }
 ---
 
 <!doctype html>
@@ -29,13 +51,16 @@ rings:
     {% include nav.html %}
     <main id="main-content" class="ring-styles dial-wrap" tabindex="-1">
       <div class="ring-intro">
-        <p class="ring-eyebrow">Five free styles in Dial</p>
+        <p class="ring-eyebrow">Dial for iPhone</p>
         <h1>Pick your countdown ring.</h1>
-        <p>Two days until your next GLP-1 dose. How do you want that to look on your iPhone?</p>
+        <p>See how each ring looks with two days until your next GLP-1 dose.</p>
       </div>
       <fieldset class="ring-gallery">
         <legend>Choose a ring to preview</legend>
-        {%- for ring in page.rings -%} {%- capture artwork -%}
+        {%- for group in page.groups -%}
+        <span class="ring-group">{{ group.label }}</span>
+        {%- for ring in group.rings -%} {%- assign name = ring.name | default: ring.image -%} {%-
+        capture artwork -%}
         <picture>
           <source
             media="(prefers-color-scheme: dark)"
@@ -54,18 +79,22 @@ rings:
           <input
             type="radio"
             name="ring"
-            aria-label="Preview {{ forloop.index }} of {{ page.rings.size }}, {{ ring.description }}"
-            {%- if forloop.first %} checked{% endif %}
+            value="{{ ring.image }}"
+            aria-label="{{ name }}, {{ group.label }}, {{ ring.description }}"
+            {%- if forloop.first and forloop.parentloop.first %} checked{% endif %}
           />
           {{ artwork }}
         </label>
-        <figure>{{ artwork }}</figure>
-        {%- endfor %}
+        <figure>
+          {{ artwork }}
+          <figcaption>{{ name }} <span>{{ group.label }}</span></figcaption>
+        </figure>
+        {%- endfor %} {%- endfor %}
       </fieldset>
       <div class="ring-offer">
         <p>
-          All five rings are free. To use one, open Settings in Dial, choose Appearance and swipe to
-          the ring you like.
+          To change your ring, open Settings &gt; Appearance in Dial and swipe to the style you
+          want.
         </p>
         <div class="dial-actions">
           <a
@@ -86,9 +115,10 @@ rings:
       </div>
       <aside class="ring-ad" aria-labelledby="ring-ad-title">
         <div>
-          <h2 id="ring-ad-title">Five new ring styles are coming to Dial Pro</h2>
+          <h2 id="ring-ad-title">Coming to Dial Pro in 1.6.1</h2>
           <p>
-            With Pro, you can already log doses on Apple Watch and export your history as a PDF.
+            When you log a dose, Frost scatters ice, Bloom releases petals and Dunes sends sand
+            around the ring.
           </p>
         </div>
         <a
