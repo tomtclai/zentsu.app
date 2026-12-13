@@ -7,17 +7,17 @@ lang: en
 store_campaign_key: ring_styles
 og_site_name: Dial
 og_image: https://zentsu.app/assets/dial-rings/RadialDotMatrix.light.png
-og_image_alt: 'Two days left on the Radial dot matrix countdown in Dial'
+og_image_alt: 'Dial shows two days left inside a circle of red dots'
 page_stylesheet: /dial.css
 favicon: /assets/dial-icon-64.png
 apple_touch_icon: /assets/dial-icon-180.png
 footer_apple_badge: true
 rings:
-  - { image: RadialDotMatrix, name: Radial dot matrix }
-  - { image: KineticWedges, name: Wedges }
-  - { image: HarmonicHalo, name: Harmonic halo }
-  - { image: LiquidReservoir, name: Liquid reservoir }
-  - { image: LiquidRibbon, name: Liquid ribbon }
+  - { image: RadialDotMatrix, description: three rows of dots }
+  - { image: KineticWedges, description: a circle split into seven segments }
+  - { image: HarmonicHalo, description: fine overlapping lines around a thick arc }
+  - { image: LiquidReservoir, description: a circle filling from the bottom }
+  - { image: LiquidRibbon, description: a rounded arc with a small dot at the tip }
 ---
 
 <!doctype html>
@@ -54,15 +54,12 @@ rings:
           <input
             type="radio"
             name="ring"
-            aria-label="{{ ring.name }}, Free"
+            aria-label="Preview {{ forloop.index }} of {{ page.rings.size }}, {{ ring.description }}"
             {%- if forloop.first %} checked{% endif %}
           />
           {{ artwork }}
         </label>
-        <figure>
-          {{ artwork }}
-          <figcaption>{{ ring.name }} <span>Free</span></figcaption>
-        </figure>
+        <figure>{{ artwork }}</figure>
         {%- endfor %}
       </fieldset>
       <div class="ring-offer">

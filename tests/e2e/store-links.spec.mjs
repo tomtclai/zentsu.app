@@ -134,10 +134,13 @@ test('all five rings are free and the Dial Pro ad keeps its campaign', async ({ 
   );
   const choices = page.getByRole('radio');
   await expect(choices).toHaveCount(5);
-  for (const choice of await choices.all()) {
+  await expect(page.locator('.ring-offer')).toContainText('All five rings are free.');
+  await expect(page.locator('.ring-gallery figcaption')).toHaveCount(0);
+  for (const [index, choice] of (await choices.all()).entries()) {
+    await expect(choice).toHaveAccessibleName(new RegExp(`^Preview ${index + 1} of 5, .+`));
     await choice.check();
-    const caption = page.locator('.ring-gallery figcaption:visible');
-    await expect(caption).toHaveText((await choice.getAttribute('aria-label')).replace(',', ''));
-    await expect(caption.locator('span')).toHaveText('Free');
+    const selected = page.locator('.ring-gallery figure:visible img');
+    const thumbnail = page.locator('.ring-gallery label img').nth(index);
+    await expect(selected).toHaveAttribute('src', await thumbnail.getAttribute('src'));
   }
 });
