@@ -1,0 +1,105 @@
+---
+title: 'Preview five countdown ring styles | Dial Pro'
+description: 'Try five looks for your GLP-1 dose countdown on iPhone. Liquid ribbon is free. Four more ring styles are coming to Dial Pro.'
+canonical: https://zentsu.app/dial/ring-styles/
+permalink: /dial/ring-styles/
+lang: en
+store_campaign_key: ring_styles
+og_site_name: Dial
+og_image: https://zentsu.app/assets/dial-rings/RadialDotMatrix.light.png
+og_image_alt: 'Two days left on the Radial dot matrix countdown in Dial'
+page_stylesheet: /dial.css
+favicon: /assets/dial-icon-64.png
+apple_touch_icon: /assets/dial-icon-180.png
+footer_apple_badge: true
+rings:
+  - { image: RadialDotMatrix, name: Radial dot matrix, plan: Dial Pro }
+  - { image: KineticWedges, name: Wedges, plan: Dial Pro }
+  - { image: HarmonicHalo, name: Harmonic halo, plan: Dial Pro }
+  - { image: LiquidReservoir, name: Liquid reservoir, plan: Dial Pro }
+  - { image: LiquidRibbon, name: Liquid ribbon, plan: Free }
+---
+
+<!doctype html>
+<html lang="en-US">
+  <head>
+    {% include head-common.html %}
+  </head>
+  <body class="dial-page">
+    {% include nav.html %}
+    <main id="main-content" class="ring-styles dial-wrap" tabindex="-1">
+      <div class="ring-intro">
+        <p class="ring-eyebrow">Coming to Dial Pro</p>
+        <h1>Pick your countdown ring.</h1>
+        <p>Two days until your next GLP-1 dose. How do you want that to look on your iPhone?</p>
+      </div>
+      <fieldset class="ring-gallery">
+        <legend>Choose a ring to preview</legend>
+        {%- for ring in page.rings -%} {%- capture artwork -%}
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="/assets/dial-rings/{{ ring.image }}.dark.png"
+          />
+          <img
+            src="/assets/dial-rings/{{ ring.image }}.light.png"
+            width="780"
+            height="780"
+            alt=""
+          />
+        </picture>
+        {%- endcapture %}
+        <label>
+          <!-- prettier-ignore -->
+          <input
+            type="radio"
+            name="ring"
+            aria-label="{{ ring.name }}, {{ ring.plan }}"
+            {%- if forloop.first %} checked{% endif %}
+          />
+          {{ artwork }}
+        </label>
+        <figure>
+          {{ artwork }}
+          <figcaption>{{ ring.name }} <span>{{ ring.plan }}</span></figcaption>
+        </figure>
+        {%- endfor %}
+      </fieldset>
+      <div class="ring-offer">
+        <p>
+          Preview all five styles for free. Liquid ribbon is included with Dial. Dial Pro will add
+          four more choices in Settings under Appearance.
+        </p>
+        <div class="dial-actions">
+          <a
+            class="app-store-badge-link"
+            href="{% include dial-guide/store-url.html %}"
+            rel="noopener noreferrer"
+            data-dial-store-link
+          >
+            <img
+              src="/assets/badges/download-on-the-app-store-en.svg"
+              alt="{{ site.data.dial.en.app_store_badge_alt }}"
+              width="{{ site.data.dial_badges.en.width }}"
+              height="{{ site.data.dial_badges.en.height }}"
+            />
+          </a>
+          <a href="/dial/#plans-title">Compare Dial plans</a>
+        </div>
+      </div>
+      <aside class="ring-ad" aria-labelledby="ring-ad-title">
+        <div>
+          <h2 id="ring-ad-title">More with Dial Pro</h2>
+          <p>Log a dose on Apple Watch and bring a PDF of your history to your next visit.</p>
+        </div>
+        <a
+          href="{% include dial-guide/store-url.html %}"
+          rel="noopener noreferrer"
+          data-dial-store-link
+          >Get Dial on the App Store</a
+        >
+      </aside>
+    </main>
+    {% include footer.html %}
+  </body>
+</html>

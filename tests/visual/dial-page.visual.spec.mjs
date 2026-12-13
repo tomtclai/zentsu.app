@@ -89,3 +89,11 @@ for (const scheme of schemes) {
     await expectFullPageScreenshot(page, `en-${scheme.name}-unit-converter.png`);
   });
 }
+
+for (const scheme of schemes) {
+  test(`@visual dial en ${scheme.name} ring styles`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme.colorScheme, reducedMotion: 'reduce' });
+    await page.goto('/dial/ring-styles/', { waitUntil: 'networkidle' });
+    await expectFullPageScreenshot(page, `en-${scheme.name}-ring-styles.png`);
+  });
+}

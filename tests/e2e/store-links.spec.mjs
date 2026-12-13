@@ -123,3 +123,20 @@ test('US converter keeps web and Reel campaigns separate from the session', asyn
   await page.goto('/ja/dial/');
   await expect(page.locator(`a[href="${path}"]`)).toHaveCount(0);
 });
+
+test('ring previews identify each plan and keep the Dial Pro campaign', async ({ page }) => {
+  await expectCampaign(
+    await storeHrefs(page, '/dial/ring-styles/'),
+    campaign.campaigns.ring_styles,
+  );
+  const choices = page.getByRole('radio');
+  await expect(choices).toHaveCount(5);
+  for (const choice of await choices.all()) {
+    await choice.check();
+    const caption = page.locator('.ring-gallery figcaption:visible');
+    await expect(caption).toHaveText((await choice.getAttribute('aria-label')).replace(',', ''));
+    await expect(caption.locator('span')).toHaveText(
+      (await caption.innerText()).includes('Liquid ribbon') ? 'Free' : 'Dial Pro',
+    );
+  }
+});

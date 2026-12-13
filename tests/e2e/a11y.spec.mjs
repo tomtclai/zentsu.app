@@ -55,3 +55,14 @@ for (const scheme of schemes) {
     expect(results.violations).toEqual([]);
   });
 }
+
+for (const scheme of schemes) {
+  test(`axe Dial ring styles ${scheme.name}`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme.colorScheme });
+    await page.goto('/dial/ring-styles/', { waitUntil: 'networkidle' });
+    const results = await new AxeBuilder({ page })
+      .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+      .analyze();
+    expect(results.violations).toEqual([]);
+  });
+}
