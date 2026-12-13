@@ -33,9 +33,10 @@ test('the paper rings expand with scroll and stay still with reduced motion', as
   await settle(page);
   const waves = page.locator('.dial-stage dial-paper-waves');
   const scale = () =>
-    waves.evaluate((el) =>
-      Number.parseFloat(getComputedStyle(el).getPropertyValue('--paper-scale')),
-    );
+    waves.evaluate((el) => {
+      const transform = getComputedStyle(el).transform;
+      return transform === 'none' ? 1 : new DOMMatrixReadOnly(transform).a;
+    });
   await expect.poll(scale).toBe(1);
   await page.locator('.dial-stage').evaluate((stage) => {
     const box = stage.getBoundingClientRect();

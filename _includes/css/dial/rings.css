@@ -6,10 +6,26 @@
   display: block;
   background: inherit;
   transform-origin: 50% 50%;
-  transform: scale(var(--paper-scale, 1));
+  will-change: transform;
 }
 @media (prefers-reduced-motion: reduce) {
   .dial-stage > dial-paper-waves {
     display: none;
+  }
+}
+@supports (animation-timeline: scroll(root block)) and (animation-range: 0px 100px) {
+  @media (prefers-reduced-motion: no-preference) {
+    .dial-stage > dial-paper-waves {
+      animation: dial-paper-expand auto linear both;
+      animation-timeline: scroll(root block);
+    }
+    @keyframes dial-paper-expand {
+      from {
+        transform: scale(1);
+      }
+      to {
+        transform: scale(1.43);
+      }
+    }
   }
 }
