@@ -18,6 +18,9 @@
                 {%- for feature in copy.plans.free_features %}
                 <li>{{ feature }}</li>
                 {%- endfor %}
+                {%- if page.lang == "en" %}
+                <li><a href="/dial/ring-styles/">Preview five free countdown rings</a></li>
+                {%- endif %}
               </ul>
             </article>
             <article class="dial-plan-card dial-plan-card-pro">
@@ -113,9 +116,6 @@
                 {%- for feature in copy.plans.pro_features %}
                 <li>{{ feature }}</li>
                 {%- endfor %}
-                {%- if page.lang == "en" %}
-                <li><a href="/dial/ring-styles/">Preview four ring styles coming to Dial Pro</a></li>
-                {%- endif %}
               </ul>
             </article>
           </div>

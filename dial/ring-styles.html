@@ -1,6 +1,6 @@
 ---
-title: 'Preview five countdown ring styles | Dial Pro'
-description: 'Try five looks for your GLP-1 dose countdown on iPhone. Liquid ribbon is free. Four more ring styles are coming to Dial Pro.'
+title: 'Preview five free countdown ring styles | Dial'
+description: 'Choose one of five free styles for your GLP-1 dose countdown on iPhone. Five new ring styles are coming to Dial Pro.'
 canonical: https://zentsu.app/dial/ring-styles/
 permalink: /dial/ring-styles/
 lang: en
@@ -13,11 +13,11 @@ favicon: /assets/dial-icon-64.png
 apple_touch_icon: /assets/dial-icon-180.png
 footer_apple_badge: true
 rings:
-  - { image: RadialDotMatrix, name: Radial dot matrix, plan: Dial Pro }
-  - { image: KineticWedges, name: Wedges, plan: Dial Pro }
-  - { image: HarmonicHalo, name: Harmonic halo, plan: Dial Pro }
-  - { image: LiquidReservoir, name: Liquid reservoir, plan: Dial Pro }
-  - { image: LiquidRibbon, name: Liquid ribbon, plan: Free }
+  - { image: RadialDotMatrix, name: Radial dot matrix }
+  - { image: KineticWedges, name: Wedges }
+  - { image: HarmonicHalo, name: Harmonic halo }
+  - { image: LiquidReservoir, name: Liquid reservoir }
+  - { image: LiquidRibbon, name: Liquid ribbon }
 ---
 
 <!doctype html>
@@ -29,7 +29,7 @@ rings:
     {% include nav.html %}
     <main id="main-content" class="ring-styles dial-wrap" tabindex="-1">
       <div class="ring-intro">
-        <p class="ring-eyebrow">Coming to Dial Pro</p>
+        <p class="ring-eyebrow">Five free styles in Dial</p>
         <h1>Pick your countdown ring.</h1>
         <p>Two days until your next GLP-1 dose. How do you want that to look on your iPhone?</p>
       </div>
@@ -54,21 +54,21 @@ rings:
           <input
             type="radio"
             name="ring"
-            aria-label="{{ ring.name }}, {{ ring.plan }}"
+            aria-label="{{ ring.name }}, Free"
             {%- if forloop.first %} checked{% endif %}
           />
           {{ artwork }}
         </label>
         <figure>
           {{ artwork }}
-          <figcaption>{{ ring.name }} <span>{{ ring.plan }}</span></figcaption>
+          <figcaption>{{ ring.name }} <span>Free</span></figcaption>
         </figure>
         {%- endfor %}
       </fieldset>
       <div class="ring-offer">
         <p>
-          Preview all five styles for free. Liquid ribbon is included with Dial. Dial Pro will add
-          four more choices in Settings under Appearance.
+          All five rings are free. To use one, open Settings in Dial, choose Appearance and swipe to
+          the ring you like.
         </p>
         <div class="dial-actions">
           <a
@@ -89,8 +89,10 @@ rings:
       </div>
       <aside class="ring-ad" aria-labelledby="ring-ad-title">
         <div>
-          <h2 id="ring-ad-title">More with Dial Pro</h2>
-          <p>Log a dose on Apple Watch and bring a PDF of your history to your next visit.</p>
+          <h2 id="ring-ad-title">Five new ring styles are coming to Dial Pro</h2>
+          <p>
+            With Pro, you can already log doses on Apple Watch and export your history as a PDF.
+          </p>
         </div>
         <a
           href="{% include dial-guide/store-url.html %}"

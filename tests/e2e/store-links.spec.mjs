@@ -124,10 +124,13 @@ test('US converter keeps web and Reel campaigns separate from the session', asyn
   await expect(page.locator(`a[href="${path}"]`)).toHaveCount(0);
 });
 
-test('ring previews identify each plan and keep the Dial Pro campaign', async ({ page }) => {
+test('all five rings are free and the Dial Pro ad keeps its campaign', async ({ page }) => {
   await expectCampaign(
     await storeHrefs(page, '/dial/ring-styles/'),
     campaign.campaigns.ring_styles,
+  );
+  await expect(page.locator('#ring-ad-title')).toHaveText(
+    'Five new ring styles are coming to Dial Pro',
   );
   const choices = page.getByRole('radio');
   await expect(choices).toHaveCount(5);
@@ -135,8 +138,6 @@ test('ring previews identify each plan and keep the Dial Pro campaign', async ({
     await choice.check();
     const caption = page.locator('.ring-gallery figcaption:visible');
     await expect(caption).toHaveText((await choice.getAttribute('aria-label')).replace(',', ''));
-    await expect(caption.locator('span')).toHaveText(
-      (await caption.innerText()).includes('Liquid ribbon') ? 'Free' : 'Dial Pro',
-    );
+    await expect(caption.locator('span')).toHaveText('Free');
   }
 });
