@@ -3,6 +3,9 @@ products:
     source_url: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Ozempic_1-5mL_0-25mg_0-5mg_Bula_Paciente.pdf
     source_revised: Aprovada pela Anvisa em 17/04/2026
     rules:
+      site_reaction:
+        text: Reações locais são incomuns. Os exemplos incluem coceira, dor, hematoma, irritação e erupção na pele.
+        section: (item 8)
       missed_dose:
         text: Se não passaram mais de 5 dias desde o dia em que a dose deveria ter sido usada, a bula diz para usar assim que lembrar e aplicar a próxima dose no dia planejado. Se passaram mais de 5 dias, a dose esquecida é pulada e a próxima é aplicada no dia planejado. A bula diz para não tomar dose extra nem aumentar a dose para compensar.
         section: (item 7)
@@ -22,6 +25,9 @@ products:
     source_url: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Wegovy_Bula_Paciente.pdf
     source_revised: Aprovada pela Anvisa em 04/05/2026
     rules:
+      site_reaction:
+        text: Reações no local da aplicação são comuns. A lista não especifica quais sintomas aparecem ali.
+        section: (item 8)
       missed_dose:
         text: Se passaram 5 dias ou menos desde o dia em que a dose deveria ter sido usada, a bula diz para usar assim que lembrar e aplicar a próxima no dia programado. Se passaram mais de 5 dias, a dose esquecida é pulada e a próxima é aplicada no próximo dia programado, sem dose extra para compensar. Se mais doses forem esquecidas, a bula orienta procurar o médico para avaliar se o escalonamento (aumento gradual da dose) precisa recomeçar.
         section: (item 7)
@@ -41,6 +47,9 @@ products:
     source_url: https://www.novonordisk.com.br/content/dam/nncorp/br/pt/pdfs/bulas/patient/Poviztra_Bula_Paciente.pdf
     source_revised: Aprovada pela Anvisa em 04/05/2026
     rules:
+      site_reaction:
+        text: Reações no local da aplicação são comuns. A lista não especifica quais sintomas aparecem ali.
+        section: (item 8)
       missed_dose:
         text: O mesmo texto da bula do Wegovy. Até 5 dias depois do dia previsto, usar assim que lembrar e aplicar a próxima no dia programado. Com mais de 5 dias, a dose esquecida é pulada, sem dose extra. Se mais doses forem esquecidas, procurar o médico para avaliar se o escalonamento precisa recomeçar.
         section: (item 7)
@@ -60,6 +69,9 @@ products:
     source_url: https://delivery-p137454-e1438138.adobeaemcloud.com/adobe/assets/urn:aaid:aem:fd2ab343-99bb-4f05-b989-91aa00795de5/renditions/original/as/MOUNJARO_IRMA_LIT_PAT_22APR26.pdf?assetname=MOUNJARO_IRMA_LIT_PAT_22APR26.pdf
     source_revised: Aprovada pela Anvisa em 22/04/2026
     rules:
+      site_reaction:
+        text: A reação local é comum. A dor no local também aparece separadamente como incomum nos estudos de diabetes tipo 2 e de controle crônico do peso.
+        section: (item 8)
       missed_dose:
         text: A bula diz que a dose esquecida deve ser aplicada assim que possível dentro de 4 dias (96 horas). Se passaram mais de 4 dias, a dose esquecida não deve ser aplicada, e a próxima é aplicada no dia de costume. Nos dois casos, o cronograma de uma vez por semana continua.
         section: (item 7)

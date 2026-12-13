@@ -114,6 +114,10 @@ ko:
       title: 피임약과 임신 준비
     - url: /ko/dial/side-effects-log/
       title: 부작용과 기록 방법
+    - url: /ko/dial/surgery-endoscopy/
+      title: 내시경과 수술 전 확인할 사항
+    - url: /ko/dial/other-medicines/
+      title: 당뇨약과 감기약을 함께 쓸 때
 
 zh-hant:
   byline:
@@ -161,6 +165,10 @@ zh-hant:
       title: 手術、麻醉前要停藥嗎
     - url: /zh-hant/dial/injection-time/
       title: 打針時間與飯前飯後
+    - url: /zh-hant/dial/contraception/
+      title: 猛健樂與口服避孕藥
+    - url: /zh-hant/dial/pregnancy/
+      title: 打猛健樂期間發現懷孕
 
 pt:
   byline:
@@ -202,6 +210,10 @@ pt:
       title: Anticoncepcional, gravidez e amamentação
     - url: /pt/dial/surgery/
       title: Antes de cirurgia, endoscopia ou anestesia
+    - url: /pt/dial/injection-time/
+      title: Horário da aplicação e jejum
+    - url: /pt/dial/injection-site-reactions/
+      title: Coceira, dor ou mancha roxa no local da aplicação
 
 es-es:
   byline:
