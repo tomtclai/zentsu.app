@@ -112,6 +112,18 @@ test('a tagged visit from the US Instagram profile carries ig-us', async ({ page
   await expectCampaign(await storeHrefs(page, '/dial/?from=ig-us'), 'ig-us');
 });
 
+for (const token of ['yt-shorts', 'yt-profile', 'yt-last-shot']) {
+  test(`Dial links retain the ${token} campaign outside the converter`, async ({ page }) => {
+    await expectCampaign(await storeHrefs(page, `/dial/?from=${token}`), token);
+    await expect(page.locator('.dial-sticky-cta [data-dial-store-link]')).toHaveCount(2);
+    await expectCampaign(
+      await storeHrefs(page, `/dial/unit-converter/?from=${token}`),
+      'site-us-01',
+    );
+    await expectCampaign(await storeHrefs(page, '/dial/'), token);
+  });
+}
+
 test('US converter keeps web and Reel campaigns separate from the session', async ({ page }) => {
   const path = '/dial/unit-converter/';
   await storeHrefs(page, '/dial/?from=x-en');

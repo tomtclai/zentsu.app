@@ -19,6 +19,9 @@ guide_campaigns:
   ja: g-jp
   es-es: g-es
 referrers:
+  yt-shorts: yt-shorts
+  yt-profile: yt-profile
+  yt-last-shot: yt-last-shot
   x-en: x-en
   x-jp: x-jp
   x-tw: x-tw

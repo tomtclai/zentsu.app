@@ -31,9 +31,9 @@ Zentsu offers **Dial** (a private GLP-1 medication tracker for iPhone and Apple 
 - [Japanese (Japan)](https://zentsu.app/ja/dial/): マンジャロ, ウゴービ, オゼンピック, ゼップバウンド, リベルサス
 - [Spanish (Spain)](https://zentsu.app/es-es/dial/) and [Spanish (Latin America)](https://zentsu.app/es/dial/): Ozempic, Wegovy, Mounjaro, Saxenda
 
-## Dial regulatory-cited guides
+## Dial guides by language
 
-Each guide cites the national regulator's official label or patient leaflet (FDA DailyMed, TFDA, MFDS, ANVISA, PMDA, AEMPS CIMA).
+The CSV import guides explain how to bring dose history into Dial. Guides that cite medication labels or patient leaflets list their sources on the page.
 {% for lang_entry in site.data.dial_guides %}{% assign lang_code = lang_entry[0] %}{% assign lang_data = lang_entry[1] %}{% if lang_data.links %}
 ### {{ lang_code }}
 {% for guide in lang_data.links %}- [{{ guide.title }}](https://zentsu.app{{ guide.url }})
