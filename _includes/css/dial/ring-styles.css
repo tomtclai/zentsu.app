@@ -9,6 +9,22 @@
 .ring-intro {
   align-self: end;
 }
+.ring-intro .dial-play {
+  --link: var(--accent);
+  margin-top: 0.9rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  font-size: 1.04rem;
+  cursor: pointer;
+}
+.ring-intro .dial-play[hidden] {
+  display: none;
+}
+#dial-film:has(#dial-film-rings) iframe {
+  min-height: 0;
+}
 .ring-styles .ring-eyebrow,
 .ring-offer a {
   color: var(--accent);
@@ -207,6 +223,10 @@
   }
   .ring-group {
     margin-top: 0.4rem;
+  }
+  .ring-intro .dial-play {
+    font-size: 0.95rem;
+    margin-top: 0.35rem;
   }
   .ring-intro h1 {
     font-size: clamp(2.4rem, 10.5vw, 3.6rem);

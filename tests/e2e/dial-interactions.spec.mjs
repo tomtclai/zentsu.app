@@ -83,3 +83,46 @@ test('the sample chart scrubs, projects and resets to the current estimate', asy
   await slider.press('Escape');
   await expectReset();
 });
+
+test('ring film opens a single landscape player on demand and restores focus on close', async ({
+  page,
+}) => {
+  const requests = [];
+  await page.route(/youtube(-nocookie)?\.com\//, (route) => {
+    requests.push(route.request().url());
+    return route.fulfill({ contentType: 'text/html', body: '<title>Embedded player</title>' });
+  });
+  await page.goto('/dial/ring-styles/', { waitUntil: 'networkidle' });
+  expect(requests).toEqual([]);
+  const opener = page.getByRole('button', { name: 'Watch the rings in motion' });
+  const dialog = page.getByRole('dialog', { name: 'Dial product film' });
+  const videoId = await page.locator('#dial-film-rings').getAttribute('data-youtube');
+  expect(videoId).toBe('SxWASVe3cCw');
+  await expect(page.locator('#dial-film iframe, #dial-local-player')).toHaveCount(0);
+  await opener.click();
+  const frame = dialog.locator('iframe');
+  const close = dialog.getByRole('button', { name: 'Close film' });
+  await expect(close).toBeFocused();
+  await expect(frame).toBeVisible();
+  await expect(frame).toHaveAccessibleName('Countdown rings in Dial Pro');
+  await expect(frame).toHaveAccessibleDescription(/Ice shatters, petals scatter/);
+  await expect(dialog).toContainText('Tech House vibes by Alejandro Magaña via Mixkit');
+  const { width, height } = await frame.boundingBox();
+  expect(width / height).toBeCloseTo(16 / 9, 2);
+  await expect
+    .poll(() => requests)
+    .toEqual([`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0`]);
+  await expect(dialog.getByRole('link', { name: 'Watch on YouTube' })).toHaveAttribute(
+    'href',
+    `https://www.youtube.com/watch?v=${videoId}`,
+  );
+  await expect(dialog.locator('video, .dial-mp4')).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#dial-film iframe')).toHaveCount(0);
+  await expect(opener).toBeFocused();
+  await opener.click();
+  await expect(frame).toBeVisible();
+  await close.click();
+  await expect(opener).toBeFocused();
+  await expect(page.locator('#dial-film iframe')).toHaveCount(0);
+});

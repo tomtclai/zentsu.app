@@ -1,7 +1,12 @@
 <dialog id="dial-film" aria-label="Dial product film">
   <button type="button" class="dial-close" aria-label="Close film">Close <span aria-hidden="true">×</span></button>
   <div class="dial-film-player"></div>
-  {%- if include.converter %}
+  {%- if include.rings %}
+  <template id="dial-film-rings" data-youtube="{{ include.rings }}" data-title="Countdown rings in Dial Pro">
+    <p class="dial-sr-only">Three countdown rings reset when you log a dose. Ice shatters, petals scatter and sand sweeps around the ring.</p>
+    <p>Tech House vibes by Alejandro Magaña via Mixkit</p>
+  </template>
+  {%- elsif include.converter %}
   <template id="dial-film-converter" data-youtube="EazQRcejK3k" data-title="Dial unit converter">
     <p class="dial-sr-only">Compounded GLP-1 shot? Your dose is in mg. Your syringe shows units. Enter your prescribed dose in mg and the concentration in mg/mL from your vial label. Dial shows the equivalent in U-100 syringe units. Your prescriber sets the dose. Dial does the arithmetic. Free on iPhone.</p>
     <p>Digital Clouds via Mixkit</p>
@@ -16,14 +21,18 @@
     <p>Deep Techno Ambience by Alejandro Magaña via Mixkit</p>
   </template>
   {%- endif %}
+  {%- unless include.rings %}
   <template id="dial-local-player">
     <video controls playsinline preload="none"></video>
   </template>
+  {%- endunless %}
   <div class="dial-film-actions">
     <button type="button" class="dial-replay">Replay</button>
     <template>
       <a class="dial-youtube">Watch on YouTube</a>
+      {%- unless include.rings %}
       <a class="dial-mp4">Play MP4</a>
+      {%- endunless %}
     </template>
   </div>
   <div class="dial-film-details"></div>

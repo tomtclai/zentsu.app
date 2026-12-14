@@ -1,10 +1,11 @@
 ---
 title: 'Preview Dial’s countdown rings | Dial'
-description: 'Preview five free countdown rings and five Dial Pro rings for your next GLP-1 dose. Frost, Bloom and Dunes are coming to Dial Pro in 1.6.1.'
+description: 'Preview five free countdown rings and eight Dial Pro rings for your next GLP-1 dose, including Frost, Bloom and Dunes.'
 canonical: https://zentsu.app/dial/ring-styles/
 permalink: /dial/ring-styles/
 lang: en
 store_campaign_key: ring_styles
+youtube_id: 'SxWASVe3cCw'
 og_site_name: Dial
 og_image: https://zentsu.app/assets/dial-rings/RadialDotMatrix.light.png
 og_image_alt: 'Dial shows two days left inside a circle of red dots'
@@ -35,8 +36,6 @@ groups:
       - { image: Prism, description: a spectrum of colored bars }
       - { image: Loom, description: woven strands of gold and violet }
       - { image: Ember, description: a glowing orange arc }
-  - label: Coming in 1.6.1 · Dial Pro
-    rings:
       - { image: Frost, description: delicate ice crystals }
       - { image: Bloom, description: a green vine with pink blossoms }
       - { image: Dunes, description: ripples of golden sand }
@@ -54,6 +53,23 @@ groups:
         <p class="ring-eyebrow">Dial for iPhone</p>
         <h1>Pick your countdown ring.</h1>
         <p>See how each ring looks with two days until your next GLP-1 dose.</p>
+        <button
+          type="button"
+          class="dial-play"
+          data-film="rings"
+          aria-haspopup="dialog"
+          aria-controls="dial-film"
+          hidden
+        >
+          <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="14.7" fill="none" stroke="currentColor" stroke-width="1.7" />
+            <path
+              d="M13 10.9Q13 9.9 14 10.45L22 15.35Q23 16 22 16.65L14 21.55Q13 22.1 13 21.1Z"
+              fill="currentColor"
+            />
+          </svg>
+          Watch the rings in motion
+        </button>
       </div>
       <fieldset class="ring-gallery">
         <legend>Choose a ring to preview</legend>
@@ -115,7 +131,7 @@ groups:
       </div>
       <aside class="ring-ad" aria-labelledby="ring-ad-title">
         <div>
-          <h2 id="ring-ad-title">Coming to Dial Pro in 1.6.1</h2>
+          <h2 id="ring-ad-title">Eight countdown rings in Dial Pro</h2>
           <p>
             When you log a dose, Frost scatters ice, Bloom releases petals and Dunes sends sand
             around the ring.
@@ -129,6 +145,6 @@ groups:
         >
       </aside>
     </main>
-    {% include footer.html %}
+    {% include dial/film.html rings=page.youtube_id %} {% include footer.html %}
   </body>
 </html>

@@ -77,8 +77,9 @@
   }
 
   for (const link of document.querySelectorAll('.dial-play[data-film]')) {
+    link.hidden = false;
     link.addEventListener('click', (event) => {
-      if (modified(event)) return;
+      if (link.href && modified(event)) return;
       const template = document.getElementById(`dial-film-${link.dataset.film}`);
       if (!template) return;
       event.preventDefault();
@@ -87,8 +88,8 @@
       youtube.href = `https://www.youtube.com/watch?v=${film.dataset.youtube}`;
       youtube.target = '_blank';
       youtube.rel = 'noopener';
-      mp4.setAttribute('href', opener.getAttribute('href'));
-      if (!mp4.isConnected) links.replaceWith(links.content);
+      mp4?.setAttribute('href', opener.getAttribute('href'));
+      if (!youtube.isConnected) links.replaceWith(links.content);
       details.replaceChildren(document.importNode(film.content, true));
       details.querySelector('.dial-sr-only').id = 'dial-transcript';
       dialog.showModal();
@@ -96,7 +97,7 @@
       playYouTube();
     });
   }
-  mp4.addEventListener('click', (event) => {
+  mp4?.addEventListener('click', (event) => {
     if (modified(event)) return;
     const video = player.querySelector('video');
     if (video?.error) return;

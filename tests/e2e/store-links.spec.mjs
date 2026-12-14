@@ -153,13 +153,12 @@ test('the ring gallery keeps its web and YouTube campaigns separate from the ses
   await expectCampaign(await storeHrefs(page, '/dial/'), 'x-en');
 });
 
-test('the ring gallery separates free, current Pro and upcoming Pro previews', async ({ page }) => {
+test('the ring gallery separates five free rings and eight Dial Pro rings', async ({ page }) => {
   await page.goto('/dial/ring-styles/');
-  await expect(page.locator('#ring-ad-title')).toHaveText('Coming to Dial Pro in 1.6.1');
+  await expect(page.locator('#ring-ad-title')).toHaveText('Eight countdown rings in Dial Pro');
   const groups = [
     ['Free', ['Radial dot matrix', 'Wedges', 'Harmonic halo', 'Liquid reservoir', 'Liquid ribbon']],
-    ['Dial Pro', ['Mercury', 'Tide', 'Prism', 'Loom', 'Ember']],
-    ['Coming in 1.6.1 · Dial Pro', ['Frost', 'Bloom', 'Dunes']],
+    ['Dial Pro', ['Mercury', 'Tide', 'Prism', 'Loom', 'Ember', 'Frost', 'Bloom', 'Dunes']],
   ];
   await expect(page.locator('.ring-group')).toHaveText(groups.map(([label]) => label));
   const styles = groups.flatMap(([label, names]) => names.map((name) => ({ name, label })));
