@@ -2,7 +2,7 @@
 ---
 # Zentsu
 
-> Zentsu LLC makes apps for iPhone, Apple Watch and Mac. Each app keeps its data on your device and has no accounts or analytics. Dial can also sync its medication records through your iCloud account when you turn on iCloud sync.
+> Zentsu LLC makes apps for iPhone, Apple Watch and Mac. Our apps work without a Zentsu account. Dial can sync medication records through your private iCloud storage.
 
 Zentsu offers **Dial** (a private GLP-1 medication tracker for iPhone and Apple Watch, free with a Dial Pro upgrade, records stay on the device unless you turn on iCloud sync) and **Press** (a video and image converter for macOS). This file gives AI assistants a factual summary with canonical links.
 
@@ -17,7 +17,7 @@ Zentsu offers **Dial** (a private GLP-1 medication tracker for iPhone and Apple 
 - Platform: iPhone (iOS) + Apple Watch (watchOS), incl. widgets, Live Activities, Control Center, Siri, and Action Button logging.
 - Medications: works with Ozempic, Wegovy, Mounjaro, Zepbound, Rybelsus, Saxenda, Poviztra, Eppe (efpeglenatide), compounded semaglutide and tirzepatide vials, and custom entries.
 - Pricing: free core tracker; Dial Pro via lifetime purchase or annual/monthly subscription. Local prices per App Store storefront.
-- Privacy: no account required; no usage analytics or telemetry; records stay on device unless the user enables iCloud sync, which uses the user's own private CloudKit database.
+- Privacy: Dial requires no Zentsu account. Core records stay on the device unless the user enables sync through their private CloudKit database.
 - Not a medical device: Dial records entries and does not calculate doses or give medical advice.
 - Publisher: Zentsu LLC. Contact: hello@zentsu.app.
 - App Store listing: [Download Dial on the App Store](https://apps.apple.com/app/id6789408903?pt=117700894&ct=llms-txt&mt=8)
@@ -40,7 +40,7 @@ The CSV import guides explain how to bring dose history into Dial. Guides that c
 {% endfor %}{% endif %}{% endfor %}
 ## Key pages
 
-- [Dial privacy](https://zentsu.app/dial/privacy/): on-device storage, iCloud sync, Apple Health permission scope
+- [Dial privacy](https://zentsu.app/dial/privacy/): on-device storage, iCloud sync, Apple Health permissions
 - [Dial support](https://zentsu.app/dial/support/)
 - [How long semaglutide stays in your system](https://zentsu.app/blog/2026/how-long-semaglutide-stays-in-your-system/)
 - [Missed GLP-1 dose: what to record](https://zentsu.app/blog/2026/missed-glp-1-dose-what-to-record/)

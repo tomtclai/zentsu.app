@@ -162,12 +162,6 @@ privacy:
   specs:
     - term: "账户"
       detail: "开始记录不需要 Dial 账号。"
-    - term: "使用分析"
-      detail: "Dial 不收集使用分析，也不做遥测。"
-    - term: "我们的服务器"
-      detail: "Zentsu 没有用来存或读你记录的服务器。"
-    - term: "可选同步"
-      detail: "打开 iCloud 后，核心记录走你自己 Apple 账户上的私人 CloudKit 数据库，不到我们的服务器。"
   body: "药物、剂量、提醒和库存记录可在开启后通过你自己的 iCloud 同步。体重留在单独的本地存储，并可选用 Apple 健康。进展照片文件留在设备上。"
   policy_link: "阅读 Dial 隐私政策"
   policy_url: /zh/dial/privacy/

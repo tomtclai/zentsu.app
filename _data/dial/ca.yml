@@ -162,12 +162,6 @@ privacy:
   specs:
     - term: "Comptes"
       detail: "No cal cap compte Dial per començar a registrar."
-    - term: "Anàlisi d’ús"
-      detail: "Dial no recull anàlisi d’ús ni telemetria."
-    - term: "Els nostres servidors"
-      detail: "Zentsu no opera cap servidor que emmagatzemi o llegeixi els teus registres."
-    - term: "Sincronització opcional"
-      detail: "Amb iCloud activat, els registres principals fan servir la base CloudKit privada del teu compte d’Apple, no els nostres servidors."
   body: "Els registres de medicament, dosi, recordatori i subministrament es poden sincronitzar amb el teu iCloud si l'actives. El pes queda en un magatzem local separat, amb integració opcional amb l'app Salut. Els fitxers de fotos de progrés queden al dispositiu."
   policy_link: "Llegeix la política de privadesa de Dial"
   policy_url: /ca/dial/privacy/

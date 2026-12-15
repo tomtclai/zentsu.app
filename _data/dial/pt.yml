@@ -193,14 +193,6 @@ privacy:
   specs:
     - term: Contas
       detail: Não precisa de uma conta Dial para começar a registrar.
-    - term: Análises
-      detail: O Dial não coleta análises de uso nem telemetria.
-    - term: Nossos servidores
-      detail: A Zentsu não opera nenhum servidor que armazene ou leia os seus registros.
-    - term: Sincronização opcional
-      detail:
-        Com o iCloud ligado, os registros principais usam o banco de dados privado do
-        CloudKit da sua conta Apple, não os nossos servidores.
   body: "Registros de medicamento, dose, lembrete e estoque podem sincronizar pelo seu próprio iCloud se você ativar. O peso fica em um armazenamento local separado, com integração opcional ao app Saúde. Os arquivos das fotos de progresso ficam no aparelho."
   policy_link: Ler a política de privacidade do Dial
   policy_url: /pt/dial/privacy/

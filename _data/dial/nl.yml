@@ -188,18 +188,10 @@ plans:
 
 privacy:
   kicker: Privacy
-  heading: Gegevens blijven op het apparaat.
+  heading: Je logboek blijft op je apparaat.
   specs:
     - term: Accounts
       detail: Je hebt geen Dial-account nodig om te beginnen.
-    - term: Analyses
-      detail: Dial verzamelt geen gebruiksanalyses of telemetrie.
-    - term: Onze servers
-      detail: Zentsu draait geen server die je gegevens opslaat of leest.
-    - term: Optionele synchronisatie
-      detail:
-        Met iCloud gebruiken de kerndata de privé-CloudKit-database op je Apple Account,
-        niet onze servers.
   body: "Medicatie-, dosis-, herinnerings- en voorraadgegevens kunnen via je eigen iCloud synchroniseren als je dat aanzet. Gewicht blijft in een aparte lokale opslag, met optionele koppeling met de Gezondheid-app. Voortgangsfoto's blijven op je apparaat."
   policy_link: Het Dial-privacybeleid lezen
   policy_url: /nl/dial/privacy/

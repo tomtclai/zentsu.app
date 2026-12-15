@@ -164,12 +164,6 @@ privacy:
   specs:
     - term: "계정"
       detail: "기록을 시작하는 데 Dial 계정은 필요 없습니다."
-    - term: "사용 측정"
-      detail: "Dial은 사용 분석이나 텔레메트리를 수집하지 않습니다."
-    - term: "우리 서버"
-      detail: "Zentsu는 기록을 저장하거나 읽는 서버를 운영하지 않습니다."
-    - term: "선택적 동기화"
-      detail: "iCloud를 켜면 핵심 기록은 본인 Apple 계정의 비공개 CloudKit 데이터베이스를 씁니다. 우리 서버가 아닙니다."
   body: "약, 투여, 알림, 재고 기록은 본인의 iCloud와 선택적으로 동기화할 수 있습니다. 체중은 별도의 로컬 저장소에 남으며 Apple 건강 연동은 선택입니다. 진행 사진 파일은 기기에 저장됩니다."
   policy_link: "Dial 개인정보 처리방침 읽기"
   policy_url: /ko/dial/privacy/

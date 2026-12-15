@@ -162,12 +162,6 @@ privacy:
   specs:
     - term: "Tài khoản"
       detail: "Không cần tài khoản Dial để bắt đầu ghi."
-    - term: "Phân tích sử dụng"
-      detail: "Dial không thu thập phân tích sử dụng hay dữ liệu ngầm."
-    - term: "Máy chủ của chúng tôi"
-      detail: "Zentsu không vận hành máy chủ lưu hoặc đọc bản ghi của bạn."
-    - term: "Đồng bộ tùy chọn"
-      detail: "Khi bật iCloud, bản ghi chính dùng cơ sở dữ liệu CloudKit riêng trên Tài khoản Apple của bạn, không phải máy chủ của chúng tôi."
   body: "Bản ghi thuốc, liều, nhắc nhở và tồn kho có thể đồng bộ qua iCloud của bạn khi bật. Cân nặng ở kho cục bộ riêng, có thể nối ứng dụng Sức khỏe. Tệp ảnh tiến triển ở lại trên máy."
   policy_link: "Đọc chính sách quyền riêng tư Dial"
   policy_url: /vi/dial/privacy/

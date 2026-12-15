@@ -16,7 +16,7 @@ en:
       mg and mg/mL values you enter.
   - q: Where are my records stored?
     a: Records stay on your device. iCloud is optional and uses your own private CloudKit
-      database when you turn it on. Zentsu runs no server that stores your records.
+      database when you turn it on.
   - q: What happens if I switch phones?
     a: With iCloud turned on in Dial, medication, dose, reminder, and supply records
       follow your Apple Account to the new phone. Weight entries and progress photos
@@ -45,8 +45,7 @@ de:
       mg/ml-Werten, die du eingibst.
   - q: Wo werden meine Einträge gespeichert?
     a: Die Einträge bleiben auf deinem Gerät. iCloud ist optional und nutzt deine
-      private CloudKit-Datenbank, wenn du sie einschaltest. Zentsu betreibt keinen
-      Server, der deine Einträge speichert.
+      private CloudKit-Datenbank, wenn du sie einschaltest.
   - q: Was passiert, wenn ich das Telefon wechsle?
     a: Mit iCloud in Dial folgen Medikament, Dosis, Erinnerung und Bestand deinem
       Apple-Account auf das neue Telefon. Gewichtseinträge und Fortschrittsfotos bleiben
@@ -76,8 +75,7 @@ fr:
       que de l'arithmétique sur les valeurs en mg et mg/mL que tu saisis.
   - q: Où sont stockés mes relevés ?
     a: Les relevés restent sur ton appareil. iCloud est facultatif et utilise ta propre
-      base CloudKit privée quand tu l'actives. Zentsu n'exploite aucun serveur qui
-      stocke tes relevés.
+      base CloudKit privée quand tu l'actives.
   - q: Que se passe-t-il si je change de téléphone ?
     a: Avec iCloud activé dans Dial, médicaments, doses, rappels et stocks suivent
       ton compte Apple sur le nouveau téléphone. Les saisies de poids et les photos
@@ -107,8 +105,7 @@ es:
       valores de mg y mg/mL que introduces.
   - q: "¿Dónde se guardan mis registros?"
     a: Los registros se quedan en tu dispositivo. iCloud es opcional y usa tu propia
-      base de datos privada de CloudKit cuando lo activas. Zentsu no opera ningún
-      servidor que almacene tus registros.
+      base de datos privada de CloudKit cuando lo activas.
   - q: "¿Qué pasa si cambio de teléfono?"
     a: Con iCloud activado en Dial, medicamento, dosis, recordatorios y suministros
       siguen tu cuenta de Apple al teléfono nuevo. El peso y las fotos de progreso
@@ -138,8 +135,7 @@ es-es:
       cuentas con los valores de mg y mg/ml que introduces.
   - q: "¿Dónde se guardan mis registros?"
     a: Los registros se quedan en tu dispositivo. iCloud es opcional y, si lo activas, usa
-      tu propia base de datos privada de CloudKit. Zentsu no gestiona ningún servidor que
-      almacene tus registros.
+      tu propia base de datos privada de CloudKit.
   - q: "¿Qué pasa si cambio de móvil?"
     a: Con iCloud activado en Dial, los medicamentos, las dosis, los recordatorios y el
       inventario pasan al móvil nuevo con tu cuenta de Apple. El peso y las fotos de
@@ -169,8 +165,7 @@ ca:
       valors de mg i mg/mL que introdueixes.
   - q: On es desen els meus registres?
     a: Els registres queden al dispositiu. iCloud és opcional i fa servir la teva
-      base CloudKit privada quan l’actives. Zentsu no opera cap servidor que emmagatzemi
-      els teus registres.
+      base CloudKit privada quan l’actives.
   - q: Què passa si canvio de telèfon?
     a: Amb iCloud activat a Dial, medicament, dosi, recordatoris i subministrament
       segueixen el teu compte d’Apple al telèfon nou. El pes i les fotos de progrés
@@ -198,10 +193,9 @@ it:
       tracciare un livello stimato da quelle voci per gli iniettabili supportati. Le compresse
       non hanno una curva di livello. Il convertitore di unità opzionale fa solo aritmetica sui
       valori in mg e mg/mL che inserisci.
-  - q: Dove sono conservati i miei dati?
-    a: I registri restano sul dispositivo. iCloud è facoltativo e usa il tuo database
-      CloudKit privato quando lo attivi. Zentsu non gestisce alcun server che memorizza
-      i tuoi dati.
+  - q: Dove viene salvato il mio diario?
+    a: Il diario resta sul dispositivo. Se attivi iCloud, i dati principali possono
+      sincronizzarsi tramite il tuo database CloudKit privato.
   - q: Che succede se cambio telefono?
     a: Con iCloud attivo in Dial, farmaci, dosi, promemoria e scorte seguono il tuo
       Account Apple sul telefono nuovo. Peso e foto dei progressi restano sul dispositivo
@@ -231,8 +225,7 @@ pt:
       mg e mg/mL que você informa.
   - q: Onde ficam os meus registros?
     a: Os registros ficam no aparelho. O iCloud é opcional e usa o seu próprio banco
-      de dados privado do CloudKit quando você ativa. A Zentsu não opera nenhum servidor
-      que armazene os seus registros.
+      de dados privado do CloudKit quando você o ativa.
   - q: O que acontece se eu trocar de celular?
     a: Com o iCloud ligado no Dial, medicamento, dose, lembretes e estoque seguem
       a sua conta Apple para o aparelho novo. Peso e fotos de progresso ficam no aparelho
@@ -259,9 +252,9 @@ nl:
       daaruit voor ondersteunde injectables een geschatte spiegel tekenen. Tabletten hebben geen
       spiegelcurve. De optionele eenhedenomzetter doet alleen rekenwerk met de mg- en
       mg/ml-waarden die jij invoert.
-  - q: Waar worden mijn gegevens opgeslagen?
-    a: Gegevens blijven op je apparaat. iCloud is optioneel en gebruikt je eigen privé-CloudKit-database
-      wanneer je die aanzet. Zentsu draait geen server die je gegevens opslaat.
+  - q: Waar wordt mijn logboek opgeslagen?
+    a: Je logboek blijft op je apparaat. Als je iCloud aanzet, kunnen de belangrijkste gegevens
+      via je eigen privédatabase in CloudKit synchroniseren.
   - q: Wat gebeurt er als ik van telefoon wissel?
     a: Met iCloud aan in Dial volgen medicijn, dosis, herinnering en voorraad je Apple
       Account naar de nieuwe telefoon. Gewicht en voortgangsfoto's blijven op het
@@ -290,8 +283,7 @@ sv:
       mg/ml-värden du anger.
   - q: Var sparas mina poster?
     a: Posterna stannar på din enhet. iCloud är valfritt och använder din egen privata
-      CloudKit-databas när du slår på det. Zentsu driver ingen server som lagrar dina
-      poster.
+      CloudKit-databas när du slår på det.
   - q: Vad händer om jag byter telefon?
     a: Med iCloud påslaget i Dial följer läkemedel, dos, påminnelse och lager ditt
       Apple-konto till den nya telefonen. Viktposter och foton på framsteg stannar
@@ -320,8 +312,7 @@ da:
       kun regnestykker med de mg- og mg/ml-værdier, du indtaster.
   - q: Hvor gemmes mine poster?
     a: Posterne bliver på din enhed. iCloud er valgfri og bruger din egen private
-      CloudKit-database, når du slår den til. Zentsu driver ingen server, der gemmer
-      dine poster.
+      CloudKit-database, når du slår den til.
   - q: Hvad sker der, hvis jeg skifter telefon?
     a: Med iCloud slået til i Dial følger lægemiddel, dosis, påmindelse og lager din
       Apple-konto til den nye telefon. Vægtposter og fremgangsfotos bliver på den
@@ -349,7 +340,7 @@ da:
       mg/ml-verdiene du skriver inn.
   - q: Hvor lagres postene mine?
     a: Postene blir på enheten. iCloud er valgfritt og bruker din egen private CloudKit-database
-      når du slår det på. Zentsu driver ingen server som lagrer postene dine.
+      når du slår det på.
   - q: Hva skjer hvis jeg bytter telefon?
     a: Med iCloud på i Dial følger legemiddel, dose, påminnelse og lager Apple-kontoen din til
       den nye telefonen. Vektføringer og fremgangsbilder blir på enheten de ble ført på.
@@ -377,8 +368,7 @@ fi:
       mg/ml-arvoilla.
   - q: Missä tietueeni säilytetään?
     a: Merkinnät jäävät laitteelle. iCloud on valinnainen ja käyttää omaa yksityistä
-      CloudKit-tietokantaasi, kun otat sen käyttöön. Zentsu ei ylläpidä palvelinta,
-      joka tallentaa merkintäsi.
+      CloudKit-tietokantaasi, kun otat sen käyttöön.
   - q: Mitä tapahtuu, jos vaihdan puhelinta?
     a: Kun iCloud on päällä Dialissa, lääke, annos, muistutus ja varasto seuraavat
       Apple-tiliäsi uuteen puhelimeen. Painomerkinnät ja edistymiskuvat jäävät laitteelle,
@@ -406,8 +396,7 @@ pl:
       arytmetyczne na podanych wartościach mg i mg/ml.
   - q: Gdzie są przechowywane moje zapisy?
     a: 'Zapisy zostają na urządzeniu. iCloud jest opcjonalny: po włączeniu korzysta
-      z twojej prywatnej bazy CloudKit. Zentsu nie prowadzi serwera, który przechowuje
-      twoje zapisy.'
+      z twojej prywatnej bazy CloudKit.'
   - q: Co się stanie, gdy zmienię telefon?
     a: Gdy w Dial włączysz iCloud, lek, dawki, przypomnienia i zapas przejdą na nowy
       telefon z twoim kontem Apple. Waga i zdjęcia postępów zostają na urządzeniu,
@@ -433,8 +422,7 @@ cs:
       hladiny. Volitelný převodník jednotek jen počítá s hodnotami mg a mg/ml, které zadáš.
   - q: Kde se moje záznamy ukládají?
     a: 'Záznamy zůstanou v zařízení. iCloud je volitelný: po zapnutí používá tvoji
-      soukromou databázi CloudKit. Zentsu neprovozuje server, který by ukládal tvoje
-      záznamy.'
+      soukromou databázi CloudKit.'
   - q: Co se stane, když vyměním telefon?
     a: Když v Dial zapneš iCloud, lék, dávky, připomínky a zásoby přejdou na nový
       telefon s tvým Apple Account. Hmotnost a fotky pokroku zůstanou v zařízení,
@@ -461,8 +449,7 @@ sk:
       hladiny. Voliteľný prevodník jednotiek len počíta s hodnotami mg a mg/ml, ktoré zadáš.
   - q: Kde sa moje záznamy ukladajú?
     a: 'Záznamy ostanú v zariadení. iCloud je voliteľný: po zapnutí používa tvoju
-      súkromnú databázu CloudKit. Zentsu neprevádzkuje server, ktorý by ukladal tvoje
-      záznamy.'
+      súkromnú databázu CloudKit.'
   - q: Čo sa stane, keď vymením telefón?
     a: Keď v Dial zapneš iCloud, liek, dávky, pripomienky a zásoby prejdú na nový
       telefón s tvojím Apple Account. Hmotnosť a fotky pokroku ostanú v zariadení,
@@ -490,8 +477,7 @@ hu:
       megadott mg- és mg/ml-értékekkel számol.
   - q: Hol tárolódnak a bejegyzéseim?
     a: A bejegyzések a készüléken maradnak. Az iCloud választható, és a saját privát
-      CloudKit-adatbázisodat használja, ha bekapcsolod. A Zentsu nem üzemeltet szervert,
-      amely tárolná a bejegyzéseidet.
+      CloudKit-adatbázisodat használja, ha bekapcsolod.
   - q: Mi történik, ha telefont váltok?
     a: Ha a Dialban be van kapcsolva az iCloud, a gyógyszer-, adag-, emlékeztető-
       és készletbejegyzések az Apple-fiókoddal mennek az új telefonra. A testsúlybejegyzések
@@ -520,8 +506,7 @@ ro:
       valorile de mg și mg/mL pe care le introduci.
   - q: Unde sunt stocate înregistrările?
     a: Înregistrările rămân pe dispozitiv. iCloud e opțional și folosește baza ta
-      CloudKit privată când o activezi. Zentsu nu operează niciun server care stochează
-      înregistrările tale.
+      CloudKit privată când o activezi.
   - q: Ce se întâmplă dacă schimbi telefonul?
     a: Cu iCloud pornit în Dial, medicament, doză, reamintiri și stoc urmează contul
       tău Apple pe telefonul nou. Greutatea și fotografiile de progres rămân pe dispozitivul
@@ -551,7 +536,7 @@ hr:
       uneseš.
   - q: Gdje se pohranjuju moji zapisi?
     a: 'Zapisi ostaju na uređaju. iCloud je neobavezan: kad ga uključiš, koristi tvoju
-      privatnu CloudKit bazu. Zentsu ne vodi poslužitelj koji pohranjuje tvoje zapise.'
+      privatnu CloudKit bazu.'
   - q: Što se dogodi ako zamijenim telefon?
     a: Kad u Dialu uključiš iCloud, lijek, doze, podsjetnici i zalihe prate tvoj Apple
       račun na novi telefon. Težina i fotografije napretka ostaju na uređaju na kojem
@@ -581,7 +566,7 @@ tr:
       aritmetik yapar.
   - q: Kayıtlarım nerede saklanır?
     a: Kayıtlar cihazda kalır. iCloud isteğe bağlıdır ve açtığında kendi özel CloudKit
-      veritabanını kullanır. Zentsu senin kayıtlarını saklayan bir sunucu işletmez.
+      veritabanını kullanır.
   - q: Telefon değiştirirsem ne olur?
     a: Dial'de iCloud açıksa ilaç, doz, anımsatıcı ve stok kayıtları Apple hesabınla
       yeni telefona gelir. Kilo girdileri ve ilerleme fotoğrafları kaydedildikleri
@@ -609,8 +594,7 @@ el:
       μόνο αριθμητική με τις τιμές mg και mg/mL που εισάγεις.
   - q: Πού αποθηκεύονται τα αρχεία μου;
     a: Οι εγγραφές μένουν στη συσκευή σου. Το iCloud είναι προαιρετικό και χρησιμοποιεί
-      τη δική σου ιδιωτική βάση CloudKit όταν το ενεργοποιείς. Η Zentsu δεν λειτουργεί
-      διακομιστή που αποθηκεύει τις εγγραφές σου.
+      τη δική σου ιδιωτική βάση CloudKit όταν το ενεργοποιείς.
   - q: Τι γίνεται αν αλλάξω τηλέφωνο;
     a: Με το iCloud ενεργό στο Dial, φάρμακο, δόσεις, υπενθυμίσεις και απόθεμα ακολουθούν
       τον λογαριασμό Apple σου στο νέο τηλέφωνο. Οι εγγραφές βάρους και οι φωτογραφίες
@@ -640,7 +624,7 @@ ru:
       введённым значениям mg и mg/mL.
   - q: Где хранятся мои записи?
     a: 'Записи остаются на устройстве. iCloud необязателен: при включении используется
-      ваша частная база CloudKit. У Zentsu нет сервера, который хранит ваши записи.'
+      ваша частная база CloudKit.'
   - q: Что будет, если я сменю телефон?
     a: Если в Dial включён iCloud, записи препарата, доз, напоминаний и запаса перейдут
       на новый телефон с аккаунтом Apple. Записи веса и фото прогресса остаются на
@@ -670,8 +654,7 @@ uk:
       значеннями mg і mg/mL.
   - q: Де зберігаються мої записи?
     a: 'Записи лишаються на пристрої. iCloud необов’язковий: якщо його увімкнути,
-      працює ваша приватна база CloudKit. Zentsu не має сервера, який зберігає ваші
-      записи.'
+      працює ваша приватна база CloudKit.'
   - q: Що буде, якщо я зміню телефон?
     a: Якщо в Dial увімкнено iCloud, записи препарату, доз, нагадувань і запасу перейдуть
       на новий телефон з обліковим записом Apple. Записи ваги і фото прогресу лишаються
@@ -698,7 +681,7 @@ ar:
       لا يجري إلا حساباً على قيم mg وmg/mL التي تدخلها.
   - q: أين تُحفظ سجلاتي؟
     a: تبقى السجلات على جهازك. iCloud اختياري، ويستخدم قاعدة CloudKit الخاصة بك عندما
-      تفعّله. لا تشغّل Zentsu خادماً يخزّن سجلاتك.
+      تفعّله.
   - q: ماذا يحدث إذا بدّلت الهاتف؟
     a: مع تفعيل iCloud في Dial، تتبع سجلات الدواء والجرعة والتذكير والمخزون حساب Apple
       إلى الهاتف الجديد. إدخالات الوزن وصور التقدّم تبقى على الجهاز الذي سُجِّلت عليه.
@@ -724,7 +707,7 @@ he:
       רק חשבון על ערכי ה-mg וה-mg/mL שאתם מזינים.
   - q: היכן הרשומות שלי נשמרות?
     a: הרשומות נשארות במכשיר. iCloud הוא אופציונלי ומשתמש במסד CloudKit הפרטי שלכם
-      כשאתם מפעילים אותו. Zentsu לא מפעילה שרת ששומר את הרשומות שלכם.
+      כשאתם מפעילים אותו.
   - q: מה קורה אם מחליפים טלפון?
     a: עם iCloud פעיל ב-Dial, רשומות תרופה, מנה, תזכורת ומלאי עוקבות אחרי חשבון Apple
       שלכם לטלפון החדש. רשומות משקל ותמונות התקדמות נשארות במכשיר שבו נרשמו. ייצאו
@@ -750,8 +733,8 @@ hi:
       गोलियों का स्तर-वक्र नहीं होता। वैकल्पिक यूनिट कनवर्टर केवल आपके दर्ज mg और mg/mL मानों पर
       अंकगणित करता है।
   - q: मेरे रिकॉर्ड कहाँ रहते हैं?
-    a: रिकॉर्ड डिवाइस पर रहते हैं। iCloud वैकल्पिक है, चालू करने पर आपकी निजी CloudKit
-      डेटाबेस चलती है। Zentsu कोई सर्वर नहीं चलाती जो आपके रिकॉर्ड रखे।
+    a: रिकॉर्ड आपके डिवाइस पर रहते हैं। अगर आप iCloud चालू करते हैं, तो मुख्य रिकॉर्ड आपके निजी
+      CloudKit डेटाबेस से सिंक हो सकते हैं।
   - q: फोन बदलने पर क्या होता है?
     a: Dial में iCloud चालू हो तो दवा, खुराक, अनुस्मारक और स्टॉक आपके Apple खाते के
       साथ नए फोन पर आ जाते हैं। वजन और प्रगति फ़ोटो उसी डिवाइस पर रहते हैं जहाँ दर्ज
@@ -777,7 +760,6 @@ th:
       ตัวแปลงหน่วยที่เป็นตัวเลือกทำเพียงเลขคณิตจากค่า mg และ mg/mL ที่คุณใส่
   - q: บันทึกเก็บไว้ที่ไหน?
     a: บันทึกอยู่บนเครื่อง iCloud เป็นตัวเลือก เมื่อเปิดจะใช้ฐานข้อมูล CloudKit ส่วนตัวของคุณ
-      Zentsu ไม่มีเซิร์ฟเวอร์ที่เก็บบันทึกของคุณ
   - q: ถ้าเปลี่ยนเครื่องใหม่จะเกิดอะไรขึ้น?
     a: ถ้าเปิด iCloud ใน Dial ยา ขนาดยา การเตือน และคลังยาจะตามบัญชี Apple ไปเครื่องใหม่
       น้ำหนักและรูปความคืบหน้าอยู่ที่เครื่องที่บันทึก ส่งออก PDF หรือ CSV ถ้าต้องการสำเนาประวัตินั้น
@@ -803,7 +785,7 @@ vi:
       nhập.
   - q: Bản ghi lưu ở đâu?
     a: Bản ghi ở lại trên máy. iCloud là tùy chọn, khi bật thì dùng cơ sở dữ liệu
-      CloudKit riêng của bạn. Zentsu không chạy máy chủ nào lưu bản ghi của bạn.
+      CloudKit riêng của bạn.
   - q: Đổi điện thoại thì sao?
     a: Khi bật iCloud trong Dial, thuốc, liều, lời nhắc và tồn kho theo Tài khoản
       Apple sang máy mới. Cân nặng và ảnh tiến triển ở lại máy đã ghi. Xuất PDF hoặc
@@ -831,8 +813,7 @@ id:
       dengan nilai mg dan mg/mL yang Anda masukkan.
   - q: Di mana catatan Anda disimpan?
     a: Catatan tetap di perangkat. iCloud bersifat opsional, dan memakai basis data
-      CloudKit pribadi Anda ketika dinyalakan. Zentsu tidak mengoperasikan server
-      yang menyimpan catatan Anda.
+      CloudKit pribadi Anda ketika dinyalakan.
   - q: Apa yang terjadi jika Anda ganti ponsel?
     a: Dengan iCloud menyala di Dial, obat, dosis, pengingat, dan stok mengikuti Akun
       Apple Anda ke ponsel baru. Berat dan foto perkembangan tetap di perangkat tempat
@@ -861,8 +842,7 @@ ms:
       dan mg/mL yang anda masukkan.
   - q: Di manakah rekod anda disimpan?
     a: Rekod kekal pada peranti. iCloud adalah pilihan, dan menggunakan pangkalan
-      data CloudKit peribadi anda apabila dihidupkan. Zentsu tidak mengendalikan pelayan
-      yang menyimpan rekod anda.
+      data CloudKit peribadi anda apabila dihidupkan.
   - q: Apa jadi jika anda tukar telefon?
     a: Dengan iCloud dihidupkan dalam Dial, ubat, dos, peringatan dan stok mengikut
       Akaun Apple anda ke telefon baharu. Berat dan foto perkembangan kekal pada peranti
@@ -885,7 +865,7 @@ ja:
   - q: Dialは用量を計算しますか？
     a: Dialは用量を計算せず、次の用量も提案しません。記録した内容を残し、対応する注射薬についてはそこから推定レベルを描けます。錠剤にレベル曲線はありません。任意の単位換算は、入力したmgとmg/mLの値だけの算術です。
   - q: 記録はどこに保存されますか？
-    a: 記録は端末に残ります。iCloudは任意で、オンにすると自分のプライベートCloudKitデータベースを使います。Zentsuは記録を置くサーバを運営していません。
+    a: 記録は端末に残ります。iCloudは任意で、オンにすると自分のプライベートCloudKitデータベースを使います。
   - q: 機種変更するとどうなりますか？
     a: DialでiCloudをオンにしていれば、薬、投与、リマインダー、在庫はApple Accountとともに新しい端末へ移ります。体重と経過写真は記録した端末に残ります。PDFかCSVを書き出して控えを取れます。
   - q: Dial Proの料金はいくらですか？
@@ -905,8 +885,7 @@ ko:
     a: Dial은 용량을 계산하지 않으며 다음 용량도 제안하지 않습니다. 남긴 내용을 기록하고, 지원되는 주사제에 한해 그 항목으로 추정 수준을 그릴 수 있습니다.
       알약에는 수준 곡선이 없습니다. 선택적 단위 변환기는 입력한 mg과 mg/mL 값으로만 산술합니다.
   - q: 기록은 어디에 저장되나요?
-    a: 기록은 기기에 남습니다. iCloud는 선택이며, 켜면 본인 비공개 CloudKit 데이터베이스를 씁니다. Zentsu는 기록을 두는
-      서버를 운영하지 않습니다.
+    a: 기록은 기기에 남습니다. iCloud는 선택이며, 켜면 본인 비공개 CloudKit 데이터베이스를 씁니다.
   - q: 휴대폰을 바꾸면 어떻게 되나요?
     a: Dial에서 iCloud를 켜 두면 약물, 용량, 알림, 재고가 Apple 계정과 함께 새 휴대폰으로 갑니다. 체중과 경과 사진은 기록한
       기기에 남습니다. PDF나 CSV로 그 이력을 복사해 두세요.
@@ -926,7 +905,7 @@ zh:
   - q: Dial 会计算剂量吗？
     a: Dial 不会计算剂量，也不建议下一剂。它保存你记下的内容，并可为支持的注射剂据此画出估计水平。片剂没有水平曲线。可选单位换算器只对你输入的 mg 和 mg/mL 做算术。
   - q: 我的记录存在哪里？
-    a: 记录留在设备上。iCloud 可选，打开后使用你自己的私人 CloudKit 数据库。Zentsu 没有存放记录的服务器。
+    a: 记录留在设备上。iCloud 可选，打开后使用你自己的私人 CloudKit 数据库。
   - q: 换手机会怎样？
     a: 在 Dial 里打开 iCloud 后，药物、剂量、提醒和库存会随 Apple 账户到新手机。体重和进展照片留在记下它们的那台设备上。导出 PDF 或
       CSV 可另存一份。
@@ -946,7 +925,7 @@ zh-hant:
   - q: Dial 會計算劑量嗎？
     a: Dial 不會計算劑量，也不建議下一劑。它保存你記下的內容，並可為支援的注射劑據此繪出估計水平。錠劑沒有水平曲線。可選單位換算器只對你輸入的 mg 和 mg/mL 做算術。
   - q: 我的紀錄存在哪裡？
-    a: 紀錄留在裝置上。iCloud 可選，開啟後使用你自己的私人 CloudKit 資料庫。Zentsu 沒有存放紀錄的伺服器。
+    a: 紀錄留在裝置上。iCloud 可選，開啟後使用你自己的私人 CloudKit 資料庫。
   - q: 換手機會怎樣？
     a: 在 Dial 裡開啟 iCloud 後，藥物、劑量、提醒和庫存會隨 Apple 帳號到新手機。體重和進展照片留在記下它們的那台裝置上。匯出 PDF 或
       CSV 可另存一份。

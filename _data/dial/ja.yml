@@ -174,13 +174,6 @@ privacy:
   specs:
     - term: アカウント
       detail: 記録を始めるのにDialアカウントは不要です。
-    - term: 分析機能
-      detail: Dialは利用状況の分析もテレメトリも収集しません。
-    - term: 私たちのサーバ
-      detail: Zentsuは、記録を保存したり読んだりするサーバを運営していません。
-    - term: 任意の同期
-      detail:
-        アプリでiCloudと同期をオンにすると、中核の記録は自分のApple AccountのプライベートCloudKitデータベースを使います。私たちのサーバではありません。
   body: "薬、投与、リマインダー、在庫の記録は、自分のiCloudと任意で同期できます。体重は別のローカル保存領域に残り、ヘルスケアとの連携は任意です。経過写真のファイルは端末に保存されます。"
   policy_link: Dialのプライバシーポリシーを読む
   policy_url: /ja/dial/privacy/

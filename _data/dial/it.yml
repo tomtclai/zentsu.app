@@ -194,18 +194,10 @@ plans:
 
 privacy:
   kicker: Privacy
-  heading: I dati restano sul dispositivo.
+  heading: Il diario resta sul dispositivo.
   specs:
     - term: Account
       detail: Non serve un account Dial per iniziare a registrare.
-    - term: Analisi
-      detail: Dial non raccoglie analisi d'uso né telemetria.
-    - term: I nostri server
-      detail: Zentsu non gestisce alcun server che memorizza o legge i tuoi dati.
-    - term: Sincronizzazione facoltativa
-      detail:
-        Con iCloud attivo, i registri principali usano il database CloudKit privato del
-        tuo Account Apple, non i nostri server.
   body: "Farmaci, dosi, promemoria e scorte possono sincronizzarsi tramite il tuo iCloud se lo attivi. Il peso resta in un archivio locale separato, con integrazione opzionale con l'app Salute. I file delle foto dei progressi restano sul dispositivo."
   policy_link: Leggi l'informativa sulla privacy di Dial
   policy_url: /it/dial/privacy/

@@ -60,7 +60,7 @@ If you realize you forgot to log a dose you actually took, edit History and add 
 
 ## Privacy while the record sits on your phone
 
-Medication and dose records stay on your device unless you turn on iCloud in Dial. With iCloud enabled, core records can sync through the private CloudKit database tied to your Apple Account, not to Zentsu servers. We run no usage analytics on how you use the app. Read the full breakdown in the [Dial privacy policy](/dial/privacy/).
+Medication and dose records stay on your device unless you turn on iCloud in Dial. With iCloud enabled, core records can sync through the private CloudKit database tied to your Apple Account. See the [Dial privacy policy](/dial/privacy/).
 
 A clean log turns an anxious miss into a factual update: last dose, amount, days late, and any symptoms you already tracked. The [Dial product page](/dial/) explains the log; [Dial on the App Store]({% include dial-store-url.html base='https://apps.apple.com/us/app/id6789408903' campaign=site.data.dial_campaign.campaigns.blog %}) is the download. What to do about the missed injection is between you, your prescriber, and the label.
 

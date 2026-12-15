@@ -189,14 +189,6 @@ privacy:
   specs:
     - term: Accounts
       detail: No Dial account is required to start logging.
-    - term: Analytics
-      detail: Dial collects no usage analytics or telemetry.
-    - term: Our servers
-      detail: Zentsu operates no server that stores or reads your records.
-    - term: Optional sync
-      detail:
-        With iCloud on, core records use the private CloudKit database on your Apple
-        Account, not our servers.
   body: "Medication, dose, reminder, and supply records can sync through your own iCloud if enabled. Weight stays in a separate local store, with optional Apple Health integration. Progress photo files stay on your device."
   policy_link: Read the Dial privacy policy
   policy_url: /dial/privacy/

@@ -191,14 +191,6 @@ privacy:
   specs:
     - term: Comptes
       detail: Aucun compte Dial n'est requis pour commencer à noter.
-    - term: Analyses
-      detail: Dial n'enregistre aucune statistique d'usage ni télémétrie.
-    - term: Nos serveurs
-      detail: Zentsu n'exploite aucun serveur qui stocke ou lit tes dossiers.
-    - term: Synchronisation facultative
-      detail:
-        Avec iCloud activé, les relevés principaux utilisent la base CloudKit privée de
-        ton compte Apple, pas nos serveurs.
   body: "Les médicaments, doses, rappels et stocks peuvent se synchroniser via ton propre iCloud. Le poids reste dans un stockage local séparé, avec Santé d'Apple en option. Les fichiers des photos de progression restent sur ton appareil."
   policy_link: Lire la politique de confidentialité de Dial
   policy_url: /fr/dial/privacy/
