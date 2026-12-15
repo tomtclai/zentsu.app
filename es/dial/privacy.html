@@ -62,33 +62,35 @@ favicon: /assets/dial-icon.png
 
         <h2>Estadísticas de uso</h2>
         <p>
-          En las versiones para iPhone que ofrecen esta opción, el envío está desactivado de forma
-          predeterminada. Si lo autorizas durante la configuración inicial o en los ajustes de Dial,
-          la app puede enviar informes a Zentsu durante un máximo de 31 días naturales (UTC),
-          incluido ese día. Puedes desactivarlo en los ajustes en cualquier momento para detener los
-          envíos.
+          En las versiones para iPhone con esta opción, Dial solo envía informes a Zentsu si aceptas
+          compartirlos durante la configuración inicial o activas el envío en los ajustes de Dial.
+          El envío continúa hasta que lo desactives en los ajustes. Puedes hacerlo en cualquier
+          momento. Dial no programa envíos en segundo plano.
         </p>
         <p>
-          Para detectar problemas, contamos las configuraciones completadas. También registramos si
-          se usó Dial en la fecha UTC que corresponde a siete días después de dar el consentimiento.
-          Contamos por separado las visitas a la oferta de Dial Pro y a los planes, la
-          disponibilidad de una prueba gratuita, los intentos de compra, las cancelaciones, los
-          errores y los inicios de prueba y compras que se confirman. Dial informa de cada tipo de
-          evento como máximo una vez por cada período de envío.
+          En el primer período contamos las autorizaciones y las configuraciones completadas.
+          También registramos si usaste Dial en la fecha UTC que corresponde a siete días después de
+          dar tu consentimiento. En los períodos posteriores contamos los regresos a Dial. Contamos
+          por separado las visitas a la oferta de Dial Pro y a los planes, la disponibilidad de una
+          prueba gratuita, los intentos de compra, las cancelaciones, los errores y los inicios de
+          prueba y compras que se confirman. Dial informa de cada tipo de evento como máximo una vez
+          por período.
         </p>
         <p>
-          Cada informe solo incluye el nombre del evento, la fecha de tu consentimiento (UTC) y si
-          lo diste durante la configuración o en los ajustes. Se excluyen identificadores de usuario
-          o instalación, medicamentos, registros, fotos, datos de HealthKit y de salud,
-          identificadores de producto, recibos y precios. No usamos los informes para el seguimiento
-          publicitario.
+          Cada informe solo incluye el nombre del evento, la fecha de inicio del período actual
+          (UTC) y un grupo que indica si diste tu autorización inicial durante la configuración o en
+          los ajustes, o si se trata de un período posterior. En los períodos posteriores no se
+          envía la fecha de autorización original ni se cuenta una nueva autorización. Se excluyen
+          identificadores de usuario o instalación, medicamentos, registros, fotos, datos de
+          HealthKit y de salud, identificadores de producto, recibos y precios. No usamos los
+          informes para el seguimiento publicitario.
         </p>
         <p>
           Cloudflare procesa tu dirección IP para entregar los informes por HTTPS y evitar abusos.
           Nuestro contador no guarda direcciones IP ni registros de solicitudes. Solo conserva los
-          totales agrupados por esos tres campos hasta 90 días desde tu consentimiento. Cloudflare
-          puede conservar copias de recuperación de los totales hasta 30 días más. No podemos
-          identificar ni borrar una contribución individual.
+          totales agrupados por esos tres campos hasta 90 días desde el inicio de cada período.
+          Cloudflare puede conservar copias de recuperación de los totales hasta 30 días más. No
+          podemos identificar ni borrar una contribución individual.
         </p>
 
         <h2>¿Dónde se guardan mis registros principales?</h2>

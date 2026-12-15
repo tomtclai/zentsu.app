@@ -56,28 +56,31 @@ favicon: /assets/dial-icon.png
 
         <h2 id="usage">What happens if I share usage statistics?</h2>
         <p>
-          In versions of Dial for iPhone that offer this choice, sharing is off by default. If you
-          opt in during setup or in Dial Settings, Dial can send reports to Zentsu on that date and
-          the next 30 days, counted in UTC. You can turn sharing off in Dial Settings at any time to
-          stop future reports.
+          In versions of Dial for iPhone that offer this choice, Dial sends reports to Zentsu only
+          after you agree to share during setup or turn sharing on in Dial Settings. Sharing
+          continues until you turn it off in Settings. You can do this at any time. Dial does not
+          schedule background uploads.
         </p>
         <p>
-          We count setup completions. We also count whether Dial is active on the UTC date seven
-          days after you opt in. We count views of the Dial Pro offer and plan options separately,
-          along with free trial availability, checkout attempts, cancellations, errors and verified
-          trial starts or purchases. Dial reports each event type at most once per sharing period.
-          These counts help us see where people run into problems.
+          In the first reporting period, we count opt-ins, setup completions and whether Dial is
+          active on the UTC date seven days after you opt in. In later periods, we count returns to
+          Dial. In any period, we count views of the Dial Pro offer and plan options separately,
+          free trial availability, checkout attempts, cancellations, errors and verified trial
+          starts or purchases. Dial reports each event type at most once per period. These counts
+          help us see where people run into problems.
         </p>
         <p>
-          Each report contains just the event name, the date you opted in (UTC) and whether you
-          opted in during setup or in Settings. Reports exclude user and installation identifiers,
-          medications, logs, photos, HealthKit and other health data, product IDs, receipts and
-          prices. We do not use reports for ad tracking.
+          Each report contains only the event name, the UTC date the current period began and a
+          group indicating an initial opt-in during setup, an initial opt-in in Settings or a later
+          period of use. Reports in later periods omit the original opt-in date and do not count
+          another opt-in. Reports exclude user and installation identifiers, medications, logs,
+          photos, HealthKit and other health data, product IDs, receipts and prices. We do not use
+          reports for ad tracking.
         </p>
         <p>
           Dial sends reports over HTTPS. Cloudflare processes your IP address to deliver them and
           prevent abuse. Our counter keeps neither IP addresses nor raw request logs. It stores only
-          totals grouped by those three fields for up to 90 days from the date you opted in.
+          totals grouped by those three fields for up to 90 days from the start of each period.
           Cloudflare may retain recovery copies of those totals for up to 30 more days. We cannot
           identify or delete an individual contribution once it is counted.
         </p>
