@@ -26,7 +26,7 @@ const stored = (page) =>
     currency: localStorage.getItem('zentsu-dial-currency'),
   }));
 
-test.describe('Dial guide downloads', () => {
+test.describe('Dial download links', () => {
   const destinations = (page) =>
     page
       .locator('a[href*="apps.apple.com/"][href*="id6789408903"]')
@@ -75,6 +75,28 @@ test.describe('Dial guide downloads', () => {
       expect(new URL(link).pathname).toBe('/br/app/id6789408903');
       expect(new URL(link).searchParams.get('ct')).toBe('ai-chatgpt');
     }
+  });
+
+  test('the English missed-dose article, support and privacy follow the same selection', async ({
+    page,
+  }) => {
+    await page.goto('/blog/2026/missed-glp-1-dose-what-to-record/');
+    const [article] = await destinations(page);
+    expect(new URL(article).pathname).toBe('/us/app/id6789408903');
+    await pickCountryLanguage(page, 'tw', 'en');
+    expect(await destinations(page)).toEqual([article.replace('/us/app/', '/tw/app/')]);
+    for (const path of ['/dial/support/', '/dial/privacy/']) {
+      await page.goto(path);
+      const [link] = await destinations(page);
+      expect(new URL(link).pathname).toBe('/tw/app/id6789408903');
+      await pickCountryLanguage(page, 'br', 'en');
+      expect(await destinations(page)).toEqual([link.replace('/tw/app/', '/br/app/')]);
+      await pickCountryLanguage(page, 'tw', 'en');
+    }
+    await page.goto('/dial/unit-converter/');
+    const campaign = await destinations(page);
+    expect(campaign.length).toBeGreaterThan(0);
+    for (const link of campaign) expect(new URL(link).pathname).toBe('/us/app/id6789408903');
   });
 
   test('an unknown saved country leaves the guide storefront intact', async ({ page }) => {

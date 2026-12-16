@@ -91,9 +91,8 @@
     return true;
   }
 
-  // Guides have a country picker but no price picker. Include the article's
-  // download link as well as the navigation and inline download card.
-  function applyGuideStorefront(country) {
+  // Article links can be plain anchors without the navigation button's data attribute.
+  function applyDialStorefront(country) {
     document.querySelectorAll('a[href^="https://apps.apple.com/"]').forEach((link) => {
       const url = new URL(link.href);
       if (!/^\/[a-z]{2}\/app\/id6789408903$/.test(url.pathname)) return;
@@ -110,11 +109,12 @@
     const countries = new Set(Array.from(links, (link) => link.dataset.country));
     const stored = readCountry();
     const storedCountry = countries.has(stored) ? stored : null;
-    if (document.querySelector('article.dial-guide-article')) {
-      if (storedCountry) applyGuideStorefront(storedCountry);
+    // Product pages use dial-currency.js. Dedicated campaigns keep their own storefront.
+    if (!document.querySelector('#dial-price-data, #dial-referrers[data-placement]')) {
+      if (storedCountry) applyDialStorefront(storedCountry);
       window.addEventListener('zentsu-dial-country', (event) => {
         const country = event.detail?.country;
-        if (countries.has(country)) applyGuideStorefront(country);
+        if (countries.has(country)) applyDialStorefront(country);
       });
     }
     const summaryCountry = picker
