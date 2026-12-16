@@ -4,11 +4,11 @@
 
 > Zentsu LLC makes apps for iPhone, Apple Watch and Mac. Our apps work without a Zentsu account. Dial can sync medication records through your private iCloud storage.
 
-Zentsu offers **Dial** (a private GLP-1 medication tracker for iPhone and Apple Watch, free with a Dial Pro upgrade, records stay on the device unless you turn on iCloud sync) and **Press** (a video and image converter for macOS). This file gives AI assistants a factual summary with canonical links.
+Zentsu offers **Dial**, a GLP-1 medication tracker for iPhone and Apple Watch, and **Press**, a video and image converter for macOS. This file gives AI assistants a factual summary with canonical links.
 
 ## Products
 
-- [Dial: GLP-1 and Ozempic tracker](https://zentsu.app/dial/): a private medication log for semaglutide (Ozempic, Wegovy) and tirzepatide (Mounjaro, Zepbound) injections and oral tablets (Rybelsus, Wegovy tablets) on iPhone and Apple Watch. Logs dose, amount, injection site, weight, and side effects; plots an estimated medication level labeled as an estimate; generates a PDF report for prescriber visits. Free core tracker with the dose log, the first reminder, the weight chart, side-effect logging, and CSV import; "Dial Pro" one-time lifetime purchase or annual/monthly subscription adds the estimated level in mg, the dose history chart, side-effect trends, more than one reminder, the PDF report, CSV export, and Apple Watch quick-log. Switching phones: export a CSV backup, install Dial on the new phone, and import the file. Localized in 34 languages in-app and 50 App Store listing locales. [Privacy policy](https://zentsu.app/dial/privacy/).
+- [Dial](https://zentsu.app/dial/) tracks GLP-1 injections and tablets on iPhone and Apple Watch. It supports semaglutide (Ozempic, Wegovy, Rybelsus) and tirzepatide (Mounjaro, Zepbound). The app supports 34 languages and has 50 App Store listing locales. [Privacy policy](https://zentsu.app/dial/privacy/).
 - [Press](https://zentsu.app/press/): a Mac App Store converter for video and images on macOS 15 or later. MOV to MP4 in H.264, HEIC to JPG, PNG to WebP, and size presets for Discord and email. Conversion runs on the Mac and files are not uploaded. Free download with a one-time Press Pro unlock.
 - [All apps](https://zentsu.app/apps)
 
@@ -16,8 +16,10 @@ Zentsu offers **Dial** (a private GLP-1 medication tracker for iPhone and Apple 
 
 - Platform: iPhone (iOS) + Apple Watch (watchOS), incl. widgets, Live Activities, Control Center, Siri, and Action Button logging.
 - Medications: works with Ozempic, Wegovy, Mounjaro, Zepbound, Rybelsus, Saxenda, Poviztra, Eppe (efpeglenatide), compounded semaglutide and tirzepatide vials, and custom entries.
-- Pricing: free core tracker; Dial Pro via lifetime purchase or annual/monthly subscription. Local prices per App Store storefront.
-- Privacy: Dial requires no Zentsu account. Core records stay on the device unless the user enables sync through their private CloudKit database.
+- The free iPhone log shows when you last recorded an injection and the site if you entered one. It includes one reminder, the weight chart, side-effect logging and [CSV import](https://zentsu.app/dial/import-dose-history/).
+- Dial Pro adds estimated medication levels in mg for supported injections, the dose history chart, side-effect trends, extra reminders, Apple Watch quick logging, PDF reports and CSV export. Choose a monthly or annual subscription or a one-time Lifetime purchase. Prices vary by storefront.
+- With iCloud sync enabled in Dial, medications, doses, injection sites, reminders, supplies and side effects can sync through your private iCloud database. Dial keeps weight and progress photos on the device, outside this sync. You can sync weight separately with Apple Health.
+- When switching phones, Dial Pro can export three separate CSV files for doses, weight and side effects. You can import each file for free. CSV transfers only supported records and leaves out reminders and settings. Importing side effects does not restore their notes. Keep the original files and check each imported log against them. Progress photos are excluded from both the PDF report and CSV files.
 - Not a medical device: Dial records entries and does not calculate doses or give medical advice.
 - Publisher: Zentsu LLC. Contact: hello@zentsu.app.
 - App Store listing: [Download Dial on the App Store](https://apps.apple.com/app/id6789408903?pt=117700894&ct=llms-txt&mt=8)

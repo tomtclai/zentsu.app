@@ -43,6 +43,13 @@ test('the CSV import guide has its own canonical route and is reachable from rec
   assert.match(imported, /does not convert them into mg/);
 });
 
+test('the Brazilian CSV guide links to the Portuguese medication log in the article', () => {
+  const source = read('pt/dial/import-dose-history.html');
+  const article = source.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1] ?? '';
+  assert.match(article, /href="\/pt\/dial\/medication-log\/"/);
+  assert.doesNotMatch(article, /href="\/dial\/medication-log\/"/);
+});
+
 test('localized CSV guides keep native entry points and reciprocal alternate membership', () => {
   const alternates = read('_data/alternates.yml').split('dial-import:')[1];
   for (const lang of ['en', 'zh-hant', 'pt', 'ko']) {

@@ -48,7 +48,7 @@ hero:
   headline_lead: "Un registre privat de cada dosi."
   headline_accent: ""
   category: "Dial és un registre de medicació GLP-1 per a iPhone i Apple Watch."
-  quick_answer: "Dial registra injeccions i comprimits GLP-1, com Ozempic, Wegovy, Rybelsus, Mounjaro i la semaglutida o tirzepatida de fórmula magistral que t’han prescrit. Cada entrada guarda la dosi, l’hora, el lloc d’injecció, el pes i els efectes secundaris. El registre al telèfon és gratuït i no cal cap compte. Dial Pro afegeix el gràfic de nivell estimat, el registre des de l’Apple Watch i l’exportació a PDF o CSV."
+  quick_answer: "Dial registra injeccions i comprimits GLP-1, com Ozempic, Wegovy, Rybelsus, Mounjaro i la semaglutida o tirzepatida de fórmula magistral que t’han prescrit. Anota la dosi i l’hora i, si és una injecció, també el lloc de la punxada. El pes i els efectes secundaris es registren a part. El registre al telèfon és gratuït i no cal cap compte. Dial Pro afegeix el gràfic de nivell estimat, el registre des de l’Apple Watch i l’exportació a PDF o CSV."
   detail: "Els registres de medicació es poden sincronitzar amb el teu iCloud. El pes i les fotos de progrés queden al dispositiu."
   free_line: Descàrrega gratuïta, sense cap compte a crear. El registre de dosis no té límit.
   secondary_cta: "Mira com funciona Dial"

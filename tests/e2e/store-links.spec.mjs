@@ -53,8 +53,8 @@ test('english App Store links and JSON-LD stay untagged', async ({ page }) => {
 
 const storeLinkSelector = 'a[href*="apps.apple.com"]';
 
-async function storeHrefs(page, path) {
-  await page.goto(path, { waitUntil: 'networkidle' });
+async function storeHrefs(page, path, referer) {
+  await page.goto(path, { waitUntil: 'networkidle', referer });
   return page.locator(storeLinkSelector).evaluateAll((nodes) => nodes.map((node) => node.href));
 }
 
@@ -67,6 +67,20 @@ async function expectCampaign(hrefs, token) {
     expect(url.searchParams.get('mt')).toBe(String(campaign.media_type));
   }
 }
+
+test('a Grok visit carries through to Dial without overwriting placement links', async ({ page }) => {
+  const guide = '/zh-hant/dial/import-dose-history/';
+  await expectCampaign(await storeHrefs(page, guide, 'https://grok.com/'), 'ai-grok');
+  await expectCampaign(await storeHrefs(page, '/dial/unit-converter/'), 'site-us-01');
+  await expectCampaign(await storeHrefs(page, '/zh-hant/dial/'), 'ai-grok');
+  await expectCampaign(await storeHrefs(page, '/dial/?from=x-en'), 'x-en');
+});
+
+test('X and lookalike domains keep the original guide campaign', async ({ page }) => {
+  for (const referer of ['https://x.com/', 'https://chatgpt.com.example.org/']) {
+    await expectCampaign(await storeHrefs(page, '/pt/dial/import-dose-history/', referer), 'g-br');
+  }
+});
 
 test('a tagged visit from the English X profile carries x-en', async ({ page }) => {
   await expectCampaign(await storeHrefs(page, '/dial/?from=x-en'), 'x-en');

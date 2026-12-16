@@ -37,6 +37,7 @@ referrers:
   ai-chatgpt: ai-chatgpt
   ai-perplexity: ai-perplexity
   ai-claude: ai-claude
+  ai-grok: ai-grok
   ai-gemini: ai-gemini
   seo-naver: seo-naver
   seo-google: seo-google

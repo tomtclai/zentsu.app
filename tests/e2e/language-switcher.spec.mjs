@@ -26,6 +26,66 @@ const stored = (page) =>
     currency: localStorage.getItem('zentsu-dial-currency'),
   }));
 
+test.describe('Dial guide downloads', () => {
+  const destinations = (page) =>
+    page
+      .locator('a[href*="apps.apple.com/"][href*="id6789408903"]')
+      .evaluateAll((links) => links.map((link) => link.href));
+
+  test('both English import links follow the selected country and survive reload', async ({
+    page,
+  }) => {
+    await page.goto('/dial/import-dose-history/');
+    const original = await destinations(page);
+    expect(original).toHaveLength(2);
+    for (const link of original) {
+      expect(new URL(link).pathname).toBe('/us/app/id6789408903');
+      expect(new URL(link).searchParams.get('ct')).toBe('g-en');
+    }
+    for (const country of ['tw', 'br']) {
+      await pickCountryLanguage(page, country, 'en');
+      const expected = original.map((link) => link.replace('/us/app/', `/${country}/app/`));
+      expect(await destinations(page)).toEqual(expected);
+      await page.reload();
+      expect(await destinations(page)).toEqual(expected);
+    }
+  });
+
+  test('a language change keeps the storefront, campaign and custom product page', async ({
+    page,
+  }) => {
+    await page.goto('/pt/dial/medication-log/?from=ai-chatgpt');
+    const original = await destinations(page);
+    expect(original).toHaveLength(3);
+    for (const link of original) {
+      const url = new URL(link);
+      expect(url.pathname).toBe('/br/app/id6789408903');
+      expect(url.searchParams.get('ppid')).toBeTruthy();
+      expect(url.searchParams.get('ct')).toBe('ai-chatgpt');
+    }
+    await pickCountryLanguage(page, 'us', 'pt');
+    expect(await destinations(page)).toEqual(
+      original.map((link) => link.replace('/br/app/', '/us/app/')),
+    );
+    await pickCountryLanguage(page, 'br', 'en');
+    await expect(page).toHaveURL(/\/dial\/medication-log\/\?from=ai-chatgpt$/);
+    const translated = await destinations(page);
+    expect(translated.length).toBeGreaterThanOrEqual(2);
+    for (const link of translated) {
+      expect(new URL(link).pathname).toBe('/br/app/id6789408903');
+      expect(new URL(link).searchParams.get('ct')).toBe('ai-chatgpt');
+    }
+  });
+
+  test('an unknown saved country leaves the guide storefront intact', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('zentsu-dial-country', 'zz'));
+    await page.goto('/zh-hant/dial/import-dose-history/');
+    const links = await destinations(page);
+    expect(links).toHaveLength(2);
+    for (const link of links) expect(new URL(link).pathname).toBe('/tw/app/id6789408903');
+  });
+});
+
 test.describe('country picker', () => {
   test.use({ locale: 'en-US' });
 

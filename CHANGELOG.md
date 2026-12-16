@@ -37,6 +37,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Dial explains which records sync when you switch phones and which files Dial Pro exports. Progress photos stay on the device. The dose log description now distinguishes injection sites from separate weight and side-effect entries.
+- Dial guide download links follow the selected App Store country when you switch languages. The Portuguese CSV guide now links to the medication log guide in Portuguese.
+- Dial recognizes Grok referrals separately from X and checks referring domains so unrelated sites with similar names do not receive credit.
+
 - The Dial pricing FAQ now follows the selected currency and App Store region, including after a reload.
 
 - Dial’s floating download bar stays clear of the footer on short screens, even when the last App Store badge has scrolled out of view.

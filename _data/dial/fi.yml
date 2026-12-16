@@ -48,7 +48,7 @@ hero:
   headline_lead: "Yksityinen merkintä joka annoksesta."
   headline_accent: ""
   category: "Dial on GLP-1-lääkeseuranta iPhonelle ja Apple Watchille."
-  quick_answer: "Dial kirjaa GLP-1-pistokset ja tabletit, mukaan lukien Ozempic, Wegovy, Rybelsus ja Mounjaro sekä apteekissa valmistettu semaglutidi tai tirtsepatidi. Jokainen merkintä tallentaa annoksen, ajan, pistoskohdan, painon ja haittavaikutukset. Puhelinlokki on ilmainen eikä tiliä tarvita. Dial Pro lisää arvioidun tason kaavion, kirjaamisen Apple Watchista ja PDF- tai CSV-viennin."
+  quick_answer: "Dial kirjaa GLP-1-pistokset ja tabletit, mukaan lukien Ozempic, Wegovy, Rybelsus ja Mounjaro sekä apteekissa valmistettu semaglutidi tai tirtsepatidi. Kirjaa annos ja kellonaika sekä pistoksista myös pistoskohta. Paino ja haittavaikutukset kirjataan erikseen. Puhelinlokki on ilmainen eikä tiliä tarvita. Dial Pro lisää arvioidun tason kaavion, kirjaamisen Apple Watchista ja PDF- tai CSV-viennin."
   detail: "Lääketiedot voivat synkronoitua oman iCloudisi kautta. Paino ja edistymiskuvat jäävät laitteelle."
   free_line: Ilmainen lataus, ilman tiliä. Annoslokissa ei ole kattoa.
   secondary_cta: "Näin Dial toimii"

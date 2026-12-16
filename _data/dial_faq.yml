@@ -18,10 +18,10 @@ en:
     a: Records stay on your device. iCloud is optional and uses your own private CloudKit
       database when you turn it on.
   - q: What happens if I switch phones?
-    a: With iCloud turned on in Dial, medication, dose, reminder, and supply records
-      follow your Apple Account to the new phone. Weight entries and progress photos
-      stay on the device they were logged on. Export the PDF or CSV to keep a copy
-      of that history.
+    a: If both iPhones use the same Apple Account, turn on iCloud sync in Dial to transfer
+      medications, doses, side effects, reminders and supplies. Weight entries and progress
+      photos stay on the original iPhone. Dial Pro can export your weight log as CSV.
+      Neither the PDF report nor the CSV files include photos.
   - q: What does Dial Pro cost?
     type: pricing
     a: ''
@@ -47,10 +47,11 @@ de:
     a: Die Einträge bleiben auf deinem Gerät. iCloud ist optional und nutzt deine
       private CloudKit-Datenbank, wenn du sie einschaltest.
   - q: Was passiert, wenn ich das Telefon wechsle?
-    a: Mit iCloud in Dial folgen Medikament, Dosis, Erinnerung und Bestand deinem
-      Apple-Account auf das neue Telefon. Gewichtseinträge und Fortschrittsfotos bleiben
-      auf dem Gerät, auf dem du sie erfasst hast. Exportiere PDF oder CSV, um eine
-      Kopie dieses Verlaufs zu behalten.
+    a: Mit demselben Apple Account auf beiden iPhones kann Dial Medikamente, Dosen,
+      Nebenwirkungen, Erinnerungen und Vorräte über iCloud synchronisieren.
+      Gewichtseinträge und Fortschrittsfotos bleiben auf dem bisherigen iPhone. Mit Dial
+      Pro lässt sich der Gewichtsverlauf als CSV exportieren. Weder der PDF-Bericht noch
+      die CSV-Dateien enthalten Fotos.
   - q: Was kostet Dial Pro?
     type: pricing
     a: ''
@@ -77,10 +78,11 @@ fr:
     a: Les relevés restent sur ton appareil. iCloud est facultatif et utilise ta propre
       base CloudKit privée quand tu l'actives.
   - q: Que se passe-t-il si je change de téléphone ?
-    a: Avec iCloud activé dans Dial, médicaments, doses, rappels et stocks suivent
-      ton compte Apple sur le nouveau téléphone. Les saisies de poids et les photos
-      d'évolution restent sur l'appareil où tu les as notées. Exporte le PDF ou le
-      CSV pour garder une copie de cet historique.
+    a: Avec le même compte Apple sur les deux iPhone, Dial peut synchroniser les
+      médicaments, les doses, les effets indésirables, les rappels et les stocks via
+      iCloud. Les relevés de poids et les photos de suivi restent sur l’ancien iPhone. Dial
+      Pro permet d’exporter les relevés de poids au format CSV. Les photos ne figurent ni
+      dans le rapport PDF ni dans les fichiers CSV.
   - q: Combien coûte Dial Pro ?
     type: pricing
     a: ''
@@ -107,10 +109,11 @@ es:
     a: Los registros se quedan en tu dispositivo. iCloud es opcional y usa tu propia
       base de datos privada de CloudKit cuando lo activas.
   - q: "¿Qué pasa si cambio de teléfono?"
-    a: Con iCloud activado en Dial, medicamento, dosis, recordatorios y suministros
-      siguen tu cuenta de Apple al teléfono nuevo. El peso y las fotos de progreso
-      se quedan en el dispositivo donde las registraste. Exporta el PDF o el CSV para
-      conservar una copia de ese historial.
+    a: Si usas la misma cuenta de Apple en los dos iPhone, Dial puede sincronizar por
+      iCloud los registros de medicamentos, dosis, efectos secundarios, recordatorios y
+      existencias. El registro de peso y las fotos de progreso se quedan en el iPhone
+      anterior. Con Dial Pro puedes exportar el registro de peso en formato CSV. Ni el
+      informe PDF ni los archivos CSV incluyen fotos.
   - q: "¿Cuánto cuesta Dial Pro?"
     type: pricing
     a: ''
@@ -137,10 +140,11 @@ es-es:
     a: Los registros se quedan en tu dispositivo. iCloud es opcional y, si lo activas, usa
       tu propia base de datos privada de CloudKit.
   - q: "¿Qué pasa si cambio de móvil?"
-    a: Con iCloud activado en Dial, los medicamentos, las dosis, los recordatorios y el
-      inventario pasan al móvil nuevo con tu cuenta de Apple. El peso y las fotos de
-      progreso se quedan en el dispositivo donde los registraste. Exporta el PDF o el CSV
-      para conservar una copia de ese historial.
+    a: Con la misma cuenta de Apple en ambos iPhone, Dial puede sincronizar los
+      medicamentos, las dosis, los efectos secundarios, los recordatorios y las existencias
+      a través de iCloud. El registro de peso y las fotos de progreso se quedan en el
+      iPhone anterior. Con Dial Pro puedes exportar el registro de peso en formato CSV. Las
+      fotos no se incluyen en el informe PDF ni en los archivos CSV.
   - q: "¿Cuánto cuesta Dial Pro?"
     type: pricing
     a: ''
@@ -167,10 +171,11 @@ ca:
     a: Els registres queden al dispositiu. iCloud és opcional i fa servir la teva
       base CloudKit privada quan l’actives.
   - q: Què passa si canvio de telèfon?
-    a: Amb iCloud activat a Dial, medicament, dosi, recordatoris i subministrament
-      segueixen el teu compte d’Apple al telèfon nou. El pes i les fotos de progrés
-      queden al dispositiu on les vas registrar. Exporta el PDF o el CSV per conservar
-      una còpia d’aquest historial.
+    a: Amb el mateix compte d’Apple als dos iPhone, Dial pot sincronitzar els medicaments,
+      les dosis, els efectes secundaris, els recordatoris i les existències a través de
+      l’iCloud. Els registres de pes i les fotos de seguiment es queden a l’iPhone
+      anterior. Dial Pro permet exportar el registre de pes en format CSV. Ni l’informe PDF
+      ni els fitxers CSV inclouen fotos.
   - q: Quant costa Dial Pro?
     type: pricing
     a: ''
@@ -197,10 +202,11 @@ it:
     a: Il diario resta sul dispositivo. Se attivi iCloud, i dati principali possono
       sincronizzarsi tramite il tuo database CloudKit privato.
   - q: Che succede se cambio telefono?
-    a: Con iCloud attivo in Dial, farmaci, dosi, promemoria e scorte seguono il tuo
-      Account Apple sul telefono nuovo. Peso e foto dei progressi restano sul dispositivo
-      dove li hai registrati. Esporta il PDF o il CSV per tenere una copia di quella
-      cronologia.
+    a: Con lo stesso Apple Account su entrambi gli iPhone, Dial può sincronizzare farmaci,
+      dosi, effetti collaterali, promemoria e scorte tramite iCloud. Le registrazioni del
+      peso e le foto dei progressi restano sul vecchio iPhone. Dial Pro permette di
+      esportare lo storico del peso in formato CSV. Le foto sono escluse sia dal resoconto
+      PDF sia dai file CSV.
   - q: Quanto costa Dial Pro?
     type: pricing
     a: ''
@@ -227,9 +233,11 @@ pt:
     a: Os registros ficam no aparelho. O iCloud é opcional e usa o seu próprio banco
       de dados privado do CloudKit quando você o ativa.
   - q: O que acontece se eu trocar de celular?
-    a: Com o iCloud ligado no Dial, medicamento, dose, lembretes e estoque seguem
-      a sua conta Apple para o aparelho novo. Peso e fotos de progresso ficam no aparelho
-      em que você registrou. Exporte o PDF ou o CSV para guardar uma cópia desse histórico.
+    a: Se você usa a mesma Conta Apple nos dois iPhones, o Dial pode sincronizar
+      medicamentos, doses, efeitos colaterais, lembretes e estoque pelo iCloud. Os
+      registros de peso e as fotos de progresso ficam no iPhone antigo. Com o Dial Pro,
+      você pode exportar o histórico de peso em CSV. As fotos não entram no relatório em
+      PDF nem nos arquivos CSV.
   - q: Quanto custa o Dial Pro?
     type: pricing
     a: ''
@@ -256,10 +264,11 @@ nl:
     a: Je logboek blijft op je apparaat. Als je iCloud aanzet, kunnen de belangrijkste gegevens
       via je eigen privédatabase in CloudKit synchroniseren.
   - q: Wat gebeurt er als ik van telefoon wissel?
-    a: Met iCloud aan in Dial volgen medicijn, dosis, herinnering en voorraad je Apple
-      Account naar de nieuwe telefoon. Gewicht en voortgangsfoto's blijven op het
-      apparaat waarop je ze vastlegde. Exporteer de PDF of de CSV om een kopie van
-      die historie te houden.
+    a: Met hetzelfde Apple Account op beide iPhones kan Dial medicijnen, doses,
+      bijwerkingen, herinneringen en voorraad via iCloud synchroniseren. Gewichtsmetingen
+      en voortgangsfoto's blijven op de oude iPhone staan. Met Dial Pro zijn de
+      gewichtsmetingen als CSV te exporteren. Het PDF-rapport en de CSV-bestanden bevatten
+      geen foto's.
   - q: Wat kost Dial Pro?
     type: pricing
     a: ''
@@ -285,10 +294,10 @@ sv:
     a: Posterna stannar på din enhet. iCloud är valfritt och använder din egen privata
       CloudKit-databas när du slår på det.
   - q: Vad händer om jag byter telefon?
-    a: Med iCloud påslaget i Dial följer läkemedel, dos, påminnelse och lager ditt
-      Apple-konto till den nya telefonen. Viktposter och foton på framsteg stannar
-      på enheten där de registrerades. Exportera PDF eller CSV för att behålla en
-      kopia av den historiken.
+    a: Med samma Apple-konto på båda iPhone-enheterna kan Dial synka läkemedel, doser,
+      biverkningar, påminnelser och lager via iCloud. Viktlogg och bilder som visar dina
+      framsteg finns kvar på den gamla telefonen. Med Dial Pro kan du exportera viktloggen
+      som CSV. Bilderna ingår varken i PDF-rapporten eller i CSV-filerna.
   - q: Vad kostar Dial Pro?
     type: pricing
     a: ''
@@ -314,10 +323,10 @@ da:
     a: Posterne bliver på din enhed. iCloud er valgfri og bruger din egen private
       CloudKit-database, når du slår den til.
   - q: Hvad sker der, hvis jeg skifter telefon?
-    a: Med iCloud slået til i Dial følger lægemiddel, dosis, påmindelse og lager din
-      Apple-konto til den nye telefon. Vægtposter og fremgangsfotos bliver på den
-      enhed, de blev registreret på. Eksportér PDF eller CSV for at beholde en kopi
-      af den historik.
+    a: Med samme Apple-konto på begge telefoner kan Dial synkronisere medicin, doser,
+      bivirkninger, påmindelser og beholdning via iCloud. Vægtmålinger og billeder af dine
+      fremskridt bliver på den gamle telefon. Med Dial Pro kan du eksportere vægtmålingerne
+      som CSV. Billederne er hverken med i PDF-rapporten eller i CSV-filerne.
   - q: Hvad koster Dial Pro?
     type: pricing
     a: ''
@@ -342,9 +351,10 @@ da:
     a: Postene blir på enheten. iCloud er valgfritt og bruker din egen private CloudKit-database
       når du slår det på.
   - q: Hva skjer hvis jeg bytter telefon?
-    a: Med iCloud på i Dial følger legemiddel, dose, påminnelse og lager Apple-kontoen din til
-      den nye telefonen. Vektføringer og fremgangsbilder blir på enheten de ble ført på.
-      Eksporter PDF eller CSV for å beholde en kopi av den historikken.
+    a: Med samme Apple-konto på begge telefonene kan Dial synkronisere medisiner, doser,
+      bivirkninger, påminnelser og beholdning via iCloud. Vektmålinger og bilder av
+      fremgangen din blir på den gamle telefonen. Med Dial Pro kan du eksportere
+      vektmålingene som CSV. Bildene er verken med i PDF-rapporten eller i CSV-filene.
   - q: Hva koster Dial Pro?
     type: pricing
     a: ''
@@ -370,9 +380,11 @@ fi:
     a: Merkinnät jäävät laitteelle. iCloud on valinnainen ja käyttää omaa yksityistä
       CloudKit-tietokantaasi, kun otat sen käyttöön.
   - q: Mitä tapahtuu, jos vaihdan puhelinta?
-    a: Kun iCloud on päällä Dialissa, lääke, annos, muistutus ja varasto seuraavat
-      Apple-tiliäsi uuteen puhelimeen. Painomerkinnät ja edistymiskuvat jäävät laitteelle,
-      jolle ne kirjattiin. Vie PDF tai CSV, niin saat kopion siitä historiasta.
+    a: Kun käytät molemmissa puhelimissa samaa Apple-tiliä, Dial voi synkronoida lääkkeet,
+      annokset, haittavaikutukset, muistutukset ja lääkevaraston iCloudin kautta.
+      Painomerkinnät ja seurantakuvat jäävät vanhaan puhelimeen. Dial Prolla voit viedä
+      painotiedot CSV-tiedostoon. Kuvat eivät sisälly PDF-raporttiin eivätkä
+      CSV-tiedostoihin.
   - q: Paljonko Dial Pro maksaa?
     type: pricing
     a: ''
@@ -398,9 +410,11 @@ pl:
     a: 'Zapisy zostają na urządzeniu. iCloud jest opcjonalny: po włączeniu korzysta
       z twojej prywatnej bazy CloudKit.'
   - q: Co się stanie, gdy zmienię telefon?
-    a: Gdy w Dial włączysz iCloud, lek, dawki, przypomnienia i zapas przejdą na nowy
-      telefon z twoim kontem Apple. Waga i zdjęcia postępów zostają na urządzeniu,
-      na którym je zapisano. Wyeksportuj PDF lub CSV, żeby zachować kopię tej historii.
+    a: Jeśli oba telefony korzystają z tego samego konta Apple, Dial może synchronizować
+      leki, dawki, działania niepożądane, przypomnienia i zapasy przez iCloud. Pomiary masy
+      ciała i zdjęcia postępów pozostają na poprzednim telefonie. Dial Pro pozwala
+      wyeksportować pomiary do pliku CSV. Zdjęcia nie trafiają do raportu PDF ani do plików
+      CSV.
   - q: Ile kosztuje Dial Pro?
     type: pricing
     a: ''
@@ -424,9 +438,11 @@ cs:
     a: 'Záznamy zůstanou v zařízení. iCloud je volitelný: po zapnutí používá tvoji
       soukromou databázi CloudKit.'
   - q: Co se stane, když vyměním telefon?
-    a: Když v Dial zapneš iCloud, lék, dávky, připomínky a zásoby přejdou na nový
-      telefon s tvým Apple Account. Hmotnost a fotky pokroku zůstanou v zařízení,
-      ve kterém vznikly. Exportuj PDF nebo CSV, ať máš kopii té historie.
+    a: Pokud na obou telefonech používáte stejný účet Apple, Dial může přes iCloud
+      synchronizovat léky, dávky, nežádoucí účinky, připomínky a zásoby. Záznamy o
+      hmotnosti a fotky pokroku zůstávají na původním telefonu. Dial Pro umožňuje
+      exportovat záznamy o hmotnosti do souboru CSV. Fotky nejsou součástí zprávy v PDF ani
+      souborů CSV.
   - q: Kolik stojí Dial Pro?
     type: pricing
     a: ''
@@ -451,9 +467,11 @@ sk:
     a: 'Záznamy ostanú v zariadení. iCloud je voliteľný: po zapnutí používa tvoju
       súkromnú databázu CloudKit.'
   - q: Čo sa stane, keď vymením telefón?
-    a: Keď v Dial zapneš iCloud, liek, dávky, pripomienky a zásoby prejdú na nový
-      telefón s tvojím Apple Account. Hmotnosť a fotky pokroku ostanú v zariadení,
-      v ktorom vznikli. Exportuj PDF alebo CSV, nech máš kópiu tej histórie.
+    a: Ak na oboch telefónoch používate rovnaký Apple účet, Dial môže cez iCloud
+      synchronizovať lieky, dávky, vedľajšie účinky, pripomienky a zásoby. Záznamy o
+      hmotnosti a fotky pokroku zostávajú v pôvodnom telefóne. Dial Pro umožňuje exportovať
+      záznamy o hmotnosti do súboru CSV. Fotky nie sú súčasťou správy v PDF ani súborov
+      CSV.
   - q: Koľko stojí Dial Pro?
     type: pricing
     a: ''
@@ -479,10 +497,11 @@ hu:
     a: A bejegyzések a készüléken maradnak. Az iCloud választható, és a saját privát
       CloudKit-adatbázisodat használja, ha bekapcsolod.
   - q: Mi történik, ha telefont váltok?
-    a: Ha a Dialban be van kapcsolva az iCloud, a gyógyszer-, adag-, emlékeztető-
-      és készletbejegyzések az Apple-fiókoddal mennek az új telefonra. A testsúlybejegyzések
-      és a haladási fotók azon a készüléken maradnak, ahol rögzítetted őket. Exportáld
-      a PDF-et vagy a CSV-t, ha meg akarod tartani az előzmény másolatát.
+    a: Ha mindkét telefonon ugyanazt az Apple-fiókot használja, a Dial az iCloudon
+      keresztül szinkronizálhatja a gyógyszereket, az adagokat, a mellékhatásokat, az
+      emlékeztetőket és a készletet. A testsúlyadatok és a változást követő fotók a régi
+      telefonon maradnak. A Dial Pro segítségével a testsúlyadatokat CSV-fájlba
+      exportálhatja. Sem a PDF-jelentés, sem a CSV-fájlok nem tartalmaznak fotókat.
   - q: Mennyibe kerül a Dial Pro?
     type: pricing
     a: ''
@@ -508,10 +527,11 @@ ro:
     a: Înregistrările rămân pe dispozitiv. iCloud e opțional și folosește baza ta
       CloudKit privată când o activezi.
   - q: Ce se întâmplă dacă schimbi telefonul?
-    a: Cu iCloud pornit în Dial, medicament, doză, reamintiri și stoc urmează contul
-      tău Apple pe telefonul nou. Greutatea și fotografiile de progres rămân pe dispozitivul
-      pe care le-ai notat. Exportă PDF-ul sau CSV-ul ca să păstrezi o copie a acelui
-      istoric.
+    a: Dacă folosiți același cont Apple pe ambele telefoane, Dial poate sincroniza prin
+      iCloud medicamentele, dozele, reacțiile adverse, mementourile și stocurile.
+      Înregistrările greutății și fotografiile de progres rămân pe telefonul vechi. Cu Dial
+      Pro puteți exporta istoricul greutății în format CSV. Fotografiile nu apar în
+      raportul PDF sau în fișierele CSV.
   - q: Cât costă Dial Pro?
     type: pricing
     a: ''
@@ -538,9 +558,11 @@ hr:
     a: 'Zapisi ostaju na uređaju. iCloud je neobavezan: kad ga uključiš, koristi tvoju
       privatnu CloudKit bazu.'
   - q: Što se dogodi ako zamijenim telefon?
-    a: Kad u Dialu uključiš iCloud, lijek, doze, podsjetnici i zalihe prate tvoj Apple
-      račun na novi telefon. Težina i fotografije napretka ostaju na uređaju na kojem
-      su uneseni. Izvezi PDF ili CSV da sačuvaš kopiju te povijesti.
+    a: Ako na oba telefona koristite isti Apple račun, Dial može putem iClouda
+      sinkronizirati lijekove, doze, nuspojave, podsjetnike i zalihe. Zapisi o težini i
+      fotografije napretka ostaju na starom telefonu. Uz Dial Pro možete izvesti zapise o
+      težini u CSV datoteku. Fotografije nisu uključene ni u PDF izvješće ni u CSV
+      datoteke.
   - q: Koliko košta Dial Pro?
     type: pricing
     a: ''
@@ -568,9 +590,11 @@ tr:
     a: Kayıtlar cihazda kalır. iCloud isteğe bağlıdır ve açtığında kendi özel CloudKit
       veritabanını kullanır.
   - q: Telefon değiştirirsem ne olur?
-    a: Dial'de iCloud açıksa ilaç, doz, anımsatıcı ve stok kayıtları Apple hesabınla
-      yeni telefona gelir. Kilo girdileri ve ilerleme fotoğrafları kaydedildikleri
-      cihazda kalır. O geçmişin kopyası için PDF veya CSV dışa aktar.
+    a: İki telefonda da aynı Apple Hesabı’nı kullanıyorsanız Dial ilaçları, dozları, yan
+      etkileri, anımsatıcıları ve stok bilgilerini iCloud üzerinden eşzamanlayabilir. Kilo
+      kayıtları ve ilerleme fotoğrafları eski telefonda kalır. Dial Pro ile kilo
+      kayıtlarını CSV olarak dışa aktarabilirsiniz. Fotoğraflar PDF raporunda veya CSV
+      dosyalarında yer almaz.
   - q: Dial Pro kaç para?
     type: pricing
     a: ''
@@ -596,10 +620,11 @@ el:
     a: Οι εγγραφές μένουν στη συσκευή σου. Το iCloud είναι προαιρετικό και χρησιμοποιεί
       τη δική σου ιδιωτική βάση CloudKit όταν το ενεργοποιείς.
   - q: Τι γίνεται αν αλλάξω τηλέφωνο;
-    a: Με το iCloud ενεργό στο Dial, φάρμακο, δόσεις, υπενθυμίσεις και απόθεμα ακολουθούν
-      τον λογαριασμό Apple σου στο νέο τηλέφωνο. Οι εγγραφές βάρους και οι φωτογραφίες
-      προόδου μένουν στη συσκευή όπου καταγράφηκαν. Εξήγαγε PDF ή CSV για να κρατήσεις
-      αντίγραφο αυτού του ιστορικού.
+    a: Με τον ίδιο λογαριασμό Apple και στα δύο τηλέφωνα, το Dial μπορεί να συγχρονίσει
+      μέσω iCloud τα φάρμακα, τις δόσεις, τις παρενέργειες, τις υπενθυμίσεις και τα
+      αποθέματα. Οι καταγραφές βάρους και οι φωτογραφίες προόδου μένουν στο παλιό τηλέφωνο.
+      Με το Dial Pro μπορείτε να εξαγάγετε τις καταγραφές βάρους σε αρχείο CSV. Οι
+      φωτογραφίες δεν περιλαμβάνονται ούτε στην αναφορά PDF ούτε στα αρχεία CSV.
   - q: Πόσο κοστίζει το Dial Pro;
     type: pricing
     a: ''
@@ -626,10 +651,11 @@ ru:
     a: 'Записи остаются на устройстве. iCloud необязателен: при включении используется
       ваша частная база CloudKit.'
   - q: Что будет, если я сменю телефон?
-    a: Если в Dial включён iCloud, записи препарата, доз, напоминаний и запаса перейдут
-      на новый телефон с аккаунтом Apple. Записи веса и фото прогресса остаются на
-      том устройстве, где их внесли. Выгрузите PDF или CSV, чтобы сохранить копию
-      этой истории.
+    a: Если на обоих телефонах используется один и тот же Аккаунт Apple, Dial может
+      синхронизировать через iCloud данные о препаратах, дозах, побочных эффектах и
+      запасах, а также напоминания. Записи веса и фотографии прогресса остаются на старом
+      телефоне. В Dial Pro можно экспортировать историю веса в CSV. Фотографии не входят ни
+      в отчёт PDF, ни в файлы CSV.
   - q: Сколько стоит Dial Pro?
     type: pricing
     a: ''
@@ -656,10 +682,11 @@ uk:
     a: 'Записи лишаються на пристрої. iCloud необов’язковий: якщо його увімкнути,
       працює ваша приватна база CloudKit.'
   - q: Що буде, якщо я зміню телефон?
-    a: Якщо в Dial увімкнено iCloud, записи препарату, доз, нагадувань і запасу перейдуть
-      на новий телефон з обліковим записом Apple. Записи ваги і фото прогресу лишаються
-      на тому пристрої, де їх внесли. Вивантажте PDF або CSV, щоб зберегти копію цієї
-      історії.
+    a: Якщо на обох телефонах використовується той самий обліковий запис Apple, Dial може
+      синхронізувати через iCloud дані про ліки, дози, побічні ефекти й запаси, а також
+      нагадування. Записи ваги й фотографії прогресу залишаються на старому телефоні. У
+      Dial Pro можна експортувати історію ваги у файл CSV. Фотографій немає ні у звіті PDF,
+      ні у файлах CSV.
   - q: Скільки коштує Dial Pro?
     type: pricing
     a: ''
@@ -683,9 +710,10 @@ ar:
     a: تبقى السجلات على جهازك. iCloud اختياري، ويستخدم قاعدة CloudKit الخاصة بك عندما
       تفعّله.
   - q: ماذا يحدث إذا بدّلت الهاتف؟
-    a: مع تفعيل iCloud في Dial، تتبع سجلات الدواء والجرعة والتذكير والمخزون حساب Apple
-      إلى الهاتف الجديد. إدخالات الوزن وصور التقدّم تبقى على الجهاز الذي سُجِّلت عليه.
-      صدّر PDF أو CSV لتحتفظ بنسخة من ذلك السجل.
+    a: إذا استخدمت حساب Apple نفسه على الهاتفين، يمكن لتطبيق Dial مزامنة الأدوية والجرعات
+      والآثار الجانبية والتذكيرات والمخزون عبر iCloud. تبقى قياسات الوزن وصور التقدّم على
+      الهاتف القديم. يتيح لك Dial Pro تصدير سجل الوزن بصيغة CSV. لا تظهر الصور في تقرير PDF
+      ولا في ملفات CSV.
   - q: كم يكلف Dial Pro؟
     type: pricing
     a: ''
@@ -709,9 +737,10 @@ he:
     a: הרשומות נשארות במכשיר. iCloud הוא אופציונלי ומשתמש במסד CloudKit הפרטי שלכם
       כשאתם מפעילים אותו.
   - q: מה קורה אם מחליפים טלפון?
-    a: עם iCloud פעיל ב-Dial, רשומות תרופה, מנה, תזכורת ומלאי עוקבות אחרי חשבון Apple
-      שלכם לטלפון החדש. רשומות משקל ותמונות התקדמות נשארות במכשיר שבו נרשמו. ייצאו
-      PDF או CSV כדי לשמור עותק של ההיסטוריה.
+    a: אם אתם משתמשים באותו חשבון Apple בשני הטלפונים, אפשר לסנכרן ב-Dial את התרופות,
+      המינונים, תופעות הלוואי, התזכורות והמלאי דרך iCloud. מדידות המשקל ותמונות ההתקדמות
+      נשארות בטלפון הישן. ב-Dial Pro אפשר לייצא את מדידות המשקל לקובץ CSV. התמונות לא
+      נכללות בדוח PDF או בקובצי CSV.
   - q: כמה עולה Dial Pro?
     type: pricing
     a: ''
@@ -736,9 +765,11 @@ hi:
     a: रिकॉर्ड आपके डिवाइस पर रहते हैं। अगर आप iCloud चालू करते हैं, तो मुख्य रिकॉर्ड आपके निजी
       CloudKit डेटाबेस से सिंक हो सकते हैं।
   - q: फोन बदलने पर क्या होता है?
-    a: Dial में iCloud चालू हो तो दवा, खुराक, अनुस्मारक और स्टॉक आपके Apple खाते के
-      साथ नए फोन पर आ जाते हैं। वजन और प्रगति फ़ोटो उसी डिवाइस पर रहते हैं जहाँ दर्ज
-      हुए। उस इतिहास की कॉपी के लिए PDF या CSV निर्यात करें।
+    a: अगर दोनों फ़ोन पर आप एक ही Apple खाते का इस्तेमाल करते हैं, तो Dial दवाओं, खुराकों,
+      दुष्प्रभावों, रिमाइंडर और दवाओं के स्टॉक का रिकॉर्ड iCloud के ज़रिए सिंक कर सकता है।
+      वज़न का रिकॉर्ड और प्रगति की तस्वीरें पुराने फ़ोन पर रहते हैं। Dial Pro से आप वज़न का
+      रिकॉर्ड CSV फ़ाइल में एक्सपोर्ट कर सकते हैं। PDF रिपोर्ट और CSV फ़ाइलों में तस्वीरें
+      शामिल नहीं होतीं।
   - q: Dial Pro की कीमत क्या है?
     type: pricing
     a: ''
@@ -761,8 +792,7 @@ th:
   - q: บันทึกเก็บไว้ที่ไหน?
     a: บันทึกอยู่บนเครื่อง iCloud เป็นตัวเลือก เมื่อเปิดจะใช้ฐานข้อมูล CloudKit ส่วนตัวของคุณ
   - q: ถ้าเปลี่ยนเครื่องใหม่จะเกิดอะไรขึ้น?
-    a: ถ้าเปิด iCloud ใน Dial ยา ขนาดยา การเตือน และคลังยาจะตามบัญชี Apple ไปเครื่องใหม่
-      น้ำหนักและรูปความคืบหน้าอยู่ที่เครื่องที่บันทึก ส่งออก PDF หรือ CSV ถ้าต้องการสำเนาประวัตินั้น
+    a: หากใช้บัญชี Apple เดียวกันทั้งสองเครื่อง Dial จะซิงค์ข้อมูลยา ขนาดยา ผลข้างเคียง การเตือน และยาคงเหลือผ่าน iCloud ได้ บันทึกน้ำหนักและรูปติดตามความเปลี่ยนแปลงจะอยู่ในเครื่องเดิม คุณใช้ Dial Pro ส่งออกบันทึกน้ำหนักเป็นไฟล์ CSV ได้ ทั้งรายงาน PDF และไฟล์ CSV จะไม่มีรูปภาพ
   - q: Dial Pro ราคาเท่าไร?
     type: pricing
     a: ''
@@ -787,9 +817,11 @@ vi:
     a: Bản ghi ở lại trên máy. iCloud là tùy chọn, khi bật thì dùng cơ sở dữ liệu
       CloudKit riêng của bạn.
   - q: Đổi điện thoại thì sao?
-    a: Khi bật iCloud trong Dial, thuốc, liều, lời nhắc và tồn kho theo Tài khoản
-      Apple sang máy mới. Cân nặng và ảnh tiến triển ở lại máy đã ghi. Xuất PDF hoặc
-      CSV để giữ bản sao lịch sử đó.
+    a: Nếu bạn dùng cùng một Tài khoản Apple trên cả hai điện thoại, Dial có thể đồng bộ
+      thuốc, liều dùng, tác dụng phụ, lời nhắc và lượng thuốc còn lại qua iCloud. Nhật ký
+      cân nặng và ảnh theo dõi tiến trình vẫn ở trên điện thoại cũ. Với Dial Pro, bạn có
+      thể xuất nhật ký cân nặng thành tệp CSV. Báo cáo PDF và các tệp CSV đều không chứa
+      ảnh.
   - q: Dial Pro giá bao nhiêu?
     type: pricing
     a: ''
@@ -815,9 +847,11 @@ id:
     a: Catatan tetap di perangkat. iCloud bersifat opsional, dan memakai basis data
       CloudKit pribadi Anda ketika dinyalakan.
   - q: Apa yang terjadi jika Anda ganti ponsel?
-    a: Dengan iCloud menyala di Dial, obat, dosis, pengingat, dan stok mengikuti Akun
-      Apple Anda ke ponsel baru. Berat dan foto perkembangan tetap di perangkat tempat
-      dicatat. Ekspor PDF atau CSV untuk menyimpan salinan riwayat itu.
+    a: Jika Anda menggunakan Akun Apple yang sama di kedua ponsel, Dial dapat menyelaraskan
+      data obat, dosis, efek samping, pengingat, dan stok obat melalui iCloud. Catatan
+      berat badan dan foto perkembangan tetap di ponsel lama. Dengan Dial Pro, Anda dapat
+      mengekspor catatan berat badan ke file CSV. Laporan PDF dan file CSV tidak
+      menyertakan foto.
   - q: Berapa harga Dial Pro?
     type: pricing
     a: ''
@@ -844,9 +878,11 @@ ms:
     a: Rekod kekal pada peranti. iCloud adalah pilihan, dan menggunakan pangkalan
       data CloudKit peribadi anda apabila dihidupkan.
   - q: Apa jadi jika anda tukar telefon?
-    a: Dengan iCloud dihidupkan dalam Dial, ubat, dos, peringatan dan stok mengikut
-      Akaun Apple anda ke telefon baharu. Berat dan foto perkembangan kekal pada peranti
-      tempat direkod. Eksport PDF atau CSV untuk simpan salinan sejarah itu.
+    a: Jika anda menggunakan Akaun Apple yang sama pada kedua-dua telefon, Dial boleh
+      menyegerakkan rekod ubat, dos, kesan sampingan, peringatan dan stok ubat melalui
+      iCloud. Rekod berat badan dan foto perkembangan kekal pada telefon lama. Dengan Dial
+      Pro, anda boleh mengeksport rekod berat badan ke fail CSV. Laporan PDF dan fail CSV
+      tidak mengandungi foto.
   - q: Berapa harga Dial Pro?
     type: pricing
     a: ''
@@ -867,7 +903,7 @@ ja:
   - q: 記録はどこに保存されますか？
     a: 記録は端末に残ります。iCloudは任意で、オンにすると自分のプライベートCloudKitデータベースを使います。
   - q: 機種変更するとどうなりますか？
-    a: DialでiCloudをオンにしていれば、薬、投与、リマインダー、在庫はApple Accountとともに新しい端末へ移ります。体重と経過写真は記録した端末に残ります。PDFかCSVを書き出して控えを取れます。
+    a: 両方のiPhoneで同じApple Accountを使い、Dialで「iCloudと同期」をオンにすると、薬、投与記録、副作用、リマインダー、在庫を同期できます。体重の記録と経過写真は元のiPhoneに残ります。Dial Proでは体重の記録をCSVで書き出せます。PDFレポートにもCSVファイルにも写真は含まれません。
   - q: Dial Proの料金はいくらですか？
     type: pricing
     a: ''
@@ -887,8 +923,7 @@ ko:
   - q: 기록은 어디에 저장되나요?
     a: 기록은 기기에 남습니다. iCloud는 선택이며, 켜면 본인 비공개 CloudKit 데이터베이스를 씁니다.
   - q: 휴대폰을 바꾸면 어떻게 되나요?
-    a: Dial에서 iCloud를 켜 두면 약물, 용량, 알림, 재고가 Apple 계정과 함께 새 휴대폰으로 갑니다. 체중과 경과 사진은 기록한
-      기기에 남습니다. PDF나 CSV로 그 이력을 복사해 두세요.
+    a: 두 iPhone에서 같은 Apple 계정을 사용하고 Dial에서 iCloud 동기화를 켜면 약물, 투약 기록, 부작용, 알림, 재고를 동기화할 수 있습니다. 체중 기록과 경과 사진은 기존 iPhone에 남습니다. Dial Pro에서는 체중 기록을 CSV 파일로 내보낼 수 있습니다. PDF 보고서와 CSV 파일에는 사진이 포함되지 않습니다.
   - q: Dial Pro는 얼마인가요?
     type: pricing
     a: ''
@@ -907,8 +942,7 @@ zh:
   - q: 我的记录存在哪里？
     a: 记录留在设备上。iCloud 可选，打开后使用你自己的私人 CloudKit 数据库。
   - q: 换手机会怎样？
-    a: 在 Dial 里打开 iCloud 后，药物、剂量、提醒和库存会随 Apple 账户到新手机。体重和进展照片留在记下它们的那台设备上。导出 PDF 或
-      CSV 可另存一份。
+    a: 在两部 iPhone 上使用同一个 Apple 账户，并在 Dial 中开启 iCloud 同步，即可同步药物、用药记录、副作用、提醒和库存。体重记录和进展照片保留在原设备上。使用 Dial Pro 可以将体重记录导出为 CSV 文件。PDF 报告和 CSV 文件中都没有照片。
   - q: Dial Pro 多少钱？
     type: pricing
     a: ''
@@ -927,8 +961,7 @@ zh-hant:
   - q: 我的紀錄存在哪裡？
     a: 紀錄留在裝置上。iCloud 可選，開啟後使用你自己的私人 CloudKit 資料庫。
   - q: 換手機會怎樣？
-    a: 在 Dial 裡開啟 iCloud 後，藥物、劑量、提醒和庫存會隨 Apple 帳號到新手機。體重和進展照片留在記下它們的那台裝置上。匯出 PDF 或
-      CSV 可另存一份。
+    a: 兩支 iPhone 使用同一個 Apple 帳號，並在 Dial 開啟 iCloud 同步，就能同步藥物、用藥紀錄、副作用、提醒和庫存。體重紀錄和進展照片會留在原本的裝置上。你可以用 Dial Pro 將體重紀錄匯出成 CSV 檔。PDF 報告和 CSV 檔都不含照片。
   - q: Dial Pro 多少錢？
     type: pricing
     a: ''

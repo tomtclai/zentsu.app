@@ -4,7 +4,7 @@ import { DialPage } from '../support/dial-page.mjs';
 
 const prices = loadYaml('_data/dial_prices.yml');
 const faqCopy = loadYaml('_data/dial_faq.yml');
-const locales = ['en', 'de', 'ar', 'ja'];
+const locales = ['en', 'zh-hant', 'pt', 'de', 'ar', 'ja'];
 
 for (const lang of locales) {
   test(`structured data on ${lang}`, async ({ page }) => {
@@ -12,10 +12,19 @@ for (const lang of locales) {
     await dial.goto(lang);
 
     const faq = await dial.jsonLd('FAQPage');
-    const expectedCount = (faqCopy[lang] ?? faqCopy.en).items.length;
-    expect(faq.mainEntity).toHaveLength(expectedCount);
-    for (const item of faq.mainEntity) {
-      expect(String(item.acceptedAnswer?.text ?? '').trim().length).toBeGreaterThan(0);
+    const items = faqCopy[lang].items;
+    expect(faq.mainEntity).toHaveLength(items.length);
+    const answers = page.locator('.dial-faq details p');
+    for (const [index, item] of items.entries()) {
+      const question = faq.mainEntity[index];
+      expect(question.name).toBe(item.q);
+      const answer = question.acceptedAnswer.text;
+      expect(answer.trim().length).toBeGreaterThan(0);
+      // Price text can change with the visitor's selected storefront.
+      if (item.type !== 'pricing') {
+        expect(answer).toBe(item.a);
+        await expect(answers.nth(index)).toHaveText(answer);
+      }
     }
 
     const app = await dial.jsonLd('SoftwareApplication');

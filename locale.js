@@ -91,11 +91,32 @@
     return true;
   }
 
+  // Guides have a country picker but no price picker. Include the article's
+  // download link as well as the navigation and inline download card.
+  function applyGuideStorefront(country) {
+    document.querySelectorAll('a[href^="https://apps.apple.com/"]').forEach((link) => {
+      const url = new URL(link.href);
+      if (!/^\/[a-z]{2}\/app\/id6789408903$/.test(url.pathname)) return;
+      url.pathname = url.pathname.replace(/^\/[a-z]{2}\//, `/${country}/`);
+      link.href = url.href;
+    });
+  }
+
   function bindPicker() {
     const picker = document.querySelector('.nav-lang-picker');
     if (!picker) return;
 
-    const storedCountry = readCountry();
+    const links = picker.querySelectorAll('a[data-country][hreflang]');
+    const countries = new Set(Array.from(links, (link) => link.dataset.country));
+    const stored = readCountry();
+    const storedCountry = countries.has(stored) ? stored : null;
+    if (document.querySelector('article.dial-guide-article')) {
+      if (storedCountry) applyGuideStorefront(storedCountry);
+      window.addEventListener('zentsu-dial-country', (event) => {
+        const country = event.detail?.country;
+        if (countries.has(country)) applyGuideStorefront(country);
+      });
+    }
     const summaryCountry = picker
       .querySelector('[aria-current="true"][data-country], summary[aria-current="true"]')
       ?.closest('[data-country]')
@@ -103,7 +124,7 @@
     const currentLanguage = document.documentElement.lang;
     markCurrent(picker, storedCountry || summaryCountry, currentLanguage);
 
-    picker.querySelectorAll('a[data-country][hreflang]').forEach((link) => {
+    links.forEach((link) => {
       link.addEventListener('click', (event) => {
         const shouldNavigate = choose(link);
         if (!shouldNavigate) {

@@ -4,6 +4,25 @@ function referrerCampaign(search, referrers) {
   return referrers[from];
 }
 
+function googleSearchHost(host) {
+  var match = host.match(/(?:^|\.)google\.([a-z.]+)$/);
+  if (!match) return false;
+  // Regional search domains from https://www.google.com/supported_domains
+  var suffixes = (
+    'com ad ae com.af com.ag al am co.ao com.ar as at com.au az ba com.bd be bf bg com.bh bi bj ' +
+    'com.bn com.bo com.br bs bt co.bw by com.bz ca cd cf cg ch ci co.ck cl cm cn com.co co.cr ' +
+    'com.cu cv com.cy cz de dj dk dm com.do dz com.ec ee com.eg es com.et fi com.fj fm fr ga ge ' +
+    'gg com.gh com.gi gl gm gr com.gt gy com.hk hn hr ht hu co.id ie co.il im co.in iq is it je ' +
+    'com.jm jo co.jp co.ke com.kh ki kg co.kr com.kw kz la com.lb li lk co.ls lt lu lv com.ly ' +
+    'co.ma md me mg mk ml com.mm mn com.mt mu mv mw com.mx com.my co.mz com.na com.ng com.ni ne ' +
+    'nl no com.np nr nu co.nz com.om com.pa com.pe com.pg com.ph com.pk pl pn com.pr ps pt com.py ' +
+    'com.qa ro ru rw com.sa com.sb sc se com.sg sh si sk com.sl sn so sm sr st com.sv td tg co.th ' +
+    'com.tj tl tm tn to com.tr tt com.tw co.tz com.ua co.ug co.uk com.uy co.uz com.vc co.ve co.vi ' +
+    'com.vn vu ws rs co.za co.zm co.zw cat'
+  ).split(' ');
+  return suffixes.includes(match[1]);
+}
+
 function detectedCampaign(search, referrer, referrers) {
   if (!referrers) return null;
   var params = new URLSearchParams(search);
@@ -11,24 +30,33 @@ function detectedCampaign(search, referrer, referrers) {
   var host = '';
   if (referrer) {
     try {
-      host = new URL(referrer).hostname.toLowerCase();
+      var url = new URL(referrer);
+      if (url.protocol === 'https:' || url.protocol === 'http:') {
+        host = url.hostname.toLowerCase().replace(/\.$/, '');
+        if (host.startsWith('.') || host.includes('..')) host = '';
+      }
     } catch (e) {
       host = '';
     }
   }
-  var source = utm || host;
+  function matches(domain) {
+    if (utm) return utm === domain;
+    return host === domain || host.endsWith('.' + domain);
+  }
   var candidate = null;
-  if (source.indexOf('chatgpt.com') !== -1 || source.indexOf('chat.openai.com') !== -1) {
+  if (matches('chatgpt.com') || matches('chat.openai.com')) {
     candidate = 'ai-chatgpt';
-  } else if (source.indexOf('perplexity.ai') !== -1) {
+  } else if (matches('perplexity.ai')) {
     candidate = 'ai-perplexity';
-  } else if (source.indexOf('claude.ai') !== -1) {
+  } else if (matches('claude.ai')) {
     candidate = 'ai-claude';
-  } else if (source.indexOf('gemini.google.com') !== -1) {
+  } else if (matches('grok.com')) {
+    candidate = 'ai-grok';
+  } else if (matches('gemini.google.com')) {
     candidate = 'ai-gemini';
-  } else if (source.indexOf('search.naver.com') !== -1) {
+  } else if (matches('search.naver.com')) {
     candidate = 'seo-naver';
-  } else if (host.indexOf('google.') !== -1 || utm === 'google') {
+  } else if (googleSearchHost(host) || utm === 'google') {
     candidate = 'seo-google';
   }
   if (!candidate || !Object.prototype.hasOwnProperty.call(referrers, candidate)) return null;
