@@ -23,7 +23,7 @@ function googleSearchHost(host) {
   return suffixes.includes(match[1]);
 }
 
-function detectedCampaign(search, referrer, referrers) {
+function detectedSource(search, referrer, referrers) {
   if (!referrers) return null;
   var params = new URLSearchParams(search);
   var utm = (params.get('utm_source') || '').toLowerCase();
@@ -60,7 +60,12 @@ function detectedCampaign(search, referrer, referrers) {
     candidate = 'seo-google';
   }
   if (!candidate || !Object.prototype.hasOwnProperty.call(referrers, candidate)) return null;
-  return referrers[candidate];
+  return candidate;
+}
+
+function detectedCampaign(search, referrer, referrers) {
+  var source = detectedSource(search, referrer, referrers);
+  return source && referrers[source];
 }
 
 function tagStoreLinks(links, campaign, preserveGuideCampaign) {
@@ -117,13 +122,16 @@ function initDialReferrer() {
     } catch (e) {}
   }
   if (!campaign) {
-    campaign = detectedCampaign(window.location.search, document.referrer || '', referrers);
-    if (campaign) {
+    var source = detectedSource(window.location.search, document.referrer || '', referrers);
+    if (source) {
+      campaign = referrers[source];
       preserveGuide = campaign.indexOf('seo-') === 0;
       if (!preserveGuide) {
         try {
           window.sessionStorage.setItem(storageKey, campaign);
-        } catch (e) {}
+        } catch (e) {
+          carryDialSource(source);
+        }
       }
     }
   }

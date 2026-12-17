@@ -221,9 +221,7 @@ test('Instagram reaches the Store via a guide and a linked Dial article', async 
   );
 });
 
-test('blocked storage carries only the approved Instagram source across Brazilian guides', async ({
-  page,
-}) => {
+async function blockSessionStorage(page) {
   await page.addInitScript(() =>
     Object.defineProperty(window, 'sessionStorage', {
       get() {
@@ -231,6 +229,39 @@ test('blocked storage carries only the approved Instagram source across Brazilia
       },
     }),
   );
+}
+
+test('blocked storage carries Instagram through the inline English missed-dose article', async ({
+  page,
+}) => {
+  await blockSessionStorage(page);
+  await page.goto('/pt/dial/missed-dose/?from=ig-br&extra=private');
+  const article = '/blog/2026/missed-glp-1-dose-what-to-record/';
+  await page.locator(`main a[href*="${article}"]`).click();
+  await page.waitForURL(article + '?from=ig-br');
+  await expectCampaign(
+    await page.locator(storeLinkSelector).evaluateAll((nodes) => nodes.map((node) => node.href)),
+    'ig-br',
+  );
+});
+
+test('blocked storage carries detected Grok traffic but leaves search visits on guide campaigns', async ({
+  page,
+}) => {
+  await blockSessionStorage(page);
+  const guide = '/pt/dial/import-dose-history/';
+  await expectCampaign(await storeHrefs(page, guide, 'https://google.com.br/'), 'g-br');
+  await followFooter(page, '/pt/dial/medication-log/', 'g-br');
+  expect(new URL(page.url()).search).toBe('');
+  await page.goto(guide + '?extra=private', { referer: 'https://grok.com/chat/private' });
+  await followFooter(page, '/pt/dial/medication-log/', 'ai-grok');
+  expect(new URL(page.url()).search).toBe('?from=ai-grok');
+});
+
+test('blocked storage carries only the approved Instagram source across Brazilian guides', async ({
+  page,
+}) => {
+  await blockSessionStorage(page);
   await page.goto('/pt/dial/?from=ig-br&extra=private');
   await expect(page.locator('footer a[href="/"]')).toHaveCount(1);
   await followFooter(page, '/pt/dial/import-dose-history/', 'ig-br');
