@@ -1,7 +1,7 @@
 cs:
   page_label: "Právní informace"
   h1: "Zásady ochrany osobních údajů"
-  effective: "Datum účinnosti: 15. prosince 2026"
+  effective: "Datum účinnosti: 16. prosince 2026"
   notice_before: ""
   notice_link: "Anglická verze"
   notice_after: "je závazný text těchto zásad. Tato stránka je poskytnuta pro pohodlí."
@@ -14,12 +14,7 @@ cs:
     - heading: "Jaké informace Aplikace získává a jak se používají?"
       paragraphs:
         - "Aplikace neodesílá vaše záznamy Dial Poskytovateli služby. Registrace u Zentsu není nutná. Léky, dávky, místa vpichu, plány připomínek, zásoby a historie nežádoucích účinků z kompatibilního souboru, který se rozhodnete importovat, se ukládají na zařízení. Poskytovatel služby je neshromažďuje, nepřijímá a nemá způsob, jak je vidět."
-    - heading: "Statistiky používání"
-      paragraphs:
-        - "Ve verzích pro iPhone s touto funkcí odesílá Dial hlášení společnosti Zentsu jen tehdy, když při prvním nastavení souhlasíte se sdílením nebo ho zapnete v nastavení aplikace Dial. Sdílení pokračuje, dokud ho v nastavení nevypnete. To můžete udělat kdykoli. Dial neplánuje odesílání na pozadí."
-        - "V prvním období počítáme udělené souhlasy a dokončená úvodní nastavení. Zjišťujeme také, zda se Dial používal sedmý den po udělení souhlasu (podle UTC). V dalších obdobích počítáme návraty do aplikace. Zvlášť počítáme zobrazení nabídky Dial Pro a přehledu tarifů, dostupnost bezplatné zkoušky, pokusy o nákup, zrušení, chyby a potvrzená zahájení zkušební doby a nákupy. Každý typ události se hlásí nejvýše jednou za období."
-        - "Hlášení obsahuje pouze název události, datum začátku aktuálního období (UTC) a skupinu. Ta rozlišuje souhlas při prvním nastavení, souhlas v nastavení aplikace a pozdější období používání. V dalších obdobích se původní datum souhlasu neposílá a souhlas se znovu nezapočítává. Hlášení neobsahuje identifikátory uživatele ani instalace, léky, záznamy, fotky, zdravotní údaje včetně dat z HealthKit, kódy produktů, účtenky ani ceny. Hlášení neslouží ke sledování pro reklamní účely."
-        - "Cloudflare zpracovává vaši IP adresu kvůli doručení přes HTTPS a ochraně před zneužitím. Počítadlo neukládá IP adresy ani protokoly požadavků. Uchovává jen součty podle těchto tří údajů nejdéle 90 dnů od začátku každého období. Cloudflare může záložní kopie součtů uchovat až dalších 30 dnů. Jednotlivé příspěvky nelze rozlišit ani smazat."
+        - "Dial neposílá společnosti Zentsu statistiky používání ani nákupů."
     - heading: "Kde se ukládají hlavní záznamy?"
       paragraphs:
         - "Záznamy léků, dávek, míst vpichu, připomínek, zásob a importovaných nežádoucích účinků se ukládají na zařízení. Dial má v Nastavení také ovládací prvek „Sync with iCloud“. Když je zapnutý a iCloud je dostupný, tyto záznamy mohou používat službu CloudKit společnosti Apple a soukromou databázi vázanou na váš Apple Account. Zentsu nemá kopii těchto záznamů a nemůže je číst ani obnovit."
@@ -47,7 +42,7 @@ cs:
         - "Protože Aplikace neodesílá záznamy Dial Poskytovateli služby, Poskytovatel služby nemá takové záznamy, které by mohl sdílet s třetími stranami. Volitelné nákupy a předplatné Dial Pro zpracovává Apple přes StoreKit. Poskytovatel služby z těchto transakcí nedostává údaje o platební kartě."
     - heading: "Jaká mám práva na odhlášení a jak data smažu?"
       paragraphs:
-        - "Odinstalováním aplikace Dial se odesílání zastaví. Dosavadní součty se nezmění. Smazání záznamu ho odebere z aktivního úložiště Dial. Když je v aplikaci zapnuté iCloud, smazání se může projevit v soukromé databázi CloudKit připojené k vašemu Apple Account. Ovládací prvek můžete v nastavení Dial vypnout. Oprávnění Dial pro Zdraví můžete kdykoli změnit v aplikaci Zdraví nebo v Nastavení. Hmotnosti, které Dial uložil do Zdraví, si v aplikaci Zdraví můžete zobrazit i smazat. Když je synchronizace hmotnosti se Zdravím zapnutá a v Dial smažete hmotnost, kterou jste v něm zadali, Dial smaže i kopii, kterou uložil do Zdraví. Fotky pokroku lze smazat v Dial."
+        - "Veškeré ukládání informací Aplikací zastavíte jejím smazáním. Můžete použít standardní odinstalaci zařízení nebo obchodu. Smazání záznamu ho odebere z aktivního úložiště Dial. Když je v aplikaci zapnuté iCloud, smazání se může projevit v soukromé databázi CloudKit připojené k vašemu Apple Account. Ovládací prvek můžete v nastavení Dial vypnout. Oprávnění Dial pro Zdraví můžete kdykoli změnit v aplikaci Zdraví nebo v Nastavení. Hmotnosti, které Dial uložil do Zdraví, si v aplikaci Zdraví můžete zobrazit i smazat. Když je synchronizace hmotnosti se Zdravím zapnutá a v Dial smažete hmotnost, kterou jste v něm zadali, Dial smaže i kopii, kterou uložil do Zdraví. Fotky pokroku lze smazat v Dial."
     - heading: "Děti"
       paragraphs:
         - "Aplikace se vědomě nepoužívá k získávání dat od dětí mladších 13 let ani k marketingu vůči nim."
@@ -67,7 +62,7 @@ cs:
         - "Tyto zásady se mohou čas od času aktualizovat z jakéhokoli důvodu. Poskytovatel služby vás o změnách informuje aktualizací této stránky. Pravidelně je kontrolujte, protože další používání se považuje za souhlas se všemi změnami."
     - heading: "Váš souhlas"
       paragraphs:
-        - "Používáním aplikace Dial sdílení statistik nezapnete. Je k němu třeba zvláštní souhlas."
+        - "Používáním Aplikace souhlasíte se zpracováním informací podle těchto zásad ochrany osobních údajů nyní i v podobě, kterou je Poskytovatel služby změní."
     - heading: "Kontakt"
       paragraphs:
         []
@@ -77,7 +72,7 @@ cs:
 pl:
   page_label: "Informacje prawne"
   h1: "Polityka prywatności"
-  effective: "Data wejścia w życie: 15 grudnia 2026"
+  effective: "Data wejścia w życie: 16 grudnia 2026"
   notice_before: ""
   notice_link: "Angielska wersja"
   notice_after: "jest wiążąca. To tłumaczenie jest pomocą."
@@ -90,12 +85,7 @@ pl:
     - heading: "Jakie informacje Aplikacja uzyskuje i jak są używane?"
       paragraphs:
         - "Aplikacja nie wysyła zapisów Dial do Dostawcy usługi. Rejestracja w Zentsu nie jest wymagana. Leki, dawki, miejsca wstrzyknięć, harmonogramy przypomnień, zapasy oraz historia działań niepożądanych ze zgodnego pliku, który Państwo zdecydują się zaimportować, są przechowywane na urządzeniu. Dostawca usługi ich nie zbiera, nie otrzymuje i nie ma sposobu, by je zobaczyć."
-    - heading: "Statystyki użycia"
-      paragraphs:
-        - "W wersjach na iPhone’a z tą funkcją Dial wysyła raporty do Zentsu dopiero po wyrażeniu zgody podczas wstępnej konfiguracji lub włączeniu udostępniania w ustawieniach aplikacji. Wysyłanie trwa do momentu wyłączenia udostępniania w ustawieniach. Można to zrobić w każdej chwili. Dial nie planuje wysyłki w tle."
-        - "W pierwszym okresie liczymy udzielone zgody i ukończone konfiguracje. Sprawdzamy też, czy aplikacja Dial była używana siódmego dnia po wyrażeniu zgody (według UTC). W kolejnych okresach liczymy powroty do aplikacji. Osobno liczymy wyświetlenia oferty Dial Pro i listy planów, przypadki dostępności bezpłatnego okresu próbnego, próby zakupu, anulowania, błędy oraz potwierdzone rozpoczęcia okresu próbnego i zakupy. Każdy rodzaj zdarzenia jest zgłaszany najwyżej raz na okres."
-        - "Raport zawiera tylko nazwę zdarzenia, datę rozpoczęcia bieżącego okresu (UTC) oraz grupę. Grupa wskazuje na zgodę podczas konfiguracji, zgodę w ustawieniach lub późniejszy okres korzystania z aplikacji. W kolejnych okresach nie przesyłamy pierwotnej daty zgody ani nie liczymy zgody ponownie. Raport nie zawiera identyfikatorów użytkownika i instalacji, leków, wpisów, zdjęć, danych zdrowotnych, w tym z HealthKit, kodów produktów, paragonów ani cen. Nie służy do śledzenia w celach reklamowych."
-        - "Cloudflare przetwarza adres IP, aby dostarczać raporty przez HTTPS i zapobiegać nadużyciom. Licznik nie zapisuje adresów IP ani dzienników żądań. Przechowuje jedynie sumy według tych trzech pól do 90 dni od początku każdego okresu. Cloudflare może przechowywać kopie zapasowe tych sum przez maksymalnie 30 kolejnych dni. Pojedynczego zgłoszenia nie można wyodrębnić ani usunąć."
+        - "Dial nie wysyła do Zentsu statystyk korzystania z aplikacji ani zakupów."
     - heading: "Gdzie są przechowywane główne zapisy?"
       paragraphs:
         - "Zapisy leków, dawek, miejsc wstrzyknięć, przypomnień, zapasów i zaimportowanych działań niepożądanych są przechowywane na urządzeniu. Dial ma w Ustawieniach także sterowanie „Sync with iCloud”. Gdy jest włączone i iCloud jest dostępny, te zapisy mogą używać CloudKit Apple i prywatnej bazy powiązanej z Państwa kontem Apple. Zentsu nie ma kopii tych wpisów i nie może ich odczytać ani odzyskać."
@@ -123,7 +113,7 @@ pl:
         - "Ponieważ Aplikacja nie wysyła zapisów Dial do Dostawcy usługi, Dostawca usługi nie ma takich zapisów, które mógłby udostępnić stronom trzecim. Opcjonalne zakupy i subskrypcje Dial Pro przetwarza Apple przez StoreKit. Dostawca usługi nie otrzymuje z tych transakcji danych karty płatniczej."
     - heading: "Jakie mam prawa rezygnacji i jak usunąć dane?"
       paragraphs:
-        - "Odinstalowanie aplikacji Dial zatrzymuje wysyłanie raportów. Dotychczasowe sumy pozostają bez zmian. Usunięcie wpisu usuwa go z aktywnego magazynu Dial. Gdy sterowanie iCloud w aplikacji jest włączone, usunięcie może się odzwierciedlić w prywatnej bazie CloudKit powiązanej z Państwa kontem Apple. Sterowanie można wyłączyć w ustawieniach Dial. Uprawnienia Dial w Zdrowiu można w każdej chwili zmienić w aplikacji Zdrowie lub w Ustawieniach. Pomiary wagi zapisane przez Dial w Zdrowiu można przejrzeć i usunąć w aplikacji Zdrowie. Gdy synchronizacja wagi ze Zdrowiem jest włączona, usunięcie w Dial wpisu wagi dodanego w Dial usuwa też kopię, którą Dial zapisał w Zdrowiu. Zdjęcia postępów można usunąć w Dial."
+        - "Wszelkie przechowywanie informacji przez Aplikację zatrzymują Państwo, usuwając ją. Można użyć standardowego odinstalowania urządzenia lub sklepu. Usunięcie wpisu usuwa go z aktywnego magazynu Dial. Gdy sterowanie iCloud w aplikacji jest włączone, usunięcie może się odzwierciedlić w prywatnej bazie CloudKit powiązanej z Państwa kontem Apple. Sterowanie można wyłączyć w ustawieniach Dial. Uprawnienia Dial w Zdrowiu można w każdej chwili zmienić w aplikacji Zdrowie lub w Ustawieniach. Pomiary wagi zapisane przez Dial w Zdrowiu można przejrzeć i usunąć w aplikacji Zdrowie. Gdy synchronizacja wagi ze Zdrowiem jest włączona, usunięcie w Dial wpisu wagi dodanego w Dial usuwa też kopię, którą Dial zapisał w Zdrowiu. Zdjęcia postępów można usunąć w Dial."
     - heading: "Dzieci"
       paragraphs:
         - "Aplikacja nie jest świadomie używana do pozyskiwania danych od dzieci poniżej 13. roku życia ani do marketingu wobec nich."
@@ -143,7 +133,7 @@ pl:
         - "Niniejsza polityka może być od czasu do czasu aktualizowana z dowolnego powodu. Dostawca usługi informuje o zmianach, aktualizując tę stronę. Prosimy czytać ją regularnie, bo dalsze korzystanie uważa się za zgodę na wszystkie zmiany."
     - heading: "Państwa zgoda"
       paragraphs:
-        - "Samo korzystanie z aplikacji Dial nie włącza udostępniania statystyk. Wymaga ono odrębnej zgody."
+        - "Korzystając z Aplikacji, wyrażają Państwo zgodę na przetwarzanie informacji zgodnie z niniejszą polityką prywatności teraz i w postaci, w jakiej zmieni ją Dostawca usługi."
     - heading: "Kontakt"
       paragraphs:
         []
@@ -153,7 +143,7 @@ pl:
 da:
   page_label: "Juridisk"
   h1: "Privatlivspolitik"
-  effective: "Ikrafttrædelsesdato: 15. december 2026"
+  effective: "Ikrafttrædelsesdato: 16. december 2026"
   notice_before: ""
   notice_link: "Den engelske version"
   notice_after: "er den gældende tekst. Denne oversættelse er til orientering."
@@ -166,12 +156,7 @@ da:
     - heading: "Hvilke oplysninger indhenter Applikationen, og hvordan bruges de?"
       paragraphs:
         - "Applikationen sender ikke dine Dial-poster til Tjenesteudbyderen. Registrering hos Zentsu er ikke påkrævet. Lægemidler, doser, injektionssteder, påmindelsesplaner, lagerposter og bivirkningshistorik fra en kompatibel fil, du vælger at importere, gemmes på enheden. Tjenesteudbyderen indsamler ikke, modtager ikke og har ingen måde at se disse poster."
-    - heading: "Brugsstatistik"
-      paragraphs:
-        - "I iPhone-versioner med denne funktion sender Dial kun rapporter til Zentsu, hvis du siger ja til deling under opsætningen eller slår deling til i Dials indstillinger. Delingen fortsætter, indtil du slår den fra i indstillingerne. Det kan du gøre når som helst. Dial planlægger ikke overførsler i baggrunden."
-        - "I den første periode tæller vi samtykker og gennemførte opsætninger. Vi registrerer også, om Dial er aktiv på den UTC-dato, der ligger syv dage efter samtykket. I senere perioder tæller vi, om du vender tilbage til Dial. Vi tæller visninger af Dial Pro-tilbuddet og de forskellige planer hver for sig. Vi tæller også, hvor ofte en gratis prøveperiode er tilgængelig, samt købsforsøg, annulleringer, fejl og bekræftede køb og starter på prøveperioder. Hver type hændelse rapporteres højst én gang pr. periode."
-        - "Hver rapport indeholder kun hændelsens navn, startdatoen for den aktuelle periode (UTC) og en gruppe. Gruppen angiver samtykke under opsætningen, samtykke i indstillingerne eller en senere brugsperiode. I senere perioder sender Dial ikke den oprindelige dato og tæller ikke samtykket igen. Bruger- og installations-id’er, medicin, poster, fotos, sundhedsdata inklusive HealthKit, produktkoder, kvitteringer og priser er udeladt. Vi bruger ikke rapporterne til annoncesporing."
-        - "Cloudflare behandler din IP-adresse for at levere rapporterne via HTTPS og forebygge misbrug. Tælleren gemmer hverken IP-adresser eller logfiler over anmodninger. Den gemmer kun totaler fordelt på de tre felter i op til 90 dage fra starten af hver periode. Cloudflare kan gemme sikkerhedskopier af totalerne i op til 30 dage mere. Vi kan ikke udskille eller slette enkelte bidrag."
+        - "Dial sender ikke statistik om brug eller køb til Zentsu."
     - heading: "Hvor gemmes mine kerneposter?"
       paragraphs:
         - "Dine poster om lægemiddel, dosis, injektionssted, påmindelse, lager og importerede bivirkninger gemmes på enheden. Dial har også en „Sync with iCloud“-kontrol i Indstillinger. Når den er slået til, og iCloud er tilgængelig, kan disse poster bruge Apples CloudKit og den private database knyttet til din Apple-konto. Zentsu har ingen kopi af disse poster og kan hverken læse eller gendanne dem."
@@ -199,7 +184,7 @@ da:
         - "Da Applikationen ikke sender Dial-poster til Tjenesteudbyderen, har Tjenesteudbyderen ingen sådanne poster at dele med tredjeparter. Valgfrie Dial Pro-køb og -abonnementer behandles af Apple via StoreKit. Tjenesteudbyderen modtager ingen betalingskortoplysninger fra de transaktioner."
     - heading: "Hvilke fravalg har jeg, og hvordan sletter jeg mine data?"
       paragraphs:
-        - "Hvis du sletter Dial, stopper indberetningerne. De hidtidige tal ændres ikke. Sletning af en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slået til, kan sletningen slå igennem i den private CloudKit-database knyttet til din Apple-konto. Du kan slå kontrollen fra i Dial-indstillinger. Du kan til enhver tid ændre Dials tilladelser til Sundhed i appen Sundhed eller i Indstillinger. Vægte, som Dial har gemt i Sundhed, kan du se og slette i appen Sundhed. Hvis du sletter en vægt, du har registreret i Dial, mens synkronisering af vægt med Sundhed er slået til, sletter Dial også den kopi, den har gemt i Sundhed. Udviklingsfotos kan slettes i Dial."
+        - "Du kan stoppe al lagring af oplysninger ved at slette Applikationen. Brug den almindelige afinstallation på enheden eller i butikken. Sletning af en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slået til, kan sletningen slå igennem i den private CloudKit-database knyttet til din Apple-konto. Du kan slå kontrollen fra i Dial-indstillinger. Du kan til enhver tid ændre Dials tilladelser til Sundhed i appen Sundhed eller i Indstillinger. Vægte, som Dial har gemt i Sundhed, kan du se og slette i appen Sundhed. Hvis du sletter en vægt, du har registreret i Dial, mens synkronisering af vægt med Sundhed er slået til, sletter Dial også den kopi, den har gemt i Sundhed. Udviklingsfotos kan slettes i Dial."
     - heading: "Børn"
       paragraphs:
         - "Applikationen bruges ikke bevidst til at indhente data fra eller markedsføre til børn under 13 år."
@@ -219,7 +204,7 @@ da:
         - "Denne privatlivspolitik kan opdateres fra tid til anden af enhver grund. Tjenesteudbyderen underretter dig om ændringer ved at opdatere denne side. Du bør læse politikken jævnligt, da fortsat brug anses for godkendelse af alle ændringer."
     - heading: "Dit samtykke"
       paragraphs:
-        - "Brug af Dial slår ikke deling af statistik til. Det kræver dit særskilte samtykke."
+        - "Ved at bruge Applikationen samtykker du i behandlingen af dine oplysninger som beskrevet i denne privatlivspolitik nu og som ændret af Tjenesteudbyderen."
     - heading: "Kontakt os"
       paragraphs:
         []
@@ -229,7 +214,7 @@ da:
 "no":
   page_label: "Juridisk"
   h1: "Personvernerklæring"
-  effective: "Ikrafttredelsesdato: 15. desember 2026"
+  effective: "Ikrafttredelsesdato: 16. desember 2026"
   notice_before: ""
   notice_link: "Den engelske versjonen"
   notice_after: "er den offisielle teksten i denne erklæringen. Denne siden er til orientering."
@@ -242,12 +227,7 @@ da:
     - heading: "Hvilke opplysninger innhenter Applikasjonen, og hvordan brukes de?"
       paragraphs:
         - "Applikasjonen sender ikke Dial-postene dine til Tjenesteleverandøren. Registrering hos Zentsu er ikke påkrevd. Legemidler, doser, injeksjonssteder, påminnelsesplaner, lagerposter og bivirkningshistorikk fra en kompatibel fil du velger å importere, lagres på enheten. Tjenesteleverandøren samler ikke inn, mottar ikke og har ingen måte å se disse postene."
-    - heading: "Bruksstatistikk"
-      paragraphs:
-        - "I iPhone-versjoner med denne funksjonen sender Dial bare rapporter til Zentsu hvis du samtykker under oppsettet eller slår på deling i innstillingene i Dial. Delingen fortsetter til du slår den av i innstillingene. Det kan du gjøre når som helst. Dial planlegger ikke opplastinger i bakgrunnen."
-        - "I den første perioden teller vi samtykker og fullførte oppsett. Vi registrerer også om Dial er aktiv på UTC-datoen sju dager etter samtykket. I senere perioder teller vi om du kommer tilbake til Dial. Vi teller visninger av Dial Pro-tilbudet og prisalternativene hver for seg. Vi teller også hvor ofte en gratis prøveperiode er tilgjengelig, kjøpsforsøk, avbrudd, feil og bekreftede kjøp og oppstarter av prøveperioder. Hver type hendelse rapporteres høyst én gang per periode."
-        - "Hver rapport inneholder bare navnet på hendelsen, startdatoen for den gjeldende perioden (UTC) og en gruppe. Gruppen angir samtykke under oppsettet, samtykke i innstillingene eller en senere bruksperiode. I senere perioder sender ikke Dial den opprinnelige datoen eller teller samtykket på nytt. Bruker- og installasjons-ID-er, legemidler, oppføringer, bilder, helsedata inkludert HealthKit, produktkoder, kvitteringer og priser er utelatt. Vi bruker ikke rapportene til annonsesporing."
-        - "Cloudflare behandler IP-adressen din for å levere rapportene via HTTPS og forebygge misbruk. Telleren lagrer verken IP-adresser eller forespørselslogger. Den lagrer bare summer gruppert etter de tre feltene i opptil 90 dager fra starten av hver periode. Cloudflare kan beholde sikkerhetskopier av summene i opptil 30 dager til. Enkeltbidrag kan ikke skilles ut eller slettes."
+        - "Dial sender ikke statistikk om bruk eller kjøp til Zentsu."
     - heading: "Hvor lagres kjernepostene mine?"
       paragraphs:
         - "Postene dine om legemiddel, dose, injeksjonssted, påminnelse, lager og importerte bivirkninger lagres på enheten. Dial har også en «Sync with iCloud»-kontroll i Innstillinger. Når den er slått på, og iCloud er tilgjengelig, kan disse postene bruke Apples CloudKit og den private databasen knyttet til Apple-kontoen din. Zentsu har ingen kopi av disse oppføringene og kan verken lese eller gjenopprette dem."
@@ -275,7 +255,7 @@ da:
         - "Siden Applikasjonen ikke sender Dial-poster til Tjenesteleverandøren, har Tjenesteleverandøren ingen slike poster å dele med tredjeparter. Valgfrie Dial Pro-kjøp og -abonnementer behandles av Apple via StoreKit. Tjenesteleverandøren mottar ingen betalingskortopplysninger fra de transaksjonene."
     - heading: "Hvilke reservasjonsrettigheter har jeg, og hvordan sletter jeg dataene mine?"
       paragraphs:
-        - "Hvis du sletter Dial, stopper innsendingen. Tidligere summer endres ikke. Sletting av en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slått på, kan slettingen speiles i den private CloudKit-databasen knyttet til Apple-kontoen din. Du kan slå kontrollen av i Dial-innstillingene. Du kan når som helst endre Dials tillatelser for Helse i Helse-appen eller i Innstillinger. Vekter som Dial har lagret i Helse, kan du se og slette i Helse-appen. Sletter du en vekt du har ført i Dial mens synkronisering av vekt med Helse er på, sletter Dial også kopien den lagret i Helse. Fremgangsfoto kan slettes i Dial."
+        - "Du kan stanse all lagring av opplysninger ved å slette Applikasjonen. Bruk den vanlige avinstallasjonen på enheten eller i butikken. Sletting av en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slått på, kan slettingen speiles i den private CloudKit-databasen knyttet til Apple-kontoen din. Du kan slå kontrollen av i Dial-innstillingene. Du kan når som helst endre Dials tillatelser for Helse i Helse-appen eller i Innstillinger. Vekter som Dial har lagret i Helse, kan du se og slette i Helse-appen. Sletter du en vekt du har ført i Dial mens synkronisering av vekt med Helse er på, sletter Dial også kopien den lagret i Helse. Fremgangsfoto kan slettes i Dial."
     - heading: "Barn"
       paragraphs:
         - "Applikasjonen brukes ikke bevisst til å innhente data fra eller markedsføre mot barn under 13 år."
@@ -295,7 +275,7 @@ da:
         - "Denne personvernerklæringen kan oppdateres fra tid til annen av enhver grunn. Tjenesteleverandøren underretter deg om endringer ved å oppdatere denne siden. Du bør lese erklæringen jevnlig, da fortsatt bruk anses som godkjenning av alle endringer."
     - heading: "Ditt samtykke"
       paragraphs:
-        - "Du slår ikke på deling av statistikk ved å bruke Dial. Det krever eget samtykke."
+        - "Ved å bruke Applikasjonen samtykker du i behandlingen av opplysningene dine som beskrevet i denne personvernerklæringen nå og som endret av Tjenesteleverandøren."
     - heading: "Kontakt oss"
       paragraphs:
         []
@@ -305,7 +285,7 @@ da:
 el:
   page_label: "Νομικά"
   h1: "Πολιτική απορρήτου"
-  effective: "Ημερομηνία ισχύος: 15 Δεκεμβρίου 2026"
+  effective: "Ημερομηνία ισχύος: 16 Δεκεμβρίου 2026"
   notice_before: ""
   notice_link: "Η αγγλική έκδοση"
   notice_after: "είναι το επίσημο κείμενο αυτής της πολιτικής. Η σελίδα παρέχεται για διευκόλυνση."
@@ -318,12 +298,7 @@ el:
     - heading: "Ποιες πληροφορίες λαμβάνει η Εφαρμογή και πώς χρησιμοποιούνται;"
       paragraphs:
         - "Η Εφαρμογή δεν στέλνει τις εγγραφές Dial στον Πάροχο υπηρεσίας. Δεν απαιτείται εγγραφή στη Zentsu. Φάρμακα, δόσεις, σημεία ένεσης, προγράμματα υπενθυμίσεων, απόθεμα και ιστορικό ανεπιθύμητων ενεργειών από συμβατό αρχείο που επιλέγετε να εισαγάγετε αποθηκεύονται στη συσκευή. Ο Πάροχος υπηρεσίας δεν τα συλλέγει, δεν τα λαμβάνει και δεν έχει τρόπο να τα δει."
-    - heading: "Στατιστικά χρήσης"
-      paragraphs:
-        - "Στις εκδόσεις για iPhone με αυτή τη δυνατότητα, το Dial στέλνει αναφορές στη Zentsu μόνο αν συναινέσετε κατά την αρχική διαμόρφωση ή ενεργοποιήσετε την κοινοποίηση στις ρυθμίσεις του Dial. Η κοινοποίηση συνεχίζεται μέχρι να την απενεργοποιήσετε στις ρυθμίσεις, όποτε θέλετε. Το Dial δεν προγραμματίζει αποστολές στο παρασκήνιο."
-        - "Την πρώτη περίοδο μετράμε τις συγκαταθέσεις και τις ολοκληρώσεις της διαμόρφωσης. Ελέγχουμε επίσης αν το Dial ήταν ενεργό επτά ημέρες μετά τη συγκατάθεση (ημερομηνία UTC). Στις επόμενες περιόδους μετράμε τις επιστροφές στο Dial. Μετράμε χωριστά τις προβολές της προσφοράς Dial Pro και των προγραμμάτων, τη διαθεσιμότητα δωρεάν δοκιμής, προσπάθειες αγοράς, ακυρώσεις, σφάλματα και επιβεβαιωμένες ενάρξεις δοκιμής ή αγορές. Κάθε τύπος συμβάντος αναφέρεται το πολύ μία φορά ανά περίοδο."
-        - "Κάθε αναφορά περιέχει μόνο το όνομα συμβάντος, την ημερομηνία έναρξης της τρέχουσας περιόδου (UTC) και μια κατηγορία. Η κατηγορία διακρίνει τη συγκατάθεση κατά τη διαμόρφωση, τη συγκατάθεση στις ρυθμίσεις ή μια μεταγενέστερη περίοδο χρήσης. Στις επόμενες περιόδους δεν αποστέλλεται η αρχική ημερομηνία ούτε μετράμε νέα συγκατάθεση. Εξαιρούνται αναγνωριστικά χρήστη και εγκατάστασης, φάρμακα, εγγραφές, φωτογραφίες, δεδομένα υγείας και HealthKit, κωδικοί προϊόντων, αποδείξεις και τιμές. Δεν χρησιμοποιούμε τις αναφορές για διαφημιστική παρακολούθηση."
-        - "Η Cloudflare επεξεργάζεται τη διεύθυνση IP για παράδοση μέσω HTTPS και αποτροπή κατάχρησης. Ο μετρητής δεν αποθηκεύει διευθύνσεις IP ή αρχεία καταγραφής αιτημάτων. Διατηρεί μόνο σύνολα ανά συνδυασμό των τριών πεδίων έως 90 ημέρες από την έναρξη κάθε περιόδου. Η Cloudflare μπορεί να κρατά αντίγραφα ασφαλείας των συνόλων για έως 30 επιπλέον ημέρες. Δεν μπορούμε να απομονώσουμε ή να διαγράψουμε μεμονωμένες συνεισφορές."
+        - "Το Dial δεν στέλνει στη Zentsu στατιστικά στοιχεία για τη χρήση της εφαρμογής ή τις αγορές."
     - heading: "Πού αποθηκεύονται οι βασικές εγγραφές;"
       paragraphs:
         - "Οι εγγραφές φαρμάκου, δόσης, σημείου ένεσης, υπενθύμισης, αποθέματος και εισαγμένων ανεπιθύμητων ενεργειών αποθηκεύονται στη συσκευή. Το Dial έχει επίσης διακόπτη «Sync with iCloud» στις Ρυθμίσεις. Όταν είναι ενεργός και το iCloud διαθέσιμο, αυτές οι εγγραφές μπορούν να χρησιμοποιούν το CloudKit της Apple και την ιδιωτική βάση του λογαριασμού Apple σας. Η Zentsu δεν έχει αντίγραφο αυτών των εγγραφών και δεν μπορεί να τις διαβάσει ή να τις επαναφέρει."
@@ -351,7 +326,7 @@ el:
         - "Επειδή η Εφαρμογή δεν στέλνει εγγραφές Dial στον Πάροχο υπηρεσίας, ο Πάροχος υπηρεσίας δεν έχει τέτοιες εγγραφές να μοιραστεί με τρίτους. Προαιρετικές αγορές και συνδρομές Dial Pro τις επεξεργάζεται η Apple μέσω StoreKit. Ο Πάροχος υπηρεσίας δεν λαμβάνει στοιχεία κάρτας πληρωμής από αυτές τις συναλλαγές."
     - heading: "Ποια δικαιώματα εξαίρεσης έχω και πώς διαγράφω τα δεδομένα;"
       paragraphs:
-        - "Η απεγκατάσταση του Dial σταματά την αποστολή αναφορών. Τα προηγούμενα σύνολα δεν αλλάζουν. Η διαγραφή εγγραφής την αφαιρεί από την ενεργή αποθήκευση του Dial. Όταν ο διακόπτης iCloud στην εφαρμογή είναι ενεργός, η διαγραφή μπορεί να εφαρμοστεί στην ιδιωτική βάση CloudKit του λογαριασμού Apple. Μπορείτε να απενεργοποιήσετε τον διακόπτη στις ρυθμίσεις Dial. Μπορείτε να αλλάξετε οποτεδήποτε τις άδειες του Dial για την Υγεία στην εφαρμογή Υγεία ή στις Ρυθμίσεις. Τις τιμές βάρους που αποθήκευσε το Dial στην Υγεία μπορείτε να τις δείτε και να τις διαγράψετε στην εφαρμογή Υγεία. Αν διαγράψετε στο Dial ένα βάρος που καταχωρίσατε σε αυτό ενώ ο συγχρονισμός βάρους με την Υγεία είναι ενεργός, το Dial διαγράφει και το αντίγραφο που αποθήκευσε στην Υγεία. Οι φωτογραφίες προόδου μπορούν να διαγραφούν στο Dial."
+        - "Σταματάτε κάθε αποθήκευση πληροφοριών από την Εφαρμογή διαγράφοντάς την. Χρησιμοποιήστε την τυπική απεγκατάσταση της συσκευής ή του καταστήματος. Η διαγραφή εγγραφής την αφαιρεί από την ενεργή αποθήκευση του Dial. Όταν ο διακόπτης iCloud στην εφαρμογή είναι ενεργός, η διαγραφή μπορεί να εφαρμοστεί στην ιδιωτική βάση CloudKit του λογαριασμού Apple. Μπορείτε να απενεργοποιήσετε τον διακόπτη στις ρυθμίσεις Dial. Μπορείτε να αλλάξετε οποτεδήποτε τις άδειες του Dial για την Υγεία στην εφαρμογή Υγεία ή στις Ρυθμίσεις. Τις τιμές βάρους που αποθήκευσε το Dial στην Υγεία μπορείτε να τις δείτε και να τις διαγράψετε στην εφαρμογή Υγεία. Αν διαγράψετε στο Dial ένα βάρος που καταχωρίσατε σε αυτό ενώ ο συγχρονισμός βάρους με την Υγεία είναι ενεργός, το Dial διαγράφει και το αντίγραφο που αποθήκευσε στην Υγεία. Οι φωτογραφίες προόδου μπορούν να διαγραφούν στο Dial."
     - heading: "Παιδιά"
       paragraphs:
         - "Η Εφαρμογή δεν χρησιμοποιείται εν γνώσει μας για συλλογή δεδομένων από παιδιά κάτω των 13 ετών ούτε για διαφήμιση προς αυτά."
@@ -371,7 +346,7 @@ el:
         - "Αυτή η πολιτική απορρήτου μπορεί να ενημερώνεται κατά καιρούς για οποιονδήποτε λόγο. Ο Πάροχος υπηρεσίας σάς ειδοποιεί για τις αλλαγές ενημερώνοντας αυτή τη σελίδα. Να την συμβουλεύεστε τακτικά, γιατί η συνεχιζόμενη χρήση θεωρείται έγκριση όλων των αλλαγών."
     - heading: "Η συναίνεσή σας"
       paragraphs:
-        - "Η χρήση του Dial δεν ενεργοποιεί την κοινοποίηση στατιστικών. Απαιτείται ξεχωριστή συγκατάθεση."
+        - "Χρησιμοποιώντας την Εφαρμογή συναινείτε στην επεξεργασία των πληροφοριών σας όπως περιγράφεται σε αυτή την πολιτική απορρήτου τώρα και όπως την τροποποιεί ο Πάροχος υπηρεσίας."
     - heading: "Επικοινωνία"
       paragraphs:
         []
@@ -381,7 +356,7 @@ el:
 zh:
   page_label: "法律"
   h1: "隐私政策"
-  effective: "生效日期：2026 年 12 月 15 日"
+  effective: "生效日期：2026 年 12 月 16 日"
   notice_before: ""
   notice_link: "英文版本"
   notice_after: "是本政策的正式文本。本页仅供阅读。"
@@ -394,12 +369,7 @@ zh:
     - heading: "本应用获取哪些信息，如何使用？"
       paragraphs:
         - "本应用不会把您的 Dial 记录发送给服务提供方。无需在 Zentsu 注册。药物、剂量、注射部位、提醒计划、库存，以及您选择导入的兼容文件中的副作用历史，都存在设备上。服务提供方不收集、不接收，也没有办法看到这些记录。"
-    - heading: "使用统计"
-      paragraphs:
-        - "在提供此功能的 iPhone 版 Dial 中，只有在您首次设置时同意共享，或在 Dial 设置中开启共享后，Dial 才会向 Zentsu 发送报告。共享会持续到您在设置中将其关闭，您随时可以关闭。Dial 不安排后台上传。"
-        - "在首个统计周期内，我们统计同意共享和完成首次设置的次数，并记录您在同意日期的 7 天后（按 UTC 日期计算）当天是否使用了 Dial。后续周期会统计是否再次使用 Dial，不重复统计同意次数。我们还会分别统计查看 Dial Pro 介绍和方案列表、可免费试用、尝试购买、取消购买、出现错误，以及已确认开始试用或完成购买的次数。每个统计周期内，每类事件最多报告一次。"
-        - "报告只含事件名称、当前统计周期的开始日期（UTC）和分组。分组分为首次设置时同意、在设置中同意和后续使用周期。后续周期的报告不含最初同意共享的日期。报告不包含用户或安装标识符、药物、记录、照片、HealthKit 等健康数据、产品编号、收据或价格。我们不会将报告用于广告跟踪。"
-        - "Cloudflare 处理您的 IP 地址，以便通过 HTTPS 传送报告并防止滥用。计数系统不保存 IP 地址或原始请求日志，只保存按上述三项分组的总数，从各统计周期开始之日起最多保存 90 天。Cloudflare 为恢复数据而保留的总数副本最长可再保存 30 天。汇总后，我们无法单独识别或删除某一次报告的计数。"
+        - "Dial 不会向 Zentsu 发送使用或购买统计数据。"
     - heading: "核心记录存在哪里？"
       paragraphs:
         - "药物、剂量、注射部位、提醒、库存和导入的副作用记录存在设备上。Dial 设置中还有「Sync with iCloud」控件。打开且 iCloud 可用时，这些记录可使用 Apple 的 CloudKit 以及绑定到您 Apple 账户的私人数据库。Zentsu 不保留这些记录的副本，也无法读取或恢复记录。"
@@ -427,7 +397,7 @@ zh:
         - "由于本应用不向服务提供方传输 Dial 记录，服务提供方没有此类记录可与第三方共享。可选的 Dial Pro 购买和订阅由 Apple 通过 StoreKit 处理。服务提供方不会从这些交易中收到支付卡详情。"
     - heading: "如何退出，如何删除数据？"
       paragraphs:
-        - "卸载 Dial 后，报告将停止发送，已有的统计总数不会改变。删除一条记录会将其从 Dial 的活动存储中移除。应用内 iCloud 控件打开时，删除可通过绑定到您 Apple 账户的私人 CloudKit 数据库反映。可在 Dial 设置中关闭该控件。可随时在健康 App 或设置中更改 Dial 的健康权限。Dial 写入健康的体重，可在健康 App 中查看和删除。与 Apple 健康同步体重打开时，在 Dial 中删除一条在 Dial 记录的体重，也会删除 Dial 写入健康的那份副本。进展照片可在 Dial 内删除。"
+        - "删除本应用即可停止其存储任何信息。可使用设备或商店的标准卸载流程。删除一条记录会将其从 Dial 的活动存储中移除。应用内 iCloud 控件打开时，删除可通过绑定到您 Apple 账户的私人 CloudKit 数据库反映。可在 Dial 设置中关闭该控件。可随时在健康 App 或设置中更改 Dial 的健康权限。Dial 写入健康的体重，可在健康 App 中查看和删除。与 Apple 健康同步体重打开时，在 Dial 中删除一条在 Dial 记录的体重，也会删除 Dial 写入健康的那份副本。进展照片可在 Dial 内删除。"
     - heading: "儿童"
       paragraphs:
         - "本应用不会故意向 13 岁以下儿童征求数据或向其营销。"
@@ -447,7 +417,7 @@ zh:
         - "本隐私政策可能不时因任何原因更新。服务提供方通过更新本页通知您。请定期查阅，继续使用视为批准所有变更。"
     - heading: "您的同意"
       paragraphs:
-        - "使用 Dial 并不代表同意共享使用统计。共享需要您单独同意。"
+        - "使用本应用即表示您同意按本隐私政策及其后由服务提供方修订的内容处理您的信息。"
     - heading: "联系我们"
       paragraphs:
         []
@@ -457,7 +427,7 @@ zh:
 zh-hant:
   page_label: "法律"
   h1: "隱私權政策"
-  effective: "生效日期：2026 年 12 月 15 日"
+  effective: "生效日期：2026 年 12 月 16 日"
   notice_before: ""
   notice_link: "英文版本"
   notice_after: "是本政策的正式正文。本頁為便利而提供。"
@@ -470,12 +440,7 @@ zh-hant:
     - heading: "本 App 取得哪些資訊，如何使用？"
       paragraphs:
         - "本 App 不會把你的 Dial 紀錄傳送給服務提供者。無需在 Zentsu 註冊。藥物、劑量、注射部位、提醒計畫、庫存，以及你選擇匯入的相容檔案中的副作用歷史，都存在裝置上。服務提供者不收集、不接收，也沒有辦法看到這些紀錄。"
-    - heading: "使用統計"
-      paragraphs:
-        - "若你使用的 iPhone 版 Dial 提供這項功能，只有在你初次設定時同意分享，或在 Dial 設定中開啟分享後，Dial 才會向 Zentsu 傳送報告。分享會持續到你在設定中關閉為止，隨時都能關閉。Dial 不會排定背景上傳。"
-        - "第一個統計週期會統計同意分享和完成初次設定的次數，並記錄你在同意日期的 7 天後（以 UTC 日期計算）當天是否使用了 Dial。後續週期會統計你是否再次使用 Dial，不會重複計算同意次數。我們也會分別統計查看 Dial Pro 介紹和方案列表、可免費試用、嘗試購買、取消購買、發生錯誤，以及已確認開始試用或完成購買的次數。每個統計週期內，每種事件最多回報一次。"
-        - "報告只有事件名稱、目前統計週期的開始日期（UTC）和分組。分組分為初次設定時同意、在設定中同意和後續使用週期。後續週期的報告不含最初同意分享的日期。報告不含使用者或安裝識別碼、藥物、紀錄、照片、HealthKit 等健康資料、產品編號、收據或價格。我們不會將報告用於廣告追蹤。"
-        - "Cloudflare 會處理你的 IP 位址，以透過 HTTPS 傳送報告並防止濫用。計數系統不儲存 IP 位址或原始請求記錄，只保留依上述三項分組的總數，自各統計週期開始日起最多保留 90 天。Cloudflare 最多可再保留總數的備份 30 天，供資料還原使用。彙整後，我們無法單獨辨識或刪除其中一筆計數。"
+        - "Dial 不會將使用或購買統計資料傳送給 Zentsu。"
     - heading: "核心紀錄存在哪裡？"
       paragraphs:
         - "藥物、劑量、注射部位、提醒、庫存和匯入的副作用紀錄存在裝置上。Dial 設定中還有「Sync with iCloud」控制項。打開且 iCloud 可用時，這些紀錄可使用 Apple 的 CloudKit 以及綁定到你 Apple 帳號的私人資料庫。Zentsu 不保留這些紀錄的副本，也無法讀取或還原紀錄。"
@@ -503,7 +468,7 @@ zh-hant:
         - "由於本 App 不向服務提供者傳輸 Dial 紀錄，服務提供者沒有此類紀錄可與第三方分享。可選的 Dial Pro 購買和訂閱由 Apple 透過 StoreKit 處理。服務提供者不會從這些交易中收到付款卡資料。"
     - heading: "我有哪些退出權，如何刪除資料？"
       paragraphs:
-        - "刪除 Dial 就會停止傳送報告，已統計的總數不會改變。刪除一筆紀錄會將其從 Dial 的活動儲存中移除。App 內 iCloud 控制項打開時，刪除可透過綁定到你 Apple 帳號的私人 CloudKit 資料庫反映。可在 Dial 設定中關閉該控制項。可隨時在健康 App 或設定中更改 Dial 的健康權限。Dial 寫入健康的體重，可在健康 App 中查看和刪除。與 Apple 健康同步體重開啟時，在 Dial 中刪除一筆在 Dial 記錄的體重，也會刪除 Dial 寫入健康的那份副本。進展照片可在 Dial 內刪除。"
+        - "刪除本 App 即可停止其儲存任何資訊。可使用裝置或商店的標準解除安裝流程。刪除一筆紀錄會將其從 Dial 的活動儲存中移除。App 內 iCloud 控制項打開時，刪除可透過綁定到你 Apple 帳號的私人 CloudKit 資料庫反映。可在 Dial 設定中關閉該控制項。可隨時在健康 App 或設定中更改 Dial 的健康權限。Dial 寫入健康的體重，可在健康 App 中查看和刪除。與 Apple 健康同步體重開啟時，在 Dial 中刪除一筆在 Dial 記錄的體重，也會刪除 Dial 寫入健康的那份副本。進展照片可在 Dial 內刪除。"
     - heading: "兒童"
       paragraphs:
         - "本 App 不會故意向 13 歲以下兒童徵求資料或向其行銷。"
@@ -523,7 +488,7 @@ zh-hant:
         - "本隱私權政策可能不時因任何原因更新。服務提供者透過更新本頁通知你。請定期查閱，繼續使用視為同意所有變更。"
     - heading: "你的同意"
       paragraphs:
-        - "使用 Dial 並不代表你同意分享使用統計。分享需要你另外同意。"
+        - "使用本 App 即表示你同意按本隱私權政策及其後由服務提供者修訂的內容處理你的資訊。"
     - heading: "聯絡我們"
       paragraphs:
         []
@@ -533,7 +498,7 @@ zh-hant:
 ko:
   page_label: "법률"
   h1: "개인정보 처리방침"
-  effective: "시행일: 2026년 12월 15일"
+  effective: "시행일: 2026년 12월 16일"
   notice_before: ""
   notice_link: "영어 버전은"
   notice_after: "이 정책의 공식 텍스트입니다. 이 페이지는 편의를 위해 제공됩니다."
@@ -546,12 +511,7 @@ ko:
     - heading: "본 애플리케이션은 어떤 정보를 얻으며 어떻게 사용합니까?"
       paragraphs:
         - "본 애플리케이션은 Dial 기록을 서비스 제공자에게 보내지 않습니다. Zentsu 등록은 필요하지 않습니다. 약물, 용량, 주사 부위, 알림 일정, 재고, 그리고 가져오기로 선택한 호환 파일의 부작용 이력은 기기에 저장됩니다. 서비스 제공자는 이를 수집하거나 받지 않으며 볼 방법이 없습니다."
-    - heading: "사용 통계"
-      paragraphs:
-        - "이 기능을 제공하는 iPhone용 Dial에서는 초기 설정 중에 공유에 동의하거나 Dial 설정에서 공유를 켜야만 Zentsu에 보고서를 보냅니다. 공유는 설정에서 끌 때까지 계속되며 언제든지 끌 수 있습니다. Dial은 백그라운드 업로드를 예약하지 않습니다."
-        - "첫 집계 기간에는 공유 동의 건수와 초기 설정 완료 건수를 집계하고 동의일로부터 7일 후(UTC 날짜 기준)에 Dial을 사용했는지 확인합니다. 이후에는 각 기간에 Dial을 다시 사용했는지 집계합니다. Dial Pro 안내 화면과 요금제 목록을 본 횟수, 무료 체험이 가능했던 횟수, 구매 시도와 취소, 오류, 확인된 체험 시작과 구매 건수도 각각 집계합니다. 각 유형의 이벤트는 집계 기간마다 최대 한 번만 보고합니다."
-        - "보고서에는 이벤트 이름, 현재 집계 기간의 시작일(UTC), 그룹만 포함됩니다. 그룹은 초기 설정 중 동의, Dial 설정에서 동의, 이후 사용 기간으로 구분합니다. 이후 기간에는 최초 동의일을 보내거나 동의 건수를 다시 집계하지 않습니다. 사용자 또는 설치 식별자, 약물, 기록, 사진, HealthKit 등 건강 데이터, 제품 ID, 영수증 및 가격은 제외됩니다. 광고 추적에 사용하지 않습니다."
-        - "Cloudflare는 HTTPS로 보고서를 전달하고 악용을 막기 위해 IP 주소를 처리합니다. 집계 시스템은 IP 주소나 요청 원본 로그를 저장하지 않고 위 세 항목별 합계만 각 집계 기간의 시작일부터 최대 90일간 보관합니다. Cloudflare는 복구용으로 합계의 사본을 최대 30일 더 보관할 수 있습니다. 집계 후 개별 건을 식별하거나 삭제할 수 없습니다."
+        - "Dial은 앱 사용이나 구매에 관한 통계를 Zentsu에 보내지 않습니다."
     - heading: "핵심 기록은 어디에 저장됩니까?"
       paragraphs:
         - "약물, 용량, 주사 부위, 알림, 재고, 가져온 부작용 기록은 기기에 저장됩니다. Dial 설정에는 Sync with iCloud 항목도 있습니다. 켜져 있고 iCloud를 쓸 수 있으면 이 기록은 Apple CloudKit과 Apple 계정에 묶인 비공개 데이터베이스를 사용할 수 있습니다. Zentsu는 이 기록의 사본을 보관하지 않으며 기록을 읽거나 복구할 수 없습니다."
@@ -579,7 +539,7 @@ ko:
         - "본 애플리케이션이 Dial 기록을 서비스 제공자에게 전송하지 않으므로 서비스 제공자는 제3자와 공유할 그런 기록이 없습니다. 선택적 Dial Pro 구매와 구독은 Apple이 StoreKit으로 처리합니다. 서비스 제공자는 그 거래에서 결제 카드 정보를 받지 않습니다."
     - heading: "거부 권리는 무엇이며 데이터는 어떻게 삭제합니까?"
       paragraphs:
-        - "Dial을 삭제하면 보고서 전송이 중단됩니다. 기존 집계에는 영향이 없습니다. 항목을 삭제하면 Dial의 활성 저장에서 제거됩니다. 앱 안 iCloud 제어가 켜져 있으면 삭제가 Apple 계정에 연결된 비공개 CloudKit 데이터베이스에 반영될 수 있습니다. Dial 설정에서 그 제어를 끌 수 있습니다. Dial의 건강 권한은 건강 앱이나 설정에서 언제든 바꿀 수 있습니다. Dial이 건강에 저장한 체중은 건강 앱에서 보고 삭제할 수 있습니다. Apple 건강과 체중 동기화가 켜져 있을 때 Dial에서 기록한 체중을 Dial에서 삭제하면 Dial이 건강에 저장한 사본도 함께 삭제됩니다. 경과 사진은 Dial 안에서 삭제할 수 있습니다."
+        - "본 애플리케이션을 삭제하면 정보 저장이 모두 멈춥니다. 기기나 스토어의 표준 삭제 절차를 쓰면 됩니다. 항목을 삭제하면 Dial의 활성 저장에서 제거됩니다. 앱 안 iCloud 제어가 켜져 있으면 삭제가 Apple 계정에 연결된 비공개 CloudKit 데이터베이스에 반영될 수 있습니다. Dial 설정에서 그 제어를 끌 수 있습니다. Dial의 건강 권한은 건강 앱이나 설정에서 언제든 바꿀 수 있습니다. Dial이 건강에 저장한 체중은 건강 앱에서 보고 삭제할 수 있습니다. Apple 건강과 체중 동기화가 켜져 있을 때 Dial에서 기록한 체중을 Dial에서 삭제하면 Dial이 건강에 저장한 사본도 함께 삭제됩니다. 경과 사진은 Dial 안에서 삭제할 수 있습니다."
     - heading: "아동"
       paragraphs:
         - "본 애플리케이션은 13세 미만 아동에게 고의로 데이터를 요청하거나 마케팅하지 않습니다."
@@ -599,7 +559,7 @@ ko:
         - "이 개인정보 처리방침은 어떤 이유로든 수시로 업데이트될 수 있습니다. 서비스 제공자는 이 페이지를 업데이트하여 알립니다. 정기적으로 확인하세요. 계속 사용은 모든 변경에 대한 승인으로 봅니다."
     - heading: "동의"
       paragraphs:
-        - "Dial을 사용하는 것만으로 사용 통계 공유가 켜지지 않습니다. 공유하려면 별도로 동의해야 합니다."
+        - "본 애플리케이션을 사용하면 이 개인정보 처리방침과 서비스 제공자가 개정하는 내용에 따라 정보 처리에 동의하는 것입니다."
     - heading: "문의"
       paragraphs:
         []
@@ -609,7 +569,7 @@ ko:
 hi:
   page_label: "कानूनी"
   h1: "गोपनीयता नीति"
-  effective: "प्रभावी तिथि: 15 दिसंबर 2026"
+  effective: "प्रभावी तिथि: 16 दिसंबर 2026"
   notice_before: ""
   notice_link: "अंग्रेज़ी संस्करण"
   notice_after: "इस नीति का आधिकारिक पाठ है। यह पृष्ठ सुविधा के लिए है।"
@@ -622,12 +582,7 @@ hi:
     - heading: "अनुप्रयोग कौन सी जानकारी प्राप्त करता है और उसका उपयोग कैसे होता है?"
       paragraphs:
         - "अनुप्रयोग आपके Dial रिकॉर्ड सेवा प्रदाता को नहीं भेजता। Zentsu पर पंजीकरण आवश्यक नहीं है। दवा, खुराक, इंजेक्शन स्थल, अनुस्मारक अनुसूची, भंडार, और आपके चुने संगत फ़ाइल से दुष्प्रभाव इतिहास डिवाइस पर संग्रहीत होते हैं। सेवा प्रदाता इन्हें एकत्र, प्राप्त नहीं करती और देखने का कोई तरीका नहीं है।"
-    - heading: "इस्तेमाल के आँकड़े"
-      paragraphs:
-        - "iPhone के जिन वर्शन में यह सुविधा है, उनमें Dial तभी Zentsu को रिपोर्ट भेजता है जब आप सेटअप के दौरान सहमति देते हैं या Dial की सेटिंग्ज़ में आँकड़े साझा करना चालू करते हैं। रिपोर्ट तब तक भेजी जाती हैं जब तक आप सेटिंग्ज़ में यह सुविधा बंद नहीं करते। आप इसे कभी भी बंद कर सकते हैं। Dial बैकग्राउंड में अपलोड का समय तय नहीं करता।"
-        - "पहली अवधि में हम सहमति मिलने और सेटअप पूरा होने की गिनती करते हैं। हम यह भी देखते हैं कि सहमति की तारीख के सात दिन बाद वाली तारीख (UTC) को Dial इस्तेमाल हुआ या नहीं। बाद की हर अवधि में हम देखते हैं कि Dial का दोबारा इस्तेमाल हुआ या नहीं। हम Dial Pro का ऑफ़र और प्लान के विकल्प दिखने, मुफ़्त ट्रायल उपलब्ध होने, खरीदने की कोशिश, रद्द करने, गड़बड़ी होने और ट्रायल शुरू होने या खरीद की पुष्टि होने की गिनती अलग-अलग करते हैं। हर तरह की घटना की रिपोर्ट एक अवधि में अधिकतम एक बार भेजी जाती है।"
-        - "रिपोर्ट में सिर्फ़ घटना का नाम, मौजूदा अवधि शुरू होने की तारीख (UTC) और एक श्रेणी होती है। श्रेणी बताती है कि सहमति सेटअप के दौरान दी गई थी, सेटिंग्ज़ में दी गई थी या यह बाद की अवधि है। बाद की अवधियों में पहली सहमति की तारीख नहीं भेजी जाती और सहमति दोबारा नहीं गिनी जाती। रिपोर्ट में उपयोगकर्ता या इंस्टॉलेशन की आईडी, दवाएँ, रिकॉर्ड, फ़ोटो, HealthKit समेत स्वास्थ्य की जानकारी, उत्पाद के कोड, रसीदें या कीमतें शामिल नहीं होतीं। हम विज्ञापन के लिए इन रिपोर्ट से आपकी गतिविधि ट्रैक नहीं करते।"
-        - "Cloudflare, HTTPS के ज़रिए रिपोर्ट पहुँचाने और दुरुपयोग रोकने के लिए आपका IP पता प्रोसेस करता है। गिनती करने वाला सिस्टम IP पते या अनुरोधों के लॉग नहीं रखता। हम इन तीनों फ़ील्ड के हिसाब से सिर्फ़ कुल आँकड़े हर अवधि की शुरुआत से अधिकतम 90 दिनों तक रखते हैं। Cloudflare इन्हें बहाल करने के लिए इनकी कॉपी 30 दिन और रख सकता है। कुल आँकड़ों में से किसी एक का योगदान पहचानना या हटाना संभव नहीं है।"
+        - "Dial, Zentsu को ऐप के इस्तेमाल या खरीदारी के आँकड़े नहीं भेजता।"
     - heading: "मुख्य रिकॉर्ड कहाँ संग्रहीत होते हैं?"
       paragraphs:
         - "दवा, खुराक, इंजेक्शन स्थल, अनुस्मारक, भंडार और आयातित दुष्प्रभाव रिकॉर्ड डिवाइस पर हैं। Dial सेटिंग में «Sync with iCloud» नियंत्रण भी है। चालू होने और iCloud उपलब्ध होने पर ये रिकॉर्ड Apple के CloudKit और आपके Apple खाते से बंधी निजी डेटाबेस इस्तेमाल कर सकते हैं। Zentsu के पास इन रिकॉर्ड की कोई कॉपी नहीं होती और वह इन्हें पढ़ या वापस नहीं ला सकती।"
@@ -655,7 +610,7 @@ hi:
         - "चूँकि अनुप्रयोग Dial रिकॉर्ड सेवा प्रदाता को नहीं भेजता, सेवा प्रदाता के पास तीसरे पक्ष से साझा करने के लिए ऐसे रिकॉर्ड नहीं हैं। वैकल्पिक Dial Pro खरीद और सदस्यता Apple StoreKit से संसाधित करती है। सेवा प्रदाता उन लेनदेन से भुगतान कार्ड विवरण नहीं प्राप्त करती।"
     - heading: "मेरे ऑप्ट-आउट अधिकार क्या हैं और डेटा कैसे हटाऊँ?"
       paragraphs:
-        - "Dial हटाने पर रिपोर्ट भेजना बंद हो जाता है। पहले से जोड़े गए आँकड़े नहीं बदलते। प्रविष्टि हटाने से वह Dial के सक्रिय संग्रहण से हटती है। ऐप में iCloud नियंत्रण चालू होने पर हटाना आपके Apple खाते की निजी CloudKit डेटाबेस में दिख सकता है। Dial सेटिंग में यह नियंत्रण बंद कर सकते हैं। Dial की सेहत अनुमतियाँ सेहत ऐप या सेटिंग में कभी भी बदल सकते हैं। Dial ने सेहत में जो वज़न सहेजे हैं, उन्हें सेहत ऐप में देख और हटा सकते हैं। सेहत के साथ वज़न सिंक चालू होने पर, Dial में दर्ज किया वज़न Dial में हटाने से Dial की सेहत में सहेजी कॉपी भी हट जाती है। प्रगति फ़ोटो Dial में हटा सकते हैं।"
+        - "अनुप्रयोग हटाकर सारी जानकारी संग्रहण रोक सकते हैं। डिवाइस या स्टोर की मानक अनइंस्टॉल प्रक्रिया इस्तेमाल करें। प्रविष्टि हटाने से वह Dial के सक्रिय संग्रहण से हटती है। ऐप में iCloud नियंत्रण चालू होने पर हटाना आपके Apple खाते की निजी CloudKit डेटाबेस में दिख सकता है। Dial सेटिंग में यह नियंत्रण बंद कर सकते हैं। Dial की सेहत अनुमतियाँ सेहत ऐप या सेटिंग में कभी भी बदल सकते हैं। Dial ने सेहत में जो वज़न सहेजे हैं, उन्हें सेहत ऐप में देख और हटा सकते हैं। सेहत के साथ वज़न सिंक चालू होने पर, Dial में दर्ज किया वज़न Dial में हटाने से Dial की सेहत में सहेजी कॉपी भी हट जाती है। प्रगति फ़ोटो Dial में हटा सकते हैं।"
     - heading: "बच्चे"
       paragraphs:
         - "अनुप्रयोग जानबूझकर 13 वर्ष से कम बच्चों से डेटा नहीं माँगता और न उन पर विपणन करता है।"
@@ -675,7 +630,7 @@ hi:
         - "यह गोपनीयता नीति किसी भी कारण समय-समय पर अद्यतन हो सकती है। सेवा प्रदाता इस पृष्ठ को अद्यतन कर सूचित करती है। नियमित रूप से पढ़ें, निरंतर उपयोग सभी परिवर्तनों की स्वीकृति माना जाता है।"
     - heading: "आपकी सहमति"
       paragraphs:
-        - "सिर्फ़ Dial इस्तेमाल करने से आँकड़े साझा नहीं होते। इसके लिए अलग से आपकी सहमति ज़रूरी है।"
+        - "अनुप्रयोग इस्तेमाल करके आप इस गोपनीयता नीति और सेवा प्रदाता द्वारा संशोधित रूप में अपनी जानकारी के प्रसंस्करण से सहमत होते हैं।"
     - heading: "संपर्क"
       paragraphs:
         []
@@ -685,7 +640,7 @@ hi:
 ru:
   page_label: "Правовая информация"
   h1: "Политика конфиденциальности"
-  effective: "Дата вступления в силу: 15 декабря 2026 г."
+  effective: "Дата вступления в силу: 16 декабря 2026 г."
   notice_before: ""
   notice_link: "Английская версия"
   notice_after: "является официальным текстом этой политики. Эта страница предоставлена для удобства."
@@ -698,12 +653,7 @@ ru:
     - heading: "Какую информацию получает Приложение и как она используется?"
       paragraphs:
         - "Приложение не отправляет записи Dial Поставщику услуги. Регистрация в Zentsu не требуется. Препараты, дозы, места инъекций, расписания напоминаний, запас и история побочных эффектов из совместимого файла, который вы решили импортировать, хранятся на устройстве. Поставщик услуги их не собирает, не получает и не имеет способа увидеть."
-    - heading: "Статистика использования"
-      paragraphs:
-        - "В версиях для iPhone с этой функцией Dial отправляет отчёты в Zentsu, только если вы согласились при первом запуске или включили отправку в настройках Dial. Отправка продолжается, пока вы не отключите её в настройках. Это можно сделать в любой момент. Dial не планирует фоновую отправку отчётов."
-        - "В первом периоде мы считаем согласия и завершённые настройки. Также отмечаем, пользовались ли вы Dial на седьмой день после согласия (по UTC). В последующие периоды считаем возвращения в Dial. Отдельно считаем просмотры предложения Dial Pro и вариантов оплаты, доступность бесплатной пробной версии, попытки покупки, отмены, ошибки, подтверждённые начала пробного периода и покупки. О каждом типе событий Dial сообщает не чаще одного раза за период."
-        - "В отчёте только название события, дата начала текущего периода (UTC) и группа. Группа указывает, дали ли вы согласие при первом запуске или в настройках либо речь идёт о последующем периоде использования. В последующие периоды исходная дата согласия не передаётся и согласие не учитывается повторно. В отчёт не входят идентификаторы пользователя и установки, лекарства, записи, фото, сведения о здоровье, включая данные HealthKit, коды товаров, чеки и цены. Мы не используем отчёты для рекламного отслеживания."
-        - "Cloudflare обрабатывает IP-адрес для доставки по HTTPS и предотвращения злоупотреблений. Счётчик не хранит IP-адреса и журналы запросов. Мы сохраняем только итоги по сочетаниям трёх полей на срок до 90 дней с начала каждого периода. Cloudflare может хранить резервные копии итогов ещё до 30 дней. Выделить или удалить отдельный вклад в итог невозможно."
+        - "Dial не отправляет в Zentsu статистику использования приложения или покупок."
     - heading: "Где хранятся основные записи?"
       paragraphs:
         - "Записи препарата, дозы, места инъекции, напоминания, запаса и импортированных побочных эффектов хранятся на устройстве. В настройках Dial также есть переключатель «Sync with iCloud». Когда он включён и iCloud доступен, эти записи могут использовать CloudKit Apple и частную базу, привязанную к вашему аккаунту Apple. У Zentsu нет копии этих записей. Мы не можем их прочитать или восстановить."
@@ -731,7 +681,7 @@ ru:
         - "Поскольку Приложение не передаёт записи Dial Поставщику услуги, у Поставщика услуги нет таких записей, которыми можно поделиться с третьими лицами. Необязательные покупки и подписки Dial Pro обрабатывает Apple через StoreKit. Поставщик услуги не получает данные платёжной карты из этих транзакций."
     - heading: "Как отказаться от хранения и удалить данные?"
       paragraphs:
-        - "После удаления Dial отправка отчётов прекращается. Прежние итоги не меняются. Удаление записи убирает её из активного хранилища Dial. Когда переключатель Sync with iCloud в приложении включён, удаление может отразиться в частной базе CloudKit, привязанной к аккаунту Apple. Переключатель можно выключить в настройках Dial. Разрешения Dial для Здоровья можно в любой момент изменить в приложении «Здоровье» или в Настройках. Вес, который Dial сохранил в Здоровье, можно посмотреть и удалить в приложении «Здоровье». Если синхронизация веса со Здоровьем включена, удаление в Dial веса, внесённого в Dial, удаляет и копию, которую Dial сохранил в Здоровье. Фото прогресса можно удалить в Dial."
+        - "Вы можете остановить любое хранение информации Приложением, удалив его. Используйте стандартное удаление устройства или магазина. Удаление записи убирает её из активного хранилища Dial. Когда переключатель Sync with iCloud в приложении включён, удаление может отразиться в частной базе CloudKit, привязанной к аккаунту Apple. Переключатель можно выключить в настройках Dial. Разрешения Dial для Здоровья можно в любой момент изменить в приложении «Здоровье» или в Настройках. Вес, который Dial сохранил в Здоровье, можно посмотреть и удалить в приложении «Здоровье». Если синхронизация веса со Здоровьем включена, удаление в Dial веса, внесённого в Dial, удаляет и копию, которую Dial сохранил в Здоровье. Фото прогресса можно удалить в Dial."
     - heading: "Дети"
       paragraphs:
         - "Приложение сознательно не собирает данные у детей младше 13 лет и не используется для маркетинга им."
@@ -751,7 +701,7 @@ ru:
         - "Эта политика конфиденциальности может обновляться время от времени по любой причине. Поставщик услуги уведомляет вас, обновляя эту страницу. Читайте её регулярно: продолжение использования считается согласием со всеми изменениями."
     - heading: "Ваше согласие"
       paragraphs:
-        - "Использование Dial не включает отправку статистики. Для неё нужно отдельное согласие."
+        - "Используя Приложение, вы соглашаетесь на обработку информации, как описано в этой политике конфиденциальности сейчас и в редакции Поставщика услуги."
     - heading: "Связаться с нами"
       paragraphs:
         []
@@ -761,7 +711,7 @@ ru:
 vi:
   page_label: "Pháp lý"
   h1: "Chính sách quyền riêng tư"
-  effective: "Ngày có hiệu lực: 15 tháng 12 năm 2026"
+  effective: "Ngày có hiệu lực: 16 tháng 12 năm 2026"
   notice_before: ""
   notice_link: "Bản tiếng Anh"
   notice_after: "là văn bản chính thức của chính sách này. Trang này được cung cấp để tiện tham khảo."
@@ -774,12 +724,7 @@ vi:
     - heading: "Ứng dụng thu thập thông tin gì và dùng thế nào?"
       paragraphs:
         - "Ứng dụng không gửi bản ghi Dial cho Nhà cung cấp dịch vụ. Không cần đăng ký với Zentsu. Thuốc, liều, vị trí tiêm, lịch lời nhắc, tồn kho, và lịch sử tác dụng phụ từ tệp tương thích bạn chọn nhập được lưu trên thiết bị. Nhà cung cấp dịch vụ không thu thập các bản ghi này và không có cách xem chúng."
-    - heading: "Thống kê sử dụng"
-      paragraphs:
-        - "Với các phiên bản dành cho iPhone có tính năng này, Dial chỉ gửi báo cáo cho Zentsu nếu bạn đồng ý khi thiết lập ban đầu hoặc bật chia sẻ trong phần cài đặt của Dial. Việc gửi báo cáo tiếp tục cho đến khi bạn tắt chia sẻ trong phần cài đặt. Bạn có thể tắt bất cứ lúc nào. Dial không lên lịch tải dữ liệu lên trong nền."
-        - "Trong kỳ đầu, chúng tôi đếm số lần đồng ý và hoàn tất thiết lập. Chúng tôi cũng ghi nhận bạn có dùng Dial vào ngày thứ bảy sau ngày đồng ý (UTC) hay không. Trong các kỳ sau, chúng tôi đếm lượt quay lại Dial. Chúng tôi đếm riêng lượt xem ưu đãi Dial Pro và các gói, số lần có thể dùng thử miễn phí, lượt bắt đầu mua, hủy, gặp lỗi, bắt đầu dùng thử hoặc mua hàng đã được xác nhận. Mỗi loại sự kiện được báo cáo tối đa một lần mỗi kỳ."
-        - "Báo cáo chỉ có tên sự kiện, ngày bắt đầu kỳ hiện tại (UTC) và nhóm. Nhóm cho biết bạn đồng ý lúc thiết lập, đồng ý trong phần cài đặt hay đây là kỳ sử dụng tiếp theo. Ở các kỳ sau, Dial không gửi ngày đồng ý ban đầu và không tính thêm lần đồng ý mới. Báo cáo không có mã người dùng hoặc bản cài đặt, thuốc, nhật ký, ảnh, dữ liệu sức khỏe kể cả HealthKit, mã sản phẩm, biên lai hay giá. Chúng tôi không dùng báo cáo để theo dõi nhằm mục đích quảng cáo."
-        - "Cloudflare xử lý địa chỉ IP để chuyển báo cáo qua HTTPS và ngăn lạm dụng. Bộ đếm không lưu địa chỉ IP hay nhật ký yêu cầu. Chúng tôi chỉ giữ tổng số theo ba trường trên trong tối đa 90 ngày kể từ đầu mỗi kỳ. Cloudflare có thể giữ bản sao dự phòng của các tổng số thêm tối đa 30 ngày. Không thể tách hay xóa riêng từng phần đã cộng vào tổng."
+        - "Dial không gửi số liệu thống kê về việc sử dụng ứng dụng hoặc mua hàng cho Zentsu."
     - heading: "Bản ghi chính lưu ở đâu?"
       paragraphs:
         - "Bản ghi thuốc, liều, vị trí tiêm, lời nhắc, tồn kho và tác dụng phụ nhập vào được lưu trên thiết bị. Dial còn có điều khiển «Sync with iCloud» trong Cài đặt. Khi bật và iCloud khả dụng, các bản ghi này có thể dùng CloudKit của Apple và cơ sở dữ liệu riêng gắn với Tài khoản Apple. Zentsu không giữ bản sao của các bản ghi này và không thể đọc hay khôi phục chúng."
@@ -807,7 +752,7 @@ vi:
         - "Vì Ứng dụng không truyền bản ghi Dial cho Nhà cung cấp dịch vụ, Nhà cung cấp dịch vụ không có bản ghi đó để chia sẻ với bên thứ ba. Mua và thuê bao Dial Pro tùy chọn do Apple xử lý qua StoreKit. Nhà cung cấp dịch vụ không nhận chi tiết thẻ thanh toán từ các giao dịch đó."
     - heading: "Quyền từ chối của tôi là gì và xóa dữ liệu thế nào?"
       paragraphs:
-        - "Gỡ Dial sẽ dừng gửi báo cáo. Các tổng số đã tính vẫn giữ nguyên. Xóa một mục sẽ gỡ nó khỏi kho lưu trữ đang dùng của Dial. Khi điều khiển iCloud trong ứng dụng bật, việc xóa có thể phản ánh qua cơ sở dữ liệu CloudKit riêng gắn với Tài khoản Apple. Bạn có thể tắt điều khiển trong cài đặt Dial. Bạn có thể đổi quyền Sức khỏe của Dial bất cứ lúc nào trong ứng dụng Sức khỏe hoặc trong Cài đặt. Cân nặng mà Dial đã lưu vào Sức khỏe có thể xem và xóa trong ứng dụng Sức khỏe. Khi đồng bộ cân nặng với Sức khỏe đang bật, xóa trong Dial một cân nặng bạn đã ghi trong Dial cũng xóa bản sao mà Dial đã lưu vào Sức khỏe. Ảnh tiến triển có thể xóa trong Dial."
+        - "Bạn dừng mọi lưu trữ thông tin của Ứng dụng bằng cách xóa nó. Dùng cách gỡ cài đặt chuẩn của thiết bị hoặc cửa hàng. Xóa một mục sẽ gỡ nó khỏi kho lưu trữ đang dùng của Dial. Khi điều khiển iCloud trong ứng dụng bật, việc xóa có thể phản ánh qua cơ sở dữ liệu CloudKit riêng gắn với Tài khoản Apple. Bạn có thể tắt điều khiển trong cài đặt Dial. Bạn có thể đổi quyền Sức khỏe của Dial bất cứ lúc nào trong ứng dụng Sức khỏe hoặc trong Cài đặt. Cân nặng mà Dial đã lưu vào Sức khỏe có thể xem và xóa trong ứng dụng Sức khỏe. Khi đồng bộ cân nặng với Sức khỏe đang bật, xóa trong Dial một cân nặng bạn đã ghi trong Dial cũng xóa bản sao mà Dial đã lưu vào Sức khỏe. Ảnh tiến triển có thể xóa trong Dial."
     - heading: "Trẻ em"
       paragraphs:
         - "Ứng dụng không cố ý dùng để lấy dữ liệu từ trẻ dưới 13 tuổi hay tiếp thị tới chúng."
@@ -827,7 +772,7 @@ vi:
         - "Chính sách quyền riêng tư này có thể được cập nhật theo thời gian vì bất kỳ lý do nào. Nhà cung cấp dịch vụ thông báo bằng cách cập nhật trang này. Nên đọc thường xuyên vì tiếp tục dùng được coi là chấp thuận mọi thay đổi."
     - heading: "Sự đồng ý của bạn"
       paragraphs:
-        - "Việc sử dụng Dial không tự bật tính năng chia sẻ số liệu thống kê. Bạn cần đồng ý riêng."
+        - "Dùng Ứng dụng nghĩa là bạn đồng ý xử lý thông tin như mô tả trong chính sách quyền riêng tư này hiện nay và khi Nhà cung cấp dịch vụ sửa đổi."
     - heading: "Liên hệ"
       paragraphs:
         []
@@ -837,7 +782,7 @@ vi:
 hr:
   page_label: "Pravno"
   h1: "Pravila privatnosti"
-  effective: "Datum stupanja na snagu: 15. prosinca 2026."
+  effective: "Datum stupanja na snagu: 16. prosinca 2026."
   notice_before: ""
   notice_link: "Engleska verzija"
   notice_after: "službeni je tekst ovih pravila. Ova je stranica dana radi praktičnosti."
@@ -850,12 +795,7 @@ hr:
     - heading: "Koje informacije Aplikacija pribavlja i kako se koriste?"
       paragraphs:
         - "Aplikacija ne šalje Dial zapise Pružatelju usluge. Registracija kod Zentsua nije potrebna. Lijekovi, doze, mjesta injekcije, rasporedi podsjetnika, zaliha i povijest nuspojava iz kompatibilne datoteke koju odlučite uvesti spremaju se na uređaj. Pružatelj usluge ih ne prikuplja, ne prima i nema način da ih vidi."
-    - heading: "Statistika upotrebe"
-      paragraphs:
-        - "U verzijama za iPhone s tom funkcijom Dial šalje izvješća tvrtki Zentsu samo ako pristanete pri početnom postavljanju ili uključite dijeljenje u postavkama aplikacije Dial. Dijeljenje traje dok ga ne isključite u postavkama. To možete učiniti u bilo kojem trenutku. Dial ne zakazuje prijenose u pozadini."
-        - "U prvom razdoblju brojimo privole i dovršena postavljanja. Provjeravamo i je li se Dial koristio sedmog dana nakon privole (prema UTC-u). U sljedećim razdobljima brojimo povratke u Dial. Zasebno brojimo prikaze ponude Dial Pro i popisa planova, dostupnost besplatnog probnog razdoblja, pokušaje kupnje, odustajanja, pogreške te potvrđene početke probnih razdoblja i kupnje. Svaka vrsta događaja prijavljuje se najviše jednom po razdoblju."
-        - "Izvješće sadrži samo naziv događaja, datum početka tekućeg razdoblja (UTC) i skupinu. Skupina označava privolu pri postavljanju, privolu u postavkama ili kasnije razdoblje upotrebe. U kasnijim razdobljima ne šalje se izvorni datum privole niti se privola ponovno broji. Izvješće ne sadrži identifikatore korisnika ili instalacije, lijekove, zapise, fotografije, zdravstvene podatke uključujući podatke iz sustava HealthKit, šifre proizvoda, račune ni cijene. Ne služi praćenju radi oglašavanja."
-        - "Cloudflare obrađuje vašu IP adresu radi dostave putem HTTPS-a i sprječavanja zlouporabe. Brojač ne pohranjuje IP adrese ni zapisnike zahtjeva. Čuva samo zbrojeve prema tim trima poljima najviše 90 dana od početka svakog razdoblja. Cloudflare može čuvati sigurnosne kopije zbrojeva još najviše 30 dana. Pojedinačni doprinos ne možemo izdvojiti ni izbrisati."
+        - "Dial ne šalje tvrtki Zentsu statističke podatke o upotrebi aplikacije ili kupnjama."
     - heading: "Gdje se spremaju glavni zapisi?"
       paragraphs:
         - "Zapisi lijeka, doze, mjesta injekcije, podsjetnika, zalihe i uvezenih nuspojava spremaju se na uređaj. Dial u Postavkama ima i kontrolu „Sync with iCloud“. Kad je uključena i iCloud dostupan, ti zapisi mogu koristiti Appleov CloudKit i privatnu bazu vezanu uz vaš Apple račun. Zentsu nema kopiju tih zapisa i ne može ih čitati ni vratiti."
@@ -883,7 +823,7 @@ hr:
         - "Budući da Aplikacija ne šalje Dial zapise Pružatelju usluge, Pružatelj usluge nema takve zapise za dijeljenje s trećima. Neobavezne kupnje i pretplate Dial Pro obrađuje Apple preko StoreKita. Pružatelj usluge iz tih transakcija ne prima podatke o platnoj kartici."
     - heading: "Koja su moja prava odjave i kako brišem podatke?"
       paragraphs:
-        - "Deinstalacijom aplikacije Dial prestaje slanje izvješća. Dosadašnji zbrojevi ostaju isti. Brisanje unosa uklanja ga iz aktivne pohrane Diala. Kad je kontrola iClouda u aplikaciji uključena, brisanje se može odraziti u privatnoj CloudKit bazi povezanoj s Apple računom. Kontrolu možete isključiti u postavkama Diala. Dopuštenja Diala za Zdravlje možete bilo kada promijeniti u aplikaciji Zdravlje ili u Postavkama. Težine koje je Dial spremio u Zdravlje možete pregledati i obrisati u aplikaciji Zdravlje. Kad je sinkronizacija težine sa Zdravljem uključena, brisanje u Dialu težine koju ste unijeli u Dial briše i kopiju koju je Dial spremio u Zdravlje. Fotografije napretka možete obrisati u Dialu."
+        - "Svu pohranu informacija Aplikacijom zaustavite njezinim brisanjem. Koristite standardno deinstaliranje uređaja ili trgovine. Brisanje unosa uklanja ga iz aktivne pohrane Diala. Kad je kontrola iClouda u aplikaciji uključena, brisanje se može odraziti u privatnoj CloudKit bazi povezanoj s Apple računom. Kontrolu možete isključiti u postavkama Diala. Dopuštenja Diala za Zdravlje možete bilo kada promijeniti u aplikaciji Zdravlje ili u Postavkama. Težine koje je Dial spremio u Zdravlje možete pregledati i obrisati u aplikaciji Zdravlje. Kad je sinkronizacija težine sa Zdravljem uključena, brisanje u Dialu težine koju ste unijeli u Dial briše i kopiju koju je Dial spremio u Zdravlje. Fotografije napretka možete obrisati u Dialu."
     - heading: "Djeca"
       paragraphs:
         - "Aplikacija se svjesno ne koristi za prikupljanje podataka od djece mlađe od 13 godina niti za marketing prema njima."
@@ -903,7 +843,7 @@ hr:
         - "Ova se pravila privatnosti mogu s vremena na vrijeme ažurirati iz bilo koj razloga. Pružatelj usluge obavještava vas ažuriranjem ove stranice. Redovito ih čitajte jer se nastavak korištenja smatra odobrenjem svih izmjena."
     - heading: "Vaša suglasnost"
       paragraphs:
-        - "Upotrebom aplikacije Dial ne uključujete dijeljenje statistike. Za to je potrebna zasebna privola."
+        - "Korištenjem Aplikacije pristajete na obradu informacija kako je opisano u ovim pravilima privatnosti sada i kako ih izmijeni Pružatelj usluge."
     - heading: "Kontakt"
       paragraphs:
         []
@@ -913,7 +853,7 @@ hr:
 id:
   page_label: "Hukum"
   h1: "Kebijakan privasi"
-  effective: "Tanggal berlaku: 15 Desember 2026"
+  effective: "Tanggal berlaku: 16 Desember 2026"
   notice_before: ""
   notice_link: "Versi bahasa Inggris"
   notice_after: "adalah teks resmi kebijakan ini. Halaman ini disediakan untuk kemudahan."
@@ -926,12 +866,7 @@ id:
     - heading: "Informasi apa yang diperoleh Aplikasi dan bagaimana digunakan?"
       paragraphs:
         - "Aplikasi tidak mengirim catatan Dial ke Penyedia layanan. Pendaftaran di Zentsu tidak diperlukan. Obat, dosis, lokasi suntikan, jadwal pengingat, persediaan, dan riwayat efek samping dari berkas kompatibel yang Anda pilih untuk diimpor disimpan di perangkat. Penyedia layanan tidak mengumpulkan, tidak menerima, dan tidak punya cara melihatnya."
-    - heading: "Statistik penggunaan"
-      paragraphs:
-        - "Pada versi iPhone dengan fitur ini, Dial hanya mengirim laporan ke Zentsu jika Anda setuju saat pengaturan awal atau mengaktifkan berbagi statistik di pengaturan Dial. Pengiriman berlanjut hingga Anda menonaktifkannya di pengaturan. Anda dapat melakukannya kapan saja. Dial tidak menjadwalkan unggahan di latar belakang."
-        - "Pada periode pertama, kami menghitung persetujuan dan penyelesaian pengaturan awal. Kami juga mencatat apakah Dial aktif pada tanggal UTC tujuh hari setelah persetujuan. Pada periode selanjutnya, kami menghitung penggunaan kembali Dial. Kami menghitung secara terpisah tampilan penawaran Dial Pro dan pilihan paket, ketersediaan uji coba gratis, upaya pembelian, pembatalan, kesalahan, serta awal uji coba dan pembelian yang terverifikasi. Tiap jenis peristiwa dilaporkan paling banyak sekali per periode."
-        - "Laporan hanya berisi nama peristiwa, tanggal mulai periode saat ini (UTC), dan kelompok. Kelompok ini membedakan persetujuan saat pengaturan awal, persetujuan di pengaturan Dial, atau periode penggunaan berikutnya. Pada periode berikutnya, Dial tidak mengirim tanggal persetujuan awal dan tidak menghitung persetujuan baru. Laporan tidak berisi ID pengguna atau instalasi, obat, catatan, foto, data kesehatan termasuk HealthKit, kode produk, tanda terima, atau harga. Kami tidak menggunakannya untuk pelacakan iklan."
-        - "Cloudflare memproses alamat IP untuk mengirim laporan melalui HTTPS dan mencegah penyalahgunaan. Penghitung tidak menyimpan alamat IP atau log permintaan. Kami hanya menyimpan jumlah total yang dikelompokkan menurut ketiga kolom tersebut hingga 90 hari sejak awal setiap periode. Cloudflare dapat menyimpan salinan pemulihan total hingga 30 hari lagi. Kami tidak dapat memisahkan atau menghapus satu kontribusi dari total."
+        - "Dial tidak mengirim statistik penggunaan atau pembelian ke Zentsu."
     - heading: "Di mana catatan inti disimpan?"
       paragraphs:
         - "Catatan obat, dosis, lokasi suntikan, pengingat, persediaan, dan efek samping yang diimpor disimpan di perangkat. Dial juga punya kontrol „Sync with iCloud“ di Pengaturan. Saat menyala dan iCloud tersedia, catatan ini dapat memakai CloudKit Apple dan basis pribadi yang terikat pada Akun Apple Anda. Zentsu tidak menyimpan salinan catatan ini dan tidak dapat membaca atau memulihkannya."
@@ -959,7 +894,7 @@ id:
         - "Karena Aplikasi tidak mengirim catatan Dial ke Penyedia layanan, Penyedia layanan tidak punya catatan semacam itu untuk dibagikan ke pihak ketiga. Pembelian dan langganan Dial Pro opsional diproses Apple melalui StoreKit. Penyedia layanan tidak menerima rincian kartu pembayaran dari transaksi itu."
     - heading: "Apa hak opt-out saya dan bagaimana menghapus data?"
       paragraphs:
-        - "Menghapus instalasi Dial menghentikan pengiriman laporan. Jumlah yang sudah dihitung tidak berubah. Menghapus entri mengeluarkannya dari penyimpanan aktif Dial. Saat kontrol iCloud dalam aplikasi menyala, penghapusan dapat tercermin di basis CloudKit pribadi yang terhubung ke Akun Apple. Anda dapat mematikan kontrol di pengaturan Dial. Izin Kesehatan untuk Dial dapat diubah kapan saja di app Kesehatan atau di Pengaturan. Berat badan yang disimpan Dial ke Kesehatan dapat dilihat dan dihapus di app Kesehatan. Saat sinkronisasi berat badan dengan Kesehatan menyala, menghapus di Dial berat badan yang Anda catat di Dial juga menghapus salinan yang disimpan Dial ke Kesehatan. Foto perkembangan dapat dihapus di Dial."
+        - "Anda menghentikan semua penyimpanan informasi oleh Aplikasi dengan menghapusnya. Gunakan proses uninstal standar perangkat atau toko. Menghapus entri mengeluarkannya dari penyimpanan aktif Dial. Saat kontrol iCloud dalam aplikasi menyala, penghapusan dapat tercermin di basis CloudKit pribadi yang terhubung ke Akun Apple. Anda dapat mematikan kontrol di pengaturan Dial. Izin Kesehatan untuk Dial dapat diubah kapan saja di app Kesehatan atau di Pengaturan. Berat badan yang disimpan Dial ke Kesehatan dapat dilihat dan dihapus di app Kesehatan. Saat sinkronisasi berat badan dengan Kesehatan menyala, menghapus di Dial berat badan yang Anda catat di Dial juga menghapus salinan yang disimpan Dial ke Kesehatan. Foto perkembangan dapat dihapus di Dial."
     - heading: "Anak-anak"
       paragraphs:
         - "Aplikasi tidak dipakai secara sadar untuk meminta data dari anak di bawah 13 tahun atau memasarkan kepada mereka."
@@ -979,7 +914,7 @@ id:
         - "Kebijakan privasi ini dapat diperbarui dari waktu ke waktu karena alasan apa pun. Penyedia layanan memberitahu Anda dengan memperbarui halaman ini. Bacalah secara berkala karena penggunaan berkelanjutan dianggap persetujuan semua perubahan."
     - heading: "Persetujuan Anda"
       paragraphs:
-        - "Menggunakan Dial tidak mengaktifkan berbagi statistik. Anda perlu memberikan persetujuan tersendiri."
+        - "Dengan memakai Aplikasi, Anda menyetujui pemrosesan informasi sebagaimana diuraikan dalam kebijakan privasi ini sekarang dan sebagaimana diubah Penyedia layanan."
     - heading: "Hubungi kami"
       paragraphs:
         []
@@ -989,7 +924,7 @@ id:
 hu:
   page_label: "Jogi információ"
   h1: "Adatvédelmi szabályzat"
-  effective: "Hatálybalépés: 2026. december 15."
+  effective: "Hatálybalépés: 2026. december 16."
   notice_before: ""
   notice_link: "Az angol változat"
   notice_after: "a szabályzat hivatalos szövege. Ez az oldal kényelmi fordítás."
@@ -1002,12 +937,7 @@ hu:
     - heading: "Milyen információt szerez az Alkalmazás, és hogyan használják?"
       paragraphs:
         - "Az Alkalmazás nem küldi a Dial-bejegyzéseket a Szolgáltatónak. Zentsu-regisztráció nem szükséges. A gyógyszerek, adagok, injekcióhelyek, emlékeztető-ütemezések, készlet és a kompatibilis fájlból importált mellékhatás-előzmény a készüléken tárolódik. A Szolgáltató nem gyűjti, nem kapja, és nincs módja látni ezeket."
-    - heading: "Használati statisztikák"
-      paragraphs:
-        - "Az ezt a funkciót kínáló iPhone-verziókban a Dial csak akkor küld jelentéseket a Zentsunak, ha Ön az első beállításkor hozzájárul, vagy bekapcsolja a megosztást a Dial beállításaiban. A megosztás addig tart, amíg a beállításokban ki nem kapcsolja. Ezt bármikor megteheti. A Dial nem ütemez feltöltéseket a háttérben."
-        - "Az első időszakban számoljuk a hozzájárulásokat és a befejezett kezdeti beállításokat. Azt is rögzítjük, hogy a hozzájárulást követő hetedik napon (UTC szerint) használták-e a Dialt. A későbbi időszakokban a visszatéréseket számoljuk. Külön számoljuk a Dial Pro ajánlatának és a csomagoknak a megtekintéseit, az ingyenes próba elérhetőségét, a vásárlási kísérleteket, megszakításokat, hibákat, valamint az igazolt próbaindításokat és vásárlásokat. Minden eseménytípusról időszakonként legfeljebb egyszer érkezik jelentés."
-        - "A jelentésben csak az esemény neve, az aktuális időszak kezdőnapja (UTC) és egy kategória szerepel. A kategória jelzi, hogy az első beállításkor vagy a beállításokban adott hozzájárulásról, illetve egy későbbi időszakról van szó. A későbbi időszakokban a Dial nem küldi el az eredeti dátumot, és nem számol új hozzájárulást. A jelentésben nem szerepel felhasználói vagy telepítési azonosító, gyógyszer, bejegyzés, fotó, egészségügyi vagy HealthKit-adat, termékkód, nyugta vagy ár. Reklámcélú követésre nem használjuk."
-        - "A Cloudflare a HTTPS-en keresztüli kézbesítéshez és a visszaélések megelőzéséhez kezeli az IP-címét. A számláló nem tárol IP-címeket vagy kérésnaplókat. Csak a három mező szerint csoportosított összegeket őrzi meg az egyes időszakok kezdetétől számított legfeljebb 90 napig. A Cloudflare a biztonsági másolatokat még legfeljebb 30 napig őrizheti. Az egyes hozzájárulások nem különíthetők el és nem törölhetők."
+        - "A Dial nem küld használati vagy vásárlási statisztikákat a Zentsunak."
     - heading: "Hol tárolódnak a fő bejegyzések?"
       paragraphs:
         - "A gyógyszer, adag, injekcióhely, emlékeztető, készlet és importált mellékhatás-bejegyzések a készüléken vannak. A Dial Beállításaiban van „Sync with iCloud” vezérlő is. Ha be van kapcsolva és az iCloud elérhető, ezek a bejegyzések használhatják az Apple CloudKitet és az Apple-fiókjához kötött privát adatbázist. A Zentsu nem tárol másolatot ezekről a bejegyzésekről, nem tudja elolvasni vagy visszaállítani őket."
@@ -1035,7 +965,7 @@ hu:
         - "Mivel az Alkalmazás nem küld Dial-bejegyzéseket a Szolgáltatónak, a Szolgáltatónak nincs ilyen bejegyzése, amelyet harmadik felekkel megoszthatna. A választható Dial Pro vásárlásokat és előfizetéseket az Apple StoreKiten keresztül dolgozza fel. A Szolgáltató ezekből a tranzakciókból nem kap bankkártyaadatot."
     - heading: "Milyen leiratkozási jogaim vannak, és hogyan törlöm az adatokat?"
       paragraphs:
-        - "A Dial eltávolításával leáll a jelentések küldése. Az eddigi összesítések nem változnak. Egy bejegyzés törlése kiveszi a Dial aktív tárolójából. Ha az alkalmazásbeli iCloud-vezérlő be van kapcsolva, a törlés tükröződhet az Apple-fiókjához kötött privát CloudKit-adatbázisban. A vezérlőt a Dial beállításaiban kikapcsolhatja. A Dial Egészség-engedélyeit bármikor módosíthatja az Egészség appban vagy a Beállításokban. A Dial által az Egészségbe mentett testsúlyadatokat az Egészség appban megtekintheti és törölheti. Ha a testsúly szinkronizálása az Egészséggel be van kapcsolva, és a Dialban rögzített testsúlyt a Dialban törli, a Dial az Egészségbe mentett másolatot is törli. A fejlődési fotók a Dialban törölhetők."
+        - "Az Alkalmazás minden információtárolását a törlésével állítja le. Használja a készülék vagy az App Store szokásos eltávolítását. Egy bejegyzés törlése kiveszi a Dial aktív tárolójából. Ha az alkalmazásbeli iCloud-vezérlő be van kapcsolva, a törlés tükröződhet az Apple-fiókjához kötött privát CloudKit-adatbázisban. A vezérlőt a Dial beállításaiban kikapcsolhatja. A Dial Egészség-engedélyeit bármikor módosíthatja az Egészség appban vagy a Beállításokban. A Dial által az Egészségbe mentett testsúlyadatokat az Egészség appban megtekintheti és törölheti. Ha a testsúly szinkronizálása az Egészséggel be van kapcsolva, és a Dialban rögzített testsúlyt a Dialban törli, a Dial az Egészségbe mentett másolatot is törli. A fejlődési fotók a Dialban törölhetők."
     - heading: "Gyermekek"
       paragraphs:
         - "Az Alkalmazást nem használják tudatosan 13 év alatti gyermekektől adatgyűjtésre vagy marketingre."
@@ -1055,7 +985,7 @@ hu:
         - "Ez az adatvédelmi szabályzat időről időre bármilyen okból frissülhet. A Szolgáltató az oldal frissítésével értesíti Önt. Rendszeresen olvassa, mert a további használat minden változás jóváhagyásának minősül."
     - heading: "Az Ön hozzájárulása"
       paragraphs:
-        - "A Dial használata önmagában nem kapcsolja be a statisztikák megosztását. Ehhez külön hozzájárulás szükséges."
+        - "Az Alkalmazás használatával hozzájárul az információk kezeléséhez, ahogy ez az adatvédelmi szabályzat most és a Szolgáltató módosításai szerint leírja."
     - heading: "Kapcsolat"
       paragraphs:
         []
@@ -1065,7 +995,7 @@ hu:
 sk:
   page_label: "Právne informácie"
   h1: "Zásady ochrany osobných údajov"
-  effective: "Dátum účinnosti: 15. decembra 2026"
+  effective: "Dátum účinnosti: 16. decembra 2026"
   notice_before: ""
   notice_link: "Anglická verzia"
   notice_after: "je záväzný text týchto zásad. Táto stránka je poskytnutá pre pohodlie."
@@ -1078,12 +1008,7 @@ sk:
     - heading: "Aké informácie Aplikácia získava a ako sa používajú?"
       paragraphs:
         - "Aplikácia neodosiela vaše záznamy Dial Poskytovateľovi služby. Registrácia u Zentsu nie je nutná. Lieky, dávky, miesta vpichu, plány pripomienok, zásoby a história nežiaducich účinkov z kompatibilného súboru, ktorý sa rozhodnete importovať, sa ukladajú na zariadení. Poskytovateľ služby ich nezhromažďuje, neprijíma a nemá spôsob, ako ich vidieť."
-    - heading: "Štatistiky používania"
-      paragraphs:
-        - "Vo verziách pre iPhone s touto funkciou posiela Dial hlásenia spoločnosti Zentsu len vtedy, ak súhlasíte pri úvodnom nastavení alebo zapnete zdieľanie v nastaveniach aplikácie Dial. Zdieľanie pokračuje, kým ho v nastaveniach nevypnete. Môžete to urobiť kedykoľvek. Dial neplánuje odosielanie na pozadí."
-        - "V prvom období počítame udelené súhlasy a dokončené úvodné nastavenia. Zisťujeme tiež, či sa Dial používal siedmy deň po udelení súhlasu (podľa UTC). V ďalších obdobiach počítame návraty do aplikácie Dial. Osobitne počítame zobrazenia ponuky Dial Pro a prehľadu programov, dostupnosť bezplatnej skúšobnej verzie, pokusy o nákup, zrušenia, chyby a potvrdené začatia skúšobnej doby a nákupy. Každý typ udalosti sa hlási najviac raz za obdobie."
-        - "Hlásenie obsahuje iba názov udalosti, dátum začiatku aktuálneho obdobia (UTC) a skupinu. Skupina označuje súhlas pri úvodnom nastavení, súhlas v nastaveniach alebo neskoršie obdobie používania. V neskorších obdobiach sa pôvodný dátum súhlasu neposiela ani sa súhlas znova nezapočítava. Hlásenie neobsahuje identifikátory používateľa ani inštalácie, lieky, záznamy, fotky, zdravotné údaje vrátane dát z HealthKit, kódy produktov, potvrdenky ani ceny. Hlásenia neslúžia na reklamné sledovanie."
-        - "Cloudflare spracúva vašu IP adresu na doručenie cez HTTPS a ochranu pred zneužitím. Počítadlo neukladá IP adresy ani protokoly požiadaviek. Uchováva len súčty podľa týchto troch údajov najviac 90 dní od začiatku každého obdobia. Cloudflare môže záložné kópie súčtov uchovávať až ďalších 30 dní. Jednotlivé príspevky nemožno rozlíšiť ani vymazať."
+        - "Dial neposiela spoločnosti Zentsu štatistiky používania ani nákupov."
     - heading: "Kde sa ukladajú hlavné záznamy?"
       paragraphs:
         - "Záznamy liekov, dávok, miest vpichu, pripomienok, zásob a importovaných nežiaducich účinkov sa ukladajú na zariadení. Dial má v Nastaveniach aj ovládací prvok „Sync with iCloud“. Keď je zapnutý a iCloud je dostupný, tieto záznamy môžu používať službu CloudKit spoločnosti Apple a súkromnú databázu viazanú na váš Apple Account. Zentsu nemá kópiu týchto záznamov a nemôže ich čítať ani obnoviť."
@@ -1111,7 +1036,7 @@ sk:
         - "Pretože Aplikácia neodosiela záznamy Dial Poskytovateľovi služby, Poskytovateľ služby nemá také záznamy, ktoré by mohol zdieľať s tretími stranami. Voliteľné nákupy a predplatné Dial Pro spracúva Apple cez StoreKit. Poskytovateľ služby z týchto transakcií nedostáva údaje o platobnej karte."
     - heading: "Aké mám práva na odhlásenie a ako dáta zmažem?"
       paragraphs:
-        - "Odinštalovaním aplikácie Dial sa odosielanie zastaví. Doterajšie súčty sa nezmenia. Zmazanie záznamu ho odoberie z aktívneho úložiska Dial. Keď je v aplikácii zapnuté iCloud, zmazanie sa môže prejaviť v súkromnej databáze CloudKit pripojenej k vášmu Apple Account. Ovládací prvok môžete v nastaveniach Dial vypnúť. Oprávnenia Dial pre Zdravie môžete kedykoľvek zmeniť v aplikácii Zdravie alebo v Nastaveniach. Hmotnosti, ktoré Dial uložil do Zdravia, si v aplikácii Zdravie môžete pozrieť aj zmazať. Keď je synchronizácia hmotnosti so Zdravím zapnutá a v Dial zmažete hmotnosť, ktorú ste v ňom zadali, Dial zmaže aj kópiu, ktorú uložil do Zdravia. Fotky pokroku možno zmazať v Dial."
+        - "Všetko ukladanie informácií Aplikáciou zastavíte jej zmazaním. Môžete použiť štandardnú odinštaláciu zariadenia alebo obchodu. Zmazanie záznamu ho odoberie z aktívneho úložiska Dial. Keď je v aplikácii zapnuté iCloud, zmazanie sa môže prejaviť v súkromnej databáze CloudKit pripojenej k vášmu Apple Account. Ovládací prvok môžete v nastaveniach Dial vypnúť. Oprávnenia Dial pre Zdravie môžete kedykoľvek zmeniť v aplikácii Zdravie alebo v Nastaveniach. Hmotnosti, ktoré Dial uložil do Zdravia, si v aplikácii Zdravie môžete pozrieť aj zmazať. Keď je synchronizácia hmotnosti so Zdravím zapnutá a v Dial zmažete hmotnosť, ktorú ste v ňom zadali, Dial zmaže aj kópiu, ktorú uložil do Zdravia. Fotky pokroku možno zmazať v Dial."
     - heading: "Deti"
       paragraphs:
         - "Aplikácia sa vedome nepoužíva na získavanie dát od detí mladších ako 13 rokov ani na marketing voči nim."
@@ -1131,7 +1056,7 @@ sk:
         - "Tieto zásady sa môžu čas od času aktualizovať z akéhokoľvek dôvodu. Poskytovateľ služby vás o zmenách informuje aktualizáciou tejto stránky. Pravidelne ich kontrolujte, pretože ďalšie používanie sa považuje za súhlas so všetkými zmenami."
     - heading: "Váš súhlas"
       paragraphs:
-        - "Používaním aplikácie Dial zdieľanie štatistík nezapnete. Vyžaduje sa osobitný súhlas."
+        - "Používaním Aplikácie súhlasíte so spracovaním informácií podľa týchto zásad ochrany osobných údajov teraz aj v znení, na ktoré ich Poskytovateľ služby zmení."
     - heading: "Kontakt"
       paragraphs:
         []
@@ -1141,7 +1066,7 @@ sk:
 ms:
   page_label: "Undang-undang"
   h1: "Dasar privasi"
-  effective: "Tarikh berkuat kuasa: 15 Disember 2026"
+  effective: "Tarikh berkuat kuasa: 16 Disember 2026"
   notice_before: ""
   notice_link: "Versi bahasa Inggeris"
   notice_after: "ialah teks rasmi dasar ini. Halaman ini disediakan untuk kemudahan."
@@ -1154,12 +1079,7 @@ ms:
     - heading: "Maklumat apa yang Aplikasi peroleh dan bagaimana digunakan?"
       paragraphs:
         - "Aplikasi tidak menghantar rekod Dial kepada Penyedia perkhidmatan. Pendaftaran dengan Zentsu tidak diperlukan. Ubat, dos, tapak suntikan, jadual peringatan, bekalan, dan sejarah kesan sampingan daripada fail serasi yang anda pilih untuk diimport disimpan pada peranti. Penyedia perkhidmatan tidak mengumpul, tidak menerima, dan tiada cara melihatnya."
-    - heading: "Statistik penggunaan"
-      paragraphs:
-        - "Dalam versi iPhone dengan ciri ini, Dial hanya menghantar laporan kepada Zentsu jika anda bersetuju semasa persediaan awal atau mengaktifkan perkongsian dalam tetapan Dial. Penghantaran berterusan sehingga anda mematikan perkongsian dalam tetapan. Anda boleh berbuat demikian pada bila-bila masa. Dial tidak menjadualkan muat naik di latar belakang."
-        - "Dalam tempoh pertama, kami mengira bilangan persetujuan dan persediaan yang selesai. Kami juga merekodkan sama ada Dial aktif pada tarikh UTC tujuh hari selepas persetujuan. Dalam tempoh berikutnya, kami mengira penggunaan semula Dial. Kami mengira secara berasingan paparan tawaran Dial Pro dan pilihan pelan, ketersediaan percubaan percuma, cubaan pembelian, pembatalan, ralat serta permulaan percubaan dan pembelian yang disahkan. Setiap jenis peristiwa dilaporkan paling banyak sekali bagi setiap tempoh."
-        - "Laporan hanya mengandungi nama peristiwa, tarikh mula tempoh semasa (UTC) dan kumpulan. Kumpulan membezakan persetujuan semasa persediaan, persetujuan dalam tetapan atau tempoh penggunaan berikutnya. Dalam tempoh berikutnya, Dial tidak menghantar tarikh persetujuan asal atau mengira persetujuan baharu. Laporan tidak mengandungi ID pengguna atau pemasangan, ubat, rekod, foto, data kesihatan termasuk HealthKit, kod produk, resit atau harga. Kami tidak menggunakannya untuk penjejakan iklan."
-        - "Cloudflare memproses alamat IP untuk penghantaran melalui HTTPS dan pencegahan penyalahgunaan. Pembilang tidak menyimpan alamat IP atau log permintaan. Kami hanya menyimpan jumlah mengikut tiga medan tadi selama maksimum 90 hari dari permulaan setiap tempoh. Cloudflare boleh menyimpan salinan pemulihan jumlah itu sehingga 30 hari lagi. Kami tidak boleh mengasingkan atau memadam sumbangan individu."
+        - "Dial tidak menghantar statistik penggunaan atau pembelian kepada Zentsu."
     - heading: "Di manakah rekod teras disimpan?"
       paragraphs:
         - "Rekod ubat, dos, tapak suntikan, peringatan, bekalan dan kesan sampingan yang diimport disimpan pada peranti. Dial juga mempunyai kawalan „Sync with iCloud“ dalam Tetapan. Apabila dihidupkan dan iCloud tersedia, rekod ini boleh menggunakan CloudKit Apple dan pangkalan peribadi yang terikat pada Akaun Apple anda. Zentsu tidak menyimpan salinan rekod ini dan tidak boleh membaca atau memulihkannya."
@@ -1187,7 +1107,7 @@ ms:
         - "Oleh kerana Aplikasi tidak menghantar rekod Dial kepada Penyedia perkhidmatan, Penyedia perkhidmatan tiada rekod sedemikian untuk dikongsi dengan pihak ketiga. Pembelian dan langganan Dial Pro pilihan diproses Apple melalui StoreKit. Penyedia perkhidmatan tidak menerima butiran kad pembayaran daripada transaksi itu."
     - heading: "Apakah hak opt-out saya dan bagaimana saya padamkan data?"
       paragraphs:
-        - "Menyahpasang Dial menghentikan penghantaran laporan. Jumlah terdahulu tidak berubah. Memadam entri mengeluarkannya daripada storan aktif Dial. Apabila kawalan iCloud dalam aplikasi dihidupkan, pemadaman boleh tercermin dalam pangkalan CloudKit peribadi yang terikat pada Akaun Apple. Anda boleh mematikan kawalan dalam tetapan Dial. Kebenaran Kesihatan untuk Dial boleh diubah pada bila-bila masa dalam app Kesihatan atau dalam Seting. Berat badan yang disimpan Dial ke Kesihatan boleh dilihat dan dipadam dalam app Kesihatan. Apabila penyegerakan berat badan dengan Kesihatan dihidupkan, memadam dalam Dial berat badan yang anda rekod dalam Dial turut memadam salinan yang disimpan Dial ke Kesihatan. Foto perkembangan boleh dipadam dalam Dial."
+        - "Anda menghentikan semua storan maklumat oleh Aplikasi dengan memadamkannya. Gunakan proses nyahpasang piawai peranti atau kedai. Memadam entri mengeluarkannya daripada storan aktif Dial. Apabila kawalan iCloud dalam aplikasi dihidupkan, pemadaman boleh tercermin dalam pangkalan CloudKit peribadi yang terikat pada Akaun Apple. Anda boleh mematikan kawalan dalam tetapan Dial. Kebenaran Kesihatan untuk Dial boleh diubah pada bila-bila masa dalam app Kesihatan atau dalam Seting. Berat badan yang disimpan Dial ke Kesihatan boleh dilihat dan dipadam dalam app Kesihatan. Apabila penyegerakan berat badan dengan Kesihatan dihidupkan, memadam dalam Dial berat badan yang anda rekod dalam Dial turut memadam salinan yang disimpan Dial ke Kesihatan. Foto perkembangan boleh dipadam dalam Dial."
     - heading: "Kanak-kanak"
       paragraphs:
         - "Aplikasi tidak digunakan secara sedar untuk meminta data daripada kanak-kanak bawah 13 tahun atau memasarkan kepada mereka."
@@ -1207,7 +1127,7 @@ ms:
         - "Dasar privasi ini boleh dikemas kini dari semasa ke semasa atas sebarang sebab. Penyedia perkhidmatan memberitahu anda dengan mengemas kini halaman ini. Bacalah secara berkala kerana penggunaan berterusan dianggap kelulusan semua perubahan."
     - heading: "Persetujuan anda"
       paragraphs:
-        - "Penggunaan Dial tidak mengaktifkan perkongsian statistik. Persetujuan berasingan diperlukan."
+        - "Dengan menggunakan Aplikasi, anda bersetuju dengan pemprosesan maklumat seperti yang dinyatakan dalam dasar privasi ini sekarang dan sebagaimana diubah oleh Penyedia perkhidmatan."
     - heading: "Hubungi kami"
       paragraphs:
         []
@@ -1217,7 +1137,7 @@ ms:
 ro:
   page_label: "Juridic"
   h1: "Politică de confidențialitate"
-  effective: "Data intrării în vigoare: 15 decembrie 2026"
+  effective: "Data intrării în vigoare: 16 decembrie 2026"
   notice_before: ""
   notice_link: "Versiunea în engleză"
   notice_after: "este versiunea oficială a acestei politici. Această pagină este oferită pentru comoditate."
@@ -1230,12 +1150,7 @@ ro:
     - heading: "Ce informații obține Aplicația și cum sunt folosite?"
       paragraphs:
         - "Aplicația nu trimite înregistrările Dial Furnizorului de servicii. Nu este necesară înregistrarea la Zentsu. Medicamentele, dozele, locurile de injecție, programele de reamintire, stocul și istoricul efectelor secundare dintr-un fișier compatibil pe care alegeți să-l importați se stochează pe dispozitiv. Furnizorul de servicii nu le colectează, nu le primește și nu are cum să le vadă."
-    - heading: "Statistici de utilizare"
-      paragraphs:
-        - "În versiunile pentru iPhone cu această funcție, Dial trimite rapoarte către Zentsu numai dacă vă dați acordul la configurarea inițială sau activați partajarea în setările Dial. Trimiterea continuă până când dezactivați partajarea în setări. Puteți face acest lucru oricând. Dial nu programează încărcări în fundal."
-        - "În prima perioadă, numărăm acordurile și configurările finalizate. Verificăm și dacă Dial a fost folosit în a șaptea zi după acord (conform UTC). În perioadele următoare, numărăm revenirile în Dial. Numărăm separat afișările ofertei Dial Pro și ale planurilor, cazurile în care este disponibilă o perioadă de probă gratuită, încercările de cumpărare, anulările, erorile, precum și activările perioadelor de probă și achizițiile confirmate. Fiecare tip de eveniment este raportat cel mult o dată pe perioadă."
-        - "Raportul conține doar numele evenimentului, data de început a perioadei curente (UTC) și o categorie. Categoria indică acordul inițial dat la configurare, acordul dat în setări sau o perioadă ulterioară de utilizare. În perioadele ulterioare, Dial nu trimite data acordului inițial și nu numără un nou acord. Raportul nu include identificatori de utilizator sau instalare, medicamente, înregistrări, fotografii, date medicale sau din HealthKit, coduri de produs, chitanțe sau prețuri. Nu folosim rapoartele pentru urmărire publicitară."
-        - "Cloudflare procesează adresa IP pentru transmiterea prin HTTPS și prevenirea abuzurilor. Contorul nu păstrează adrese IP sau jurnale de solicitări. Păstrează doar totalurile grupate după cele trei câmpuri cel mult 90 de zile de la începutul fiecărei perioade. Cloudflare poate păstra copii de recuperare ale totalurilor încă cel mult 30 de zile. Nu putem izola sau șterge contribuții individuale."
+        - "Dial nu trimite către Zentsu statistici despre utilizarea aplicației sau despre achiziții."
     - heading: "Unde se stochează înregistrările de bază?"
       paragraphs:
         - "Înregistrările de medicament, doză, loc de injecție, reamintire, stoc și efecte secundare importate se stochează pe dispozitiv. Dial are și un control „Sync with iCloud” în Configurări. Când este pornit și iCloud este disponibil, aceste înregistrări pot folosi CloudKit de la Apple și baza privată legată de contul Apple. Zentsu nu păstrează o copie a acestor înregistrări și nu le poate citi sau recupera."
@@ -1263,7 +1178,7 @@ ro:
         - "Deoarece Aplicația nu transmite înregistrări Dial Furnizorului de servicii, Furnizorul de servicii nu are astfel de înregistrări de partajat cu terți. Achizițiile și abonamentele Dial Pro opționale sunt procesate de Apple prin StoreKit. Furnizorul de servicii nu primește detalii de card de plată din acele tranzacții."
     - heading: "Ce drepturi de retragere am și cum șterg datele?"
       paragraphs:
-        - "Dezinstalarea aplicației Dial oprește trimiterea rapoartelor. Totalurile existente nu se modifică. Ștergerea unei înregistrări o scoate din depozitul activ Dial. Când controlul iCloud din aplicație este pornit, ștergerea se poate reflecta în baza CloudKit privată legată de contul Apple. Puteți opri controlul în setările Dial. Permisiunile Dial pentru Sănătate le puteți schimba oricând în aplicația Sănătate sau în Configurări. Greutățile salvate de Dial în Sănătate le puteți vedea și șterge în aplicația Sănătate. Când sincronizarea greutății cu Sănătate este pornită, ștergerea în Dial a unei greutăți introduse în Dial șterge și copia salvată de Dial în Sănătate. Fotografiile de progres se pot șterge în Dial."
+        - "Opriți toată stocarea de informații de către Aplicație ștergând-o. Folosiți dezinstalarea standard a dispozitivului sau a magazinului. Ștergerea unei înregistrări o scoate din depozitul activ Dial. Când controlul iCloud din aplicație este pornit, ștergerea se poate reflecta în baza CloudKit privată legată de contul Apple. Puteți opri controlul în setările Dial. Permisiunile Dial pentru Sănătate le puteți schimba oricând în aplicația Sănătate sau în Configurări. Greutățile salvate de Dial în Sănătate le puteți vedea și șterge în aplicația Sănătate. Când sincronizarea greutății cu Sănătate este pornită, ștergerea în Dial a unei greutăți introduse în Dial șterge și copia salvată de Dial în Sănătate. Fotografiile de progres se pot șterge în Dial."
     - heading: "Copii"
       paragraphs:
         - "Aplicația nu este folosită în cunoștință de cauză pentru a solicita date de la copii sub 13 ani sau pentru marketing către ei."
@@ -1283,7 +1198,7 @@ ro:
         - "Această politică de confidențialitate poate fi actualizată din când în când din orice motiv. Furnizorul de servicii vă anunță actualizând această pagină. Consultați-o periodic, deoarece folosirea în continuare este considerată aprobarea tuturor modificărilor."
     - heading: "Consimțământul dumneavoastră"
       paragraphs:
-        - "Utilizarea aplicației Dial nu activează partajarea statisticilor. Este necesar un acord separat."
+        - "Folosind Aplicația, consimțiți la prelucrarea informațiilor așa cum este descrisă în această politică de confidențialitate acum și așa cum o modifică Furnizorul de servicii."
     - heading: "Contact"
       paragraphs:
         []
@@ -1293,7 +1208,7 @@ ro:
 tr:
   page_label: "Hukuki"
   h1: "Gizlilik politikası"
-  effective: "Yürürlük tarihi: 15 Aralık 2026"
+  effective: "Yürürlük tarihi: 16 Aralık 2026"
   notice_before: ""
   notice_link: "İngilizce sürüm"
   notice_after: "bu politikanın resmi metnidir. Bu sayfa kolaylık için sunulmuştur."
@@ -1306,12 +1221,7 @@ tr:
     - heading: "Uygulama hangi bilgileri alır ve nasıl kullanılır?"
       paragraphs:
         - "Uygulama Dial kayıtlarını Hizmet sağlayıcıya göndermez. Zentsu kaydı gerekmez. İlaçlar, dozlar, enjeksiyon yerleri, anımsatıcı programları, stok ve içe aktarmayı seçtiğiniz uyumlu dosyadaki yan etki geçmişi aygıtta saklanır. Hizmet sağlayıcı bunları toplamaz, almaz ve görme yolu yoktur."
-    - heading: "Kullanım istatistikleri"
-      paragraphs:
-        - "Bu özelliği sunan iPhone sürümlerinde Dial, yalnızca ilk kurulumda onay verirseniz veya Dial ayarlarında paylaşımı açarsanız Zentsu’ya rapor gönderir. Paylaşım, ayarlardan kapatana kadar sürer. İstediğiniz zaman kapatabilirsiniz. Dial arka planda yükleme planlamaz."
-        - "İlk dönemde onayları ve tamamlanan kurulumları sayarız. Onay tarihinden yedi gün sonraki UTC tarihinde Dial’ın kullanılıp kullanılmadığını da kaydederiz. Sonraki dönemlerde Dial’a dönüşleri sayarız. Dial Pro teklifinin ve plan seçeneklerinin görüntülenme sayılarını, ücretsiz deneme sunulduğu durumları, satın alma girişimlerini, iptalleri, hataları, doğrulanan deneme başlangıçlarını ve satın alımları ayrı ayrı sayarız. Her olay türü dönem başına en fazla bir kez bildirilir."
-        - "Raporda yalnızca olay adı, geçerli dönemin başlangıç tarihi (UTC) ve grup bilgisi yer alır. Grup, ilk onayın kurulumda mı yoksa ayarlarda mı verildiğini ya da raporun sonraki bir döneme ait olduğunu belirtir. Sonraki dönemlerde ilk onay tarihi gönderilmez ve yeniden onay sayılmaz. Kullanıcı veya kurulum kimlikleri, ilaçlar, kayıtlar, fotoğraflar, HealthKit dâhil sağlık verileri, ürün kodları, makbuzlar ve fiyatlar yer almaz. Raporları reklam amacıyla izleme yapmak için kullanmayız."
-        - "Cloudflare, raporları HTTPS üzerinden iletmek ve kötüye kullanımı önlemek için IP adresinizi işler. Sayaç IP adreslerini veya istek günlüklerini saklamaz. Yalnızca bu üç alana göre gruplandırılmış toplamları her dönemin başlangıcından itibaren en fazla 90 gün saklar. Cloudflare bu toplamların kurtarma kopyalarını en fazla 30 gün daha tutabilir. Tek bir katkıyı ayırmamız veya silmemiz mümkün değildir."
+        - "Dial, Zentsu’ya kullanım veya satın alma istatistikleri göndermez."
     - heading: "Temel kayıtlar nerede saklanır?"
       paragraphs:
         - "İlaç, doz, enjeksiyon yeri, anımsatıcı, stok ve içe aktarılan yan etki kayıtları aygıtta saklanır. Dial Ayarlarında ayrıca „Sync with iCloud“ denetimi vardır. Açıkken ve iCloud kullanılabilirken bu kayıtlar Apple CloudKit ve Apple hesabınıza bağlı özel veritabanını kullanabilir. Zentsu bu kayıtların kopyasını tutmaz, kayıtları okuyamaz veya geri yükleyemez."
@@ -1339,7 +1249,7 @@ tr:
         - "Uygulama Dial kayıtlarını Hizmet sağlayıcıya iletmediği için Hizmet sağlayıcının üçüncü taraflarla paylaşacağı böyle kayıtları yoktur. İsteğe bağlı Dial Pro satın alımları ve abonelikleri Apple tarafından StoreKit üzerinden işlenir. Hizmet sağlayıcı bu işlemlerden ödeme kartı ayrıntısı almaz."
     - heading: "Vazgeçme haklarım nelerdir ve verilerimi nasıl silerim?"
       paragraphs:
-        - "Dial’i silerseniz rapor gönderimi durur. Önceki toplamlar değişmez. Bir girdiyi silmek onu Dial'in etkin deposundan çıkarır. Uygulama içi iCloud denetimi açıkken silme, Apple hesabınıza bağlı özel CloudKit veritabanına yansıyabilir. Denetimi Dial Ayarlarında kapatabilirsiniz. Dial'in Sağlık izinlerini istediğiniz zaman Sağlık uygulamasından veya Ayarlar'dan değiştirebilirsiniz. Dial'in Sağlık'a kaydettiği kilo kayıtlarını Sağlık uygulamasında görüp silebilirsiniz. Kilonun Sağlık ile eşzamanlanması açıkken Dial'de girdiğiniz bir kiloyu Dial'de silerseniz, Dial'in Sağlık'a kaydettiği kopya da silinir. İlerleme fotoğrafları Dial içinde silinebilir."
+        - "Uygulamayı silerek tüm bilgi depolamasını durdurursunuz. Aygıtın veya mağazanın standart kaldırma işlemini kullanın. Bir girdiyi silmek onu Dial'in etkin deposundan çıkarır. Uygulama içi iCloud denetimi açıkken silme, Apple hesabınıza bağlı özel CloudKit veritabanına yansıyabilir. Denetimi Dial Ayarlarında kapatabilirsiniz. Dial'in Sağlık izinlerini istediğiniz zaman Sağlık uygulamasından veya Ayarlar'dan değiştirebilirsiniz. Dial'in Sağlık'a kaydettiği kilo kayıtlarını Sağlık uygulamasında görüp silebilirsiniz. Kilonun Sağlık ile eşzamanlanması açıkken Dial'de girdiğiniz bir kiloyu Dial'de silerseniz, Dial'in Sağlık'a kaydettiği kopya da silinir. İlerleme fotoğrafları Dial içinde silinebilir."
     - heading: "Çocuklar"
       paragraphs:
         - "Uygulama, 13 yaşın altındaki çocuklardan bilinçli olarak veri istemek veya onlara pazarlama yapmak için kullanılmaz."
@@ -1359,7 +1269,7 @@ tr:
         - "Bu gizlilik politikası herhangi bir nedenle zaman zaman güncellenebilir. Hizmet sağlayıcı bu sayfayı güncelleyerek sizi bilgilendirir. Sürekli kullanım tüm değişikliklerin onayı sayıldığından düzenli okuyun."
     - heading: "Onayınız"
       paragraphs:
-        - "Dial’i kullanmak istatistik paylaşımını açmaz. Bunun için ayrıca onay vermeniz gerekir."
+        - "Uygulamayı kullanarak, bilgilerinizin bu gizlilik politikasında şimdi ve Hizmet sağlayıcı tarafından değiştirildiği haliyle işlenmesine onay vermiş olursunuz."
     - heading: "Bize ulaşın"
       paragraphs:
         []
@@ -1369,7 +1279,7 @@ tr:
 th:
   page_label: "กฎหมาย"
   h1: "นโยบายความเป็นส่วนตัว"
-  effective: "วันที่มีผล: 15 ธันวาคม 2026"
+  effective: "วันที่มีผล: 16 ธันวาคม 2026"
   notice_before: ""
   notice_link: "ฉบับภาษาอังกฤษ"
   notice_after: "เป็นข้อความทางการของนโยบายนี้ หน้านี้จัดไว้เพื่อความสะดวก"
@@ -1382,12 +1292,7 @@ th:
     - heading: "แอปพลิเคชันได้ข้อมูลใด และใช้อย่างไร?"
       paragraphs:
         - "แอปพลิเคชันไม่ส่งบันทึก Dial ไปยังผู้ให้บริการ ไม่ต้องลงทะเบียนกับ Zentsu ยา ขนาดยา จุดฉีด ตารางการเตือน สต็อก และประวัติผลข้างเคียงจากไฟล์ที่เข้ากันได้ซึ่งคุณเลือกนำเข้า ถูกเก็บบนอุปกรณ์ ผู้ให้บริการไม่เก็บ ไม่รับ และไม่มีทางเห็นข้อมูลนั้น"
-    - heading: "สถิติการใช้งาน"
-      paragraphs:
-        - "ในรุ่นสำหรับ iPhone ที่มีฟีเจอร์นี้ Dial จะส่งรายงานให้ Zentsu เมื่อคุณยินยอมขณะตั้งค่าครั้งแรกหรือเปิดการแชร์ในการตั้งค่าของ Dial เท่านั้น ระบบจะส่งรายงานต่อไปจนกว่าคุณจะปิดการแชร์ในการตั้งค่า ซึ่งทำได้ทุกเมื่อ Dial ไม่กำหนดเวลาอัปโหลดเบื้องหลัง"
-        - "ในรอบแรก เรานับจำนวนครั้งที่ยินยอมและตั้งค่าเสร็จ และดูว่ามีการใช้ Dial ในวันที่ตรงกับ 7 วันหลังวันยินยอมตามเวลา UTC หรือไม่ ในรอบถัดไป เรานับการกลับมาใช้ Dial เราแยกนับการดูข้อเสนอ Dial Pro และตัวเลือกแผน กรณีที่มีสิทธิ์ทดลองใช้ฟรี การพยายามซื้อ การยกเลิก ข้อผิดพลาด ตลอดจนการเริ่มทดลองใช้และการซื้อที่ยืนยันแล้ว แต่ละรอบจะรายงานเหตุการณ์แต่ละประเภทไม่เกินหนึ่งครั้ง"
-        - "รายงานมีเฉพาะชื่อเหตุการณ์ วันที่เริ่มรอบปัจจุบัน (UTC) และกลุ่ม กลุ่มระบุว่าเป็นการยินยอมเมื่อตั้งค่าครั้งแรก การยินยอมในหน้าการตั้งค่า หรือรอบการใช้งานถัดไป ในรอบถัดไป Dial จะไม่ส่งวันที่ยินยอมครั้งแรกและไม่นับว่าเป็นการยินยอมใหม่ รายงานไม่รวมรหัสผู้ใช้หรือรหัสการติดตั้ง ยา บันทึก รูปภาพ ข้อมูลสุขภาพรวมถึง HealthKit รหัสสินค้า ใบเสร็จ หรือราคา เราไม่ใช้รายงานเพื่อติดตามสำหรับการโฆษณา"
-        - "Cloudflare ประมวลผลที่อยู่ IP เพื่อส่งรายงานผ่าน HTTPS และป้องกันการใช้งานในทางที่ผิด ระบบนับไม่เก็บที่อยู่ IP หรือบันทึกคำขอ เราเก็บเฉพาะยอดรวมที่จัดกลุ่มตามข้อมูลสามรายการข้างต้นไม่เกิน 90 วันนับจากวันเริ่มต้นของแต่ละรอบ Cloudflare อาจเก็บสำเนายอดรวมเพื่อกู้คืนได้อีกไม่เกิน 30 วัน เราไม่สามารถแยกหรือลบข้อมูลที่นับรวมไปแล้วเป็นรายครั้งได้"
+        - "Dial ไม่ส่งสถิติการใช้งานหรือการซื้อให้ Zentsu"
     - heading: "บันทึกหลักเก็บไว้ที่ไหน?"
       paragraphs:
         - "บันทึกยา ขนาดยา จุดฉีด การเตือน สต็อก และผลข้างเคียงที่นำเข้า ถูกเก็บบนอุปกรณ์ Dial มีตัวควบคุม «Sync with iCloud» ในการตั้งค่าด้วย เมื่อเปิดอยู่และ iCloud พร้อมใช้ บันทึกเหล่านี้ใช้ CloudKit ของ Apple และฐานส่วนตัวที่ผูกกับบัญชี Apple ของคุณได้ Zentsu ไม่เก็บสำเนาบันทึกเหล่านี้และไม่สามารถอ่านหรือกู้คืนได้"
@@ -1415,7 +1320,7 @@ th:
         - "เนื่องจากแอปพลิเคชันไม่ส่งบันทึก Dial ไปยังผู้ให้บริการ ผู้ให้บริการจึงไม่มีบันทึกเช่นนั้นที่จะแชร์กับบุคคลที่สาม การซื้อและสมัคร Dial Pro ที่เลือกได้ Apple ประมวลผลผ่าน StoreKit ผู้ให้บริการไม่ได้รับรายละเอียดบัตรชำระเงินจากธุรกรรมนั้น"
     - heading: "สิทธิ์ถอนตัวมีอะไรบ้าง และลบข้อมูลอย่างไร?"
       paragraphs:
-        - "การลบ Dial จะหยุดการส่งรายงานโดยไม่เปลี่ยนยอดรวมเดิม การลบรายการนำออกจากที่เก็บที่ใช้งานของ Dial เมื่อตัวควบคุม iCloud ในแอปเปิดอยู่ การลบอาจสะท้อนในฐาน CloudKit ส่วนตัวที่ผูกกับบัญชี Apple คุณปิดตัวควบคุมได้ในการตั้งค่า Dial คุณเปลี่ยนสิทธิ์สุขภาพของ Dial ได้ทุกเมื่อในแอปสุขภาพหรือในการตั้งค่า น้ำหนักที่ Dial บันทึกลงในสุขภาพ ดูและลบได้ในแอปสุขภาพ เมื่อเปิดการซิงค์น้ำหนักกับสุขภาพอยู่ การลบน้ำหนักที่คุณบันทึกใน Dial ออกจาก Dial จะลบสำเนาที่ Dial บันทึกไว้ในสุขภาพด้วย รูปความคืบหน้าลบใน Dial ได้"
+        - "คุณหยุดการเก็บข้อมูลทั้งหมดของแอปพลิเคชันด้วยการลบแอป ใช้ขั้นตอนถอนการติดตั้งมาตรฐานของอุปกรณ์หรือร้านค้า การลบรายการนำออกจากที่เก็บที่ใช้งานของ Dial เมื่อตัวควบคุม iCloud ในแอปเปิดอยู่ การลบอาจสะท้อนในฐาน CloudKit ส่วนตัวที่ผูกกับบัญชี Apple คุณปิดตัวควบคุมได้ในการตั้งค่า Dial คุณเปลี่ยนสิทธิ์สุขภาพของ Dial ได้ทุกเมื่อในแอปสุขภาพหรือในการตั้งค่า น้ำหนักที่ Dial บันทึกลงในสุขภาพ ดูและลบได้ในแอปสุขภาพ เมื่อเปิดการซิงค์น้ำหนักกับสุขภาพอยู่ การลบน้ำหนักที่คุณบันทึกใน Dial ออกจาก Dial จะลบสำเนาที่ Dial บันทึกไว้ในสุขภาพด้วย รูปความคืบหน้าลบใน Dial ได้"
     - heading: "เด็ก"
       paragraphs:
         - "แอปพลิเคชันไม่ได้ถูกใช้โดยเจตนาเพื่อขอข้อมูลจากเด็กอายุต่ำกว่า 13 ปี หรือทำการตลาดกับเด็ก"
@@ -1435,7 +1340,7 @@ th:
         - "นโยบายความเป็นส่วนตัวนี้อาจอัปเดตเป็นครั้งคราวด้วยเหตุใดก็ได้ ผู้ให้บริการแจ้งโดยอัปเดตหน้านี้ โปรดอ่านเป็นระยะ เพราะการใช้ต่อถือว่าอนุมัติการเปลี่ยนแปลงทั้งหมด"
     - heading: "ความยินยอมของคุณ"
       paragraphs:
-        - "การใช้ Dial ไม่ได้เปิดการแชร์สถิติ คุณต้องให้ความยินยอมแยกต่างหาก"
+        - "การใช้แอปพลิเคชันถือว่าคุณยินยอมให้ประมวลผลข้อมูลตามที่นโยบายความเป็นส่วนตัวนี้ระบุในขณะนี้ และตามที่ผู้ให้บริการแก้ไข"
     - heading: "ติดต่อเรา"
       paragraphs:
         []
@@ -1445,7 +1350,7 @@ th:
 uk:
   page_label: "Правова інформація"
   h1: "Політика конфіденційності"
-  effective: "Дата набрання чинності: 15 грудня 2026 року"
+  effective: "Дата набрання чинності: 16 грудня 2026 року"
   notice_before: ""
   notice_link: "Англійська версія"
   notice_after: "є офіційним текстом цієї політики. Цю сторінку надано для зручності."
@@ -1458,12 +1363,7 @@ uk:
     - heading: "Яку інформацію отримує Застосунок і як її використовують?"
       paragraphs:
         - "Застосунок не надсилає записи Dial Постачальнику послуги. Реєстрація в Zentsu не потрібна. Ліки, дози, місця ін’єкцій, розклади нагадувань, запаси та історія побічних ефектів із сумісного файлу, який ви вирішите імпортувати, зберігаються на пристрої. Постачальник послуги їх не збирає, не отримує і не має способу їх побачити."
-    - heading: "Статистика використання"
-      paragraphs:
-        - "У версіях для iPhone із цією функцією Dial надсилає звіти до Zentsu, лише якщо ви дали згоду під час початкового налаштування або ввімкнули надсилання в параметрах Dial. Надсилання триває, доки ви його не вимкнете в параметрах. Це можна зробити будь-коли. Dial не планує надсилання у фоновому режимі."
-        - "У першому періоді ми рахуємо надані згоди й завершені налаштування. Також перевіряємо, чи користувалися ви Dial на сьомий день після згоди (за UTC). У наступних періодах рахуємо повернення до Dial. Окремо рахуємо перегляди пропозиції Dial Pro та варіантів оплати, випадки доступності безплатного пробного періоду, спроби купівлі, скасування, помилки, підтверджені початки пробного періоду й покупки. Про кожен тип події Dial повідомляє щонайбільше раз за період."
-        - "Звіт містить лише назву події, дату початку поточного періоду (UTC) та групу. Група вказує на згоду під час початкового налаштування, згоду в параметрах або наступний період використання. У наступних періодах Dial не надсилає дату першої згоди й не рахує згоду повторно. До звіту не входять ідентифікатори користувача чи інсталяції, ліки, записи, фото, дані про здоров’я, зокрема з HealthKit, коди товарів, чеки та ціни. Ми не використовуємо звіти для рекламного відстеження."
-        - "Cloudflare обробляє IP-адресу для доставки через HTTPS і запобігання зловживанням. Лічильник не зберігає IP-адрес або журналів запитів. Зберігаються лише підсумки за поєднанням трьох полів до 90 днів від початку кожного періоду. Cloudflare може зберігати резервні копії підсумків ще до 30 днів. Виокремити або видалити окремий внесок неможливо."
+        - "Dial не надсилає компанії Zentsu статистику використання програми або покупок."
     - heading: "Де зберігаються основні записи?"
       paragraphs:
         - "Записи ліків, доз, місць ін’єкцій, нагадувань, запасів та імпортованих побічних ефектів зберігаються на пристрої. У налаштуваннях Dial також є елемент «Sync with iCloud». Коли він увімкнений і iCloud доступний, ці записи можуть використовувати CloudKit Apple і приватну базу, прив’язану до вашого облікового запису Apple. Zentsu не має копії цих записів і не може їх прочитати або відновити."
@@ -1491,7 +1391,7 @@ uk:
         - "Оскільки Застосунок не надсилає записи Dial Постачальнику послуги, Постачальник послуги не має таких записів, щоб ділитися ними з третіми сторонами. Необов’язкові покупки та передплати Dial Pro обробляє Apple через StoreKit. Постачальник послуги не отримує реквізитів платіжної картки з цих транзакцій."
     - heading: "Які в мене права на відмову і як видалити дані?"
       paragraphs:
-        - "Видалення Dial припиняє надсилання звітів. Попередні підсумки не змінюються. Видалення запису прибирає його з активного сховища Dial. Коли елемент iCloud у застосунку ввімкнено, видалення може відобразитися в приватній базі CloudKit, прив’язаній до облікового запису Apple. Ви можете вимкнути елемент у налаштуваннях Dial. Дозволи Dial для Здоров’я можна будь-коли змінити в застосунку «Здоров’я» або в Параметрах. Вагу, яку Dial зберіг у Здоров’ї, можна переглянути й видалити в застосунку «Здоров’я». Коли синхронізацію ваги зі Здоров’ям увімкнено, видалення в Dial ваги, внесеної в Dial, видаляє й копію, яку Dial зберіг у Здоров’ї. Фото прогресу можна видалити в Dial."
+        - "Ви зупиняєте все зберігання інформації Застосунком, видаливши його. Скористайтеся стандартним видаленням програми на пристрої або в App Store. Видалення запису прибирає його з активного сховища Dial. Коли елемент iCloud у застосунку ввімкнено, видалення може відобразитися в приватній базі CloudKit, прив’язаній до облікового запису Apple. Ви можете вимкнути елемент у налаштуваннях Dial. Дозволи Dial для Здоров’я можна будь-коли змінити в застосунку «Здоров’я» або в Параметрах. Вагу, яку Dial зберіг у Здоров’ї, можна переглянути й видалити в застосунку «Здоров’я». Коли синхронізацію ваги зі Здоров’ям увімкнено, видалення в Dial ваги, внесеної в Dial, видаляє й копію, яку Dial зберіг у Здоров’ї. Фото прогресу можна видалити в Dial."
     - heading: "Діти"
       paragraphs:
         - "Застосунок свідомо не збирає дані від дітей молодше 13 років і не використовує їх для маркетингу."
@@ -1511,7 +1411,7 @@ uk:
         - "Цю політику конфіденційності можуть час від часу оновлювати з будь-якої причини. Постачальник послуги повідомляє вас, оновлюючи цю сторінку. Переглядайте її регулярно, бо подальше користування вважається схваленням усіх змін."
     - heading: "Ваша згода"
       paragraphs:
-        - "Користування Dial не вмикає надсилання статистики. Для цього потрібна окрема згода."
+        - "Користуючись Застосунком, ви даєте згоду на обробку інформації так, як описано в цій політиці конфіденційності зараз і як її змінить Постачальник послуги."
     - heading: "Контакт"
       paragraphs:
         []
@@ -1522,7 +1422,7 @@ uk:
 sv:
   page_label: "Juridisk information"
   h1: "Integritetspolicy"
-  effective: "Ikraftträdandedatum: 15 december 2026"
+  effective: "Ikraftträdandedatum: 16 december 2026"
   notice_before: ""
   notice_link: "Den engelska versionen"
   notice_after: "är den officiella texten i den här policyn. Den här sidan finns som hjälp."
@@ -1535,12 +1435,7 @@ sv:
     - heading: "Vilka uppgifter samlar Applikationen in och hur används de?"
       paragraphs:
         - "Applikationen skickar inte dina Dial-poster till Tjänsteleverantören. Registrering hos Zentsu krävs inte. Läkemedel, doser, injektionsställen, påminnelsescheman, lagerposter och biverkningshistorik från en kompatibel fil du väljer att importera lagras på enheten. Tjänsteleverantören samlar inte in, tar inte emot och har inget sätt att se de här posterna."
-    - heading: "Användningsstatistik"
-      paragraphs:
-        - "I iPhone-versioner med den här funktionen skickar Dial bara rapporter till Zentsu om du samtycker vid första starten eller slår på delning i Dials inställningar. Delningen fortsätter tills du stänger av den i inställningarna. Det kan du göra när som helst. Dial schemalägger inga uppladdningar i bakgrunden."
-        - "Under den första perioden räknar vi samtycken och slutförda inställningar vid första starten. Vi registrerar också om Dial är aktivt på UTC-datumet sju dagar efter samtycket. Under senare perioder räknar vi återbesök i Dial. Vi räknar visningar av Dial Pro-erbjudandet och de olika betalningsalternativen var för sig. Vi räknar också hur ofta en kostnadsfri provperiod är tillgänglig, köpförsök, avbrott, fel samt bekräftade köp och startade provperioder. Varje typ av händelse rapporteras högst en gång per period."
-        - "Varje rapport innehåller bara händelsens namn, startdatumet för den aktuella perioden (UTC) och en grupp. Gruppen anger samtycke vid första starten, samtycke i inställningarna eller en senare användningsperiod. Under senare perioder skickar Dial inte det ursprungliga datumet och räknar inte samtycket igen. Användar- och installations-id, läkemedel, anteckningar, foton, hälsodata inklusive HealthKit, produktkoder, kvitton och priser ingår inte. Vi använder inte rapporterna för annonsspårning."
-        - "Cloudflare behandlar din IP-adress för att leverera rapporterna via HTTPS och förhindra missbruk. Räknaren sparar varken IP-adresser eller förfrågningsloggar. Den sparar bara summor grupperade efter de tre fälten i högst 90 dagar från början av varje period. Cloudflare kan spara säkerhetskopior av summorna i ytterligare högst 30 dagar. Enskilda bidrag kan inte urskiljas eller raderas."
+        - "Dial skickar ingen statistik om användning eller köp till Zentsu."
     - heading: "Var lagras mina kärnposter?"
       paragraphs:
         - "Dina poster om läkemedel, dos, injektionsställe, påminnelse, lager och importerade biverkningar lagras på enheten. Dial har också ett \"Sync with iCloud\"-reglage i Inställningar. När det är påslaget och iCloud är tillgängligt kan de här posterna använda Apples CloudKit och den privata databasen kopplad till ditt Apple-konto. Zentsu har ingen kopia av dessa poster och kan varken läsa eller återställa dem."
@@ -1568,7 +1463,7 @@ sv:
         - "Eftersom Applikationen inte skickar Dial-poster till Tjänsteleverantören har Tjänsteleverantören inga sådana poster att dela med tredje parter. Valfria Dial Pro-köp och prenumerationer behandlas av Apple via StoreKit. Tjänsteleverantören får inga betalkortsuppgifter från de transaktionerna."
     - heading: "Vilka avval har jag, och hur raderar jag mina data?"
       paragraphs:
-        - "Om du tar bort Dial stoppas rapporteringen. Befintliga summor ändras inte. Radering av en post tar bort den från Dials aktiva lagring. När iCloud-reglaget i appen är påslaget kan raderingen slå igenom i den privata CloudKit-databasen kopplad till ditt Apple-konto. Du kan slå av reglaget i Dial-inställningarna. Du kan när som helst ändra Dials behörigheter för Hälsa i appen Hälsa eller i Inställningar. Vikter som Dial har sparat i Hälsa kan du visa och radera i appen Hälsa. Om du raderar en vikt som du har loggat i Dial medan synkning av vikt med Hälsa är på, raderar Dial även kopian som den sparade i Hälsa. Framstegsfoton kan raderas i Dial."
+        - "Du kan stoppa all lagring av uppgifter genom att radera Applikationen. Använd den vanliga avinstallationen på enheten eller i butiken. Radering av en post tar bort den från Dials aktiva lagring. När iCloud-reglaget i appen är påslaget kan raderingen slå igenom i den privata CloudKit-databasen kopplad till ditt Apple-konto. Du kan slå av reglaget i Dial-inställningarna. Du kan när som helst ändra Dials behörigheter för Hälsa i appen Hälsa eller i Inställningar. Vikter som Dial har sparat i Hälsa kan du visa och radera i appen Hälsa. Om du raderar en vikt som du har loggat i Dial medan synkning av vikt med Hälsa är på, raderar Dial även kopian som den sparade i Hälsa. Framstegsfoton kan raderas i Dial."
     - heading: "Barn"
       paragraphs:
         - "Applikationen används inte medvetet för att samla in data från eller marknadsföra till barn under 13 år."
@@ -1588,7 +1483,7 @@ sv:
         - "Den här integritetspolicyn kan uppdateras då och då av vilken anledning som helst. Tjänsteleverantören meddelar dig om ändringar genom att uppdatera den här sidan. Du bör läsa policyn regelbundet, eftersom fortsatt användning räknas som godkännande av alla ändringar."
     - heading: "Ditt samtycke"
       paragraphs:
-        - "Att använda Dial aktiverar inte delning av statistik. Det krävs ett separat samtycke."
+        - "Genom att använda Applikationen samtycker du till behandlingen av dina uppgifter som beskrivs i den här integritetspolicyn nu och som ändrad av Tjänsteleverantören."
     - heading: "Kontakta oss"
       paragraphs:
         []
@@ -1598,7 +1493,7 @@ sv:
 fi:
   page_label: "Oikeudellista"
   h1: "Tietosuojakäytäntö"
-  effective: "Voimaantulopäivä: 15. joulukuuta 2026"
+  effective: "Voimaantulopäivä: 16. joulukuuta 2026"
   notice_before: ""
   notice_link: "Englanninkielinen versio"
   notice_after: "on tämän käytännön virallinen teksti. Tämä sivu on tarjolla avuksi."
@@ -1611,12 +1506,7 @@ fi:
     - heading: "Mitä tietoja Sovellus saa ja miten niitä käytetään?"
       paragraphs:
         - "Sovellus ei lähetä Dial-merkintöjäsi Palveluntarjoajalle. Rekisteröitymistä Zentsuun ei tarvita. Lääkkeet, annokset, pistoskohdat, muistutusaikataulut, varasto ja haittavaikutushistoria yhteensopivasta tiedostosta, jonka päätät tuoda, tallennetaan laitteelle. Palveluntarjoaja ei kerää, vastaanota eikä voi nähdä näitä merkintöjä."
-    - heading: "Käyttötilastot"
-      paragraphs:
-        - "Tätä toimintoa tukevissa iPhone-versioissa Dial lähettää Zentsulle raportteja vain, jos annat luvan käyttöönoton yhteydessä tai otat jakamisen käyttöön Dialin asetuksissa. Jakaminen jatkuu, kunnes poistat sen käytöstä asetuksissa. Voit tehdä sen milloin tahansa. Dial ei ajasta taustalla tapahtuvia lähetyksiä."
-        - "Ensimmäisellä jaksolla laskemme annetut luvat ja loppuun viedyt käyttöönotot. Tarkistamme myös, käytettiinkö Dialia seitsemäntenä päivänä luvan antamisen jälkeen (UTC). Myöhemmillä jaksoilla laskemme paluut Dialiin. Laskemme erikseen Dial Pro -tarjouksen ja eri maksuvaihtoehtojen näyttökerrat, maksuttoman kokeilun saatavuuskerrat, ostoyritykset, peruutukset, virheet sekä vahvistetut kokeilun aloitukset ja ostot. Kustakin tapahtumatyypistä ilmoitetaan enintään kerran jakson aikana."
-        - "Raportissa on vain tapahtuman nimi, nykyisen jakson alkamispäivä (UTC) ja ryhmä. Ryhmä ilmaisee, onko kyse käyttöönotossa tai asetuksissa annetusta luvasta vai myöhemmästä käyttöjaksosta. Myöhemmillä jaksoilla Dial ei lähetä alkuperäistä lupapäivää eikä laske lupaa uudelleen. Raporttiin ei sisälly käyttäjä- tai asennustunnisteita, lääkkeitä, merkintöjä, kuvia, terveystietoja kuten HealthKit-tietoja, tuotetunnuksia, kuitteja tai hintoja. Emme käytä raportteja mainosseurantaan."
-        - "Cloudflare käsittelee IP-osoitettasi HTTPS-lähetysten välittämiseksi ja väärinkäytösten estämiseksi. Laskuri ei tallenna IP-osoitteita tai pyyntölokeja. Se säilyttää vain kolmen kentän mukaan ryhmitellyt summat enintään 90 päivää kunkin jakson alusta. Cloudflare voi säilyttää summien varmuuskopioita vielä enintään 30 päivää. Yksittäistä osuutta ei voi erottaa tai poistaa."
+        - "Dial ei lähetä käyttö- tai ostotilastoja Zentsulle."
     - heading: "Mihin ydintiedot tallennetaan?"
       paragraphs:
         - "Lääke-, annos-, pistoskohta-, muistutus-, varasto- ja tuodut haittavaikutusmerkinnät tallennetaan laitteelle. Dialissa on Asetuksissa myös „Sync with iCloud” -ohjain. Kun se on päällä ja iCloud on käytettävissä, nämä merkinnät voivat käyttää Applen CloudKitia ja Apple-tiliisi sidottua yksityistä tietokantaa. Zentsulla ei ole näistä merkinnöistä kopiota, eikä se voi lukea tai palauttaa niitä."
@@ -1644,7 +1534,7 @@ fi:
         - "Koska Sovellus ei lähetä Dial-merkintöjä Palveluntarjoajalle, Palveluntarjoajalla ei ole sellaisia merkintöjä jaettavaksi kolmansille osapuolille. Valinnaiset Dial Pro -ostot ja tilaukset käsittelee Apple StoreKitin kautta. Palveluntarjoaja ei saa näistä tapahtumista maksukorttitietoja."
     - heading: "Mitkä ovat kieltäytymisoikeuteni ja miten poistan tietoni?"
       paragraphs:
-        - "Dialin poistaminen lopettaa raporttien lähetyksen. Aiemmat summat eivät muutu. Merkinnän poistaminen poistaa sen Dialin aktiivisesta tallennuksesta. Kun Sovelluksen iCloud-ohjain on päällä, poisto voi näkyä Apple-tiliisi sidotussa yksityisessä CloudKit-tietokannassa. Voit katkaista ohjaimen Dialin asetuksissa. Dialin Terveys-lupia voit muuttaa milloin tahansa Terveys-apissa tai Asetuksissa. Painot, jotka Dial on tallentanut Terveyteen, voit katsoa ja poistaa Terveys-apissa. Kun painon synkronointi Terveyden kanssa on päällä, Dialissa kirjatun painon poistaminen Dialista poistaa myös kopion, jonka Dial tallensi Terveyteen. Edistymiskuvat voi poistaa Dialissa."
+        - "Lopetat kaiken Sovelluksen tiedontallennuksen poistamalla sen. Käytä laitteen tai kaupan tavanomaista asennuksen poistoa. Merkinnän poistaminen poistaa sen Dialin aktiivisesta tallennuksesta. Kun Sovelluksen iCloud-ohjain on päällä, poisto voi näkyä Apple-tiliisi sidotussa yksityisessä CloudKit-tietokannassa. Voit katkaista ohjaimen Dialin asetuksissa. Dialin Terveys-lupia voit muuttaa milloin tahansa Terveys-apissa tai Asetuksissa. Painot, jotka Dial on tallentanut Terveyteen, voit katsoa ja poistaa Terveys-apissa. Kun painon synkronointi Terveyden kanssa on päällä, Dialissa kirjatun painon poistaminen Dialista poistaa myös kopion, jonka Dial tallensi Terveyteen. Edistymiskuvat voi poistaa Dialissa."
     - heading: "Lapset"
       paragraphs:
         - "Sovellusta ei käytetä tietoisesti tietojen keräämiseen alle 13-vuotiailta lapsilta eikä heille markkinointiin."
@@ -1663,7 +1553,7 @@ fi:
         - "Tätä tietosuojakäytäntöä voidaan päivittää ajoittain mistä tahansa syystä. Palveluntarjoaja ilmoittaa muutoksista päivittämällä tämän sivun. Tarkista se säännöllisesti, koska käytön jatkaminen katsotaan kaikkien muutosten hyväksynnäksi."
     - heading: "Suostumuksesi"
       paragraphs:
-        - "Dialin käyttö ei käynnistä tilastojen jakamista. Siihen tarvitaan erillinen suostumus."
+        - "Käyttämällä Sovellusta suostut tietojesi käsittelyyn tämän tietosuojakäytännön mukaisesti nyt ja siinä muodossa, johon Palveluntarjoaja sitä muuttaa."
     - heading: "Yhteystiedot"
       paragraphs: []
       email_before: "Jos sinulla on kysymyksiä tietosuojasta Sovelluksen käytön aikana tai käytännöistämme, kirjoita Palveluntarjoajalle osoitteeseen"
@@ -1672,7 +1562,7 @@ fi:
 ca:
   page_label: "Informació legal"
   h1: "Política de privadesa"
-  effective: "Data d'entrada en vigor: 15 de desembre de 2026"
+  effective: "Data d'entrada en vigor: 16 de desembre de 2026"
   notice_before: ""
   notice_link: "La versió anglesa"
   notice_after: "és el text oficial d'aquesta política. Aquesta pàgina es facilita per conveniència."
@@ -1685,12 +1575,7 @@ ca:
     - heading: "Quina informació obté l'Aplicació i com s'usa?"
       paragraphs:
         - "L'Aplicació no envia els seus registres de Dial al Proveïdor del servei. No cal registrar-se a Zentsu. Medicaments, dosis, llocs d'injecció, horaris de recordatori, existències i l'historial d'efectes secundaris d'un fitxer compatible que triï d'importar es desen al dispositiu. El Proveïdor del servei no els recull, no els rep i no té manera de veure'ls."
-    - heading: "Estadístiques d’ús"
-      paragraphs:
-        - "A les versions per a iPhone amb aquesta funció, Dial només envia informes a Zentsu si hi dona el consentiment durant la configuració inicial o activa l’enviament als ajustos de Dial. L’enviament continua fins que el desactiva als ajustos. Pot fer-ho en qualsevol moment. Dial no programa enviaments en segon pla."
-        - "Durant el primer període comptem els consentiments i les configuracions completades. També comprovem si s’ha fet servir Dial set dies després del consentiment (segons la data UTC). Durant els períodes següents comptem els retorns a Dial. Comptem per separat les visualitzacions de l’oferta de Dial Pro i dels plans, la disponibilitat d’una prova gratuïta, els intents de compra, les cancel·lacions, els errors i els inicis de prova i les compres que s’han confirmat. Cada tipus d’esdeveniment es comunica com a màxim una vegada per període."
-        - "Cada informe només inclou el nom de l’esdeveniment, la data d’inici del període actual (UTC) i un grup. El grup indica si el consentiment inicial es va donar durant la configuració o als ajustos, o si es tracta d’un període posterior. En els períodes posteriors no s’envia la data del consentiment original ni es compta un altre consentiment. En queden exclosos els identificadors d’usuari i d’instal·lació, medicaments, registres, fotos, dades de salut i de HealthKit, codis de producte, rebuts i preus. No fem servir els informes per al seguiment publicitari."
-        - "Cloudflare tracta l’adreça IP per lliurar els informes per HTTPS i evitar abusos. El comptador no desa adreces IP ni registres de sol·licituds. Només conserva els totals agrupats per aquests tres camps durant un màxim de 90 dies des de l’inici de cada període. Cloudflare en pot conservar còpies de recuperació fins a 30 dies més. No podem aïllar ni esborrar cap contribució individual."
+        - "El Dial no envia estadístiques d’ús ni de compres a Zentsu."
     - heading: "On es desen els registres principals?"
       paragraphs:
         - "Els registres de medicament, dosi, lloc d'injecció, recordatori, existències i efectes secundaris importats es desen al dispositiu. Dial també té a Configuració el control «Sync with iCloud». Quan està activat i iCloud està disponible, aquests registres poden fer servir CloudKit d'Apple i la base privada vinculada al seu compte d'Apple. Zentsu no conserva cap còpia d’aquests registres ni els pot llegir o recuperar."
@@ -1718,7 +1603,7 @@ ca:
         - "Com que l'Aplicació no transmet registres de Dial al Proveïdor del servei, el Proveïdor del servei no té aquests registres per compartir amb tercers. Les compres i subscripcions opcionals de Dial Pro les processa Apple amb StoreKit. El Proveïdor del servei no en recull dades de targeta de pagament."
     - heading: "Com deixo de cedir dades i com les esborro?"
       paragraphs:
-        - "Si desinstal·la Dial, s’atura l’enviament d’informes. Els totals anteriors no canvien. Esborrar una entrada la treu del magatzem actiu de Dial. Quan el control d'iCloud de l'app està activat, l'esborrat es pot reflectir a la base privada CloudKit vinculada al seu compte d'Apple. Pot desactivar aquest control a la configuració de Dial. Pot canviar els permisos de Dial a Salut en qualsevol moment a l'app Salut o a Configuració. Els pesos que Dial ha desat a Salut es poden veure i esborrar a l'app Salut. Quan la sincronització del pes amb Salut està activada, esborrar a Dial un pes que hi ha registrat també esborra la còpia que Dial va desar a Salut. Les fotos de progrés es poden esborrar dins de Dial."
+        - "Pot aturar tot l'emmagatzematge d'informació de l'Aplicació esborrant-la. Faci servir la desinstal·lació estàndard del dispositiu o de la botiga. Esborrar una entrada la treu del magatzem actiu de Dial. Quan el control d'iCloud de l'app està activat, l'esborrat es pot reflectir a la base privada CloudKit vinculada al seu compte d'Apple. Pot desactivar aquest control a la configuració de Dial. Pot canviar els permisos de Dial a Salut en qualsevol moment a l'app Salut o a Configuració. Els pesos que Dial ha desat a Salut es poden veure i esborrar a l'app Salut. Quan la sincronització del pes amb Salut està activada, esborrar a Dial un pes que hi ha registrat també esborra la còpia que Dial va desar a Salut. Les fotos de progrés es poden esborrar dins de Dial."
     - heading: "Infants"
       paragraphs:
         - "L'Aplicació no s'usa de manera conscient per sol·licitar dades a infants menors de 13 anys ni per fer-hi publicitat."
@@ -1737,7 +1622,7 @@ ca:
         - "Aquesta política de privadesa es pot actualitzar de tant en tant per qualsevol motiu. El Proveïdor del servei n'informa actualitzant aquesta pàgina. Consulti-la periòdicament, perquè l'ús continuat es considera l'aprovació de tots els canvis."
     - heading: "El seu consentiment"
       paragraphs:
-        - "Fer servir Dial no activa l’enviament d’estadístiques. Cal el seu consentiment per separat."
+        - "En fer servir l'Aplicació, consent el tractament de la seva informació segons aquesta política de privadesa, ara i tal com la modifiqui el Proveïdor del servei."
     - heading: "Contacte"
       paragraphs: []
       email_before: "Si té preguntes sobre privadesa mentre fa servir l'Aplicació, o sobre les nostres pràctiques, escrigui al Proveïdor del servei a"
@@ -1746,7 +1631,7 @@ ca:
 he:
   page_label: "מידע משפטי"
   h1: "מדיניות פרטיות"
-  effective: "תאריך תחולה: 15 בדצמבר 2026"
+  effective: "תאריך תחולה: 16 בדצמבר 2026"
   notice_before: ""
   notice_link: "הגרסה האנגלית"
   notice_after: "היא הנוסח הרשמי של מדיניות זו. הדף הזה ניתן לנוחות."
@@ -1759,12 +1644,7 @@ he:
     - heading: "איזה מידע היישום מקבל וכיצד משתמשים בו?"
       paragraphs:
         - "היישום אינו שולח את רישומי Dial שלכם לספק השירות. אין צורך ברישום אצל Zentsu. תרופות, מנות, אתרי הזרקה, לוחות זמנים של תזכורות, רשומות מלאי והיסטוריית תופעות לוואי מקובץ תואם שאתם בוחרים לייבא נשמרים במכשיר. ספק השירות אינו אוסף אותם, אינו מקבל אותם ואין לו דרך לראות אותם."
-    - heading: "נתוני שימוש"
-      paragraphs:
-        - "בגרסאות ל-iPhone שמציעות אפשרות זו, Dial שולחת דיווחים ל-Zentsu רק אם הסכמתם לשיתוף בהגדרה הראשונית או הפעלתם אותו בהגדרות של Dial. השיתוף נמשך עד שתכבו אותו בהגדרות. אפשר לעשות זאת בכל עת. Dial אינה מתזמנת העלאות ברקע."
-        - "בתקופה הראשונה אנחנו סופרים כמה פעמים ניתנה הסכמה וכמה פעמים הושלמה ההגדרה הראשונית. אנחנו גם בודקים אם Dial הייתה פעילה בתאריך לפי UTC שחל שבעה ימים אחרי ההסכמה. בתקופות הבאות אנחנו סופרים חזרות ל-Dial. אנחנו סופרים בנפרד הצגות של הצעת Dial Pro ושל אפשרויות התשלום, זמינות של ניסיון חינם, ניסיונות רכישה, ביטולים, שגיאות והתחלות ניסיון ורכישות שאומתו. כל סוג אירוע מדווח לכל היותר פעם אחת בכל תקופה."
-        - "כל דיווח כולל רק את שם האירוע, תאריך תחילת התקופה הנוכחית (UTC) וקבוצה. הקבוצה מציינת הסכמה בהגדרה הראשונית, הסכמה בהגדרות או תקופת שימוש מאוחרת יותר. בתקופות הבאות לא נשלח תאריך ההסכמה המקורי ולא נספרת הסכמה נוספת. הדיווח אינו כולל מזהי משתמש או התקנה, תרופות, רשומות, תמונות, נתוני בריאות לרבות HealthKit, קודי מוצר, קבלות או מחירים. אנחנו לא משתמשים בדיווחים למעקב לצורכי פרסום."
-        - "Cloudflare מעבדת את כתובת ה-IP שלכם כדי להעביר דיווחים דרך HTTPS ולמנוע שימוש לרעה. המונה אינו שומר כתובות IP או יומני בקשות. הוא שומר רק סכומים לפי שלושת השדות למשך עד 90 יום מתחילת כל תקופה. Cloudflare עשויה לשמור עותקים של הסכומים לצורכי שחזור למשך עד 30 יום נוספים. אי אפשר לזהות או למחוק תרומה בודדת לסכום."
+        - "אפליקציית Dial אינה שולחת ל‑Zentsu נתונים סטטיסטיים על שימוש או רכישות."
     - heading: "היכן נשמרים הרישומים העיקריים שלי?"
       paragraphs:
         - "רישומי התרופה, המנה, אתר ההזרקה, התזכורת, המלאי ותופעות הלוואי המיובאות נשמרים במכשיר. ב-Dial יש בהגדרות גם פקד Sync with iCloud. כשהפקד פועל ו-iCloud זמין, הרישומים האלה יכולים להשתמש בשירות CloudKit של Apple ובמסד הנתונים הפרטי הקשור לחשבון Apple שלכם. ל-Zentsu אין עותק של הרשומות האלה ואין לה אפשרות לקרוא או לשחזר אותן."
@@ -1792,7 +1672,7 @@ he:
         - "מכיוון שהיישום אינו מעביר רישומי Dial לספק השירות, לספק השירות אין רישומים כאלה לשתף עם צדדים שלישיים. רכישות ומנויים אופציונליים של Dial Pro מעובדים בידי Apple דרך StoreKit. ספק השירות אינו מקבל פרטי כרטיס תשלום מהעסקאות האלה."
     - heading: "מהן זכויות הביטול שלי וכיצד מוחקים את הנתונים?"
       paragraphs:
-        - "הסרת Dial מפסיקה את שליחת הדיווחים. הסכומים שכבר חושבו אינם משתנים. מחיקת רשומה מסירה אותה מהמאגר הפעיל של Dial. כשפקד iCloud ביישום פועל, המחיקה יכולה להשתקף במסד הנתונים הפרטי של CloudKit המחובר לחשבון Apple שלכם. אפשר לכבות את הפקד בהגדרות Dial. אפשר לשנות בכל עת את הרשאות הבריאות של Dial ביישום בריאות או בהגדרות. משקלים ש-Dial שמר בבריאות אפשר להציג ולמחוק ביישום בריאות. כשסנכרון המשקל עם בריאות פועל, מחיקה ב-Dial של משקל שרשמתם ב-Dial מוחקת גם את העותק ש-Dial שמר בבריאות. תמונות התקדמות אפשר למחוק בתוך Dial."
+        - "אפשר להפסיק כל אחסון מידע בידי היישום במחיקתו. אפשר להשתמש בהסרה הרגילה של המכשיר או החנות. מחיקת רשומה מסירה אותה מהמאגר הפעיל של Dial. כשפקד iCloud ביישום פועל, המחיקה יכולה להשתקף במסד הנתונים הפרטי של CloudKit המחובר לחשבון Apple שלכם. אפשר לכבות את הפקד בהגדרות Dial. אפשר לשנות בכל עת את הרשאות הבריאות של Dial ביישום בריאות או בהגדרות. משקלים ש-Dial שמר בבריאות אפשר להציג ולמחוק ביישום בריאות. כשסנכרון המשקל עם בריאות פועל, מחיקה ב-Dial של משקל שרשמתם ב-Dial מוחקת גם את העותק ש-Dial שמר בבריאות. תמונות התקדמות אפשר למחוק בתוך Dial."
     - heading: "ילדים"
       paragraphs:
         - "היישום אינו משמש ביודעין לאיסוף נתונים מילדים מתחת לגיל 13 או לשיווק אליהם."
@@ -1811,7 +1691,7 @@ he:
         - "מדיניות פרטיות זו עשויה להתעדכן מעת לעת מכל סיבה. ספק השירות יודיע על שינויים בעדכון הדף הזה במדיניות החדשה. מומלץ לעיין במדיניות באופן קבוע, כי המשך שימוש נחשב להסכמה לכל השינויים."
     - heading: "הסכמתכם"
       paragraphs:
-        - "השימוש ב-Dial אינו מפעיל את שיתוף נתוני השימוש. לשיתוף נדרשת הסכמה נפרדת."
+        - "בשימוש ביישום אתם מסכימים לעיבוד המידע שלכם כמפורט במדיניות פרטיות זו עכשיו וכפי שספק השירות יעדכן אותה."
     - heading: "יצירת קשר"
       paragraphs: []
       email_before: "אם יש לכם שאלות על פרטיות בזמן השימוש ביישום, או שאלות על הנוהגים שלנו, כתבו לספק השירות בכתובת"
@@ -1820,7 +1700,7 @@ he:
 ar:
   page_label: "معلومات قانونية"
   h1: "سياسة الخصوصية"
-  effective: "تاريخ السريان: 15 ديسمبر 2026"
+  effective: "تاريخ السريان: 16 ديسمبر 2026"
   notice_before: ""
   notice_link: "النسخة الإنجليزية"
   notice_after: "هي النص الملزم لهذه السياسة. هذه الصفحة مقدّمة للتيسير."
@@ -1833,12 +1713,7 @@ ar:
     - heading: "ما المعلومات التي يحصل عليها التطبيق وكيف تُستخدم؟"
       paragraphs:
         - "لا يرسل التطبيق سجلات Dial لديكم إلى مزوّد الخدمة. التسجيل لدى Zentsu غير مطلوب. تُحفظ الأدوية والجرعات ومواضع الحقن وجداول التذكير وسجلات المخزون وتاريخ الآثار الجانبية من ملف متوافق تختارون استيراده على الجهاز. لا يجمع مزوّد الخدمة هذه السجلات ولا يستلمها وليس لديه طريقة لرؤيتها."
-    - heading: "إحصاءات الاستخدام"
-      paragraphs:
-        - "في إصدارات iPhone التي تتيح هذه الميزة، لا يرسل Dial تقارير إلى Zentsu إلا إذا وافقتم أثناء الإعداد الأولي أو فعّلتم المشاركة في إعدادات Dial. تستمر المشاركة إلى أن توقفوها في الإعدادات، ويمكنكم فعل ذلك في أي وقت. لا يجدول Dial عمليات رفع في الخلفية."
-        - "في الفترة الأولى نحصي الموافقات ومرات إكمال الإعداد. ونتحقق أيضًا مما إذا كان Dial نشطًا في اليوم الذي يوافق مرور سبعة أيام على الموافقة بتوقيت UTC. في الفترات اللاحقة نحصي مرات العودة إلى Dial. نحصي بشكل منفصل مرات مشاهدة عرض Dial Pro وخيارات الخطط، وتوافر التجربة المجانية، ومحاولات الشراء، والإلغاء، والأخطاء، وبدء التجارب وعمليات الشراء التي تم التحقق منها. يُبلّغ عن كل نوع من الأحداث مرة واحدة على الأكثر في كل فترة."
-        - "لا يتضمن التقرير إلا اسم الحدث وتاريخ بدء الفترة الحالية بتوقيت UTC والفئة. تميّز الفئة بين الموافقة أثناء الإعداد الأولي والموافقة في الإعدادات وفترة استخدام لاحقة. في الفترات اللاحقة لا يُرسل تاريخ الموافقة الأصلي ولا تُحتسب موافقة جديدة. ولا يتضمن معرّفات المستخدم أو التثبيت أو الأدوية أو السجلات أو الصور أو البيانات الصحية بما فيها بيانات HealthKit أو رموز المنتجات أو الإيصالات أو الأسعار. لا نستخدم التقارير للتتبع الإعلاني."
-        - "تعالج Cloudflare عنوان IP لتوصيل التقارير عبر HTTPS ومنع إساءة الاستخدام. لا يحتفظ العدّاد بعناوين IP أو سجلات الطلبات. نحتفظ فقط بالمجاميع المصنفة حسب الحقول الثلاثة لمدة تصل إلى 90 يومًا من بداية كل فترة. قد تحتفظ Cloudflare بنسخ من المجاميع لاستعادتها لمدة تصل إلى 30 يومًا إضافيًا. لا يمكننا عزل مساهمة فردية أو حذفها."
+        - "لا يرسل Dial إلى Zentsu إحصاءات عن استخدام التطبيق أو عمليات الشراء."
     - heading: "أين تُحفظ السجلات الأساسية؟"
       paragraphs:
         - "تُحفظ سجلات الدواء والجرعة وموضع الحقن والتذكير والمخزون والآثار الجانبية المستوردة على الجهاز. يتضمن Dial أيضاً عنصر التحكم «Sync with iCloud» في الإعدادات. عندما يكون هذا التحكم مشغّلاً وiCloud متاحاً، يمكن لهذه السجلات استخدام خدمة CloudKit من Apple وقاعدة البيانات الخاصة المرتبطة بحساب Apple لديكم. لا تحتفظ Zentsu بنسخة من هذه السجلات ولا يمكنها قراءتها أو استعادتها."
@@ -1866,7 +1741,7 @@ ar:
         - "لأن التطبيق لا يرسل سجلات Dial إلى مزوّد الخدمة، ليس لدى مزوّد الخدمة مثل هذه السجلات ليشاركها مع أطراف ثالثة. تُعالج مشتريات واشتراكات Dial Pro الاختيارية عبر Apple من خلال StoreKit. لا يستلم مزوّد الخدمة تفاصيل بطاقة الدفع من تلك المعاملات."
     - heading: "ما حقوق إلغاء الاشتراك وكيف أحذف بياناتي؟"
       paragraphs:
-        - "يؤدي حذف Dial إلى إيقاف إرسال التقارير دون تغيير المجاميع السابقة. حذف إدخال يزيله من المخزن النشط في Dial. عندما يكون تحكم iCloud في التطبيق مشغّلاً، يمكن أن ينعكس الحذف في قاعدة CloudKit الخاصة المرتبطة بحساب Apple لديكم. يمكنكم إيقاف ذلك التحكم في إعدادات Dial. يمكنكم تغيير أذونات Dial في صحتي في أي وقت من تطبيق صحتي أو من الإعدادات. يمكن عرض قيم الوزن التي حفظها Dial في صحتي وحذفها من تطبيق صحتي. عندما تكون مزامنة الوزن مع صحتي مشغّلة، فإن حذف وزن سجّلتموه في Dial من داخل Dial يحذف أيضاً النسخة التي حفظها Dial في صحتي. يمكن حذف صور التقدّم داخل Dial."
+        - "يمكنكم إيقاف كل تخزين للمعلومات من التطبيق بحذفه. استخدموا عملية إلغاء التثبيت القياسية على الجهاز أو المتجر. حذف إدخال يزيله من المخزن النشط في Dial. عندما يكون تحكم iCloud في التطبيق مشغّلاً، يمكن أن ينعكس الحذف في قاعدة CloudKit الخاصة المرتبطة بحساب Apple لديكم. يمكنكم إيقاف ذلك التحكم في إعدادات Dial. يمكنكم تغيير أذونات Dial في صحتي في أي وقت من تطبيق صحتي أو من الإعدادات. يمكن عرض قيم الوزن التي حفظها Dial في صحتي وحذفها من تطبيق صحتي. عندما تكون مزامنة الوزن مع صحتي مشغّلة، فإن حذف وزن سجّلتموه في Dial من داخل Dial يحذف أيضاً النسخة التي حفظها Dial في صحتي. يمكن حذف صور التقدّم داخل Dial."
     - heading: "الأطفال"
       paragraphs:
         - "لا يُستخدم التطبيق عن علم لجمع بيانات من أطفال دون 13 عاماً أو للتسويق إليهم."
@@ -1885,7 +1760,7 @@ ar:
         - "قد تُحدَّث هذه السياسة من حين لآخر لأي سبب. يُعلمكم مزوّد الخدمة بالتغييرات بتحديث هذه الصفحة. راجعوها بانتظام، لأن استمرار الاستخدام يُعدّ موافقة على كل التغييرات."
     - heading: "موافقتكم"
       paragraphs:
-        - "لا يؤدي استخدام Dial إلى تفعيل مشاركة الإحصاءات. تتطلب المشاركة موافقة منفصلة."
+        - "باستخدام التطبيق توافقون على معالجة معلوماتكم وفق سياسة الخصوصية هذه الآن وكما يعدّلها مزوّد الخدمة."
     - heading: "التواصل"
       paragraphs: []
       email_before: "إذا كانت لديكم أسئلة عن الخصوصية أثناء استخدام التطبيق، أو عن ممارساتنا، اكتبوا إلى مزوّد الخدمة على"
