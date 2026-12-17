@@ -68,7 +68,9 @@ async function expectCampaign(hrefs, token) {
   }
 }
 
-test('a Grok visit carries through to Dial without overwriting placement links', async ({ page }) => {
+test('a Grok visit carries through to Dial without overwriting placement links', async ({
+  page,
+}) => {
   const guide = '/zh-hant/dial/import-dose-history/';
   await expectCampaign(await storeHrefs(page, guide, 'https://grok.com/'), 'ai-grok');
   await expectCampaign(await storeHrefs(page, '/dial/unit-converter/'), 'site-us-01');
@@ -198,4 +200,55 @@ test('the ring gallery separates five free rings and eight Dial Pro rings', asyn
     )
     .toMatch(/Dunes\.dark\.png$/);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+async function followFooter(page, path, token) {
+  await page.locator(`footer a[href*="${path}"]`).first().click();
+  await page.waitForURL((url) => url.pathname === path);
+  await expectCampaign(
+    await page.locator(storeLinkSelector).evaluateAll((nodes) => nodes.map((node) => node.href)),
+    token,
+  );
+}
+
+test('Instagram reaches the Store via a guide and a linked Dial article', async ({ page }) => {
+  await page.goto('/dial/?from=ig-us');
+  await followFooter(page, '/dial/import-dose-history/', 'ig-us');
+  await followFooter(page, '/blog/2026/missed-glp-1-dose-what-to-record/', 'ig-us');
+  await expect(page.locator('meta[name="apple-itunes-app"]')).toHaveAttribute(
+    'content',
+    /ct=site-dial-banner/,
+  );
+});
+
+test('blocked storage carries only the approved Instagram source across Brazilian guides', async ({
+  page,
+}) => {
+  await page.addInitScript(() =>
+    Object.defineProperty(window, 'sessionStorage', {
+      get() {
+        throw new DOMException('Denied', 'SecurityError');
+      },
+    }),
+  );
+  await page.goto('/pt/dial/?from=ig-br&extra=private');
+  await expect(page.locator('footer a[href="/"]')).toHaveCount(1);
+  await followFooter(page, '/pt/dial/import-dose-history/', 'ig-br');
+  await followFooter(page, '/pt/dial/medication-log/', 'ig-br');
+  expect(new URL(page.url()).search).toBe('?from=ig-br');
+  await page.goto('/pt/dial/?from=unknown');
+  await followFooter(page, '/pt/dial/import-dose-history/', 'g-br');
+  expect(new URL(page.url()).search).toBe('');
+});
+
+test('notes, support and privacy do not count as guides', async ({ page }) => {
+  await expectCampaign(await storeHrefs(page, '/pt/dial/support/'), 'site-dial');
+  await expectCampaign(await storeHrefs(page, '/pt/dial/privacy/'), 'site-dial');
+  await expectCampaign(await storeHrefs(page, '/zh-hant/notes/2026-12-04-tw-1/'), 'notes-tw');
+  await page.goto('/zh-hant/notes/?from=ig-tw');
+  await page.locator('.note-list a').first().click();
+  await expect(page.locator('.note-links a[href*="apps.apple.com"]')).toHaveAttribute(
+    'href',
+    /ct=ig-tw&/,
+  );
 });

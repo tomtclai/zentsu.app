@@ -74,6 +74,22 @@ function tagStoreLinks(links, campaign, preserveGuideCampaign) {
   });
 }
 
+// Some in-app browsers disable session storage. Carry only the approved source
+// key on internal Dial links, never the rest of the incoming query string.
+function carryDialSource(source) {
+  document.querySelectorAll('a[href^="/"]').forEach(function (link) {
+    var url = new URL(link.href);
+    if (url.origin !== window.location.origin || url.searchParams.has('from')) return;
+    if (
+      !/^\/(?:[a-z-]+\/)?(?:dial|notes)\//.test(url.pathname) &&
+      !link.hasAttribute('data-dial-article')
+    )
+      return;
+    url.searchParams.set('from', source);
+    link.href = url.href;
+  });
+}
+
 function initDialReferrer() {
   if (typeof document === 'undefined') return;
   var data = document.getElementById('dial-referrers');
@@ -89,7 +105,9 @@ function initDialReferrer() {
   if (campaign) {
     try {
       window.sessionStorage.setItem(storageKey, campaign);
-    } catch (e) {}
+    } catch (e) {
+      carryDialSource(new URLSearchParams(window.location.search).get('from'));
+    }
   } else {
     try {
       var stored = window.sessionStorage.getItem(storageKey);

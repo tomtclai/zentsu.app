@@ -37,6 +37,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Dial keeps approved referrals on linked blog posts and notes, and on internal links when session storage is unavailable. Notes use their own market campaigns. Support and privacy links use the Dial site campaign.
+
 - Dial explains which records sync when you switch phones and which files Dial Pro exports. Progress photos stay on the device. The dose log description now distinguishes injection sites from separate weight and side-effect entries.
 - Dial download links on guides, the missed-dose article, support and privacy pages follow the selected App Store country when you switch languages. The Portuguese CSV guide now links to the medication log guide in Portuguese.
 - Dial recognizes Grok referrals separately from X and checks referring domains so unrelated sites with similar names do not receive credit.

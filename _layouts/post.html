@@ -5,7 +5,8 @@
 <html lang="en">
   <head>
     {% include head-common.html seo_managed_externally=true %} {% seo %} {% feed_meta %} {%- if
-    page.url contains 'glp-1' or page.url contains 'semaglutide' %}
+    page.url contains 'glp-1' or page.url contains 'semaglutide' %} {%- assign dial_article = true
+    -%}
     <meta
       name="apple-itunes-app"
       content="app-id=6789408903, affiliate-data=ct={{ site.data.dial_campaign.campaigns.banner }}&amp;pt={{ site.data.dial_campaign.provider_token }}"
@@ -51,6 +52,6 @@
         {{ content }}
       </article>
     </main>
-    {% include footer.html %}
+    {% include footer.html dial_referrals=dial_article %}
   </body>
 </html>
