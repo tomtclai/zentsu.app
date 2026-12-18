@@ -218,3 +218,6 @@ dial-other-medicines:
 
 dial-pregnancy:
   zh-hant: /zh-hant/dial/pregnancy/
+
+dial-glemway-dose-schedule:
+  en: /dial/glemway-dose-schedule/

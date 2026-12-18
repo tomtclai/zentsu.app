@@ -8,6 +8,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- An English Dial guide lists the five Glemway pen strengths and the weeks the U.S. label gives each, with its rules for missed doses, changing the injection day and storage, and what to write down for each dose. The FDA approved Glemway (semaglutide and cagrilintide) in December 2026.
+
 - Six Dial guides cover injection timing and injection site reactions in Brazil, preparing for procedures and discussing other medicines in Korea, and contraception and pregnancy in Taiwan. Each guide links to local medicine information.
 
 - The English Dial homepage plays “When was my last shot?” at the top and the Apple Watch film in its own section. Both films and the unit converter demonstration share a player that loads YouTube on request and offers captioned MP4 playback.

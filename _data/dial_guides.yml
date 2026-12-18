@@ -28,6 +28,8 @@ en:
       title: GLP-1 medication log guide
     - url: /dial/import-dose-history/
       title: CSV import guide
+    - url: /dial/glemway-dose-schedule/
+      title: Glemway dosing schedule and missed doses
 
 ja:
   byline:
