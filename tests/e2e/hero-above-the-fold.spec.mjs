@@ -238,7 +238,13 @@ async function verifyFilm(page, expected, requirePlayback = false) {
   const supportsFilm = await video.evaluate((el) =>
     el.canPlayType('video/mp4; codecs="avc1.640028, mp4a.40.2"'),
   );
-  if (requirePlayback) expect(supportsFilm).toBeTruthy();
+  if (requirePlayback) {
+    expect(supportsFilm).toBeTruthy();
+    await page.waitForFunction(() => {
+      const player = document.querySelector('#dial-film video');
+      return player && player.readyState >= player.HAVE_FUTURE_DATA;
+    });
+  }
   if (supportsFilm) {
     await expect.poll(() => video.evaluate((el) => el.currentTime)).toBeGreaterThan(0);
     await expect(video).toHaveJSProperty('error', null);
