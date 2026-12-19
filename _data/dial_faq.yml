@@ -7,8 +7,8 @@ en:
   - q: Which medications does Dial support?
     a: Dial supports semaglutide, tirzepatide, liraglutide, dulaglutide, and exenatide
       under the local names used in your country, including tablets such as Rybelsus.
-      It also supports orforglipron, approved in the U.S. as Foundayo. Add a custom
-      entry when yours is not listed.
+      It also supports orforglipron, approved in the U.S. as Foundayo. You can log
+      Glemway by name. Add a custom entry when yours is not listed.
   - q: Does Dial calculate doses?
     a: Dial does not calculate or suggest the next dose. It records what you log and
       can plot an estimated level from those entries for supported injectables. Tablets

@@ -57,10 +57,10 @@ hero:
   headline_lead: "When was my"
   headline_accent: "last shot?"
   category: GLP-1 dose tracker
-  quick_answer: "Dial logs GLP-1 injections and pills, including Ozempic, Wegovy, Rybelsus, Mounjaro, Zepbound and prescribed compounded semaglutide or tirzepatide. Log the dose and time. For injections, add the injection site. Record weight and side effects separately. The phone log is free with no account. Dial Pro adds an estimated level chart, Apple Watch logging and a PDF or CSV export."
+  quick_answer: "Dial logs GLP-1 injections and pills, including Ozempic, Wegovy, Rybelsus, Mounjaro, Zepbound, Glemway and prescribed compounded semaglutide or tirzepatide. Log the dose and time. For injections, add the injection site. Record weight and side effects separately. The phone log is free with no account. Dial Pro adds estimates in mg by date, Apple Watch logging and a PDF or CSV export."
   detail: "Medication records can sync through your own iCloud. Weight and progress photos stay local."
   free_line: Check the date, amount and injection site of your last logged dose. Free on iPhone, with no account required.
-  secondary_cta: See it in Dial
+  secondary_cta: Watch the iPhone demo
   qr_caption: Scan to open Dial in the App Store on your iPhone.
   platforms_label: Dial platforms and storage
   platforms:
@@ -76,7 +76,7 @@ proof:
     - Cycle ring and next dose on Apple Watch
     - Opens without a Dial account
     - Lifetime option, a single purchase
-    - Estimated level between doses (Dial Pro)
+    - Estimates in mg by date (Dial Pro)
 
 level:
   kicker: Dial Pro · Estimated level
@@ -154,23 +154,21 @@ supporting:
 
 plans:
   kicker: Free and Dial Pro
-  heading: Start with the free phone log.
-  body:
-    The free app records doses on your phone and includes the weight chart. Dial Pro adds Watch
-    logging, the dose history chart, and PDF or CSV export. Every Dial Pro plan includes the
-    same features.
+  heading: Which features are free?
+  body: Keep your full log for free. All Dial Pro plans include the same features.
   free_name: Free
   free_summary: Free for one active medication, with no cap on phone log entries.
   free_features:
     - Log doses, injection sites, weight, side effects, and progress photos
     - One active medication and one reminder
+    - Curve preview for supported injections
     - Dose lists, the weight chart, inventory, imports, and the Apple Watch glance
     - Countdown widgets and reminders that open the log form
   pro_name: Dial Pro
-  pro_summary: Log from your wrist, chart your history, and export a record when you need it.
+  pro_summary: Drag across dates to see estimates in mg. Log from Apple Watch and export your entries.
   cta_caption: Download free, then choose a plan inside the app.
   pro_features:
-    - Estimated-level chart and Home Screen level widget
+    - Medication level estimates in mg and a Home Screen level widget
     - Dose history chart, side-effect trends, and photo comparison
     - PDF report, CSV export, and multiple reminders
     - Apple Watch quick-log and complications, plus one-tap iPhone logging

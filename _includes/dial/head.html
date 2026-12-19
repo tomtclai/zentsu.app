@@ -1,6 +1,14 @@
     <meta name="apple-itunes-app" content="app-id=6789408903, affiliate-data=ct={{ site.data.dial_campaign.campaigns.banner }}&amp;pt={{ site.data.dial_campaign.provider_token }}" />
     <meta name="theme-color" content="#fffaf6" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#14110f" media="(prefers-color-scheme: dark)" />
+    {%- if week %}
+    <link rel="stylesheet" href="/dial-week.css?v={{ site.time | date: '%s' }}" />
+    {%- if week.capture_avif %}
+    <link rel="preload" as="image" type="image/avif" imagesrcset="{{ week.capture_avif }} 1320w" imagesizes="(max-width: 760px) 94vw, 520px" />
+    {%- else %}
+    <link rel="preload" as="image" type="image/webp" href="{{ week.capture }}" />
+    {%- endif %}
+    {%- else %}
     {%- if page.lang == 'en' %}
     <link rel="preload" as="image" type="image/avif" media="(prefers-color-scheme: light)" href="/assets/dial-web-today-arc-en-light.avif" />
     {%- endif %}
@@ -11,6 +19,7 @@
       imagesrcset="/assets/dial-web-today-arc-{{ page.lang }}.avif 1320w"
       imagesizes="(max-width: 760px) min(46vw, 276px), min(27vw, 36.4vh)"
     />
+    {%- endif %}
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",

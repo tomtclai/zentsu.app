@@ -1,3 +1,4 @@
+import { serveFilmRanges } from '../support/film-ranges.mjs';
 import { test, expect } from '@playwright/test';
 import { DialPage } from '../support/dial-page.mjs';
 import { settle } from '../support/visual.mjs';
@@ -27,27 +28,21 @@ test('opening and closing the converter film keeps the desktop hero at the top',
   await expectTop();
 });
 
-test('the paper rings expand with scroll and stay still with reduced motion', async ({ page }) => {
+test('the dose log loop only plays in view and honors reduced motion', async ({ page }) => {
+  await serveFilmRanges(page, '/assets/dial-week/loop.mp4');
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await new DialPage(page).goto();
-  await settle(page);
-  const waves = page.locator('.dial-stage dial-paper-waves');
-  const scale = () =>
-    waves.evaluate((el) => {
-      const transform = getComputedStyle(el).transform;
-      return transform === 'none' ? 1 : new DOMMatrixReadOnly(transform).a;
-    });
-  await expect.poll(scale).toBe(1);
-  await page.locator('.dial-stage').evaluate((stage) => {
-    const box = stage.getBoundingClientRect();
-    window.scrollBy({ top: box.top + box.height / 3, behavior: 'instant' });
-  });
-  await expect.poll(scale).toBeGreaterThan(1);
+  const clip = page.locator('.loop-control video');
+  const playing = () => clip.evaluate((v) => !v.paused && v.currentTime > 0);
+  await expect.poll(playing).toBe(false);
+  await clip.scrollIntoViewIfNeeded();
+  await expect.poll(playing).toBe(true);
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await expect.poll(scale).toBe(1);
+  await expect.poll(playing).toBe(false);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await expect.poll(playing).toBe(true);
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
-  await settle(page);
-  expect(await scale()).toBe(1);
+  await expect.poll(playing).toBe(false);
 });
 
 test('the sample chart scrubs, projects and resets to the current estimate', async ({
@@ -56,12 +51,12 @@ test('the sample chart scrubs, projects and resets to the current estimate', asy
 }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await new DialPage(page).goto();
-  const chart = page.locator('.dial-phone-hero dial-sample-chart');
-  const slider = chart.locator('[role="slider"]');
-  const selection = chart.locator('.chart-selection');
+  const chart = page.locator('#sample .plot');
+  const slider = chart.locator('#chart-slider');
+  const selection = chart.locator('.cursor');
   await slider.scrollIntoViewIfNeeded();
   await settle(page);
-  await expect(slider).toHaveAttribute('aria-valuetext', /0\.60 mg, estimated$/);
+  await expect(slider).toHaveAttribute('aria-valuetext', /0\.60 mg estimated$/);
   const current = await slider.getAttribute('aria-valuetext');
   const expectReset = async () => {
     await expect(selection).toHaveAttribute('visibility', 'hidden');
@@ -76,10 +71,10 @@ test('the sample chart scrubs, projects and resets to the current estimate', asy
   }
   await slider.press('ArrowRight');
   await expect(selection).toHaveAttribute('visibility', 'visible');
-  await expect(slider).toHaveAttribute('aria-valuetext', /mg, projected$/);
+  await expect(slider).toHaveAttribute('aria-valuetext', /mg projected$/);
   await slider.press('Home');
-  await expect(slider).toHaveAttribute('aria-valuenow', '0');
-  await expect(slider).toHaveAttribute('aria-valuetext', /mg, estimated$/);
+  await expect(slider).toHaveValue('0');
+  await expect(slider).toHaveAttribute('aria-valuetext', /mg estimated$/);
   await slider.press('Escape');
   await expectReset();
 });

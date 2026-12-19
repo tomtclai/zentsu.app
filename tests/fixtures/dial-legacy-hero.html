@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dial hero widget fixture</title>
+    <link rel="stylesheet" href="/shared.css" />
+    <link rel="stylesheet" href="/dial.css" />
+    <style>
+      main {
+        min-height: 250vh;
+      }
+    </style>
+  </head>
+  <body class="dial-page">
+    <main>
+      <section class="dial-hero" aria-labelledby="dial-title">
+        <div class="dial-intro">
+          <div class="dial-pitch">
+            <p class="dial-category">GLP-1 dose tracker</p>
+            <h1 id="dial-title">When was my <span>last shot?</span></h1>
+          </div>
+        </div>
+        <div class="dial-stage">
+          <div class="dial-phone-hero">
+            <div class="phone">
+              <div class="glass">
+                <picture>
+                  <source
+                    media="(prefers-color-scheme: light)"
+                    type="image/avif"
+                    srcset="/assets/dial-web-today-arc-en-light.avif"
+                  />
+                  <source
+                    media="(prefers-color-scheme: light)"
+                    type="image/webp"
+                    srcset="/assets/dial-web-today-arc-en-light.webp"
+                  />
+                  <source type="image/avif" srcset="/assets/dial-web-today-arc-en.avif" />
+                  <img
+                    src="/assets/dial-web-today-arc-en.webp"
+                    width="1320"
+                    height="2868"
+                    alt="Sample Today screen"
+                  />
+                </picture>
+                <div class="island"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="/dial-rings.js" defer></script>
+    <script src="/dial-chart.js" defer></script>
+  </body>
+</html>

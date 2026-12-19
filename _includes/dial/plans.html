@@ -1,5 +1,5 @@
 {%- assign strings = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-      <section class="dial-plans" aria-labelledby="plans-title">
+      <section{% if week %} id="plans"{% endif %} class="dial-plans" aria-labelledby="plans-title">
         <div class="dial-wrap">
           <div class="dial-section-heading">
             <p class="dial-kicker">{{ copy.plans.kicker }}</p>
@@ -94,6 +94,10 @@
                   </div>
                   <div class="dial-plan-price-currency">{% include dial-currency.html %}</div>
                 </div>
+                {%- if week %}
+                {%- capture renewal_price -%}<span data-dial-price="annual">{{ prices.annual_display }}</span>{%- endcapture -%}
+                <p class="week-trial">{{ week.trial | replace: '%price%', renewal_price }}</p>
+                {%- endif %}
                 <p class="dial-plan-note" data-dial-price-note>{{ storefront.note }}</p>
                 <div class="dial-plan-cta">
                   <a

@@ -3,20 +3,21 @@ import { loadYaml } from '../support/yaml.mjs';
 import { DialPage } from '../support/dial-page.mjs';
 
 const alternates = loadYaml('_data/alternates.yml').dial;
-const locales = ['en', 'de', 'ar', 'ja'];
+const locales = ['en', 'zh-hant', 'de', 'ar', 'ja'];
 
-test('Today switches appearance and keeps the red level chart', async ({ page }) => {
+test('The native Today example keeps the red level chart in both color schemes', async ({
+  page,
+}) => {
   await page.goto('/dial/');
   for (const colorScheme of ['light', 'dark']) {
     await page.emulateMedia({ colorScheme });
-    const suffix = colorScheme === 'light' ? '-light' : '';
-    for (const selector of ['.dial-phone-hero img', '.dial-example img']) {
+    for (const selector of ['.stage-device img', '.lens-image img']) {
       const shot = page.locator(selector);
       await expect
         .poll(() =>
           shot.evaluate((img) => img.currentSrc && new URL(img.currentSrc).pathname.split('.')[0]),
         )
-        .toBe(`/assets/dial-web-today-arc-en${suffix}`);
+        .toBe('/assets/dial-web-today-arc-en');
       const colors = await shot.evaluate(async (img) => {
         await img.decode();
         const canvas = document.createElement('canvas');

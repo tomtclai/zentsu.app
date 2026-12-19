@@ -1,3 +1,7 @@
+{%- if week -%}
+{% include dial/week.html %}
+{% include dial/plans.html %}
+{%- else -%}
 <section class="dial-hero" aria-labelledby="dial-title">
   <div class="dial-intro">
     <div class="dial-brandline">
@@ -54,6 +58,7 @@
 {%- if page.lang == 'en' %}
 {% include dial/film.html %}
 {% include dial/example.html %}
+{%- endif %}
 {%- endif %}
 <div class="dial-wrap dial-details">
   <p class="dial-quick-answer">{{ copy.hero.quick_answer }}</p>

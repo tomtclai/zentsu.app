@@ -1,14 +1,19 @@
 import { existsSync } from 'node:fs';
-import { readFile } from 'node:fs/promises';
+import { serveFilmRanges } from '../support/film-ranges.mjs';
 import { chromium, test, expect } from '@playwright/test';
 import { DialPage } from '../support/dial-page.mjs';
 
-const introOrder = (lang) => [
-  '.dial-brandline',
-  ...(lang === 'en' ? ['.dial-category', '#dial-title'] : ['#dial-title', '.dial-category']),
-  '.dial-hero-free',
-  '.dial-actions-primary',
-];
+const weekLocales = ['en', 'zh-hant'];
+const introOrder = (lang) =>
+  weekLocales.includes(lang)
+    ? ['.week-nav .brand', '.week-category', '#dial-title', '.week-description', '.week-actions']
+    : [
+        '.dial-brandline',
+        '#dial-title',
+        '.dial-category',
+        '.dial-hero-free',
+        '.dial-actions-primary',
+      ];
 
 async function heroTops(page, selectors) {
   const tops = [];
@@ -35,8 +40,8 @@ test('@mobile-only hero screenshot sits below CTA row', async ({ page, browserNa
   const dial = new DialPage(page);
   await dial.goto('en');
 
-  const ctaRow = page.locator('.dial-actions-primary');
-  const heroShot = page.locator('.dial-phone-hero');
+  const ctaRow = page.locator('.week-actions');
+  const heroShot = page.locator('#sample');
 
   const ctaBox = await ctaRow.boundingBox();
   const shotBox = await heroShot.boundingBox();
@@ -50,7 +55,7 @@ test('@mobile-only hero screenshot sits below CTA row', async ({ page, browserNa
   expect(shotBox.y).toBeLessThan(viewport.height);
 });
 
-for (const lang of ['en', 'de', 'ar', 'ja']) {
+for (const lang of [...weekLocales, 'de', 'ar', 'ja']) {
   test(`@mobile-only hero reads in order on ${lang}`, async ({ page, browserName }) => {
     test.skip(browserName !== 'webkit', 'hero order check runs on mobile-webkit only');
 
@@ -61,7 +66,9 @@ for (const lang of ['en', 'de', 'ar', 'ja']) {
     assertAscending(
       await heroTops(page, [
         ...introOrder(lang),
-        '.dial-phone-hero',
+        ...(weekLocales.includes(lang)
+          ? ['#sample', '.example-band', '#plans']
+          : ['.dial-phone-hero']),
         '.dial-quick-answer',
         '.dial-hero-detail',
         '.dial-platforms',
@@ -85,35 +92,17 @@ test('desktop hero presents the question and download before the detailed answer
 
 test('the English hero links to the converter without a regional qualifier', async ({ page }) => {
   await new DialPage(page).goto('en');
-  const link = page.locator('.dial-hero a[href="/dial/unit-converter/"]');
+  const link = page.locator('.week a[href="/dial/unit-converter/"]');
   await expect(link).toBeVisible();
   await expect(link).toContainText(/unit converter/i);
   await expect(link).not.toContainText(/\b(?:US|U\.S|United States)\b/i);
 });
 
-async function serveFilmRanges(page, path) {
-  const bytes = await readFile(`${process.env.SITE_DIR ?? '_site'}${path}`);
-  await page.route(`**${path}`, async (route) => {
-    const range = /^bytes=(\d+)-(\d*)$/.exec(route.request().headers().range || '');
-    if (!range) return route.continue();
-    const start = Number(range[1]);
-    const end = Math.min(Number(range[2] || bytes.length - 1), bytes.length - 1);
-    await route.fulfill({
-      status: 206,
-      contentType: 'video/mp4',
-      headers: {
-        'Accept-Ranges': 'bytes',
-        'Content-Range': `bytes ${start}-${end}/${bytes.length}`,
-      },
-      body: bytes.subarray(start, end + 1),
-    });
-  });
-}
-
 const films = [
   {
-    name: 'See it in Dial',
-    section: '.dial-hero .dial-actions-primary',
+    name: 'Watch the iPhone demo',
+    section: '.dial-logging',
+    badgeSection: '.week-actions',
     title: 'Dial on iPhone',
     id: 'P96crWinfRI',
     path: '/assets/Dial-Arc.mp4',
@@ -182,7 +171,9 @@ async function verifyFilm(page, expected, requirePlayback = false) {
   });
   const section = page.locator(expected.section);
   const opener = section.getByRole('link', { name: expected.name });
-  await expect(section.locator('.app-store-badge-link')).toBeVisible();
+  await expect(
+    page.locator(expected.badgeSection ?? expected.section).locator('.app-store-badge-link'),
+  ).toBeVisible();
   const film = page.getByRole('dialog', { name: 'Dial product film' });
   const video = page.locator('#dial-film video');
   const frame = film.locator('iframe');
@@ -325,7 +316,7 @@ test('the live ring yields to the still capture when reduced motion is enabled',
 }) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   const dial = new DialPage(page);
-  await dial.goto();
+  await dial.goto('de');
   const ring = page.locator('canvas.today-ribbon');
   await ring.scrollIntoViewIfNeeded();
   const painted = () =>
@@ -342,4 +333,27 @@ test('the live ring yields to the still capture when reduced motion is enabled',
   await expect(page.locator('.dial-phone-hero img')).toBeVisible();
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await expect.poll(painted).toBe(true);
+});
+
+test('the German page retains its localized countdown and original hero actions', async ({
+  page,
+}) => {
+  const dial = new DialPage(page);
+  await dial.goto('de');
+  await expect(page.locator('.dial-hero #dial-title')).toHaveText(
+    'Dein Tagebuch für die Abnehmspritze.',
+  );
+  await expect(page.locator('.dial-hero .dial-phone-hero img')).toHaveAttribute(
+    'src',
+    '/assets/dial-web-today-arc-de.webp',
+  );
+  await expect(page.locator('.dial-hero .dial-play')).toHaveAttribute('href', '#how-it-works');
+  await expect(page.locator('.dial-hero .dial-actions-primary #hero-primary-cta')).toHaveAttribute(
+    'href',
+    /apps\.apple\.com\/de\/app\/id6789408903\?.*ct=site-dial/,
+  );
+  await expect(page.locator('script[src^="/dial-ribbon.js"]')).toHaveCount(1);
+  await expect(page.locator('.week-nav, #sample, dial-paper-waves, dial-sample-chart')).toHaveCount(
+    0,
+  );
 });

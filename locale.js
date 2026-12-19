@@ -82,8 +82,43 @@
     writeStored(language, country);
     window.dispatchEvent(new CustomEvent('zentsu-dial-country', { detail: { country, language } }));
     const target = new URL(link.href, location.origin);
-    target.search = location.search;
-    target.hash = location.hash;
+    if (document.querySelector('.week-nav')) {
+      // Dial locale changes carry only approved campaign keys and known section anchors.
+      const config = document.getElementById('dial-referrers');
+      const allowed = config ? JSON.parse(config.textContent) : {};
+      const known = (key) =>
+        typeof key === 'string' && Object.prototype.hasOwnProperty.call(allowed, key);
+      let source = new URLSearchParams(location.search).get('from');
+      if (!known(source)) {
+        try {
+          source = sessionStorage.getItem('dial_referrer_ct');
+        } catch {}
+      }
+      if (!known(source)) source = target.searchParams.get('from');
+      if (!known(source) && typeof detectedSource === 'function') {
+        source = detectedSource(location.search, document.referrer, allowed);
+      }
+      const sections = [
+        '#main-content',
+        '#how-it-works',
+        '#logging-title',
+        '#level-title',
+        '#watch-title',
+        '#privacy-title',
+        '#faq-title',
+        '#plans-title',
+        '#availability-title',
+        '#supporting-title',
+      ];
+      if (['/dial/', '/zh-hant/dial/'].includes(target.pathname))
+        sections.push('#sample', '#plans');
+      target.search = '';
+      if (known(source)) target.searchParams.set('from', source);
+      target.hash = sections.includes(location.hash) ? location.hash : '';
+    } else {
+      target.search = location.search;
+      target.hash = location.hash;
+    }
     link.href = target.href;
     if (target.pathname === location.pathname) {
       return false;

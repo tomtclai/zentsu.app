@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const locales = ['en', 'de'];
+const locales = ['en', 'zh-hant', 'de'];
 
 for (const lang of locales) {
   test(`no third-party requests on ${lang} dial page`, async ({ page }) => {

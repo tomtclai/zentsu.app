@@ -131,6 +131,11 @@ test('a tagged visit from the US Instagram profile carries ig-us', async ({ page
 for (const token of ['yt-shorts', 'yt-profile', 'yt-last-shot']) {
   test(`Dial links retain the ${token} campaign outside the converter`, async ({ page }) => {
     await expectCampaign(await storeHrefs(page, `/dial/?from=${token}`), token);
+    await expect(page.locator('.week-nav .nav-cta')).toHaveAttribute(
+      'href',
+      new RegExp('ct=' + token + '&'),
+    );
+    await expectCampaign(await storeHrefs(page, '/de/dial/'), token);
     await expect(page.locator('.dial-sticky-cta [data-dial-store-link]')).toHaveCount(2);
     await expectCampaign(
       await storeHrefs(page, `/dial/unit-converter/?from=${token}`),
@@ -143,7 +148,7 @@ for (const token of ['yt-shorts', 'yt-profile', 'yt-last-shot']) {
 test('US converter keeps web and Reel campaigns separate from the session', async ({ page }) => {
   const path = '/dial/unit-converter/';
   await storeHrefs(page, '/dial/?from=x-en');
-  await expect(page.locator(`.dial-hero a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.week a[href="${path}"]`)).toBeVisible();
   await expectCampaign(await storeHrefs(page, path), 'site-us-01');
   await expectCampaign(await storeHrefs(page, `${path}?from=ig-us-01`), 'ig-us-01');
   await expectCampaign(await storeHrefs(page, `${path}?from=other`), 'site-us-01');
@@ -318,3 +323,18 @@ test('notes, support and privacy do not count as guides', async ({ page }) => {
     /ct=ig-tw&/,
   );
 });
+
+for (const token of [
+  'yt-week-en',
+  'ig-week-en',
+  'ig-week-a',
+  'ig-week-b',
+  'ig-week-c',
+  'ig-week-tw',
+]) {
+  test('Dial keeps the distinct ' + token + ' campaign on Store links', async ({ page }) => {
+    const path = token.endsWith('-tw') ? '/zh-hant/dial/' : '/dial/';
+    await expectCampaign(await storeHrefs(page, path + '?from=' + token), token);
+    await expectCampaign(await storeHrefs(page, path), token);
+  });
+}

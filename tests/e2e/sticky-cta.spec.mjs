@@ -19,7 +19,7 @@ async function expectStickyHidden(dial) {
 
 test('sticky CTA visibility tracks hero and closer', async ({ page }) => {
   const dial = new DialPage(page);
-  await dial.goto('en');
+  await dial.goto('de');
 
   await expectStickyHidden(dial);
 
@@ -35,7 +35,7 @@ test('sticky CTA respects reduced motion preference', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
 
   const dial = new DialPage(page);
-  await dial.goto('en');
+  await dial.goto('de');
 
   await expectStickyHidden(dial);
   await scrollPastHeroAndCloser(page, dial);
@@ -48,7 +48,7 @@ test('mobile sticky bar stays in viewport and clears footer', async ({ page, bro
   test.skip(browserName !== 'webkit', 'mobile layout check runs on mobile-webkit only');
 
   const dial = new DialPage(page);
-  await dial.goto('en');
+  await dial.goto('de');
   await scrollPastHeroAndCloser(page, dial);
   await expectStickyVisible(dial);
 
@@ -74,7 +74,7 @@ test('mobile sticky bar keeps every control inside the viewport', async ({ page,
   test.skip(browserName !== 'webkit', 'mobile layout check runs on mobile-webkit only');
 
   const dial = new DialPage(page);
-  await dial.goto('en');
+  await dial.goto('de');
   await scrollPastHeroAndCloser(page, dial);
   await expectStickyVisible(dial);
 
@@ -101,7 +101,7 @@ test('sticky bar clears a footer taller than the remaining viewport', async ({ p
   await page.setViewportSize({ width: 375, height: 480 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   const dial = new DialPage(page);
-  await dial.goto('en');
+  await dial.goto('de');
   await scrollPastHeroAndCloser(page, dial);
   await expectStickyVisible(dial);
 
@@ -127,7 +127,7 @@ test('mobile sticky badge keeps its aspect ratio', async ({ page, browserName })
   test.skip(browserName !== 'webkit', 'mobile layout check runs on mobile-webkit only');
 
   const dial = new DialPage(page);
-  await dial.goto('en');
+  await dial.goto('de');
   await scrollPastHeroAndCloser(page, dial);
   await expectStickyVisible(dial);
 
@@ -139,3 +139,24 @@ test('mobile sticky badge keeps its aspect ratio', async ({ page, browserName })
 
   expect(Math.abs(ratios.rendered - ratios.intrinsic)).toBeLessThan(0.02);
 });
+
+for (const lang of ['en', 'zh-hant']) {
+  test(
+    'the landing navigation keeps one persistent download action on ' + lang,
+    async ({ page }) => {
+      const dial = new DialPage(page);
+      await dial.goto(lang);
+      const action = page.locator('nav.week-nav .nav-cta');
+      await expect(action).toBeInViewport({ ratio: 1 });
+      await expect(action).toHaveAttribute('href', /ct=site-dial&mt=8/);
+      await expect(dial.stickyBar).toHaveCount(0);
+      await page.locator('#plans').scrollIntoViewIfNeeded();
+      await expect(action).toBeInViewport({ ratio: 1 });
+      await page.evaluate(() =>
+        window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }),
+      );
+      await expect(action).toBeInViewport({ ratio: 1 });
+      await expect(page.locator('footer')).toBeInViewport();
+    },
+  );
+}

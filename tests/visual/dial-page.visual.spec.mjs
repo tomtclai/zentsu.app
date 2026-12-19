@@ -1,6 +1,6 @@
 import { test, expect, expectFullPageScreenshot, settle } from '../support/visual.mjs';
 
-const locales = ['en', 'de', 'ja', 'ar', 'ko', 'fr', 'es', 'es-es'];
+const locales = ['en', 'zh-hant', 'de', 'ja', 'ar', 'ko', 'fr', 'es', 'es-es'];
 const schemes = [
   { name: 'light', colorScheme: 'light' },
   { name: 'dark', colorScheme: 'dark' },
@@ -36,6 +36,9 @@ async function prepareDialPage(page, lang, colorScheme) {
           const bounds = element.getBoundingClientRect();
           return bounds.bottom > 0 && bounds.top < innerHeight;
         };
+        const navAction = document.querySelector('.week-nav .nav-cta');
+        if (navAction)
+          return intersectsViewport(navAction) && !document.querySelector('.dial-sticky-cta');
         const heroVisible = intersectsViewport(document.getElementById('hero-primary-cta'));
         const closerVisible = intersectsViewport(document.getElementById('closer-primary-cta'));
         const footerVisible = intersectsViewport(document.querySelector('body > footer'));
