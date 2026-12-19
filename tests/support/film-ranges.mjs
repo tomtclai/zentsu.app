@@ -3,7 +3,8 @@ import { readFile } from 'node:fs/promises';
 // Wrangler dev returns a full 200. Reproduce the deployed Pages byte ranges WebKit needs.
 export async function serveFilmRanges(page, path) {
   const bytes = await readFile(`${process.env.SITE_DIR ?? '_site'}${path}`);
-  await page.route(`**${path}`, async (route) => {
+  const matchesPath = (url) => url.pathname === path;
+  await page.route(matchesPath, async (route) => {
     const range = /^bytes=(\d+)-(\d*)$/.exec(route.request().headers().range || '');
     if (!range) return route.continue();
     const start = Number(range[1]);

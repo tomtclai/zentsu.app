@@ -1,5 +1,7 @@
 import { serveFilmRanges } from '../support/film-ranges.mjs';
 import { expect, test } from '@playwright/test';
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
 
 for (const [language, path] of [
   ['en', '/dial/'],
@@ -79,7 +81,8 @@ for (const [language, path] of [
       await serveFilmRanges(page, '/assets/dial-week/' + (en ? '' : 'tw-') + 'loop.mp4');
       const media = [];
       page.on('request', (req) => {
-        if (/\.(mp4|webm|vtt)$/.test(req.url())) media.push(req.url());
+        const path = new URL(req.url()).pathname;
+        if (/\.(mp4|webm|vtt)$/.test(path)) media.push(path);
       });
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await page.goto(path);
@@ -149,21 +152,44 @@ test('the 24-second film is self-hosted, on demand and returns keyboard focus', 
   page,
   isMobile,
 }) => {
-  await serveFilmRanges(page, '/assets/dial-week/' + (isMobile ? 'film-mobile' : 'film') + '.mp4');
+  const folder = '/assets/dial-week/';
+  const hash = createHash('sha256');
+  for (const file of ['film.mp4', 'film-mobile.mp4', 'film.webm']) {
+    hash.update(await readFile((process.env.SITE_DIR ?? '_site') + folder + file));
+  }
+  const revision = '?v=' + hash.digest('hex').slice(0, 12);
+  const mp4 = folder + (isMobile ? 'film-mobile.mp4' : 'film.mp4');
+  await serveFilmRanges(page, mp4);
   const requests = [];
   page.on('request', (r) => requests.push(new URL(r.url())));
   await page.goto('/dial/');
   expect(requests.filter((u) => u.pathname.includes('/film'))).toEqual([]);
   const opener = page.locator('#studio-open');
+  await expect(opener).toHaveAttribute('href', folder + 'film.mp4' + revision);
   await opener.click();
   const dialog = page.locator('#studio-film');
   await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole('link', { name: 'Open MP4' })).toHaveAttribute(
+    'href',
+    folder + 'film.mp4' + revision,
+  );
   await expect(dialog.locator('iframe')).toHaveCount(0);
   const video = dialog.locator('video');
   await expect
     .poll(() => video.evaluate((v) => v.currentTime > 0 && v.muted && v.playsInline))
     .toBe(true);
   await expect.poll(() => video.evaluate((v) => Math.round(v.duration))).toBe(24);
+  const playing = new URL(await video.evaluate((v) => v.currentSrc));
+  expect([mp4, folder + 'film.webm']).toContain(playing.pathname);
+  expect(playing.search).toBe(revision);
+  const webm = await video.evaluate((v) => v.canPlayType('video/webm; codecs="vp9, opus"'));
+  if (playing.pathname === mp4 && webm) {
+    await video.dispatchEvent('error');
+    await expect(video).toHaveJSProperty(
+      'src',
+      new URL(folder + 'film.webm' + revision, page.url()).href,
+    );
+  }
   await expect(video.locator('track')).toHaveAttribute('src', '/assets/dial-week/film.vtt');
   await expect(dialog.getByRole('link', { name: 'Read the transcript' })).toHaveAttribute(
     'href',

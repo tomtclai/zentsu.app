@@ -1,4 +1,5 @@
-<a id="studio-open" class="dial-play" href="/assets/dial-week/film.mp4" aria-haspopup="dialog" aria-controls="studio-film">
+{%- assign studio_film_url = '/assets/dial-week/film.mp4?v=cd09430fcbba' -%}
+<a id="studio-open" class="dial-play" href="{{ studio_film_url }}" aria-haspopup="dialog" aria-controls="studio-film">
   <svg width="24" height="24" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" stroke="currentColor" fill="none" stroke-width="1.5"></circle><path d="M11 8l9 6-9 6Z" fill="currentColor"></path></svg>
   Watch the 24-second film
 </a>
@@ -13,7 +14,7 @@
     <span class="studio-status" hidden role="status">This browser can’t play the film. You can read the transcript or open the MP4.</span>
     <div class="studio-links">
       <a href="/assets/dial-week/film-transcript.txt">Read the transcript</a>
-      <a href="/assets/dial-week/film.mp4">Open MP4</a>
+      <a href="{{ studio_film_url }}">Open MP4</a>
     </div>
   </div>
 </dialog>

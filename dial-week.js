@@ -170,14 +170,14 @@
       const webm = video.canPlayType('video/webm; codecs="vp9, opus"');
       error.hidden = !!(mp4 || webm);
       const compact = matchMedia('(max-width: 760px)').matches || navigator.connection?.saveData;
-      const movieURL = compact
-        ? new URL('/assets/dial-week/film-mobile.mp4', document.baseURI).href
-        : opener.href;
-      if (mp4 || webm) video.src = mp4 ? movieURL : '/assets/dial-week/film.webm';
+      const variant = (file) => new URL(file + opener.search, opener.href).href;
+      const movieURL = compact ? variant('film-mobile.mp4') : opener.href;
+      const webmURL = variant('film.webm');
+      if (mp4 || webm) video.src = mp4 ? movieURL : webmURL;
       video.addEventListener('error', () => {
         if (!video.isConnected || !modal.open) return;
         if (webm && video.src === movieURL) {
-          video.src = '/assets/dial-week/film.webm';
+          video.src = webmURL;
           video.play().catch(() => {});
           return;
         }
