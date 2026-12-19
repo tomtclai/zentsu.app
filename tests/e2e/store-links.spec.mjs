@@ -172,22 +172,57 @@ test('the ring gallery keeps its web and YouTube campaigns separate from the ses
 test('the ring gallery separates five free rings and eight Dial Pro rings', async ({ page }) => {
   await page.goto('/dial/ring-styles/');
   await expect(page.locator('#ring-ad-title')).toHaveText('Eight countdown rings in Dial Pro');
+  const internalNames =
+    /\b(?:radial ?dot ?matrix|(?:kinetic ?)?wedges|harmonic ?halo|liquid ?reservoir|liquid ?ribbon|mercury|tide|prism|loom|ember|frost|bloom|dunes)\b/i;
+  await expect(page.locator('main')).not.toContainText(internalNames);
+  for (const meta of [
+    'name="description"',
+    'property="og:description"',
+    'name="twitter:description"',
+  ]) {
+    await expect(page.locator(`meta[${meta}]`)).toHaveAttribute(
+      'content',
+      /five free styles and eight Dial Pro styles/,
+    );
+    await expect(page.locator(`meta[${meta}]`)).not.toHaveAttribute('content', internalNames);
+  }
   const groups = [
-    ['Free', ['Radial dot matrix', 'Wedges', 'Harmonic halo', 'Liquid reservoir', 'Liquid ribbon']],
-    ['Dial Pro', ['Mercury', 'Tide', 'Prism', 'Loom', 'Ember', 'Frost', 'Bloom', 'Dunes']],
+    [
+      'Free',
+      [
+        'three rows of dots',
+        'a circle split into seven segments',
+        'fine overlapping curves',
+        'a circle filling from the bottom',
+        'a rounded arc with a dot at the tip',
+      ],
+    ],
+    [
+      'Dial Pro',
+      [
+        'a band of liquid silver',
+        'a blue wave',
+        'a spectrum of colored bars',
+        'woven strands of gold and violet',
+        'a glowing orange arc',
+        'delicate ice crystals',
+        'a green vine with pink blossoms',
+        'ripples of golden sand',
+      ],
+    ],
   ];
   await expect(page.locator('.ring-group')).toHaveText(groups.map(([label]) => label));
-  const styles = groups.flatMap(([label, names]) => names.map((name) => ({ name, label })));
+  const styles = groups.flatMap(([label, descriptions]) =>
+    descriptions.map((description) => ({ description, label })),
+  );
   const choices = page.getByRole('radio');
   await expect(choices).toHaveCount(styles.length);
   await expect(choices.first()).toBeChecked();
   for (const [index, choice] of (await choices.all()).entries()) {
-    const { name, label } = styles[index];
-    await expect(choice).toHaveAccessibleName(new RegExp(`^${name}, ${label}, .+`));
+    const { description, label } = styles[index];
+    await expect(choice).toHaveAccessibleName(`${label}, ${description}`);
     await choice.check();
-    await expect(page.locator('.ring-gallery figure:visible figcaption')).toHaveText(
-      `${name} ${label}`,
-    );
+    await expect(page.locator('.ring-gallery figure:visible figcaption')).toHaveText(label);
     const selected = page.locator('.ring-gallery figure:visible img');
     const thumbnail = page.locator('.ring-gallery label img').nth(index);
     await expect(selected).toHaveAttribute('src', await thumbnail.getAttribute('src'));

@@ -1,6 +1,6 @@
 ---
 title: 'Preview Dial’s countdown rings | Dial'
-description: 'Preview five free countdown rings and eight Dial Pro rings for your next GLP-1 dose, including Frost, Bloom and Dunes.'
+description: 'Choose a countdown ring for your next GLP-1 dose. Preview five free styles and eight Dial Pro styles for iPhone.'
 canonical: https://zentsu.app/dial/ring-styles/
 permalink: /dial/ring-styles/
 lang: en
@@ -16,19 +16,11 @@ footer_apple_badge: true
 groups:
   - label: Free
     rings:
-      - { image: RadialDotMatrix, name: Radial dot matrix, description: three rows of dots }
-      - { image: KineticWedges, name: Wedges, description: a circle split into seven segments }
-      - { image: HarmonicHalo, name: Harmonic halo, description: fine overlapping curves }
-      - {
-          image: LiquidReservoir,
-          name: Liquid reservoir,
-          description: a circle filling from the bottom,
-        }
-      - {
-          image: LiquidRibbon,
-          name: Liquid ribbon,
-          description: a rounded arc with a dot at the tip,
-        }
+      - { image: RadialDotMatrix, description: three rows of dots }
+      - { image: KineticWedges, description: a circle split into seven segments }
+      - { image: HarmonicHalo, description: fine overlapping curves }
+      - { image: LiquidReservoir, description: a circle filling from the bottom }
+      - { image: LiquidRibbon, description: a rounded arc with a dot at the tip }
   - label: Dial Pro
     rings:
       - { image: Mercury, description: a band of liquid silver }
@@ -75,8 +67,7 @@ groups:
         <legend>Choose a ring to preview</legend>
         {%- for group in page.groups -%}
         <span class="ring-group">{{ group.label }}</span>
-        {%- for ring in group.rings -%} {%- assign name = ring.name | default: ring.image -%} {%-
-        capture artwork -%}
+        {%- for ring in group.rings -%} {%- capture artwork -%}
         <picture>
           <source
             media="(prefers-color-scheme: dark)"
@@ -96,14 +87,14 @@ groups:
             type="radio"
             name="ring"
             value="{{ ring.image }}"
-            aria-label="{{ name }}, {{ group.label }}, {{ ring.description }}"
+            aria-label="{{ group.label }}, {{ ring.description | escape }}"
             {%- if forloop.first and forloop.parentloop.first %} checked{% endif %}
           />
           {{ artwork }}
         </label>
         <figure>
           {{ artwork }}
-          <figcaption>{{ name }} <span>{{ group.label }}</span></figcaption>
+          <figcaption><span>{{ group.label }}</span></figcaption>
         </figure>
         {%- endfor %} {%- endfor %}
       </fieldset>
@@ -133,8 +124,8 @@ groups:
         <div>
           <h2 id="ring-ad-title">Eight countdown rings in Dial Pro</h2>
           <p>
-            When you log a dose, Frost scatters ice, Bloom releases petals and Dunes sends sand
-            around the ring.
+            When you log a dose, the ring resets. Watch petals scatter, ice break apart or sand
+            sweep around the circle.
           </p>
         </div>
         <a
