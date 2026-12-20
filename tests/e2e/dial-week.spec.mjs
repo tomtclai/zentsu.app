@@ -28,6 +28,23 @@ for (const [language, path] of [
       expect(badge.y + badge.height).toBeLessThan(610);
       await page.locator('.week-demo-link').click();
       await expect(slider).toBeFocused();
+      await expect(page.locator('.week-description')).toContainText(
+        en ? 'supported injections' : '支援的注射藥物',
+      );
+      await expect(sample.locator('.stage-sample')).toContainText(
+        en ? 'Drag to Dec 10' : '拖曳曲線到 12 月 10 日',
+      );
+      await expect(page.locator('#example-head')).toContainText(en ? 'Dec 11' : '12 月 11 日');
+      await expect(page.locator('#example-description')).toContainText(
+        en ? 'separate fictional log' : '另一組虛構紀錄',
+      );
+      for (let n = 0; n < (en ? 2 : 4); n++) {
+        await slider.press(en ? 'Shift+ArrowLeft' : 'ArrowLeft');
+      }
+      await expect(slider).toHaveAttribute(
+        'aria-valuetext',
+        en ? /Dec 10.*0\.73 mg estimated/ : /12 月 10 日.*估計值 0\.84 毫克/,
+      );
       await slider.press('End');
       await expect(slider).toHaveAttribute('aria-valuetext', en ? /projected/ : /未來推估值/);
       const offsets = await sample

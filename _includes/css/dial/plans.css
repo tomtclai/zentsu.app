@@ -2,6 +2,52 @@
   background: color-mix(in srgb, var(--dial-coral-soft) 35%, var(--bg));
 }
 
+.dial-text-link.dial-ring-preview {
+  display: grid;
+  gap: 0.4rem 1.5rem;
+  line-height: 1.45;
+  text-decoration: none;
+}
+
+.dial-ring-samples {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-self: center;
+  gap: 1%;
+  max-width: 24rem;
+  padding: 0.55rem;
+  border-radius: 1.25rem;
+  background: #0b0b0d;
+}
+
+.dial-ring-samples img {
+  width: 100%;
+  height: auto;
+}
+
+#ring-preview-copy {
+  color: var(--body-text);
+  font-weight: 400;
+}
+
+#ring-preview-copy strong {
+  display: inline-block;
+}
+
+#ring-preview-link {
+  text-decoration: underline;
+}
+
+@media (min-width: 761px) {
+  .dial-text-link.dial-ring-preview {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .dial-ring-samples {
+    grid-row: span 2;
+  }
+}
+
 .dial-plan-grid {
   display: grid;
   grid-template-columns: 1fr;

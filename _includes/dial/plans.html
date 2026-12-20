@@ -7,8 +7,30 @@
             <p>
               {{ copy.plans.body }}
               {%- if page.lang == "en" %}
-              <br>
-              <a class="dial-text-link" href="/dial/ring-styles/">Preview free and Pro countdown rings</a>
+              <a
+                class="dial-text-link dial-ring-preview"
+                href="/dial/ring-styles/"
+                aria-labelledby="ring-preview-link"
+                aria-describedby="ring-preview-copy"
+              >
+                <span class="dial-ring-samples" aria-hidden="true">
+                  {%- assign rings = "seven-day-wedges,radial-dot-matrix,liquid-ribbon,harmonic-halo,liquid-reservoir" | split: "," -%}
+                  {%- for ring in rings -%}
+                  <img
+                    src="/assets/dial-rings/free/{{ ring }}.webp"
+                    alt=""
+                    width="240"
+                    height="240"
+                    loading="lazy"
+                  >
+                  {%- endfor -%}
+                </span>
+                <span id="ring-preview-copy">
+                  Five free rings in <strong>Settings → Appearance</strong>.
+                  Dial Pro adds eight more.
+                </span>
+                <span id="ring-preview-link">Preview free and Pro countdown rings</span>
+              </a>
               {%- endif %}
             </p>
           </div>

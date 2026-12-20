@@ -208,6 +208,28 @@ test('the ring gallery keeps its web and YouTube campaigns separate from the ses
   await expectCampaign(await storeHrefs(page, '/dial/'), 'x-en');
 });
 
+test('the English plans link previews all five free rings and opens the full gallery', async ({
+  page,
+}) => {
+  await page.goto('/dial/');
+  const link = page.getByRole('link', { name: 'Preview free and Pro countdown rings' });
+  await link.scrollIntoViewIfNeeded();
+  const samples = link.locator('img');
+  await expect(samples).toHaveCount(5);
+  await expect(link).toContainText('Five free rings in Settings → Appearance.');
+  await expect(link).toContainText('Dial Pro adds eight more.');
+  for (const sample of await samples.all()) {
+    await expect(sample).toHaveAttribute('alt', '');
+    await expect(sample).toBeVisible();
+    await expect(sample).toBeInViewport({ ratio: 1 });
+    await expect.poll(() => sample.evaluate((img) => img.naturalWidth)).toBeGreaterThan(0);
+  }
+  const sources = await samples.evaluateAll((images) => images.map((image) => image.currentSrc));
+  expect(new Set(sources).size).toBe(5);
+  await link.press('Enter');
+  await expect(page).toHaveURL(/\/dial\/ring-styles\/$/);
+});
+
 test('the ring gallery separates five free rings and eight Dial Pro rings', async ({ page }) => {
   await page.goto('/dial/ring-styles/');
   await expect(page.locator('#ring-ad-title')).toHaveText('Eight countdown rings in Dial Pro');
