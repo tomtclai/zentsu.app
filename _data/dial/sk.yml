@@ -48,7 +48,7 @@ hero:
   headline_lead: "Súkromný záznam každej dávky."
   headline_accent: ""
   category: "Dial je záznam liekov GLP-1 pre iPhone a Apple Watch."
-  quick_answer: "Dial zapisuje dávky GLP-1 v injekciách aj tabletách, vrátane Ozempic, Wegovy, Rybelsus, Mounjaro a predpísaného semaglutidu alebo tirzepatidu z liekovky pripraveného v lekárni. Zadaj dávku a čas, pri injekciách aj miesto vpichu. Hmotnosť a nežiaduce účinky sa zaznamenávajú osobitne. Záznam v telefóne je zadarmo a bez účtu. Dial Pro pridáva graf odhadovanej hladiny, záznam na Apple Watch a export do PDF alebo CSV."
+  quick_answer: "Dial zapisuje dávky GLP-1 v injekciách aj tabletách, vrátane Ozempic, Wegovy, Rybelsus, Mounjaro a predpísaného semaglutidu alebo tirzepatidu z liekovky pripraveného v lekárni. Zadaj dávku a čas, pri injekciách aj miesto vpichu. Hmotnosť a nežiaduce účinky sa zaznamenávajú osobitne. Záznam v telefóne je zadarmo a bez účtu. Pri podporovaných injekciách je zadarmo aj náhľad krivky. S Dial Pro si zobrazíš odhadovanú hladinu v mg k vybranému dátumu, zaznamenáš dávku na Apple Watch a exportuješ údaje do PDF alebo CSV."
   detail: "Záznamy liekov sa môžu synchronizovať cez tvoje iCloud. Hmotnosť a fotky pokroku ostávajú v zariadení."
   free_line: Na stiahnutie zadarmo, účet zakladať nemusíš. Záznam dávok môžeš viesť bez limitu.
   secondary_cta: "Ako Dial funguje"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Krúžok cyklu, stav dávky a ďalšia pripomienka na prvý pohľad (zadarmo)"
     - "Záznam dávky zo zápästia s Digital Crown (Dial Pro)"
-    - "Widgety odhadovanej hladiny a ďalšej dávky na ciferníku plus rýchly záznam v Smart Stack (Dial Pro)"
+    - "Na ciferníku bezplatne uvidíš, kedy ťa čaká ďalšia dávka. S Dial Pro sa na ciferníku zobrazí aj odhadovaná hladina a v dynamickej sade si môžeš rýchlo zaznamenať dávku."
     - "Na iPhone Dial Pro zapne záznam jedným klepnutím z Ovládacieho centra, akčného tlačidla, Siri alebo Live Activity v deň pripomienky. Vo verzii zadarmo sa otvorí formulár záznamu."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Zadarmo a Dial Pro"
   heading: "Základný záznam používaj zadarmo."
-  body: "Dial Pro pridáva graf odhadovanej hladiny, graf histórie dávok, export a rýchly záznam na Apple Watch a iPhone. Každá tarifa Dial Pro obsahuje rovnaké funkcie."
+  body: "Dial Pro pridáva odhadovanú hladinu v mg k vybranému dátumu, graf histórie dávok, export a rýchly záznam na Apple Watch a iPhone. Každá tarifa Dial Pro obsahuje rovnaké funkcie."
   free_name: "Zadarmo"
   free_summary: "Zadarmo pre jeden aktívny liek, bez limitu v zázname dávok."
   free_features:
     - "Záznam dávok, miest vpichu, hmotnosti, nežiaducich účinkov a fotiek pokroku"
     - "Jeden aktívny liek a jedna pripomienka"
+    - "Náhľad krivky pre podporované injekcie"
     - "Zoznamy dávok, graf hmotnosti, zásoby, importy a prehľad na Apple Watch"
     - "Widgety odpočtu a pripomienky, ktoré otvoria formulár záznamu"
   pro_name: Dial Pro
   pro_summary: "Hladina medzi dávkami, graf histórie dávok a záznam zo zápästia."
   cta_caption: "Stiahni zadarmo a tarifu vyber v aplikácii."
   pro_features:
-    - "Graf odhadovanej hladiny a widget na ploche"
+    - "Odhadovaná hladina v mg k vybranému dátumu a widget s odhadom na ploche"
     - "Graf histórie dávok, trendy nežiaducich účinkov a porovnanie fotiek"
     - "PDF správa, export CSV a viac pripomienok"
-    - "Rýchly záznam a Complications na Apple Watch plus záznam jedným klepnutím na iPhone"
+    - "Odhadovaná hladina na ciferníku, rýchly záznam na Apple Watch a záznam jedným klepnutím na iPhone"
   options_label: "Voľby tarify Dial Pro"
   lifetime_name: "Lifetime"
   lifetime_terms: "raz"
@@ -169,7 +170,7 @@ privacy:
 availability:
   kicker: "Stiahnuť Dial"
   heading: "Teraz v App Store."
-  body: "Dial je na stiahnutie zadarmo, účet zakladať nemusíš. Dial Pro pridáva graf odhadovanej hladiny, graf histórie dávok, export PDF a CSV a rýchly záznam z Apple Watch a iPhonu."
+  body: "Dial je na stiahnutie zadarmo, účet zakladať nemusíš. Dial Pro pridáva odhadovanú hladinu v mg k vybranému dátumu, graf histórie dávok, export PDF a CSV a rýchly záznam z Apple Watch a iPhonu."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Byetta a Bydureon sú ochranné známky príslušných vlastníkov. Zentsu nemá väzbu na žiadnu farmaceutickú spoločnosť."
 

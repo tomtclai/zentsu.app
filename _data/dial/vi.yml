@@ -48,7 +48,7 @@ hero:
   headline_lead: "Nhật ký riêng của từng liều."
   headline_accent: ""
   category: "Dial là ứng dụng theo dõi thuốc GLP-1 cho iPhone và Apple Watch."
-  quick_answer: "Dial ghi các thuốc GLP-1 dạng tiêm và dạng viên, gồm Ozempic, Victoza, Saxenda, Trulicity và semaglutide hoặc tirzepatide pha chế có đơn thuốc. Ghi liều và thời gian dùng thuốc. Với thuốc tiêm, hãy ghi thêm vị trí tiêm. Cân nặng và tác dụng phụ được ghi riêng. Nhật ký trên điện thoại miễn phí và không cần tài khoản. Dial Pro thêm biểu đồ mức ước tính, ghi liều trên Apple Watch và xuất PDF hoặc CSV."
+  quick_answer: "Dial ghi các thuốc GLP-1 dạng tiêm và dạng viên, gồm Ozempic, Victoza, Saxenda, Trulicity và semaglutide hoặc tirzepatide pha chế có đơn thuốc. Ghi liều và thời gian dùng thuốc. Với thuốc tiêm, hãy ghi thêm vị trí tiêm. Cân nặng và tác dụng phụ được ghi riêng. Nhật ký trên điện thoại miễn phí và không cần tài khoản. Với các thuốc tiêm được hỗ trợ, bạn cũng có thể xem trước đường cong miễn phí. Dial Pro cho phép bạn xem mức thuốc ước tính theo mg vào ngày đã chọn, ghi liều trên Apple Watch và xuất dữ liệu dưới dạng PDF hoặc CSV."
   detail: "Bản ghi thuốc có thể đồng bộ qua iCloud của bạn. Cân nặng và ảnh tiến triển ở lại trên máy."
   free_line: Tải miễn phí, không cần tạo tài khoản. Nhật ký liều không giới hạn.
   secondary_cta: "Cách Dial hoạt động"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Vòng chu kỳ, trạng thái liều và lời nhắc tiếp theo, nhìn thoáng qua (miễn phí)"
     - "Ghi liều từ cổ tay bằng Digital Crown (Dial Pro)"
-    - "Widget mức ước tính và liều tiếp theo trên mặt đồng hồ, kèm ghi nhanh trong Smart Stack (Dial Pro)"
+    - "Bạn có thể xem miễn phí lịch dùng liều tiếp theo trên mặt đồng hồ. Với Dial Pro, bạn còn xem được mức thuốc ước tính trên mặt đồng hồ và ghi nhanh liều dùng từ Ngăn xếp thông minh."
     - "Trên iPhone, Dial Pro cho phép ghi một chạm từ Trung tâm điều khiển, nút tác vụ, Siri hoặc Live Activity trong ngày lời nhắc. Bản miễn phí mở biểu mẫu ghi."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Miễn phí và Dial Pro"
   heading: "Dùng bộ theo dõi cơ bản miễn phí."
-  body: "Dial Pro thêm biểu đồ mức ước tính, biểu đồ lịch sử liều, xuất file, và ghi nhanh trên Apple Watch và iPhone. Mọi gói Dial Pro đều có cùng tính năng."
+  body: "Dial Pro thêm mức thuốc ước tính theo mg vào ngày đã chọn, biểu đồ lịch sử liều, xuất file, và ghi nhanh trên Apple Watch và iPhone. Mọi gói Dial Pro đều có cùng tính năng."
   free_name: "Miễn phí"
   free_summary: "Miễn phí cho một thuốc đang dùng, nhật ký liều không giới hạn."
   free_features:
     - "Ghi liều, vị trí tiêm, cân nặng, tác dụng phụ và ảnh tiến triển"
     - "Một thuốc đang dùng và một lời nhắc"
+    - "Xem trước đường cong cho các thuốc tiêm được hỗ trợ"
     - "Danh sách liều, biểu đồ cân nặng, tồn kho, nhập và tổng quan Apple Watch"
     - "Widget đếm ngược và lời nhắc dẫn tới biểu mẫu"
   pro_name: Dial Pro
   pro_summary: "Xem mức giữa các liều, xem lịch sử đầy đủ bằng biểu đồ, và ghi từ cổ tay."
   cta_caption: "Tải miễn phí, rồi chọn gói trong ứng dụng."
   pro_features:
-    - "Biểu đồ mức ước tính và widget Màn hình chính"
+    - "Mức thuốc ước tính theo mg vào ngày đã chọn và tiện ích hiển thị ước tính trên Màn hình chính"
     - "Biểu đồ lịch sử liều, xu hướng tác dụng phụ và so sánh ảnh"
     - "Báo cáo PDF, xuất CSV và nhiều lời nhắc"
-    - "Ghi nhanh và Complications trên Apple Watch, kèm ghi một chạm trên iPhone"
+    - "Mức thuốc ước tính trên mặt đồng hồ, ghi nhanh trên Apple Watch và ghi bằng một lần chạm trên iPhone"
   options_label: "Lựa chọn gói Dial Pro"
   lifetime_name: "Lifetime"
   lifetime_terms: "một lần"
@@ -169,7 +170,7 @@ privacy:
 availability:
   kicker: "Tải Dial"
   heading: "Hiện có trên App Store."
-  body: "Tải Dial miễn phí, không cần tạo tài khoản. Dial Pro thêm biểu đồ mức ước tính, biểu đồ lịch sử liều, xuất PDF và CSV, và ghi nhanh từ Apple Watch và iPhone."
+  body: "Tải Dial miễn phí, không cần tạo tài khoản. Dial Pro thêm mức thuốc ước tính theo mg vào ngày đã chọn, biểu đồ lịch sử liều, xuất PDF và CSV, và ghi nhanh từ Apple Watch và iPhone."
 
 trademarks: "Ozempic, Victoza, Saxenda và Trulicity là nhãn hiệu của các chủ sở hữu tương ứng. Zentsu không liên kết với bất kỳ công ty dược phẩm nào."
 

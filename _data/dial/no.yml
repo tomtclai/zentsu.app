@@ -48,7 +48,7 @@ hero:
   headline_lead: "Privat oversikt over hver dose."
   headline_accent: ""
   category: "Dial er en GLP-1-legemiddeloversikt for iPhone og Apple Watch."
-  quick_answer: "Dial logger GLP-1-injeksjoner og tabletter, blant annet Ozempic, Wegovy, Rybelsus og Mounjaro, samt forskrevet semaglutid eller tirzepatid fra hetteglass. Noter dose og tidspunkt. For sprøyter oppgir du også hvor du satte sprøyten. Vekt og bivirkninger registreres separat. Doseloggen på telefonen er gratis og krever ingen konto. Dial Pro legger til en graf over estimert nivå, logging fra Apple Watch og eksport til PDF eller CSV."
+  quick_answer: "Dial logger GLP-1-injeksjoner og tabletter, blant annet Ozempic, Wegovy, Rybelsus og Mounjaro, samt forskrevet semaglutid eller tirzepatid fra hetteglass. Noter dose og tidspunkt. For sprøyter oppgir du også hvor du satte sprøyten. Vekt og bivirkninger registreres separat. Doseloggen på telefonen er gratis og krever ingen konto. For injeksjoner som støttes, er forhåndsvisningen av kurven også gratis. Med Dial Pro kan du se det anslåtte nivået i mg for valgt dato, registrere doser på Apple Watch og eksportere som PDF eller CSV."
   detail: "Legemiddelposter kan synkroniseres via din egen iCloud. Vekt og fremgangsbilder blir på enheten."
   free_line: Gratis å laste ned, uten konto. Doseloggen har ingen grense.
   secondary_cta: "Slik fungerer Dial"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Ring, dosestatus og neste påminnelse i ett blikk (gratis)"
     - "Før en dose fra håndleddet med Digital Crown (Dial Pro)"
-    - "Widgeter for estimert nivå og neste dose på urskiven, pluss rask føring i Smart Stack (Dial Pro)"
+    - "Du kan se gratis på urskiven når neste dose er planlagt. Med Dial Pro ser du også det anslåtte nivået på urskiven og kan registrere en dose raskt i Smart stabel."
     - "På iPhone kan du med Pro føre med ett trykk fra Kontrollsenter, handlingsknappen, Siri eller en Live Activity på påminnelsesdagen. Uten Pro åpner de samme handlingene føringsskjemaet."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Gratis og Dial Pro"
   heading: "Bruk kjerneoverblikket gratis."
-  body: "Dial Pro legger til grafen for estimert nivå, diagrammet over dosehistorikken, eksport og rask føring på Apple Watch og iPhone. Alle Dial Pro-planene har de samme funksjonene."
+  body: "Dial Pro legger til anslått nivå i mg for valgt dato, diagrammet over dosehistorikken, eksport og rask føring på Apple Watch og iPhone. Alle Dial Pro-planene har de samme funksjonene."
   free_name: "Gratis"
   free_summary: "Gratis for ett aktivt legemiddel, uten tak på doseloggen."
   free_features:
     - "Før doser, injeksjonssteder, vekt, bivirkninger og fremgangsbilder"
     - "Ett aktivt legemiddel og én påminnelse"
+    - "Forhåndsvisning av kurven for injeksjoner som støttes"
     - "Doselister, vektdiagrammet, lager, import og Apple Watch-oversikten"
     - "Nedtellingswidgeter og påminnelser som åpner føringsskjemaet"
   pro_name: Dial Pro
   pro_summary: "Se nivået mellom dosene, graf over hele historikken, og før fra håndleddet."
   cta_caption: "Last ned gratis, og velg en plan i appen."
   pro_features:
-    - "Graf for estimert nivå og widget på Hjem-skjermen"
+    - "Anslått nivå i mg for valgt dato og en widget med nivået på Hjem-skjermen"
     - "Diagram over dosehistorikken, bivirkningstrender og bildesammenligning"
     - "PDF-rapport, CSV-eksport og flere påminnelser"
-    - "Rask føring og Complications på Apple Watch, pluss føring med ett trykk på iPhone"
+    - "Anslått nivå på urskiven, hurtigregistrering på Apple Watch og registrering med ett trykk på iPhone"
   options_label: "Dial Pro-varianter"
   lifetime_name: Lifetime
   lifetime_terms: "én gang"
@@ -169,7 +170,7 @@ privacy:
 availability:
   kicker: "Last ned Dial"
   heading: "Nå i App Store."
-  body: "Dial er gratis å laste ned, uten konto. Dial Pro legger til grafen for estimert nivå, diagrammet over dosehistorikken, PDF- og CSV-eksport og rask føring fra Apple Watch og iPhone."
+  body: "Dial er gratis å laste ned, uten konto. Dial Pro legger til anslått nivå i mg for valgt dato, diagrammet over dosehistorikken, PDF- og CSV-eksport og rask føring fra Apple Watch og iPhone."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Byetta og Bydureon er varemerker som tilhører sine respektive eiere. Zentsu er ikke tilknyttet noe legemiddelselskap."
 

@@ -48,7 +48,7 @@ hero:
   headline_lead: "지난 투여를 기록으로 확인."
   headline_accent: ""
   category: "Dial은 위고비·마운자로 등 GLP-1 약의 투여를 기록하는 iPhone 앱입니다."
-  quick_answer: "Dial은 오젬픽, 위고비, 리벨서스, 마운자로 등 GLP-1 주사와 알약, 처방받아 약국에서 조제한 세마글루티드나 터제파타이드 바이알을 기록합니다. 용량과 시간을 기록하고 주사라면 맞은 부위도 선택하세요. 체중과 부작용은 따로 기록할 수 있습니다. iPhone 기록은 무료이며 계정이 필요 없습니다. Dial Pro는 추정 수준 그래프, Apple Watch 기록, PDF 또는 CSV 내보내기를 더합니다."
+  quick_answer: "Dial은 오젬픽, 위고비, 리벨서스, 마운자로 등 GLP-1 주사와 알약, 처방받아 약국에서 조제한 세마글루티드나 터제파타이드 바이알을 기록합니다. 용량과 시간을 기록하고 주사라면 맞은 부위도 선택하세요. 체중과 부작용은 따로 기록할 수 있습니다. iPhone 기록은 무료이며 계정이 필요 없습니다. 지원되는 주사제는 약물량 곡선도 무료로 미리 볼 수 있습니다. Dial Pro에서는 날짜별 추정 약물량을 mg 단위로 확인하고, Apple Watch에서 기록하거나 PDF 또는 CSV로 내보낼 수 있습니다."
   detail: "투약 기록은 본인의 iCloud와 선택적으로 동기화할 수 있습니다. 체중과 진행 사진은 기기에 저장됩니다."
   free_line: 무료로 받습니다. Dial 계정은 필요 없습니다. 투여 기록에는 한도가 없습니다.
   secondary_cta: "Dial 쓰는 법"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "주기 링, 용량 상태, 다음 알림을 한눈에 (무료)"
     - "Digital Crown으로 손목에서 용량 기록 (Dial Pro)"
-    - "시계 화면의 추정 수준·다음 용량 위젯과 Smart Stack 빠른 기록 (Dial Pro)"
+    - "시계 페이스에서 다음 투여 일정을 무료로 확인할 수 있습니다. Dial Pro를 사용하면 시계 페이스에서 추정 약물량을 보고 스마트 스택에서 빠르게 기록할 수 있습니다."
     - "iPhone에서 Pro는 제어 센터, 동작 버튼, Siri, 알림일의 Live Activity로 한 번 탭 기록을 켭니다. 무료 동작은 기록 양식을 엽니다."
 
 supporting:
@@ -133,22 +133,23 @@ supporting:
 plans:
   kicker: "무료와 Dial Pro"
   heading: "핵심 기록은 무료로 씁니다."
-  body: "Dial Pro는 추정 수준 그래프, 용량 기록 차트, 내보내기, Apple Watch와 iPhone의 빠른 기록을 더합니다. Dial Pro 요금제는 기능이 같습니다."
+  body: "Dial Pro에서는 날짜별 추정 약물량을 mg 단위로 확인하고 투여 이력을 차트로 볼 수 있습니다. 내보내기와 Apple Watch 및 iPhone에서의 빠른 기록도 지원합니다. 모든 Dial Pro 요금제의 기능은 같습니다."
   free_name: "무료"
   free_summary: "사용 중인 약 하나. 투여 기록에는 한도가 없습니다."
   free_features:
     - "용량, 주사 부위, 체중, 부작용, 경과 사진 기록"
     - "활성 약물 하나와 알림 하나"
+    - "지원되는 주사제의 약물량 곡선 미리보기"
     - "용량 목록, 체중 차트, 재고, 가져오기, Apple Watch 한눈에 보기"
     - "카운트다운 위젯과 기록 양식을 여는 알림"
   pro_name: Dial Pro
   pro_summary: "용량 사이 수준, 용량 기록 차트, 손목에서 기록."
   cta_caption: "무료로 받은 뒤, 앱 안에서 요금제를 고릅니다."
   pro_features:
-    - "추정 수준 그래프와 홈 화면 위젯"
+    - "날짜별 추정 약물량(mg)과 홈 화면의 추정 약물량 위젯"
     - "용량 기록 차트, 부작용 추세, 사진 비교"
     - "PDF 보고서, CSV 내보내기, 여러 알림"
-    - "Apple Watch 빠른 기록과 컴플리케이션, iPhone 한 번 탭 기록"
+    - "시계 페이스에 추정 약물량 표시, Apple Watch에서 빠른 기록, iPhone에서 한 번의 탭으로 기록"
   options_label: "Dial Pro 요금제 선택"
   lifetime_name: "Lifetime"
   lifetime_terms: "한 번"
@@ -171,7 +172,7 @@ privacy:
 availability:
   kicker: "Dial 다운로드"
   heading: "지금 App Store에서."
-  body: "Dial은 무료로 받으며 계정은 만들지 않습니다. Dial Pro는 추정 수준 그래프, 용량 기록 차트, PDF와 CSV 내보내기, Apple Watch와 iPhone의 빠른 기록을 더합니다."
+  body: "Dial은 계정 없이 무료로 다운로드할 수 있습니다. Dial Pro에서는 날짜별 추정 약물량(mg)과 투여 이력 차트를 보고, 기록을 PDF나 CSV로 내보내거나 Apple Watch와 iPhone에서 빠르게 기록할 수 있습니다."
 
 trademarks: "오젬픽, 위고비, 리벨서스, 마운자로, 삭센다, 트루리시티는 각 권리자의 상표입니다. Zentsu는 어떤 제약회사와도 제휴하지 않습니다."
 

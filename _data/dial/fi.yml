@@ -48,7 +48,7 @@ hero:
   headline_lead: "Yksityinen merkintä joka annoksesta."
   headline_accent: ""
   category: "Dial on GLP-1-lääkeseuranta iPhonelle ja Apple Watchille."
-  quick_answer: "Dial kirjaa GLP-1-pistokset ja tabletit, mukaan lukien Ozempic, Wegovy, Rybelsus ja Mounjaro sekä apteekissa valmistettu semaglutidi tai tirtsepatidi. Kirjaa annos ja kellonaika sekä pistoksista myös pistoskohta. Paino ja haittavaikutukset kirjataan erikseen. Puhelinlokki on ilmainen eikä tiliä tarvita. Dial Pro lisää arvioidun tason kaavion, kirjaamisen Apple Watchista ja PDF- tai CSV-viennin."
+  quick_answer: "Dial kirjaa GLP-1-pistokset ja tabletit, mukaan lukien Ozempic, Wegovy, Rybelsus ja Mounjaro sekä apteekissa valmistettu semaglutidi tai tirtsepatidi. Kirjaa annos ja kellonaika sekä pistoksista myös pistoskohta. Paino ja haittavaikutukset kirjataan erikseen. Annosten kirjaaminen iPhonella on maksutonta eikä vaadi tiliä. Tuettujen pistosten käyrän esikatselu on myös maksuton. Dial Prossa näet valitun päivän arvioidun lääkemäärän milligrammoina (mg). Voit myös kirjata annoksia Apple Watchilla ja viedä tiedot PDF- tai CSV-tiedostoon."
   detail: "Lääketiedot voivat synkronoitua oman iCloudisi kautta. Paino ja edistymiskuvat jäävät laitteelle."
   free_line: Ilmainen lataus, ilman tiliä. Annoslokissa ei ole kattoa.
   secondary_cta: "Näin Dial toimii"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Syklirengas, annoksen tila ja seuraava muistutus yhdellä silmäyksellä (ilmainen)"
     - "Kirjaa annos ranteesta Digital Crownilla (Dial Pro)"
-    - "Arvioidun tason ja seuraavan annoksen widgetit kellotaulussa sekä nopea kirjaus Smart Stackissa (Dial Pro)"
+    - "Näet seuraavan annoksen ajankohdan kellotaulussa maksutta. Dial Pro näyttää kellotaulussa myös arvioidun lääkemäärän ja mahdollistaa pikakirjauksen älykkäässä pinossa."
     - "iPhonessa Prolla kirjaat yhdellä napautuksella Ohjauskeskuksesta, toimintopainikkeesta, Siristä tai muistutuspäivän Live Activity -näkymästä. Ilmaisessa versiossa toiminnot avaavat kirjauslomakkeen."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Ilmainen ja Dial Pro"
   heading: "Käytä perusseurantaa ilmaiseksi."
-  body: "Dial Pro lisää arvioidun tason kaavion, annoshistorian kaavion, viennit ja nopean kirjauksen Apple Watchissa ja iPhonessa. Jokainen Dial Pro -paketti sisältää samat ominaisuudet."
+  body: "Dial Pro lisää päiväkohtaiset arviot lääkemäärästä (mg), annoshistorian kaavion, viennit ja nopean kirjauksen Apple Watchissa ja iPhonessa. Jokainen Dial Pro -paketti sisältää samat ominaisuudet."
   free_name: "Ilmainen"
   free_summary: "Ilmainen yhdelle aktiiviselle lääkkeelle, ilman kattoa annoslokissa."
   free_features:
     - "Kirjaa annokset, pistoskohdat, paino, haittavaikutukset ja edistymiskuvat"
     - "Yksi aktiivinen lääke ja yksi muistutus"
+    - "Tuettujen pistosten käyrän esikatselu"
     - "Annosluettelot, painokaavio, varasto, tuonti ja yleisnäkymä Apple Watchissa"
     - "Lähtölaskentawidgetit ja muistutukset, jotka avaavat kirjauslomakkeen"
   pro_name: Dial Pro
   pro_summary: "Näe taso annosten välillä, kaavioi koko historia ja kirjaa ranteesta."
   cta_caption: "Lataa ilmaiseksi, valitse sitten paketti sovelluksessa."
   pro_features:
-    - "Arvioidun tason kaavio ja widget Koti-näytössä"
+    - "Arvioitu lääkemäärä (mg) valittuna päivänä ja lääkemäärän arvion näyttävä widget Koti-näytössä"
     - "Annoshistorian kaavio, haittavaikutustrendit ja kuvien vertailu"
     - "PDF-raportti, CSV-vienti ja useita muistutuksia"
-    - "Nopea kirjaus ja komplikaatiot Apple Watchissa sekä kirjaus yhdellä napautuksella iPhonessa"
+    - "Arvioitu lääkemäärä kellotaulussa, pikakirjaus Apple Watchissa ja kirjaus yhdellä napautuksella iPhonessa"
   options_label: "Dial Pro -vaihtoehdot"
   lifetime_name: "Lifetime"
   lifetime_terms: "kerran"
@@ -169,7 +170,7 @@ privacy:
 availability:
   kicker: "Lataa Dial"
   heading: "Nyt App Storessa."
-  body: "Dialin lataaminen on ilmaista, ilman tiliä. Dial Pro lisää arvioidun tason kaavion, annoshistorian kaavion, PDF- ja CSV-viennin ja nopean kirjauksen Apple Watchista ja iPhonesta."
+  body: "Dialin lataaminen on ilmaista, ilman tiliä. Dial Pro lisää päiväkohtaiset arviot lääkemäärästä (mg), annoshistorian kaavion, PDF- ja CSV-viennin ja nopean kirjauksen Apple Watchista ja iPhonesta."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda, Byetta ja Bydureon ovat omistajiensa tavaramerkkejä. Zentsu ei ole sidoksissa yhteenkään lääkeyhtiöön."
 

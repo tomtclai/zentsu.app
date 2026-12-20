@@ -48,7 +48,7 @@ hero:
   headline_lead: "Minden adag privát nyilvántartása."
   headline_accent: ""
   category: "A Dial GLP-1-gyógyszerkövető iPhone-ra és Apple Watchra."
-  quick_answer: "A Dial GLP-1-es injekciókat és tablettákat rögzít, így az Ozempic, Wegovy, Rybelsus, Mounjaro és a felírt szemaglutidot vagy tirzepatidot tartalmazó gyógyszertári készítményeket. Rögzítsd az adagot és az időpontot, injekció esetén a beadás helyét is. A testsúlyt és a mellékhatásokat külön jegyezheted fel. A telefonos napló ingyenes, és nem kell hozzá fiók. A Dial Pro becsült szint grafikonját, az Apple Watchról való rögzítést és a PDF- vagy CSV-exportot adja hozzá."
+  quick_answer: "A Dial GLP-1-es injekciókat és tablettákat rögzít, így az Ozempic, Wegovy, Rybelsus, Mounjaro és a felírt szemaglutidot vagy tirzepatidot tartalmazó gyógyszertári készítményeket. Rögzítsd az adagot és az időpontot, injekció esetén a beadás helyét is. A testsúlyt és a mellékhatásokat külön jegyezheted fel. A telefonos napló ingyenes, és nem kell hozzá fiók. A támogatott injekcióknál a görbe előnézete is ingyenes. A Dial Pro segítségével megnézheted a kiválasztott napra becsült gyógyszerszintet mg-ban, Apple Watchon is rögzítheted az adagot, és PDF- vagy CSV-fájlba exportálhatod az adatokat."
   detail: "A gyógyszerbejegyzések a saját iCloudodon keresztül szinkronizálhatók. A testsúly és a haladási fotók a készüléken maradnak."
   free_line: Ingyenes letöltés, nem kell fiókot nyitnod. Az adagnaplónak nincs felső határa.
   secondary_cta: "Nézd meg, hogyan működik a Dial"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Ciklusgyűrű, adagállapot és következő emlékeztető egy pillantásra (ingyenes)"
     - "Adag rögzítése a csuklóról Digital Crownnal (Dial Pro)"
-    - "Becsült szint és következő adag widgetek a számlapon, valamint gyors rögzítés a Smart Stackben (Dial Pro)"
+    - "A számlapon ingyen láthatod, mikor esedékes a következő adag. A Dial Pro a becsült gyógyszerszintet is megjeleníti a számlapon, az Intelligens pakliban pedig gyorsan rögzítheted az adagot."
     - "iPhone-on a Pro egy koppintásos rögzítést ad a Vezérlőközpontból, a műveletgombból, a Siriből vagy az emlékeztető napján megjelenő Live Activityből. Az ingyenes műveletek megnyitják az űrlapot."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Ingyenes és Dial Pro"
   heading: "Használd az alapnyilvántartást ingyen."
-  body: "A Dial Pro hozzáadja a becsült szint grafikonját, az adagelőzmény-grafikont, az exportot és a gyors rögzítést Apple Watchon és iPhone-on. Minden Dial Pro csomag ugyanazokat a funkciókat tartalmazza."
+  body: "A Dial Pro megmutatja a kiválasztott napra becsült gyógyszerszintet mg-ban és az adagok előzményeit grafikonon. Az adatokat exportálhatod, az adagokat pedig gyorsan rögzítheted Apple Watchon és iPhone-on. Minden Dial Pro csomag ugyanazokat a funkciókat tartalmazza."
   free_name: "Ingyenes"
   free_summary: "Ingyenes egy aktív gyógyszerhez, az adagnaplónak nincs felső határa."
   free_features:
     - "Adagok, injekcióhelyek, testsúly, mellékhatások és haladási fotók rögzítése"
     - "Egy aktív gyógyszer és egy emlékeztető"
+    - "A görbe előnézete a támogatott injekcióknál"
     - "Adaglisták, testsúlygrafikon, készlet, import és az Apple Watch áttekintés"
     - "Visszaszámláló widgetek és emlékeztetők, amelyek megnyitják az űrlapot"
   pro_name: Dial Pro
   pro_summary: "Nézd a szintedet az adagok között, ábrázold az adagelőzményt, és rögzíts a csuklódról."
   cta_caption: "Töltsd le ingyen, aztán válassz csomagot az appban."
   pro_features:
-    - "Becsült szint grafikonja és widget a Főképernyőn"
+    - "Becsült gyógyszerszint mg-ban a kiválasztott napon, valamint a becslést mutató widget a Főképernyőn"
     - "Adagelőzmény-grafikon, mellékhatás-trendek és fotóösszehasonlítás"
     - "PDF-jelentés, CSV-export és több emlékeztető"
-    - "Gyors rögzítés és komplikációk Apple Watchon, valamint egy koppintásos rögzítés iPhone-on"
+    - "Becsült gyógyszerszint a számlapon, gyors rögzítés Apple Watchon és rögzítés egy koppintással iPhone-on"
   options_label: "Dial Pro csomagválaszték"
   lifetime_name: "Lifetime"
   lifetime_terms: "egyszer"
@@ -169,6 +170,6 @@ privacy:
 availability:
   kicker: "A Dial letöltése"
   heading: "Most az App Store-ban."
-  body: "A Dial ingyenesen letölthető, nem kell fiókot nyitnod. A Dial Pro hozzáadja a becsült szint grafikonját, az adagelőzmény-grafikont, a PDF- és CSV-exportot, és a gyors rögzítést Apple Watchról és iPhone-ról."
+  body: "A Dial ingyenesen letölthető, nem kell fiókot nyitnod. A Dial Pro megmutatja a kiválasztott napra becsült gyógyszerszintet mg-ban és az adagok előzményeit grafikonon. PDF- vagy CSV-fájlba exportálhatod az adatokat, és gyorsan rögzítheted az adagokat Apple Watchon és iPhone-on."
 
 trademarks: "Az Ozempic, a Wegovy, a Rybelsus, a Mounjaro, a Byetta és a Bydureon a jogosultjaik védjegyei. A Zentsu nem áll kapcsolatban egyetlen gyógyszercéggel sem."

@@ -48,7 +48,7 @@ hero:
   headline_lead: "O evidență privată a fiecărei doze."
   headline_accent: ""
   category: "Dial este o evidență de medicamente GLP-1 pentru iPhone și Apple Watch."
-  quick_answer: "Dial înregistrează injecții și comprimate GLP-1, inclusiv Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda și semaglutidă sau tirzepatidă preparată la rețetă. Notează doza și ora, iar pentru injecții și locul injectării. Greutatea și efectele secundare se înregistrează separat. Jurnalul de pe telefon este gratuit, fără cont. Dial Pro adaugă graficul nivelului estimat, înregistrarea pe Apple Watch și export PDF sau CSV."
+  quick_answer: "Dial înregistrează injecții și comprimate GLP-1, inclusiv Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda și semaglutidă sau tirzepatidă preparată la rețetă. Notează doza și ora, iar pentru injecții și locul injectării. Greutatea și efectele secundare se înregistrează separat. Jurnalul de pe telefon este gratuit, fără cont. Pentru injecțiile acceptate, previzualizarea curbei este și ea gratuită. Cu Dial Pro poți vedea nivelul estimat în mg pentru data aleasă, poți înregistra doze pe Apple Watch și exporta datele în PDF sau CSV."
   detail: "Înregistrările de medicamente se pot sincroniza prin propriul tău iCloud. Greutatea și fotografiile de progres rămân pe dispozitiv."
   free_line: Descărcare gratuită, fără un cont de creat. Evidența dozelor nu are limită.
   secondary_cta: "Vezi cum funcționează Dial"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Inel de ciclu, starea dozei și următoarea reamintire dintr-o privire (gratuit)"
     - "Înregistrează o doză de la încheietură cu Digital Crown (Dial Pro)"
-    - "Widgeturi de nivel estimat și doză următoare pe cadran, plus înregistrare rapidă în Smart Stack (Dial Pro)"
+    - "Vezi gratuit pe cadran când este programată doza următoare. Cu Dial Pro vezi pe cadran și nivelul estimat și poți înregistra rapid doza din stiva inteligentă."
     - "Pe iPhone, Pro activează înregistrarea cu o atingere din Centrul de control, butonul de acțiune, Siri sau o Live Activity în ziua reamintirii. Acțiunile gratuite deschid formularul."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Gratuit și Dial Pro"
   heading: "Folosește evidența de bază gratuit."
-  body: "Dial Pro adaugă graficul nivelului estimat, graficul istoricului dozelor, exporturile și înregistrarea rapidă pe Apple Watch și iPhone. Fiecare plan Dial Pro include aceleași funcții."
+  body: "Dial Pro adaugă nivelul estimat în mg pentru data aleasă, graficul istoricului dozelor, exporturile și înregistrarea rapidă pe Apple Watch și iPhone. Fiecare plan Dial Pro include aceleași funcții."
   free_name: "Gratuit"
   free_summary: "Gratuit pentru un medicament activ, fără limită la evidența dozelor."
   free_features:
     - "Înregistrează doze, locuri de injecție, greutate, efecte secundare și fotografii de progres"
     - "Un medicament activ și o reamintire"
+    - "Previzualizarea curbei pentru injecțiile acceptate"
     - "Liste de doză, graficul greutății, stoc, importuri și rezumatul de pe Apple Watch"
     - "Widgeturi de numărătoare inversă și reamintiri care deschid formularul"
   pro_name: Dial Pro
   pro_summary: "Vezi nivelul între doze, istoricul dozelor într-un grafic și notează de la încheietură."
   cta_caption: "Descarcă gratuit, apoi alege un plan din aplicație."
   pro_features:
-    - "Graficul nivelului estimat și widget pe ecranul de pornire"
+    - "Nivel estimat în mg pentru data aleasă și widget cu nivelul estimat pe ecranul principal"
     - "Graficul istoricului dozelor, tendințe ale efectelor secundare și compararea fotografiilor"
     - "Raport PDF, export CSV și mai multe reamintiri"
-    - "Înregistrare rapidă și Complications pe Apple Watch, plus înregistrare cu o atingere pe iPhone"
+    - "Nivel estimat pe cadran, înregistrare rapidă pe Apple Watch și înregistrare cu o atingere pe iPhone"
   options_label: "Opțiuni ale planului Dial Pro"
   lifetime_name: "Lifetime"
   lifetime_terms: "o dată"
@@ -169,6 +170,6 @@ privacy:
 availability:
   kicker: "Descarcă Dial"
   heading: "Acum în App Store."
-  body: "Dial se descarcă gratuit, fără un cont de creat. Dial Pro adaugă graficul nivelului estimat, graficul istoricului dozelor, exportul PDF și CSV, și înregistrarea rapidă de pe Apple Watch și iPhone."
+  body: "Dial se descarcă gratuit, fără un cont de creat. Dial Pro adaugă nivelul estimat în mg pentru data aleasă, graficul istoricului dozelor, exportul PDF și CSV, și înregistrarea rapidă de pe Apple Watch și iPhone."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda, Byetta și Bydureon sunt mărci ale proprietarilor lor. Zentsu nu are legături cu nicio companie farmaceutică."

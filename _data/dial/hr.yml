@@ -48,7 +48,7 @@ hero:
   headline_lead: "Privatni zapis svake doze."
   headline_accent: ""
   category: "Dial prati lijekove GLP-1 na iPhoneu i Apple Watchu."
-  quick_answer: "Dial bilježi GLP-1 injekcije i tablete, uključujući Ozempic, Wegovy, Rybelsus, Mounjaro i propisani magistralni semaglutid ili tirzepatid. Zabilježi dozu i vrijeme, a za injekcije i mjesto uboda. Težinu i nuspojave bilježi zasebno. Dnevnik na telefonu je besplatan i ne treba račun. Dial Pro dodaje grafikon procijenjene razine, bilježenje s Apple Watcha te izvoz u PDF ili CSV."
+  quick_answer: "Dial bilježi GLP-1 injekcije i tablete, uključujući Ozempic, Wegovy, Rybelsus, Mounjaro i propisani magistralni semaglutid ili tirzepatid. Zabilježi dozu i vrijeme, a za injekcije i mjesto uboda. Težinu i nuspojave bilježi zasebno. Dnevnik na telefonu je besplatan i ne treba račun. Za podržane injekcije besplatan je i pretpregled krivulje. Uz Dial Pro možeš provjeriti procijenjenu razinu u mg za odabrani datum, bilježiti doze na Apple Watchu i izvesti podatke u PDF ili CSV."
   detail: "Zapisi lijekova mogu se sinkronizirati preko tvog iClouda. Težina i fotografije napretka ostaju na uređaju."
   free_line: Preuzimanje je besplatno, račun ne otvaraš. Zapise doza vodiš bez ograničenja.
   secondary_cta: "Kako Dial radi"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Prsten ciklusa, stanje doze i sljedeći podsjetnik na prvi pogled (besplatno)"
     - "Unos doze sa zapešća Digital Crownom (Dial Pro)"
-    - "Widgeti procijenjene razine i sljedeće doze na brojčaniku te brzi unos u Pametnom stogu (Dial Pro)"
+    - "Na brojčaniku besplatno vidiš kad je predviđena sljedeća doza. Uz Dial Pro na brojčaniku vidiš i procijenjenu razinu, a u Pametnom stogu možeš brzo zabilježiti dozu."
     - "Na iPhoneu Dial Pro omogućuje unos jednim dodirom iz Kontrolnog centra, tipke za radnju, Siri ili Live Activity na dan podsjetnika. Besplatne radnje otvaraju obrazac."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Besplatno i Dial Pro"
   heading: "Osnovni zapis koristi besplatno."
-  body: "Dial Pro dodaje grafikon procijenjene razine, grafikon povijesti doza, izvoz i brzi unos na Apple Watchu i iPhoneu. Svaki Dial Pro plan uključuje iste značajke."
+  body: "Dial Pro dodaje prikaz procijenjene razine u mg po datumu, grafikon povijesti doza, izvoz i brzi unos na Apple Watchu i iPhoneu. Svaki Dial Pro plan uključuje iste značajke."
   free_name: "Besplatno"
   free_summary: "Besplatno za jedan aktivni lijek, bez ograničenja zapisa doza."
   free_features:
     - "Unos doza, mjesta injekcije, težine, nuspojava i fotografija napretka"
     - "Jedan aktivni lijek i jedan podsjetnik"
+    - "Pretpregled krivulje za podržane injekcije"
     - "Popisi doza, grafikon težine, zaliha, uvoz i pregled na Apple Watchu"
     - "Widgeti odbrojavanja i podsjetnici koji otvaraju obrazac"
   pro_name: Dial Pro
   pro_summary: "Razina između doza, grafikon povijesti doza i unos sa zapešća."
   cta_caption: "Preuzmi besplatno pa odaberi plan u aplikaciji."
   pro_features:
-    - "Grafikon procijenjene razine i widget na početnom zaslonu"
+    - "Procijenjena razina u mg za odabrani datum i widget s procjenom na početnom zaslonu"
     - "Grafikon povijesti doza, trendovi nuspojava i usporedba fotografija"
     - "PDF izvješće, CSV izvoz i više podsjetnika"
-    - "Brzi unos i komplikacije na Apple Watchu te unos jednim dodirom na iPhoneu"
+    - "Procijenjena razina na brojčaniku, brzi unos na Apple Watchu i unos jednim dodirom na iPhoneu"
   options_label: "Opcije plana Dial Pro"
   lifetime_name: "Doživotno"
   lifetime_terms: "jednom"
@@ -169,6 +170,6 @@ privacy:
 availability:
   kicker: "Preuzmi Dial"
   heading: "Sada u App Storeu."
-  body: "Dial je besplatan za preuzimanje, račun ne otvaraš. Dial Pro dodaje grafikon procijenjene razine, grafikon povijesti doza, izvoz PDF i CSV te brzi unos s Apple Watcha i iPhonea."
+  body: "Dial je besplatan za preuzimanje, račun ne otvaraš. Dial Pro dodaje prikaz procijenjene razine u mg po datumu, grafikon povijesti doza, izvoz PDF i CSV te brzi unos s Apple Watcha i iPhonea."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Byetta i Bydureon žigovi su svojih vlasnika. Zentsu nema veze ni s jednom farmaceutskom tvrtkom."

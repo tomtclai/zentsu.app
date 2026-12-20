@@ -133,8 +133,7 @@ watch:
   checklist:
     - Cycle ring, dose status, and next dose at a glance (free)
     - Log a dose from the wrist with the Digital Crown (Dial Pro)
-    - Estimated-level and next-dose widgets on your watch face, plus Smart Stack quick
-      logging (Dial Pro)
+    - "The next-dose countdown is free on your watch face. Dial Pro adds a level estimate on the watch face and quick logging in the Smart Stack."
     - On iPhone, Pro enables one-tap logging from Control Center, the Action Button,
       Siri, or a reminder-day Live Activity. Free actions open the log form.
 
@@ -171,7 +170,7 @@ plans:
     - Medication level estimates in mg and a Home Screen level widget
     - Dose history chart, side-effect trends, and photo comparison
     - PDF report, CSV export, and multiple reminders
-    - Apple Watch quick-log and complications, plus one-tap iPhone logging
+    - "Estimated level on the watch face, quick logging on Apple Watch and one-tap logging on iPhone"
   options_label: Dial Pro plan choices
   lifetime_name: Lifetime
   lifetime_terms: once

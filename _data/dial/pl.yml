@@ -48,7 +48,7 @@ hero:
   headline_lead: "Prywatny zapis każdej dawki."
   headline_accent: ""
   category: "Dial to rejestr leków GLP-1 na iPhone’a i Apple Watch."
-  quick_answer: "Dial zapisuje dawki leków GLP-1 w formie wstrzyknięć i tabletek, w tym Ozempic, Wegovy, Rybelsus, Mounjaro oraz przepisany semaglutyd lub tirzepatyd recepturowy. W dzienniku zapisuje się dawkę i godzinę, a w przypadku zastrzyków także miejsce wkłucia. Wagę i działania niepożądane zapisuje się osobno. Dziennik w telefonie jest darmowy i nie wymaga konta. Dial Pro dodaje wykres szacowanego poziomu, zapis z Apple Watch i eksport PDF lub CSV."
+  quick_answer: "Dial zapisuje dawki leków GLP-1 w formie wstrzyknięć i tabletek, w tym Ozempic, Wegovy, Rybelsus, Mounjaro oraz przepisany semaglutyd lub tirzepatyd recepturowy. W dzienniku zapisuje się dawkę i godzinę, a w przypadku zastrzyków także miejsce wkłucia. Wagę i działania niepożądane zapisuje się osobno. Dziennik w telefonie jest darmowy i nie wymaga konta. W przypadku obsługiwanych leków w zastrzykach podgląd krzywej też jest bezpłatny. Z Dial Pro sprawdzisz szacowany poziom leku w mg w wybranym dniu, zapiszesz dawkę na Apple Watch i wyeksportujesz dane do pliku PDF lub CSV."
   detail: "Zapisy leków mogą synchronizować się przez Twoje iCloud. Waga i zdjęcia postępów zostają na urządzeniu."
   free_line: Pobierasz za darmo, bez konta do założenia. Zapisy dawek możesz prowadzić bez limitu.
   secondary_cta: "Jak działa Dial"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "Pierścień cyklu, status dawki i następne przypomnienie w jednym rzucie oka (za darmo)"
     - "Zapis dawki z nadgarstka z Digital Crown (Dial Pro)"
-    - "Widżety szacowanego poziomu i następnej dawki na tarczy oraz szybki zapis w Smart Stack (Dial Pro)"
+    - "Na tarczy zegarka bezpłatnie sprawdzisz termin kolejnej dawki. Z Dial Pro zobaczysz tam też szacowany poziom leku i szybko zapiszesz dawkę na stosie inteligentnym."
     - "Na iPhonie Dial Pro umożliwia zapis jednym stuknięciem z Centrum sterowania, przycisku czynności, Siri albo Live Activity w dniu przypomnienia. W darmowym planie te skróty otwierają formularz zapisu."
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "Za darmo i Dial Pro"
   heading: "Z podstawowego rejestru korzystasz za darmo."
-  body: "Dial Pro dodaje wykres szacowanego poziomu, wykres historii dawek, eksport i szybki zapis na Apple Watch i iPhonie. Każdy plan Dial Pro ma te same funkcje."
+  body: "Dial Pro dodaje szacowany poziom leku w mg dla wybranej daty, wykres historii dawek, eksport i szybki zapis na Apple Watch i iPhonie. Każdy plan Dial Pro ma te same funkcje."
   free_name: "Za darmo"
   free_summary: "Za darmo dla jednego aktywnego leku, bez limitu zapisów dawek."
   free_features:
     - "Zapis dawek, miejsc wstrzyknięć, wagi, działań niepożądanych i zdjęć postępów"
     - "Jeden aktywny lek i jedno przypomnienie"
+    - "Podgląd krzywej dla obsługiwanych leków w zastrzykach"
     - "Listy dawek, wykres wagi, zapas, import i przegląd Apple Watch"
     - "Widżety odliczania i przypomnienia otwierające formularz zapisu"
   pro_name: Dial Pro
   pro_summary: "Poziom między dawkami, wykres historii dawek i zapis z nadgarstka."
   cta_caption: "Pobierz za darmo i wybierz plan w aplikacji."
   pro_features:
-    - "Wykres szacowanego poziomu i widżet na ekranie początkowym"
+    - "Szacowany poziom leku w mg w wybranym dniu i widżet z szacowaną wartością na ekranie początkowym"
     - "Wykres historii dawek, trendy działań niepożądanych i porównanie zdjęć"
     - "Raport PDF, eksport CSV i kilka przypomnień"
-    - "Szybki zapis i komplikacje na Apple Watch oraz zapis jednym stuknięciem na iPhonie"
+    - "Szacowany poziom leku na tarczy, szybki zapis na Apple Watch i zapis jednym stuknięciem na iPhonie"
   options_label: "Wybór planu Dial Pro"
   lifetime_name: "Lifetime"
   lifetime_terms: "raz"
@@ -169,6 +170,6 @@ privacy:
 availability:
   kicker: "Dial"
   heading: "Już w App Store."
-  body: "Dial pobierasz za darmo, bez konta do założenia. Dial Pro dodaje wykres szacowanego poziomu, wykres historii dawek, eksport PDF i CSV oraz szybki zapis z Apple Watch i iPhone’a."
+  body: "Dial pobierasz za darmo, bez konta do założenia. Dial Pro dodaje szacowany poziom leku w mg dla wybranej daty, wykres historii dawek, eksport PDF i CSV oraz szybki zapis z Apple Watch i iPhone’a."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Byetta i Bydureon są znakami towarowymi ich właścicieli. Zentsu nie ma powiązań z żadną firmą farmaceutyczną."

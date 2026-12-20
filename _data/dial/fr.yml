@@ -55,7 +55,7 @@ hero:
   headline_lead: "Ton carnet d'injections GLP-1."
   headline_accent: ""
   category: "Dial garde l'historique de tes doses et sites d'injection sur iPhone."
-  quick_answer: "Dial note les injections et les comprimés GLP-1, notamment Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda et le sémaglutide ou le tirzépatide prescrit en préparation magistrale. Note la dose et l’heure. Pour les injections, indique aussi le site d’injection. Le poids et les effets indésirables se notent à part. Le carnet sur iPhone est gratuit et sans compte. Dial Pro ajoute un graphique de niveau estimé, la saisie sur Apple Watch et un export PDF ou CSV."
+  quick_answer: "Dial note les injections et les comprimés GLP-1, notamment Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda et le sémaglutide ou le tirzépatide prescrit en préparation magistrale. Note la dose et l’heure. Pour les injections, indique aussi le site d’injection. Le poids et les effets indésirables se notent à part. Le carnet sur iPhone est gratuit et sans compte. Pour les injections prises en charge, l’aperçu de la courbe est aussi gratuit. Avec Dial Pro, tu peux voir le niveau estimé en mg à la date choisie, noter une prise sur Apple Watch et exporter tes données en PDF ou CSV."
   detail: "Les relevés de médicaments peuvent se synchroniser via ton propre iCloud. Le poids et les photos restent en local."
   free_line: Téléchargement gratuit, sans compte à créer. Le relevé de doses n'a pas de limite.
   secondary_cta: Voir comment Dial fonctionne
@@ -133,8 +133,7 @@ watch:
   checklist:
     - Anneau de cycle, état de la dose et prochain rappel d'un coup d'œil (gratuit)
     - Enregistrer une dose depuis le poignet avec la Digital Crown (Dial Pro)
-    - Widgets de niveau estimé et de prochaine dose sur le cadran, plus enregistrement
-      rapide dans la pile intelligente (Dial Pro)
+    - "Le cadran indique gratuitement quand ta prochaine prise est prévue. Avec Dial Pro, tu peux aussi y voir le niveau estimé et noter rapidement une prise dans Défilement intelligent."
     - Sur iPhone, Pro active l'enregistrement en un geste depuis le Centre de contrôle,
       le bouton d'action, Siri ou une Live Activity le jour du rappel. Les actions
       gratuites ouvrent le formulaire.
@@ -157,25 +156,23 @@ supporting:
 plans:
   kicker: Gratuit et Dial Pro
   heading: Utilise le suivi de base gratuitement.
-  body:
-    Dial Pro ajoute le graphique de niveau estimé, le graphique de l'historique des
-    doses, les exports et l'enregistrement rapide sur Apple Watch et iPhone. Chaque formule Dial
-    Pro inclut les mêmes fonctions.
+  body: "Dial Pro ajoute le niveau estimé en mg à la date choisie, le graphique de l'historique des doses, les exports et l'enregistrement rapide sur Apple Watch et iPhone. Chaque formule Dial Pro inclut les mêmes fonctions."
   free_name: Gratuit
   free_summary: Gratuit pour un médicament actif, sans limite sur le relevé de doses.
   free_features:
     - Enregistrer les doses, les sites d'injection, le poids, les effets indésirables et les photos d'évolution
     - Un médicament actif et un rappel
+    - "Aperçu de la courbe pour les injections prises en charge"
     - Listes de doses, graphique du poids, inventaire, importations et aperçu Apple Watch
     - Widgets de compte à rebours et rappels qui ouvrent le formulaire
   pro_name: Dial Pro
   pro_summary: Vois ton niveau entre les doses, l'historique des doses en graphique et note depuis le poignet.
   cta_caption: Télécharge gratuitement, puis choisis une formule dans l'app.
   pro_features:
-    - Graphique de niveau estimé et widget de niveau sur l'écran d'accueil
+    - "Niveau estimé en mg à la date choisie et widget de niveau sur l’écran d’accueil"
     - Graphique de l'historique des doses, tendances d'effets indésirables et comparaison de photos
     - Rapport PDF, export CSV et plusieurs rappels
-    - Enregistrement rapide et complications Apple Watch, plus l'enregistrement en un geste sur iPhone
+    - "Niveau estimé sur le cadran, saisie rapide sur Apple Watch et saisie en un geste sur iPhone"
   options_label: Choix de formules Dial Pro
   lifetime_name: À vie
   lifetime_terms: une fois
@@ -198,9 +195,6 @@ privacy:
 availability:
   kicker: Obtenir Dial
   heading: Disponible dès maintenant sur l'App Store.
-  body:
-    Dial se télécharge gratuitement, sans compte à créer. Dial Pro ajoute le graphique
-    de niveau estimé, le graphique de l'historique des doses, l'export PDF et CSV, et l'enregistrement
-    rapide depuis Apple Watch et iPhone.
+  body: "Dial se télécharge gratuitement, sans compte à créer. Dial Pro ajoute le niveau estimé en mg à la date choisie, le graphique de l'historique des doses, l'export PDF et CSV, et l'enregistrement rapide depuis Apple Watch et iPhone."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda, Byetta et Bydureon sont des marques de leurs propriétaires respectifs. Zentsu n'a aucun lien avec un laboratoire pharmaceutique."

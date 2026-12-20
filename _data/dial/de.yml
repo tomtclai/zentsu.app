@@ -57,7 +57,7 @@ hero:
   headline_lead: "Dein Tagebuch für die Abnehmspritze."
   headline_accent: ""
   category: "Dial hält Dosen und Injektionsstellen deiner GLP-1-Medikamente auf dem iPhone fest."
-  quick_answer: "Dial erfasst GLP-1-Injektionen und -Tabletten, darunter Ozempic, Wegovy, Rybelsus, Mounjaro und ärztlich verordnetes Semaglutid oder Tirzepatid aus der Rezeptur. Trag Dosis und Uhrzeit ein, bei Injektionen auch die Einstichstelle. Gewicht und Nebenwirkungen erfasst du separat. Das Tagebuch auf dem iPhone ist kostenlos und braucht kein Konto. Dial Pro ergänzt das Diagramm zum geschätzten Spiegel, das Erfassen auf der Apple Watch und den Export als PDF oder CSV."
+  quick_answer: "Dial erfasst GLP-1-Injektionen und -Tabletten, darunter Ozempic, Wegovy, Rybelsus, Mounjaro und ärztlich verordnetes Semaglutid oder Tirzepatid aus der Rezeptur. Trag Dosis und Uhrzeit ein, bei Injektionen auch die Einstichstelle. Gewicht und Nebenwirkungen erfasst du separat. Das Tagebuch auf dem iPhone ist kostenlos und braucht kein Konto. Für unterstützte Injektionen ist auch die Kurvenvorschau kostenlos. Mit Dial Pro siehst du den Schätzwert in mg für das gewählte Datum, erfasst Dosen auf der Apple Watch und exportierst deine Daten als PDF oder CSV."
   detail: "Medikamenteneinträge können über deine eigene iCloud synchronisiert werden. Gewicht und Fortschrittsfotos bleiben lokal."
   free_line: "Kostenlos laden, ohne Konto. Die Anzahl deiner Dosiseinträge ist unbegrenzt."
   secondary_cta: So funktioniert Dial
@@ -135,8 +135,7 @@ watch:
   checklist:
     - Zyklusring, Dosisstatus und nächste Erinnerung auf einen Blick (kostenlos)
     - Eine Dosis vom Handgelenk mit der Digital Crown erfassen (Dial Pro)
-    - Widgets zum geschätzten Spiegel und zur nächsten Dosis auf dem Zifferblatt, plus
-      schnelles Erfassen im Smart Stack (Dial Pro)
+    - "Das Zifferblatt zeigt kostenlos, wann die nächste Dosis ansteht. Dial Pro ergänzt dort den Schätzwert und ermöglicht die Schnellerfassung im Smart-Stapel."
     - Auf dem iPhone ermöglicht Pro das Erfassen mit einem Tipp aus Kontrollzentrum,
       Aktionstaste, Siri oder einer Live Activity am Erinnerungstag. Kostenlose Aktionen
       öffnen das Erfassungsformular.
@@ -158,25 +157,23 @@ supporting:
 plans:
   kicker: Kostenlos und Dial Pro
   heading: Die Basis kostenlos nutzen.
-  body:
-    Dial Pro ergänzt das Diagramm zum geschätzten Spiegel, das
-    Dosisverlaufsdiagramm, Exporte und das schnelle Erfassen auf Apple Watch und iPhone.
-    Jeder Dial-Pro-Plan enthält dieselben Funktionen.
+  body: "Dial Pro ergänzt Schätzwerte in mg nach Datum, das Dosisverlaufsdiagramm, Exporte und das schnelle Erfassen auf Apple Watch und iPhone. Jeder Dial-Pro-Plan enthält dieselben Funktionen."
   free_name: Kostenlos
   free_summary: Kostenlos für ein aktives Medikament, ohne Limit beim Dosiprotokoll.
   free_features:
     - Dosen, Injektionsstellen, Gewicht, Nebenwirkungen und Fortschrittsfotos erfassen
     - Ein aktives Medikament und eine Erinnerung
+    - "Kurvenvorschau für unterstützte Injektionen"
     - Dosislisten, das Gewichtsdiagramm, Bestand, Importe und der Blick auf der Apple Watch
     - Countdown-Widgets und Erinnerungen, die das Erfassungsformular öffnen
   pro_name: Dial Pro
   pro_summary: Den Spiegel zwischen den Dosen sehen, den ganzen Verlauf als Diagramm und vom Handgelenk erfassen.
   cta_caption: Kostenlos laden, den Plan dann in der App wählen.
   pro_features:
-    - Diagramm zum geschätzten Spiegel und Home-Bildschirm-Widget
+    - "Schätzwerte in mg nach Datum und ein Widget mit dem Schätzwert auf dem Home-Bildschirm"
     - Dosisverlaufsdiagramm, Nebenwirkungstrends und Fotovergleich
     - PDF-Bericht, CSV-Export und mehrere Erinnerungen
-    - Schnelles Erfassen und Komplikationen auf der Apple Watch, plus Erfassen mit einem Tipp auf dem iPhone
+    - "Schätzwert auf dem Zifferblatt, Schnellerfassung auf der Apple Watch und Erfassung per Tipp auf dem iPhone"
   options_label: Dial-Pro-Planoptionen
   lifetime_name: Lebenszeit
   lifetime_terms: einmal
@@ -199,9 +196,6 @@ privacy:
 availability:
   kicker: Dial holen
   heading: Jetzt im App Store.
-  body:
-    Dial kannst du kostenlos laden, ohne Konto. Dial Pro ergänzt das Diagramm zum
-    geschätzten Spiegel, das Dosisverlaufsdiagramm, PDF- und CSV-Export und
-    das schnelle Erfassen von Apple Watch und iPhone.
+  body: "Dial kannst du kostenlos laden, ohne Konto. Dial Pro ergänzt Schätzwerte in mg nach Datum, das Dosisverlaufsdiagramm, PDF- und CSV-Export und das schnelle Erfassen von Apple Watch und iPhone."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Byetta und Bydureon sind Marken ihrer jeweiligen Inhaber. Zentsu ist mit keinem Pharmaunternehmen verbunden."

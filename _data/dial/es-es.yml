@@ -59,7 +59,7 @@ hero:
   headline_lead: "Tu historial de GLP-1 para la consulta."
   headline_accent: ""
   category: "Dial es tu diario de Ozempic, Wegovy y otros GLP-1 en el iPhone."
-  quick_answer: "Dial registra inyecciones y comprimidos de GLP-1, como Ozempic, Wegovy, Rybelsus, Mounjaro y semaglutida o tirzepatida de formulación magistral con receta. Anota la dosis y la hora. Si es una inyección, indica también la zona. El peso y los efectos secundarios se registran aparte. El registro en el iPhone es gratis y sin cuenta. Dial Pro añade la gráfica de nivel estimado, el registro en Apple Watch y la exportación a PDF o CSV."
+  quick_answer: "Dial registra inyecciones y comprimidos de GLP-1, como Ozempic, Wegovy, Rybelsus, Mounjaro y semaglutida o tirzepatida de formulación magistral con receta. Anota la dosis y la hora. Si es una inyección, indica también la zona. El peso y los efectos secundarios se registran aparte. El registro en el iPhone es gratis y sin cuenta. La vista previa de la curva también es gratuita para las inyecciones compatibles. Con Dial Pro puedes consultar el nivel estimado en mg por fecha, registrar dosis desde el Apple Watch y exportar a PDF o CSV."
   detail: "La medicación puede sincronizarse con tu iCloud. El peso y las fotos se quedan en el dispositivo."
   free_line: "Descarga gratis, sin cuenta. Un medicamento y un recordatorio, con dosis ilimitadas."
   secondary_cta: Consulta cómo funciona Dial
@@ -129,8 +129,7 @@ watch:
   checklist:
     - Anillo de ciclo, estado de la dosis y próximo recordatorio de un vistazo (gratis)
     - Registra una dosis desde la muñeca con la Digital Crown (Dial Pro)
-    - Widgets de nivel estimado y de próxima dosis en la esfera del reloj, más registro
-      rápido en la pila inteligente (Dial Pro)
+    - "Consulta gratis cuándo toca tu próxima dosis en la esfera del reloj. Con Dial Pro puedes ver el nivel estimado en la esfera y registrar la dosis desde el grupo inteligente."
     - En el iPhone, Pro habilita el registro en un toque desde el Centro de control, el
       botón de acción, Siri o una Live Activity el día del recordatorio. Las acciones
       gratuitas abren el formulario de registro.
@@ -160,16 +159,17 @@ plans:
   free_features:
     - Registra dosis, zonas de inyección, peso, efectos secundarios y fotos de progreso
     - Un medicamento activo y un recordatorio
+    - "Vista previa de la curva para las inyecciones compatibles"
     - Listas de dosis, la gráfica de peso, inventario, importaciones y el vistazo en Apple Watch
     - Widgets de cuenta regresiva y recordatorios que abren el formulario de registro
   pro_name: Dial Pro
   pro_summary: Mira el nivel entre dosis, el historial en gráficas y registra desde la muñeca.
   cta_caption: "Descarga gratis y elige un plan dentro de la app."
   pro_features:
-    - Gráfico de nivel estimado y widget de nivel en la pantalla de inicio
+    - "Nivel estimado en mg por fecha y widget de nivel en la pantalla de inicio"
     - Gráfica del historial de dosis, tendencias de efectos secundarios y comparación de fotos
     - Informe en PDF, exportación a CSV y varios recordatorios
-    - Registro rápido y complicaciones en Apple Watch, más registro en un toque en el iPhone
+    - "Nivel estimado en la esfera, registro rápido en Apple Watch y registro con un toque en el iPhone"
   options_label: Opciones del plan Dial Pro
   lifetime_name: "De por vida"
   lifetime_terms: una vez

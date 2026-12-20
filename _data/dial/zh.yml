@@ -48,7 +48,7 @@ hero:
   headline_lead: "每次剂量的私人记录。"
   headline_accent: ""
   category: "Dial 是面向 iPhone 和 Apple Watch 的 GLP-1 用药记录。"
-  quick_answer: "Dial 记录 GLP-1 注射和口服药片，包括诺和泰、诺和盈、诺和忻、穆峰达，以及医生处方的复配司美格鲁肽或替尔泊肽。记下剂量和用药时间。如果是打针，也记下打在哪个部位。体重和副作用可以单独记录。手机上的用药日志免费，不用账号。Dial Pro 增加估计水平图表、Apple Watch 记录，以及 PDF 或 CSV 导出。"
+  quick_answer: "Dial 记录 GLP-1 注射和口服药片，包括诺和泰、诺和盈、诺和忻、穆峰达，以及医生处方的复配司美格鲁肽或替尔泊肽。记下剂量和用药时间。如果是打针，也记下打在哪个部位。体重和副作用可以单独记录。手机上的用药日志免费，不用账号。对于支持的注射药物，还可以免费预览药量曲线。使用 Dial Pro，可以按日期查看体内药量估计值（mg），在 Apple Watch 上记录用药，或导出 PDF 或 CSV 文件。"
   detail: "药物记录可通过你自己的 iCloud 同步。体重和进展照片留在设备上。"
   free_line: 免费下载，不用注册 Dial 账号。用药记录没有上限。
   secondary_cta: "Dial 怎么用"
@@ -114,7 +114,7 @@ watch:
   checklist:
     - "一眼看到周期环、剂量状态和下次提醒（免费）"
     - "用 Digital Crown 从手腕记录剂量（Dial Pro）"
-    - "表盘上的估计水平和下次剂量小组件，以及智能叠放快速记录（Dial Pro）"
+    - "在表盘上查看下次用药提醒是免费的。使用 Dial Pro，还能在表盘上查看体内药量估计值，并通过智能叠放快速记录用药。"
     - "在 iPhone 上，Pro 可从控制中心、操作按钮、Siri 或提醒日的 Live Activity 一键记录。免费版点进去会打开记录表单。"
 
 supporting:
@@ -131,22 +131,23 @@ supporting:
 plans:
   kicker: "免费与 Dial Pro"
   heading: "免费使用核心记录。"
-  body: "Dial Pro 增加估计水平图表、剂量记录图表、导出，以及在 Apple Watch 和 iPhone 上快速记录。每个 Dial Pro 方案功能相同。"
+  body: "使用 Dial Pro，可以按日期查看体内药量估计值（mg）、查看剂量记录图表、导出记录，还能在 Apple Watch 和 iPhone 上快速记录用药。所有 Dial Pro 方案都包含相同的功能。"
   free_name: "免费"
   free_summary: "一种正在使用的药物，用药记录没有上限。"
   free_features:
     - "记录剂量、注射部位、体重、副作用和进展照片"
     - "一种正在使用的药物和一条提醒"
+    - "预览支持的注射药物的药量曲线"
     - "剂量列表、体重图表、库存、导入和 Apple Watch 一览"
     - "倒计时小组件和打开记录表单的提醒"
   pro_name: Dial Pro
   pro_summary: "查看两次剂量之间的水平和剂量记录图表，从手腕记录。"
   cta_caption: "先免费下载，再在应用里选方案。"
   pro_features:
-    - "估计水平图表和主屏幕小组件"
+    - "按日期查看体内药量估计值（mg），在主屏幕小组件中查看药量估计值"
     - "剂量记录图表、副作用趋势和照片对比"
     - "PDF 报告、CSV 导出和多条提醒"
-    - "Apple Watch 快速记录和复杂功能，以及 iPhone 一键记录"
+    - "在表盘上查看体内药量估计值、用 Apple Watch 快速记录，或在 iPhone 上一键记录"
   options_label: "Dial Pro 方案选择"
   lifetime_name: "终身"
   lifetime_terms: "一次"
@@ -169,6 +170,6 @@ privacy:
 availability:
   kicker: "下载 Dial"
   heading: "已在 App Store 上架。"
-  body: "Dial 可免费下载，不用注册账号。Dial Pro 增加估计水平图表、剂量记录图表、PDF 和 CSV 导出，以及从 Apple Watch 和 iPhone 快速记录。"
+  body: "Dial 可免费下载，不用注册账号。使用 Dial Pro，可以按日期查看体内药量估计值（mg）、查看剂量记录图表、导出 PDF 和 CSV 文件，还能在 Apple Watch 和 iPhone 上快速记录用药。"
 
 trademarks: "诺和泰（Ozempic）、诺和盈（Wegovy）、诺和忻（Rybelsus）和穆峰达（Mounjaro）是各自权利人的商标。Zentsu 与任何制药公司均无关联。"
