@@ -71,6 +71,9 @@ async function expectCampaign(hrefs, token) {
 for (const [path, country, group, source] of [
   ['/dial/medication-log/', 'us', 'g-en', 'ig-us'],
   ['/ko/dial/import-dose-history/', 'kr', 'g-kr', 'ig-kr'],
+  ['/ko/dial/eppe/', 'kr', 'g-kr', 'ig-kr'],
+  ['/ko/dial/printable-dose-log/', 'kr', 'g-kr', 'ig-kr'],
+  ['/ko/dial/injection-site-rotation/', 'kr', 'g-kr', 'ig-kr'],
 ]) {
   test(`all App Store links on ${path} use the general listing and keep the guide campaign`, async ({
     page,
