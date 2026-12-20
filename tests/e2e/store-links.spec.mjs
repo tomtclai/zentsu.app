@@ -68,6 +68,37 @@ async function expectCampaign(hrefs, token) {
   }
 }
 
+for (const [path, country, group, source] of [
+  ['/dial/medication-log/', 'us', 'g-en', 'ig-us'],
+  ['/ko/dial/import-dose-history/', 'kr', 'g-kr', 'ig-kr'],
+]) {
+  test(`all App Store links on ${path} use the general listing and keep the guide campaign`, async ({
+    page,
+  }) => {
+    for (const [query, referer, expected] of [
+      ['', undefined, group],
+      ['?from=unknown', undefined, group],
+      ['', 'https://www.google.com/', group],
+      ['?from=unknown', 'https://www.google.com/', group],
+      [`?from=${source}`, 'https://www.google.com/', source],
+    ]) {
+      const links = await storeHrefs(page, path + query, referer);
+      await expectCampaign(links, expected);
+      await expect(page.locator(`nav ${storeLinkSelector}`)).toHaveCount(1);
+      await expect(page.locator(`main ${storeLinkSelector}`).first()).toBeVisible();
+      for (const href of links) {
+        const url = new URL(href);
+        expect(url.pathname).toBe(`/${country}/app/id6789408903`);
+        expect(url.searchParams.has('ppid')).toBe(false);
+      }
+      await expect(page.locator('meta[name="apple-itunes-app"]')).toHaveAttribute(
+        'content',
+        `app-id=6789408903, affiliate-data=ct=${campaign.campaigns.banner}&pt=${providerToken}`,
+      );
+    }
+  });
+}
+
 test('a Grok visit carries through to Dial without overwriting placement links', async ({
   page,
 }) => {

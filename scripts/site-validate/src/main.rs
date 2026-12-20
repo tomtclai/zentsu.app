@@ -1019,21 +1019,6 @@ fn validate_site() -> ExitCode {
             format!("{route} App Store link must carry ct={camp_blog}"),
         );
     }
-    {
-        let html = v.read(output_path_for(&format!("{SITE_ORIGIN}/dial/medication-log/")));
-        let plain_url = dial_blog_store_url.replace("&amp;", "&");
-        v.check(
-            html.contains(&format!(r#"href="{plain_url}""#)),
-            format!("/dial/medication-log/ App Store link must carry ct={camp_blog}"),
-        );
-        v.check(
-            html.contains(&format!(
-                "affiliate-data=ct={camp_banner}&amp;pt={provider_token}"
-            )),
-            "/dial/medication-log/ is missing the Smart App Banner",
-        );
-    }
-
     v.check(
         !output_path_for(&format!("{SITE_ORIGIN}/dial/titration-record/")).exists(),
         "/dial/titration-record/ is unpublished (DEC-2026-07-10-dial-cut-titration) and must only redirect",
@@ -1127,9 +1112,13 @@ fn validate_site() -> ExitCode {
         let store_url = format!(
             "https://apps.apple.com/{country}/app/id6789408903?{pp_query}pt={provider_token}&ct={campaign}&mt={media_type}"
         );
+        let store_links: Vec<_> = re_store_link
+            .captures_iter(&html)
+            .map(|link| link[1].replace("&amp;", "&"))
+            .collect();
         v.check(
-            html.contains(&format!(r#"href="{store_url}""#)),
-            format!("{route} App Store link must be {store_url}"),
+            !store_links.is_empty() && store_links.iter().all(|link| link == &store_url),
+            format!("{route} App Store links must all be {store_url}, found {store_links:?}"),
         );
         v.check(
             html.contains(&format!(

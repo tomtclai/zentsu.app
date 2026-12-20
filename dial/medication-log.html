@@ -94,11 +94,8 @@ page_stylesheet: /dial-guides.css
           storage. See the <a href="/dial/privacy/">Dial privacy policy</a> for the details.
         </p>
 
-        {%- capture dial_guide_store_url -%}{% include dial-store-url.html
-        base='https://apps.apple.com/us/app/id6789408903'
-        campaign=site.data.dial_campaign.campaigns.blog %}{%- endcapture %}
         <p>
-          <a href="{{ dial_guide_store_url }}" rel="noopener noreferrer"
+          <a href="{% include dial-guide/store-url.html %}" rel="noopener noreferrer"
             >Download Dial on the App Store</a
           >, <a href="/dial/">return to the Dial overview</a>, or visit
           <a href="/dial/support/">Dial support</a>.
