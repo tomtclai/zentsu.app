@@ -20,9 +20,7 @@ default: 'Apple Health' -%}
         {%- if s.import_url %}
         <h2>{{ s.import_h }}</h2>
         <p><a href="{{ s.import_url }}">{{ s.import_link }}</a></p>
-        {%- endif %}
-
-        {%- if s.export_h %}
+        {%- endif %} {%- if s.export_h %}
         <h2>{{ s.export_h | escape }}</h2>
         <p>{{ s.export_p | escape }}</p>
         <p>{{ s.export_csv | escape }}</p>
