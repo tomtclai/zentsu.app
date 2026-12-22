@@ -45,6 +45,43 @@ test('the dose log loop only plays in view and honors reduced motion', async ({ 
   await expect.poll(playing).toBe(false);
 });
 
+for (const locale of ['en', 'ar'])
+  test(`the ${locale} reading stays clear of the curve on every date`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await new DialPage(page, locale).goto();
+    await expect(page.locator('.ribbon-control')).toBeVisible();
+    await settle(page);
+    const crossed = await page.evaluate(() => {
+      const slider = document.querySelector('#chart-slider');
+      const reading = document.querySelector('.ribbon-reading');
+      const caption = document.querySelector('.ribbon figcaption span').getBoundingClientRect();
+      const box = document.querySelector('.ribbon-curve').getBoundingClientRect();
+      const past = document.querySelector('.ribbon-past');
+      const half = parseFloat(getComputedStyle(past).strokeWidth) / 2;
+      const curve = [past, document.querySelector('.ribbon-future')].flatMap((path) =>
+        path
+          .getAttribute('d')
+          .match(/[\d.-]+ [\d.-]+/g)
+          .map((pair) => pair.split(' ').map(Number)),
+      );
+      const rtl = document.documentElement.dir === 'rtl';
+      const bad = [];
+      for (let i = 0; i <= Number(slider.max); i++) {
+        slider.value = String(i);
+        slider.dispatchEvent(new Event('input'));
+        const text = reading.getBoundingClientRect();
+        const hit = curve.some(([px, py]) => {
+          const x = rtl ? box.right - px : box.left + px;
+          return x > text.left && x < text.right && box.top + py + half > text.top;
+        });
+        if (hit || text.bottom > caption.top) bad.push(i);
+      }
+      return { bad, points: curve.length };
+    });
+    expect(crossed.points).toBeGreaterThan(100);
+    expect(crossed.bad).toEqual([]);
+  });
+
 test('the sample chart scrubs, projects and resets to the current estimate', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await new DialPage(page).goto();

@@ -81,7 +81,11 @@
       const lean = clamp(slope * 8, -1, 1) * (mirrored ? -1 : 1);
       const half = reading.offsetWidth / 2 + 12;
       const under = clamp(left + lean * half * 0.6, half, width - half);
-      reading.style.translate = under + 'px ' + y + 'px';
+      // On a steep rise the curve dips beside the pearl, so the reading clears its lowest point there.
+      const center = mirrored ? width - under : under;
+      const above = points.filter(([px]) => Math.abs(px - center) <= half);
+      const floor = Math.max(y, ...above.map(([, py]) => py - 10));
+      reading.style.translate = under + 'px ' + floor + 'px';
     }
     function paint(laid) {
       const strip = points.slice(0, Math.floor(laid) + 1);
