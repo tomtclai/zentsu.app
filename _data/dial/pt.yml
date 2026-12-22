@@ -69,14 +69,6 @@ hero:
     - Siri, Central de Controle e Tela Bloqueada
     - Armazenamento privado opcional no iCloud
   legal: "Registro pessoal, não orientação médica."
-proof:
-  label: Por que o Dial
-  points:
-    - Anel de ciclo e próximo lembrete no Apple Watch
-    - Abre sem uma conta Dial
-    - Opção Lifetime, uma única compra
-    - Nível estimado entre as doses (Dial Pro)
-
 level:
   kicker: Dial Pro · Nível estimado
   heading: Veja um nível estimado entre as doses, segundo a meia-vida.
@@ -88,7 +80,6 @@ level:
     explica o método por completo.
 
 boundary:
-  kicker: O que o Dial não faz
   heading: O Dial guarda o registro. Quem prescreve define a dose.
   body: "O Dial não calcula doses, não recomenda mudança de dose nem diz o que fazer depois de uma dose esquecida. O nível estimado vem de um modelo monocompartimental de absorção e eliminação de cada dose registrada, não de uma medição. O conversor de unidades para frascos manipulados faz uma conta aritmética com os mg e os mg/mL que você informa e não sugere uma quantidade. Converse com quem prescreve ou com o farmacêutico sobre decisões de medicação."
 
@@ -124,7 +115,6 @@ report:
   smallprint: O relatório resume as suas entradas. Não é um prontuário médico nem um plano de tratamento.
 
 watch:
-  kicker: Apple Watch
   heading: Registre a dose pelo pulso.
   body: >-
     O app do relógio mostra um anel de ciclo que conta os dias até a próxima dose e
@@ -140,7 +130,6 @@ watch:
       abrem o formulário.
 
 supporting:
-  kicker: Tudo no registro
   heading: Histórico, relatório, estoque, lembretes e importações, no mesmo lugar.
   features:
     - title: Estoque
@@ -195,7 +184,6 @@ privacy:
   policy_url: /pt/dial/privacy/
 
 availability:
-  kicker: Obter o Dial
   heading: Já disponível na App Store.
   body: "O Dial é grátis para baixar, sem conta para criar. O Dial Pro adiciona o nível estimado em mg por data, o gráfico do histórico de doses, a exportação em PDF e CSV, e o registro rápido pelo Apple Watch e pelo iPhone."
 

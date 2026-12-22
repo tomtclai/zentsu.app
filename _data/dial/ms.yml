@@ -61,14 +61,6 @@ hero:
     - "Storan iCloud peribadi pilihan"
   legal: "Rekod peribadi, bukan nasihat perubatan."
 
-proof:
-  label: "Mengapa Dial"
-  points:
-    - "Cincin kitaran dan peringatan seterusnya pada Apple Watch"
-    - "Buka tanpa akaun Dial"
-    - "Pilihan Lifetime, sekali beli"
-    - "Tahap anggaran antara dos (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Tahap anggaran"
   heading: "Lihat tahap anggaran antara dos, berdasarkan separuh hayat."
@@ -77,7 +69,6 @@ level:
   boundary_body: "Carta memodelkan penyerapan dan penyingkiran setiap dos yang anda rekod, menggunakan separuh hayat daripada label ubat. Yang kelihatan ialah corak anda sendiri antara dos. Ini anggaran, bukan tahap darah yang diukur. Aplikasi menjelaskan kaedahnya sepenuhnya."
 
 boundary:
-  kicker: "Apa yang Dial tidak lakukan"
   heading: "Dial menyimpan rekod. Dos ditetapkan oleh pemberi preskripsi anda."
   body: "Dial tidak mengira dos, tidak mencadangkan perubahan dos dan tidak memberitahu apa yang perlu dilakukan selepas dos terlepas. Tahap anggaran ialah anggaran daripada model satu kompartmen untuk penyerapan dan penyingkiran setiap dos yang anda rekod, bukan ukuran. Penukar unit untuk vial yang disebatikan oleh farmasi hanyalah aritmetik atas nilai mg dan mg/mL yang anda masukkan, dan tidak mencadangkan sebarang jumlah. Bincangkan keputusan ubat dengan pemberi preskripsi atau farmasi anda."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "Laporan merumuskan entri anda. Ia bukan rekod perubatan atau rancangan rawatan."
 
 watch:
-  kicker: Apple Watch
   heading: "Rekod dos dari pergelangan."
   body: "Aplikasi jam menunjukkan cincin kitaran yang mengira undur ke dos seterusnya, dan bila peringatan seterusnya muncul. Dial Pro merekod dari skrin itu. Tetapkan jumlah dengan Digital Crown, pilih tapak suntikan, lalu sahkan. Entri disegerakkan ke iPhone."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "Pada iPhone, Pro membolehkan rekod satu ketikan dari Pusat Kawalan, butang tindakan, Siri atau Live Activity pada hari peringatan. Tindakan percuma membuka borang."
 
 supporting:
-  kicker: "Semua dalam rekod"
   heading: "Sejarah, laporan, stok, peringatan dan import di satu tempat."
   features:
     - title: "Stok"
@@ -168,7 +157,6 @@ privacy:
   policy_url: /ms/dial/privacy/
 
 availability:
-  kicker: "Muat turun Dial"
   heading: "Kini di App Store."
   body: "Dial percuma untuk dimuat turun, tanpa perlu membuat akaun. Dial Pro menambah anggaran tahap ubat dalam mg mengikut tarikh, carta sejarah dos, eksport PDF dan CSV, dan rekod pantas dari Apple Watch dan iPhone."
 

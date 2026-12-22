@@ -1,0 +1,344 @@
+.dial-landing .dial-facts {
+  padding-block: clamp(3.5rem, 6.5vw, 6rem);
+}
+.dial-facts .dial-split {
+  grid-template-columns: minmax(0, 1fr);
+}
+.dial-landing .dial-quick-answer {
+  color: var(--ink);
+  font-size: clamp(1.2rem, 1.75vw, 1.5rem);
+  letter-spacing: -0.014em;
+  line-height: 1.45;
+}
+.dial-platforms {
+  margin-block: 1.1rem;
+  color: var(--ink);
+  font-weight: 560;
+  line-height: 1.75;
+  list-style: none;
+}
+.dial-landing .dial-hero-legal {
+  color: var(--muted);
+}
+@media (min-width: 761px) {
+  .dial-facts .dial-split {
+    grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  }
+}
+
+.dial-story-copy > p {
+  margin-top: 1.4rem;
+}
+.dial-story-copy > .dial-play {
+  margin-top: 1.4rem;
+}
+.dial-checklist {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.6rem;
+  list-style: none;
+}
+.dial-checklist li {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+/* The dose form rises out of the band below it, at close to the size of a real phone. */
+.dial-landing .dial-logging {
+  padding-block: clamp(3.5rem, 7vw, 6rem) 0;
+  background: var(--bg-alt);
+  overflow: clip;
+}
+.dial-logging .dial-wrap {
+  display: grid;
+  gap: 3rem clamp(2rem, 8vw, 7.5rem);
+}
+.dial-logging .dial-story-copy {
+  padding-bottom: clamp(0rem, 7vw, 6rem);
+}
+.dial-peek {
+  align-self: end;
+  min-height: 0;
+  aspect-ratio: 1290 / 1560;
+}
+.dial-peek .phone {
+  margin: 0;
+}
+@media (min-width: 761px) {
+  .dial-logging .dial-wrap {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 400px);
+  }
+}
+@media (max-width: 760px) {
+  .dial-logging .dial-story-copy {
+    padding-bottom: 0;
+  }
+  .dial-peek {
+    width: 82%;
+    margin-inline: auto;
+  }
+}
+
+.dial-landing .dial-level {
+  display: grid;
+  align-items: center;
+  padding-block: 0;
+}
+.dial-level-media {
+  position: relative;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  min-height: 420px;
+  overflow: hidden;
+  background: linear-gradient(200deg, var(--aubergine-lit), var(--aubergine-deep));
+}
+/* The capture fills the top 1.17 widths of the phone. The empty rest hangs below the edge. */
+.dial-level-media .phone {
+  --width: min(36vw, 500px);
+  position: absolute;
+  bottom: calc(-0.9 * var(--width));
+  width: var(--width);
+}
+.dial-level .dial-story-copy {
+  max-width: 620px;
+  padding: clamp(3rem, 8vw, 8rem) clamp(1.5rem, 6vw, 6rem);
+}
+.dial-level h2 {
+  margin-top: 1.1rem;
+}
+.dial-level-example {
+  margin-top: 1.6rem;
+  border-block: 1px solid var(--border);
+}
+.dial-level-example summary {
+  padding-block: 0.9rem;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 560;
+  cursor: pointer;
+}
+.dial-level-example p {
+  padding-bottom: 1rem;
+}
+#example-description span {
+  white-space: nowrap;
+}
+.loop-control,
+.loop-control video {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.loop-control video {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+}
+.loop-toggle {
+  position: absolute;
+  bottom: 20px;
+  inset-inline-end: 20px;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  background: #220c20b8;
+  color: #fff;
+  cursor: pointer;
+}
+.loop-toggle[hidden],
+.loop-toggle .stop,
+.loop-toggle.playing .start {
+  display: none;
+}
+.loop-toggle.playing .stop {
+  display: block;
+}
+.loop-toggle:focus-visible {
+  outline: 3px solid var(--pearl);
+}
+@media (min-width: 961px) {
+  .dial-landing .dial-level {
+    grid-template-columns: 1fr 1fr;
+    min-height: 780px;
+  }
+}
+@media (max-width: 960px) {
+  .dial-level-media {
+    aspect-ratio: 4 / 4.4;
+    width: 100%;
+    max-height: 720px;
+  }
+  .dial-level-media .phone {
+    --width: min(74vw, 500px);
+  }
+  .dial-level .dial-story-copy {
+    max-width: 660px;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+}
+
+.dial-landing .dial-boundary-section {
+  background: var(--bg-alt);
+}
+.dial-boundary-section h2 {
+  font-size: clamp(2.5rem, 6.2vw, 5.75rem);
+  letter-spacing: -0.045em;
+  line-height: 0.99;
+}
+.dial-landing .dial-boundary-section p {
+  max-width: 44em;
+  margin-top: clamp(1.75rem, 4vw, 3.25rem);
+  margin-inline-start: auto;
+}
+
+.dial-supporting h2 {
+  max-width: 13em;
+}
+.dial-record {
+  display: grid;
+  gap: 3rem clamp(1.5rem, 3vw, 2.5rem);
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+.dial-record article,
+.dial-features article,
+.dial-plans article {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.dial-record-media {
+  display: grid;
+  justify-items: center;
+  height: clamp(340px, 42vw, 540px);
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: linear-gradient(200deg, #ffc9b8, #f8a4af);
+}
+.dial-record-history .dial-record-media {
+  background: linear-gradient(200deg, var(--aubergine-lit), var(--aubergine-deep));
+}
+.dial-record-media > * {
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+.dial-paper {
+  width: min(76%, 500px);
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 30px 60px -20px #5e153566;
+  rotate: -2.5deg;
+}
+.dial-paper img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.dial-record-history .phone {
+  width: min(72%, 270px);
+}
+.dial-record h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.7rem;
+  margin: 1.5rem 0 0.6rem;
+}
+.dial-features {
+  display: grid;
+  gap: 2rem clamp(1.5rem, 4vw, 3.5rem);
+  margin-top: clamp(2.75rem, 5vw, 4.5rem);
+}
+.dial-features h3 {
+  margin: 0 0 0.6rem;
+}
+.dial-features article {
+  padding-top: 1.3rem;
+  border-top: 1px solid var(--border);
+}
+.dial-import-guide-link {
+  color: var(--accent);
+}
+@media (min-width: 761px) {
+  .dial-record {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+  .dial-features {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.dial-landing .dial-rings-band {
+  padding-block: 0;
+  background: var(--aubergine-deep);
+}
+.dial-ring-preview {
+  display: grid;
+  gap: 1.75rem;
+  padding-block: clamp(2.5rem, 5vw, 4.25rem);
+  color: var(--on-dark-soft);
+  font-size: 1.0625rem;
+  text-decoration: none;
+}
+.dial-ring-samples {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(0.25rem, 2vw, 1.75rem);
+}
+.dial-ring-samples img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.dial-ring-text {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+}
+.dial-landing .dial-ring-text strong,
+#ring-preview-link {
+  color: var(--on-dark);
+}
+#ring-preview-link {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.dial-ring-preview:hover #ring-preview-link {
+  color: var(--coral);
+}
+
+.dial-landing .dial-privacy,
+.dial-landing .dial-faq,
+.dial-landing .dial-guide {
+  padding-block: clamp(3rem, 6.5vw, 6rem);
+}
+.dial-landing :is(.dial-faq, .dial-guide) .dial-split {
+  position: relative;
+}
+.dial-landing :is(.dial-privacy, .dial-faq, .dial-guide) h2 {
+  font-size: clamp(1.9rem, 3.3vw, 2.9rem);
+}
+.dial-landing :is(.dial-privacy, .dial-guide) p + p,
+.dial-guide a + p {
+  margin-top: 1.1rem;
+}
+.dial-landing .dial-guide p a,
+.dial-guide-links a {
+  color: var(--accent);
+  font-weight: 560;
+  text-underline-offset: 0.2em;
+}
+.dial-guide-links {
+  display: grid;
+  gap: 0.7rem;
+  list-style: none;
+}

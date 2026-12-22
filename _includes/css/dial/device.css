@@ -143,41 +143,12 @@
   );
   box-shadow: 0 0 0 0.5px #121216;
 }
-canvas.today-ribbon,
-video.today-recording {
-  position: absolute;
-  left: 1.856061%;
-  top: 15.70781%;
-  width: 40.909091%;
+.phone .glass picture {
+  display: contents;
+}
+.phone .glass .dial-shot,
+.dial-landing .dial-peek .glass img,
+.dial-landing .dial-level-media .glass img,
+.dial-landing .dial-record-media .glass img {
   height: auto;
-  aspect-ratio: 1;
-  pointer-events: none;
-}
-video.today-recording {
-  opacity: 0;
-  mask-image: radial-gradient(closest-side, black 92%, transparent 100%);
-}
-canvas.today-ribbon[data-elapsed-days],
-video.today-recording {
-  left: 1.818182%;
-  top: 15.062762%;
-}
-@media (prefers-reduced-motion: reduce) {
-  .today-ribbon,
-  .today-recording {
-    visibility: hidden;
-  }
-}
-[dir='rtl'] canvas.today-ribbon {
-  left: auto;
-  right: 1.856061%;
-  transform: rotate(180deg);
-}
-:lang(vi) canvas.today-ribbon,
-:lang(ar) canvas.today-ribbon {
-  top: 16.16109%;
-}
-:lang(hi) canvas.today-ribbon,
-:lang(th) canvas.today-ribbon {
-  top: 16.61437%;
 }

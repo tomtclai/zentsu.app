@@ -1,61 +1,76 @@
-.dial-watch-band {
-  background: var(--surface);
+.dial-landing .dial-watch-band {
+  --ink: #fff;
+  --body-text: var(--on-dark-soft);
+  --border: #ffffff2b;
+  --accent: var(--coral);
+  background: var(--aubergine);
+  color: var(--on-dark);
 }
-
-.dial-watch-actions {
-  display: flex;
+.dial-watch-band .dial-wrap {
+  display: grid;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem clamp(0.5rem, 1.5vw, 1.5rem);
-  margin-top: 1.5rem;
-  --link: var(--dial-coral-dark);
+  gap: 3.5rem clamp(2rem, 6vw, 5.5rem);
 }
-
-.dial-watch-band .dial-watch-actions .app-store-badge-link {
-  margin-top: 0;
-}
-
 .dial-watch-visual {
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  gap: clamp(0.75rem, 2vw, 1.75rem);
-  padding: clamp(2rem, 5vw, 4rem) 1.5rem;
-  border: 1px solid var(--border);
-  border-radius: var(--dial-radius);
-  background: var(--dial-stage-navy);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
 }
-
 .dial-watch {
-  margin: 0;
-  width: min(46%, 188px);
-  padding: clamp(7px, 1.4vw, 11px);
-  border-radius: clamp(30px, 6vw, 46px);
-  background: linear-gradient(160deg, #3a3f4a, #16191f 72%);
+  position: relative;
+  padding: 6.5% 5.5%;
+  border-radius: 25% / 21.5%;
+  background: linear-gradient(145deg, #6d6a70, #2b292e 30% 70%, #55525a);
   box-shadow:
-    0 26px 58px -24px rgba(10, 11, 16, 0.7),
-    0 0 0 1px rgba(255, 255, 255, 0.08);
+    inset 0 0 0 1px #ffffff33,
+    inset 0 0 0 5px #0c0a0d,
+    0 40px 70px -20px #14000a;
 }
-
-.dial-watch picture,
+.dial-watch::after {
+  content: '';
+  position: absolute;
+  top: 24%;
+  right: -3.2%;
+  z-index: -1;
+  width: 7%;
+  height: 17%;
+  border-radius: 26%;
+  background: repeating-linear-gradient(#77747b 0 2px, #37343a 2px 4px);
+}
 .dial-watch img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: clamp(16px, 3vw, 24px);
+  border-radius: 20% / 16.5%;
 }
-
 .dial-watch-front {
-  transform: rotate(-3deg);
+  z-index: 1;
+  width: 104%;
 }
-
 .dial-watch-back {
-  margin-top: clamp(2.5rem, 7vw, 4.5rem);
-  transform: rotate(3deg);
+  width: 104%;
+  margin: 42% 0 0 -8%;
 }
-
-.dial-smallprint {
-  margin-top: 1.25rem;
-  font-size: 0.86rem !important;
-  line-height: 1.65 !important;
+.dial-watch-band .dial-wrap {
+  isolation: isolate;
+}
+.dial-watch-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.9rem;
+}
+@media (min-width: 761px) {
+  .dial-watch-band .dial-wrap {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .dial-watch-band .dial-story-copy {
+    order: -1;
+  }
+  .dial-watch-visual {
+    width: 92%;
+  }
 }

@@ -72,14 +72,6 @@ hero:
     - Almacenamiento privado opcional en iCloud
   legal: "Dial es un registro personal, no consejo médico."
 
-proof:
-  label: Por qué Dial
-  points:
-    - Anillo de ciclo y próximo recordatorio en Apple Watch
-    - Se abre sin una cuenta de Dial
-    - Compra de por vida, un único pago
-    - Nivel estimado entre dosis (Dial Pro)
-
 level:
   kicker: Dial Pro · Nivel estimado
   heading: Mira un nivel estimado entre dosis, según la vida media.
@@ -91,7 +83,6 @@ level:
     método completo.
 
 boundary:
-  kicker: Lo que Dial no hace
   heading: Dial guarda el registro. La dosis la fija tu médico.
   body: "Dial no calcula dosis, no recomienda cambios de medicación y no te dice qué hacer tras una dosis olvidada. El nivel estimado es una estimación de un modelo monocompartimental de absorción y eliminación de cada dosis registrada, no una medición. El conversor de unidades para viales de formulación magistral es aritmética con los mg y los mg/mL que introduces y no sugiere ninguna cantidad. Consulta cualquier decisión sobre tu medicación con tu médico o tu farmacéutico."
 
@@ -123,7 +114,6 @@ report:
   smallprint: El informe resume tus entradas. No es una historia clínica ni un plan de tratamiento.
 
 watch:
-  kicker: Apple Watch
   heading: Registra la dosis desde tu muñeca.
   body: "Consulta gratis el anillo de ciclo y el próximo recordatorio en el reloj. Con Dial Pro puedes registrar una dosis, ajustar la cantidad con la Digital Crown y confirmar. En las inyecciones eliges también la zona. El registro se sincroniza con el iPhone."
   checklist:
@@ -135,7 +125,6 @@ watch:
       gratuitas abren el formulario de registro.
 
 supporting:
-  kicker: Todo en el registro
   heading: Historial, informe, inventario, recordatorios e importaciones, en un solo sitio.
   features:
     - title: Inventario de suministros
@@ -190,7 +179,6 @@ privacy:
   policy_url: /es/dial/privacy/
 
 availability:
-  kicker: Obtén Dial
   heading: Ya disponible en el App Store.
   body: "Descarga Dial gratis. Empieza a guardar tus dosis en el iPhone y elige Dial Pro si necesitas la gráfica del historial de dosis, exportación a PDF o CSV y registro rápido desde Apple Watch e iPhone."
 

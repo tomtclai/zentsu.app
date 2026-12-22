@@ -1,7 +1,6 @@
-      <section class="dial-story dial-story-tint dial-logging" id="how-it-works" aria-labelledby="logging-title">
-        <div class="dial-wrap dial-story-grid">
+      <section class="dial-logging" id="how-it-works" aria-labelledby="logging-title">
+        <div class="dial-wrap">
           <div class="dial-story-copy">
-            <p class="dial-kicker">{{ copy.logging.kicker }}</p>
             <h2 id="logging-title">{{ copy.logging.heading }}</h2>
             <p>{{ copy.logging.body }}</p>
             <ul class="dial-checklist">
@@ -9,14 +8,12 @@
               <li>{{ item }}</li>
               {%- endfor %}
             </ul>
-            {%- if week and page.lang == 'en' %}
+            {%- if page.lang == 'en' %}
             {% include dial/play.html film="arc" path="/assets/Dial-Arc.mp4" label=copy.hero.secondary_cta %}
             {%- endif %}
           </div>
-          <div class="dial-product-stage dial-product-stage-coral">
-            <figure class="dial-phone dial-phone-section">
-              {% include dial-shot.html image=copy.images.log_dose sizes=stage_sizes %}
-            </figure>
+          <div class="dial-peek">
+            {% include dial/phone-shot.html image=copy.images.log_dose sizes=phone_sizes %}
           </div>
         </div>
       </section>

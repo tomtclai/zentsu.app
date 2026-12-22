@@ -68,14 +68,6 @@ hero:
     - Stockage iCloud privé facultatif
   legal: "Dial est un relevé personnel, pas un avis médical."
 
-proof:
-  label: Pourquoi Dial
-  points:
-    - Anneau de cycle et prochain rappel sur Apple Watch
-    - S'ouvre sans compte Dial
-    - Option à vie, un seul achat
-    - Niveau estimé entre les doses (Dial Pro)
-
 level:
   kicker: Dial Pro · Niveau estimé
   heading: Vois un niveau estimé entre les doses, selon la demi-vie.
@@ -87,7 +79,6 @@ level:
     une estimation, et l'app explique toute la méthode.
 
 boundary:
-  kicker: Ce que Dial ne fait pas
   heading: Dial garde le relevé. Ton prescripteur fixe la dose.
   body: "Dial ne calcule pas les doses, ne recommande pas de changement de dose et ne dit pas quoi faire après une dose oubliée. Le niveau estimé est issu d'un modèle à un compartiment qui décrit l'absorption puis l'élimination de chaque dose enregistrée, pas d'une mesure. Le convertisseur d'unités pour les flacons de préparation magistrale fait de l'arithmétique sur les mg et les mg/mL que tu saisis, et ne suggère aucune quantité. Demande à ton prescripteur ou à ton pharmacien pour toute décision de traitement."
 
@@ -123,7 +114,6 @@ report:
   smallprint: Le rapport résume tes entrées. Ce n'est pas un dossier médical ni un plan de traitement.
 
 watch:
-  kicker: Apple Watch
   heading: Enregistrer la dose depuis le poignet.
   body: >-
     L'app Apple Watch montre un anneau de cycle qui fait le compte à rebours jusqu'à la
@@ -139,7 +129,6 @@ watch:
       gratuites ouvrent le formulaire.
 
 supporting:
-  kicker: Tout dans le relevé
   heading: Historique, rapport, inventaire, rappels et imports, au même endroit.
   features:
     - title: Inventaire des stocks
@@ -193,7 +182,6 @@ privacy:
   policy_url: /fr/dial/privacy/
 
 availability:
-  kicker: Obtenir Dial
   heading: Disponible dès maintenant sur l'App Store.
   body: "Dial se télécharge gratuitement, sans compte à créer. Dial Pro ajoute le niveau estimé en mg à la date choisie, le graphique de l'historique des doses, l'export PDF et CSV, et l'enregistrement rapide depuis Apple Watch et iPhone."
 

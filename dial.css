@@ -2,40 +2,15 @@
 ---
 {% include css/dial/tokens.css %}
 {% include css/dial/layout.css %}
-{% include css/dial/hero.css %}
+{% include css/dial/actions.css %}
 {% include css/dial/device.css %}
-{% include css/dial/rings.css %}
-{% include css/dial/chart.css %}
-{% include css/dial/proof.css %}
-{% include css/dial/stories.css %}
-{% include css/dial/history.css %}
-{% include css/dial/report.css %}
+{% include css/dial/film.css %}
+{% include css/dial/nav.css %}
+{% include css/dial/hero.css %}
+{% include css/dial/sections.css %}
 {% include css/dial/watch.css %}
-{% include css/dial/supporting.css %}
 {% include css/dial/plans.css %}
-{% include css/dial/sticky.css %}
-{% include css/dial/privacy.css %}
 {% include css/dial/faq.css %}
-{% include css/dial/availability.css %}
-{% include css/dial/responsive.css %}
-{% include css/dial/motion.css %}
-{% include css/dial/dark.css %}
-@media (prefers-color-scheme: dark) {
-  .dial-page .nav-cta {
-    background: #b9463b;
-    color: #fff;
-  }
-
-  .dial-page .nav-cta:hover {
-    background: #a33d33;
-    color: #fff;
-  }
-
-  .dial-page .nav-cta:focus-visible {
-    outline-color: #ff8d7d;
-  }
-}
-
+{% include css/dial/closer.css %}
 {% include css/dial/converter.css %}
-
 {% include css/dial/ring-styles.css %}

@@ -61,14 +61,6 @@ hero:
     - "Választható privát iCloud-tárolás"
   legal: "A Dial személyes nyilvántartás, nem orvosi tanács."
 
-proof:
-  label: "Miért a Dial"
-  points:
-    - "Ciklusgyűrű és következő emlékeztető Apple Watchon"
-    - "Dial-fiók nélkül nyílik"
-    - "Életre szóló opció, egyetlen vásárlás"
-    - "Becsült szint az adagok között (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Becsült szint"
   heading: "Nézd a becsült szintet az adagok között, a felezési idő alapján."
@@ -77,7 +69,6 @@ level:
   boundary_body: "A grafikon minden rögzített szemaglutid- vagy tirzepatid-adag felszívódását és kiürülését modellezi a betegtájékoztató felezési idejével. Az adagok között a saját mintázataidat mutatja. Nem mért vérszint. Az alkalmazás részletesen elmagyarázza a módszert."
 
 boundary:
-  kicker: "Amit a Dial nem tesz"
   heading: "A Dial őrzi a nyilvántartást. Az adagot a felíró orvosod állítja be."
   body: "A Dial nem számol adagot, nem javasol adagmódosítást, és nem mondja meg, mit tegyél egy elmulasztott adag után. A becsült szint egykompartmentes modell becslése az egyes rögzített adagok felszívódásáról és kiürüléséről, nem mérés. A hazavitt injekciós üvegekhez tartozó egységátváltó a megadott mg és mg/ml értékekkel végez számtani műveleteket, és nem javasol mennyiséget. Gyógyszeres döntésekről kérdezd meg a felíró orvosodat vagy a gyógyszerészedet."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "A jelentés a bejegyzéseidet foglalja össze. Nem kórlap és nem kezelési terv."
 
 watch:
-  kicker: Apple Watch
   heading: "Rögzítsd az adagot a csuklóról."
   body: "Az Apple Watch-alkalmazás ciklusgyűrűt mutat, amely a következő adagig számol, és azt is, mikor jön a következő emlékeztető. A Dial Pro arról a képernyőről rögzít. Állítsd be a mennyiséget a Digital Crownnal, válassz injekcióhelyet, majd erősítsd meg. A bejegyzés az iPhone-ra szinkronizálódik."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "iPhone-on a Pro egy koppintásos rögzítést ad a Vezérlőközpontból, a műveletgombból, a Siriből vagy az emlékeztető napján megjelenő Live Activityből. Az ingyenes műveletek megnyitják az űrlapot."
 
 supporting:
-  kicker: "Minden a nyilvántartásban"
   heading: "Előzmény, jelentés, készlet, emlékeztetők és import egy helyen."
   features:
     - title: "Készlet"
@@ -168,7 +157,6 @@ privacy:
   policy_url: /hu/dial/privacy/
 
 availability:
-  kicker: "A Dial letöltése"
   heading: "Most az App Store-ban."
   body: "A Dial ingyenesen letölthető, nem kell fiókot nyitnod. A Dial Pro megmutatja a kiválasztott napra becsült gyógyszerszintet mg-ban és az adagok előzményeit grafikonon. PDF- vagy CSV-fájlba exportálhatod az adatokat, és gyorsan rögzítheted az adagokat Apple Watchon és iPhone-on."
 

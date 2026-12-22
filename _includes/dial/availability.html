@@ -1,35 +1,21 @@
-      <section class="dial-availability" aria-labelledby="availability-title">
-        <div class="dial-wrap dial-availability-card">
-          <div class="dial-availability-copy">
-            <div class="dial-availability-brand">
-              <picture class="dial-availability-icon">
-                <source type="image/avif" srcset="/assets/dial-icon.avif" />
-                <source type="image/webp" srcset="/assets/dial-icon.webp" />
-                <img src="/assets/dial-icon@1x.png" width="128" height="128" alt="" loading="lazy" />
-              </picture>
-              <div>
-                <p class="dial-kicker">{{ copy.availability.kicker }}</p>
-                <h2 id="availability-title">{{ copy.availability.heading }}</h2>
-              </div>
-            </div>
-            <p>{{ copy.availability.body }}</p>
-            <a
-              class="app-store-badge-link"
-              href="{{ app_store_url_landing | strip }}"
-              rel="noopener noreferrer"
-              id="closer-primary-cta"
-              data-dial-store-link
-            >
-              <img
-                src="{{ app_store_badge }}"
-                alt="{{ copy.app_store_badge_alt }}"
-                width="{{ badge_dims.width }}"
-                height="{{ badge_dims.height }}"
-              />
-            </a>
-            <p class="dial-trademarks">
-              {{ copy.trademarks | default: site.data.dial.en.trademarks }}
-            </p>
-          </div>
+      <section class="dial-closer" aria-labelledby="availability-title">
+        <svg class="closer-ring" viewBox="-150 -150 300 300" aria-hidden="true">
+          <defs>
+            <linearGradient id="closer-stroke" gradientUnits="userSpaceOnUse" x1="-100" y1="-100" x2="100" y2="100">
+              <stop offset="0" stop-color="#ff8b6b"/><stop offset=".5" stop-color="#ff5958"/><stop offset="1" stop-color="#f02d54"/>
+            </linearGradient>
+          </defs>
+          <path class="closer-band" d="M17.4 -98.5A100 100 0 1 0 98.5 -17.4" stroke="url(#closer-stroke)"/>
+          <circle class="closer-pearl" cx="70.7" cy="-70.7" r="15"/>
+        </svg>
+        <div class="dial-wrap">
+          <h2 id="availability-title">{{ copy.availability.heading }}</h2>
+          <p>{{ copy.availability.body }}</p>
+          <a class="app-store-badge-link" href="{{ app_store_url_landing | strip }}" rel="noopener noreferrer" id="closer-primary-cta" data-dial-store-link>
+            <img src="{{ app_store_badge }}" alt="{{ copy.app_store_badge_alt }}" width="{{ badge_dims.width }}" height="{{ badge_dims.height }}">
+          </a>
+          <p class="dial-trademarks">
+            {{ copy.trademarks | default: site.data.dial.en.trademarks }}
+          </p>
         </div>
       </section>

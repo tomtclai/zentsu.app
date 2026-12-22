@@ -12,7 +12,6 @@ export class DialPage {
     this.dialTitle = page.locator('#dial-title');
     this.plansTitle = page.locator('#plans-title');
     this.faqTitle = page.locator('#faq-title');
-    this.stickyBar = page.locator('.dial-sticky-cta');
     this.currencyPicker = page.locator('.dial-currency details');
   }
 

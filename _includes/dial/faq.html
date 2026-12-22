@@ -22,8 +22,9 @@
   }
 </script>
 <section class="dial-faq" aria-labelledby="faq-title">
-  <div class="dial-wrap dial-faq-list">
+  <div class="dial-wrap dial-split">
     <h2 id="faq-title">FAQ</h2>
+    <div>
     {%- for item in faq_items -%}
       {%- if item.type == "pricing" -%}
         {%- assign item_answer = pricing_answer | strip -%}
@@ -47,5 +48,6 @@
       data-dial-store-link
       >{{ copy.app_store_badge_alt | default: site.data.dial.en.app_store_badge_alt }}</a
     >
+    </div>
   </div>
 </section>

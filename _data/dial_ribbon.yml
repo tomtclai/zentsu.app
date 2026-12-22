@@ -1,0 +1,107 @@
+# The sample curve in the hero. `projected` comes from the shipping app’s string catalog.
+# `shift_days` moves the sample to the dates in that language’s Today capture.
+# `now` overrides the reading at which the capture was taken.
+ar:
+  projected: 'متوقع'
+  shift_days: -27
+ca:
+  projected: 'Projectat'
+  shift_days: -27
+cs:
+  projected: 'Projekce'
+  shift_days: -27
+da:
+  projected: 'Projiceret'
+  shift_days: -27
+de:
+  projected: 'Projiziert'
+  shift_days: -27
+el:
+  projected: 'Προβλεπόμενο'
+  shift_days: -27
+en:
+  projected: 'Projected'
+  shift_days: 0
+es-es:
+  projected: 'Proyectado'
+  shift_days: -27
+es:
+  projected: 'Proyectado'
+  shift_days: -27
+fi:
+  projected: 'Ennuste'
+  shift_days: -27
+fr:
+  projected: 'Projeté'
+  shift_days: -27
+he:
+  projected: 'חזוי'
+  shift_days: -27
+hi:
+  projected: 'अनुमानित'
+  shift_days: -27
+hr:
+  projected: 'Projicirano'
+  shift_days: -27
+hu:
+  projected: 'Vetített'
+  shift_days: -27
+id:
+  projected: 'Proyeksi'
+  shift_days: -27
+it:
+  projected: 'Proiettato'
+  shift_days: -27
+ja:
+  projected: '予測'
+  shift_days: -27
+ko:
+  projected: '예상'
+  shift_days: -27
+ms:
+  projected: 'Unjuran'
+  shift_days: -27
+nl:
+  projected: 'Geprojecteerd'
+  shift_days: -27
+'no':
+  projected: 'Projisert'
+  shift_days: -27
+pl:
+  projected: 'Projekcja'
+  shift_days: -27
+pt:
+  projected: 'Projetado'
+  shift_days: -27
+ro:
+  projected: 'Proiectat'
+  shift_days: -27
+ru:
+  projected: 'Прогноз'
+  shift_days: -27
+sk:
+  projected: 'Projektované'
+  shift_days: -27
+sv:
+  projected: 'Beräknad'
+  shift_days: -27
+th:
+  projected: 'คาดการณ์'
+  shift_days: -27
+tr:
+  projected: 'Öngörülen'
+  shift_days: -27
+uk:
+  projected: 'Прогноз'
+  shift_days: -27
+vi:
+  projected: 'Dự kiến'
+  shift_days: -27
+zh-hant:
+  projected: '推算'
+  shift_days: 2
+  now: 243
+  unit: '毫克'
+zh:
+  projected: '推算'
+  shift_days: -27

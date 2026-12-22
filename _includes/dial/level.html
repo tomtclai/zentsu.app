@@ -1,18 +1,24 @@
-      <section class="dial-story dial-level" aria-labelledby="level-title">
-        <div class="dial-wrap dial-story-grid">
-          <div class="dial-story-copy">
-            <p class="dial-kicker">{{ copy.level.kicker }}</p>
-            <h2 id="level-title">{{ copy.level.heading }}</h2>
-            <p>{{ copy.level.body }}</p>
-            <div class="dial-boundary">
-              <strong>{{ copy.level.boundary_lead }}</strong>
-              {{ copy.level.boundary_body }}
-            </div>
-          </div>
-          <div class="dial-product-stage dial-product-stage-blue">
-            <figure class="dial-phone dial-phone-section">
-              {% include dial-shot.html image=copy.images.level sizes=stage_sizes %}
-            </figure>
-          </div>
+      <section class="dial-level" aria-labelledby="level-title">
+        <div class="dial-level-media">
+          {%- if week %}
+          {% include dial/week-loop.html %}
+          {%- else %}
+          {% include dial/phone-shot.html image=copy.images.level sizes=phone_sizes %}
+          {%- endif %}
+        </div>
+        <div class="dial-story-copy">
+          <span class="dial-pro-tag">{{ copy.plans.pro_name }}</span>
+          <h2 id="level-title">{{ copy.level.heading }}</h2>
+          <p>{{ copy.level.body }}</p>
+          <p><strong>{{ copy.level.boundary_lead }}</strong> {{ copy.level.boundary_body }}</p>
+          {%- if week %}
+          <details class="dial-level-example">
+            <summary>{{ week.detail_title }}</summary>
+            <p id="example-description">{{ week.detail }}</p>
+          </details>
+          {%- endif %}
+          {%- if page.lang == 'en' %}
+          {% include dial/week-film.html %}
+          {%- endif %}
         </div>
       </section>

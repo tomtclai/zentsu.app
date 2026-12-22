@@ -61,14 +61,6 @@ hero:
     - "Lưu trữ iCloud riêng, bật khi cần"
   legal: "Dial là bản ghi cá nhân, không phải lời khuyên y khoa."
 
-proof:
-  label: "Vì sao Dial"
-  points:
-    - "Vòng chu kỳ và lời nhắc tiếp theo trên Apple Watch"
-    - "Mở không cần tài khoản Dial"
-    - "Gói Lifetime, mua một lần"
-    - "Mức ước tính giữa các liều (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Mức ước tính"
   heading: "Xem mức ước tính giữa các liều, dựa trên thời gian bán hủy."
@@ -77,7 +69,6 @@ level:
   boundary_body: "Biểu đồ mô phỏng sự hấp thu và thải trừ của từng liều semaglutide hoặc tirzepatide bạn đã ghi, theo thời gian bán thải trên nhãn thuốc. Nó cho thấy xu hướng của bạn giữa các liều. Đó là ước tính, không phải mức máu đo được. Ứng dụng giải thích đầy đủ cách ước tính."
 
 boundary:
-  kicker: "Những gì Dial không làm"
   heading: "Dial giữ bản ghi. Bác sĩ của bạn quyết định liều."
   body: "Dial không tính liều, không đề xuất thay đổi liều, và không nói bạn cần làm gì sau khi lỡ một liều. Mức ước tính được tính bằng mô hình một ngăn cho sự hấp thu và thải trừ của từng liều bạn đã ghi, không phải phép đo. Bộ đổi đơn vị cho lọ thuốc pha chế chỉ thực hiện phép tính số học từ mg và mg/mL bạn nhập, và không đề xuất lượng dùng. Hãy hỏi bác sĩ hoặc dược sĩ về mọi quyết định liên quan đến thuốc."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "Báo cáo tóm tắt các mục của bạn. Không phải hồ sơ y tế hay kế hoạch điều trị."
 
 watch:
-  kicker: Apple Watch
   heading: "Ghi liều từ cổ tay."
   body: "Ứng dụng đồng hồ hiện vòng chu kỳ đếm đến liều tiếp theo, cùng thời điểm lời nhắc sắp tới. Dial Pro ghi từ màn đó. Đặt lượng bằng Digital Crown, chọn vị trí tiêm, xác nhận. Mục đồng bộ sang iPhone."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "Trên iPhone, Dial Pro cho phép ghi một chạm từ Trung tâm điều khiển, nút tác vụ, Siri hoặc Live Activity trong ngày lời nhắc. Bản miễn phí mở biểu mẫu ghi."
 
 supporting:
-  kicker: "Tất cả trong nhật ký"
   heading: "Lịch sử, báo cáo, tồn kho, lời nhắc và nhập, cùng một chỗ."
   features:
     - title: "Tồn kho"
@@ -168,9 +157,7 @@ privacy:
   policy_url: /vi/dial/privacy/
 
 availability:
-  kicker: "Tải Dial"
   heading: "Hiện có trên App Store."
   body: "Tải Dial miễn phí, không cần tạo tài khoản. Dial Pro thêm mức thuốc ước tính theo mg vào ngày đã chọn, biểu đồ lịch sử liều, xuất PDF và CSV, và ghi nhanh từ Apple Watch và iPhone."
 
 trademarks: "Ozempic, Victoza, Saxenda và Trulicity là nhãn hiệu của các chủ sở hữu tương ứng. Zentsu không liên kết với bất kỳ công ty dược phẩm nào."
-

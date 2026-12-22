@@ -61,14 +61,6 @@ hero:
     - "İsteğe bağlı özel iCloud depolama"
   legal: "Dial kişisel bir kayıttır, tıbbi tavsiye değildir."
 
-proof:
-  label: "Neden Dial"
-  points:
-    - "Apple Watch'ta döngü halkası ve sonraki anımsatıcı"
-    - "Dial hesabı olmadan açılır"
-    - "Ömür boyu seçenek, tek satın alma"
-    - "Dozlar arasında tahmini düzey (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Tahmini düzey"
   heading: "Dozlar arasında tahmini düzeyi gör, yarı ömre göre."
@@ -77,7 +69,6 @@ level:
   boundary_body: "Grafik, kaydettiğiniz her semaglutid veya tirzepatid dozunun emilimini ve atılımını prospektüsteki yarılanma ömrüyle modeller. Dozlar arasındaki kendi örüntülerinizi gösterir. Ölçülmüş bir kan düzeyi değildir, bir tahmindir. Uygulama yöntemi baştan sona açıklar."
 
 boundary:
-  kicker: "Dial'in yapmadıkları"
   heading: "Kaydı Dial tutar, dozu hekimin belirler."
   body: "Dial doz hesaplamaz, doz değişikliği önermez veya atlanmış bir dozdan sonra ne yapılacağını söylemez. Tahmini düzey, kaydettiğiniz her dozun emilimini ve atılımını tek kompartmanlı bir modelle hesaplayan bir tahmindir, ölçüm değildir. Magistral flakonlar için birim dönüştürücü, girdiğiniz mg ve mg/ml değerleriyle aritmetik yapar, miktar önermez. İlaçla ilgili kararlar için hekiminize veya eczacınıza danışın."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "Rapor kayıtlarınızı özetler. Tıbbi kayıt veya tedavi planı değildir."
 
 watch:
-  kicker: Apple Watch
   heading: "Dozu bilekten kaydedin."
   body: "Saat uygulaması sonraki doza geri sayan bir döngü halkası ve sonraki anımsatıcının ne zaman geleceğini gösterir. Dial Pro o ekrandan kaydeder. Digital Crown ile miktarı ayarlayın, enjeksiyon yeri seçin, onaylayın. Kayıt iPhone'a gelir."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "iPhone'da Dial Pro; Denetim Merkezi, eylem düğmesi, Siri veya anımsatıcı günü Live Activity'den tek dokunuşla kaydı açar. Ücretsiz eylemler formu açar."
 
 supporting:
-  kicker: "Kaydın içindeki her şey"
   heading: "Geçmiş, rapor, stok, anımsatıcılar ve içe aktarma aynı yerde."
   features:
     - title: "Stok"
@@ -168,7 +157,6 @@ privacy:
   policy_url: /tr/dial/privacy/
 
 availability:
-  kicker: "Dial'i indirin"
   heading: "Şimdi App Store'da."
   body: "Dial’ı ücretsiz indirebilirsiniz. Hesap açmanız gerekmez. Dial Pro ile seçtiğiniz tarihteki tahmini ilaç düzeyini mg cinsinden görebilir, doz geçmişi grafiğine bakabilir, verileri PDF veya CSV olarak dışa aktarabilir ve Apple Watch ile iPhone’da hızlı kayıt yapabilirsiniz."
 

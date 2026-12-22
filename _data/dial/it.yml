@@ -70,14 +70,6 @@ hero:
     - Archiviazione iCloud privata facoltativa
   legal: "Dial è un registro personale, non un consiglio medico."
 
-proof:
-  label: Perché Dial
-  points:
-    - Anello di ciclo e prossimo promemoria su Apple Watch
-    - Si apre senza un account Dial
-    - Opzione a vita, un solo acquisto
-    - Livello stimato tra le dosi (Dial Pro)
-
 level:
   kicker: Dial Pro · Livello stimato
   heading: Vedi un livello stimato tra le dosi, in base all'emivita.
@@ -89,7 +81,6 @@ level:
     il metodo per intero.
 
 boundary:
-  kicker: Cosa Dial non fa
   heading: Dial tiene il registro. La dose la stabilisce chi prescrive.
   body: "Dial non calcola le dosi, non consiglia un cambiamento di dose e non dice cosa fare dopo una dose dimenticata. Il livello stimato deriva da un modello monocompartimentale di assorbimento ed eliminazione di ogni dose registrata, non da una misurazione. Il convertitore di unità per le fiale galeniche esegue operazioni aritmetiche con i mg e i mg/ml che inserisci e non suggerisce alcuna quantità. Per le decisioni sul farmaco rivolgiti a chi prescrive o al farmacista."
 
@@ -125,7 +116,6 @@ report:
   smallprint: Il riepilogo riassume le tue voci. Non è una cartella clinica né un piano di trattamento.
 
 watch:
-  kicker: Apple Watch
   heading: Registra la dose dal polso.
   body: >-
     L'app Apple Watch mostra un anello di ciclo con i giorni alla prossima dose e
@@ -141,7 +131,6 @@ watch:
       azioni gratuite aprono il modulo.
 
 supporting:
-  kicker: Tutto nel registro
   heading: Cronologia, riepilogo, scorte, promemoria e importazioni, in un unico posto.
   features:
     - title: Inventario delle scorte
@@ -195,7 +184,6 @@ privacy:
   policy_url: /it/dial/privacy/
 
 availability:
-  kicker: Scarica Dial
   heading: Disponibile ora sull'App Store.
   body: "Dial si scarica gratis, senza un account da creare. Dial Pro aggiunge il livello stimato in mg per la data scelta, il grafico della cronologia delle dosi, l'esportazione PDF e CSV, e la registrazione rapida da Apple Watch e iPhone."
 

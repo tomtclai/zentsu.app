@@ -1,0 +1,18 @@
+      <section class="dial-facts">
+        <div class="dial-wrap dial-split">
+          <p class="dial-quick-answer">{{ copy.hero.quick_answer }}</p>
+          <div>
+            <p class="dial-hero-detail">{{ copy.hero.detail }}</p>
+            <ul class="dial-platforms" aria-label="{{ copy.hero.platforms_label }}">
+              {%- for platform in copy.hero.platforms %}
+              <li>{{ platform }}</li>
+              {%- endfor %}
+            </ul>
+            {%- assign rating = site.data.dial_rating %}
+            {%- if rating.enabled %}
+            <p>{{ rating.average }} on the App Store, {{ rating.count }} ratings</p>
+            {%- endif %}
+            <p class="dial-hero-legal">{{ copy.hero.legal }}</p>
+          </div>
+        </div>
+      </section>

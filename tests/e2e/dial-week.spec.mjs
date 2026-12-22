@@ -15,70 +15,60 @@ for (const [language, path] of [
       await page.goto(path);
       const slider = page.locator('#chart-slider');
       const sample = page.locator('#sample');
+      const projected = en ? /Projected$/ : /推算$/;
       await expect(slider).toBeVisible();
       await expect(page.locator('h1')).toHaveCount(1);
-      await expect(page.locator('.week-description')).toContainText(
-        en ? 'curve preview' : '免費預覽曲線',
-      );
+      await expect(page.locator('.hero-lede')).toContainText(en ? 'curve preview' : '免費預覽曲線');
       await expect(page.locator('.dial-plan-card').first()).toContainText(
         en ? 'Curve preview' : '預覽藥量曲線',
       );
       await expect(page.locator('.dial-plan-card-pro')).toContainText(en ? 'in mg' : '（毫克）');
       const badge = await page.locator('#hero-primary-cta').boundingBox();
       expect(badge.y + badge.height).toBeLessThan(610);
-      await page.locator('.week-demo-link').click();
-      await expect(slider).toBeFocused();
-      await expect(page.locator('.week-description')).toContainText(
+      await slider.focus();
+      await expect(page.locator('.hero-lede')).toContainText(
         en ? 'supported injections' : '支援的注射藥物',
       );
-      await expect(sample.locator('.stage-sample')).toContainText(
+      await expect(sample.locator('figcaption')).toContainText(
         en ? 'Drag to Dec 10' : '拖曳曲線到 12 月 10 日',
       );
-      await expect(page.locator('#example-head')).toContainText(en ? 'Dec 11' : '12 月 11 日');
+      await expect(sample.locator('.ribbon-notice')).toContainText(
+        en ? 'cannot measure blood levels' : '無法測量血中藥物濃度',
+      );
+      await expect(page.locator('.dial-level-example summary')).toContainText(
+        en ? 'Dec 11' : '12 月 11 日',
+      );
       await expect(page.locator('#example-description')).toContainText(
         en ? 'separate fictional log' : '另一組虛構紀錄',
       );
-      for (let n = 0; n < (en ? 2 : 4); n++) {
-        await slider.press(en ? 'Shift+ArrowLeft' : 'ArrowLeft');
-      }
+      for (let n = 0; n < (en ? 2 : 4); n++) await slider.press('Shift+ArrowLeft');
       await expect(slider).toHaveAttribute(
         'aria-valuetext',
-        en ? /Dec 10.*0\.73 mg estimated/ : /12 月 10 日.*估計值 0\.84 毫克/,
+        en ? /Dec 10.*0\.73 mg, Estimated level$/ : /12月10日.*0\.84 毫克, 估計水平$/,
       );
       await slider.press('End');
-      await expect(slider).toHaveAttribute('aria-valuetext', en ? /projected/ : /未來推估值/);
-      const offsets = await sample
-        .locator('.instrument,.lens-image')
-        .evaluateAll((nodes) => nodes.map((n) => [n.scrollTop, n.scrollLeft]));
-      expect(offsets).toEqual([
-        [0, 0],
-        [0, 0],
-      ]);
-      // Read both rectangles in one frame, including while #sample scrolls into position.
-      const [crop, reading] = await sample
-        .locator('.lens-image, .bubble')
-        .evaluateAll((nodes) => nodes.map((node) => node.getBoundingClientRect().toJSON()));
-      expect(reading.y).toBeGreaterThanOrEqual(crop.y);
-      expect(reading.y + reading.height).toBeLessThanOrEqual(crop.y + crop.height);
-      expect(reading.x).toBeGreaterThanOrEqual(crop.x);
-      expect(reading.x + reading.width).toBeLessThanOrEqual(crop.x + crop.width);
+      await expect(slider).toHaveAttribute('aria-valuetext', projected);
+      // The reading stays on the page while the pearl sits at the far edge.
+      const [area, reading] = await sample.evaluate((node) =>
+        [node, node.querySelector('.ribbon-reading')].map((el) =>
+          el.getBoundingClientRect().toJSON(),
+        ),
+      );
+      expect(reading.x).toBeGreaterThanOrEqual(area.x);
+      expect(reading.x + reading.width).toBeLessThanOrEqual(area.x + area.width);
       await slider.press('Home');
       await expect(slider).toHaveAttribute(
         'aria-valuetext',
-        en ? /Nov 12.*estimated/ : /11 月 14 日.*估計值/,
+        en ? /Nov 12.*Estimated level$/ : /11月14日.*估計水平$/,
       );
       await slider.press('Escape');
-      await expect(slider).toHaveValue(en ? '240' : '30');
-      await sample.locator('button[data-mode=log]').click();
-      await expect(slider).toBeHidden();
-      await expect(sample).toHaveAttribute('aria-label', en ? /abdomen/ : /左上腹/);
-      await sample.locator('button[data-mode=level]').click();
+      await expect(slider).toHaveValue(en ? '240' : '243');
       const box = await slider.boundingBox();
       const pos = { x: box.width - 6, y: box.height / 2 };
       if (isMobile) await slider.tap({ position: pos });
       else await slider.click({ position: pos });
-      await expect(slider).toHaveAttribute('aria-valuetext', en ? /projected/ : /未來推估值/);
-      await page.locator('.week-nav .small a').click();
+      await expect(slider).toHaveAttribute('aria-valuetext', projected);
+      await page.locator('#plans').scrollIntoViewIfNeeded();
       await expect(page.locator('#plans')).toBeInViewport();
       const trial = page.locator('.week-trial');
       await expect(trial).toBeVisible();
@@ -133,24 +123,26 @@ for (const [language, path] of [
       });
       const page = await context.newPage();
       await page.goto(path);
-      await expect(page.locator('.lens-image img')).toBeVisible();
+      await expect(page.locator('.ribbon-phone img')).toBeVisible();
+      await expect(page.locator('.ribbon-past')).toBeVisible();
       await expect(page.locator('#hero-primary-cta')).toBeVisible();
-      await expect(page.locator('.modes')).toBeHidden();
+      await expect(page.locator('#chart-slider')).toBeHidden();
       await expect(page.locator('.loop-toggle')).toBeHidden();
       await context.close();
     },
   );
 }
 
-test('a lost network request leaves the localized still and log switch usable', async ({
-  page,
-}) => {
-  await page.route('**/assets/dial-week/chart-tw.json', (r) => r.abort());
+test('the Taiwan page shows the capture that matches its December 14 reading', async ({ page }) => {
   await page.goto('/zh-hant/dial/');
-  await expect(page.locator('.plot')).toBeHidden();
-  await expect(page.locator('.lens-image img')).toBeVisible();
-  await page.locator('.modes [data-mode=log]').click();
-  await expect(page.locator('#sample')).toHaveAttribute('aria-label', /左上腹/);
+  await expect(page.locator('.ribbon-phone img')).toHaveAttribute(
+    'src',
+    '/assets/dial-week/today-tw.webp',
+  );
+  await expect(page.locator('#chart-slider')).toHaveAttribute(
+    'aria-valuetext',
+    /12月14日.*0\.57 毫克, 估計水平$/,
+  );
 });
 
 test('switching to Taiwan carries only the approved campaign and section', async ({ page }) => {
@@ -249,7 +241,7 @@ test('a storage-blocked visit keeps the approved source and no other query field
     'href',
     /\/zh-hant\/dial\/\?from=ig-week-b$/,
   );
-  await expect(page.locator('.dial-converter-hero')).toHaveAttribute(
+  await expect(page.locator('.hero-converter a')).toHaveAttribute(
     'href',
     /\/unit-converter\/\?from=ig-week-b$/,
   );

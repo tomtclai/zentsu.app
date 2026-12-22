@@ -70,14 +70,6 @@ hero:
     - Optionaler privater iCloud-Speicher
   legal: "Dial ist ein persönliches Protokoll, kein medizinischer Rat."
 
-proof:
-  label: Warum Dial
-  points:
-    - Zyklusring und nächste Erinnerung auf der Apple Watch
-    - Öffnet ohne Dial-Konto
-    - Lebenszeitoption, ein einmaliger Kauf
-    - Geschätzter Spiegel zwischen den Dosen (Dial Pro)
-
 level:
   kicker: Dial Pro · Geschätzter Spiegel
   heading: Den geschätzten Spiegel zwischen den Dosen sehen, anhand der Halbwertszeit.
@@ -88,7 +80,6 @@ level:
     kein Ersatz für einen gemessenen Blutspiegel. Die App erklärt die Methode vollständig.
 
 boundary:
-  kicker: Was Dial nicht tut
   heading: Dial führt das Protokoll. Die Dosis legt deine verschreibende Person fest.
   body: "Dial berechnet keine Dosen, empfiehlt keine Dosisänderung und sagt dir nicht, was du nach einer vergessenen Dosis tun sollst. Der geschätzte Spiegel ist eine Schätzung aus einem Einkompartimentmodell für Aufnahme und Ausscheidung jeder erfassten Dosis, keine Messung. Der Einheitenumrechner für Durchstechflaschen aus der Rezeptur rechnet nur mit den mg und mg/ml, die du eingibst, und schlägt keine Menge vor. Entscheidungen zur Medikation besprichst du mit deiner Praxis oder Apotheke."
 
@@ -125,7 +116,6 @@ report:
   smallprint: Der Bericht fasst Ihre Einträge zusammen. Er ist kein Krankenblatt und kein Behandlungsplan.
 
 watch:
-  kicker: Apple Watch
   heading: Die Dosis vom Handgelenk erfassen.
   body: >-
     Die Watch-App zeigt einen Zyklusring, der die Tage bis zur nächsten Dosis zählt, und wann die
@@ -141,7 +131,6 @@ watch:
       öffnen das Erfassungsformular.
 
 supporting:
-  kicker: Alles im Protokoll
   heading: Verlauf, Bericht, Bestand, Erinnerungen und Importe an einem Ort.
   features:
     - title: Bestandsführung
@@ -194,7 +183,6 @@ privacy:
   policy_url: /de/dial/privacy/
 
 availability:
-  kicker: Dial holen
   heading: Jetzt im App Store.
   body: "Dial kannst du kostenlos laden, ohne Konto. Dial Pro ergänzt Schätzwerte in mg nach Datum, das Dosisverlaufsdiagramm, PDF- und CSV-Export und das schnelle Erfassen von Apple Watch und iPhone."
 

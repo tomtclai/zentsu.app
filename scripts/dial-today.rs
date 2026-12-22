@@ -9,10 +9,10 @@ const HELP: &str =
 /tmp/dial-today INPUT [LANG ...]
 /tmp/dial-today --check [LANG ...]
 
-LANG defaults to en. For each site language, supply INPUT/{dark,light}/LANG.png
-or its App Store locale name (en-US.png for en). Both must be full 1320x2868
-Today screenshots with a red chart. Requires ffmpeg, cwebp and avifenc.
---check only reads assets/dial-web-today-arc-LANG[-light].{webp,avif}.";
+LANG defaults to en. For each site language, supply INPUT/LANG.png
+or its App Store locale name (en-US.png for en). It must be a full 1320x2868
+dark Today screenshot with a red chart. Requires ffmpeg, cwebp and avifenc.
+--check only reads assets/dial-web-today-arc-LANG.{webp,avif}.";
 
 type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
 
@@ -32,7 +32,7 @@ fn locale(lang: &str) -> &str {
     }
 }
 
-fn inspect(path: &Path, light: bool) -> Result<()> {
+fn inspect(path: &Path) -> Result<()> {
     let (w, h) = if path.extension().is_some_and(|e| e == "webp") {
         (900, 1956)
     } else {
@@ -63,8 +63,7 @@ fn inspect(path: &Path, light: bool) -> Result<()> {
         .filter(|b| b.len() == 3 * w * h)
         .ok_or_else(|| format!("{name}: expected {w}x{h} RGB"))?;
     let top = &rgb[..3 * w * (h / 10)];
-    let bright = top.iter().filter(|&&v| v >= 128).count() > top.len() / 2;
-    if bright != light {
+    if top.iter().filter(|&&v| v >= 128).count() > top.len() / 2 {
         return Err(format!("{name}: unexpected appearance").into());
     }
     let chart = &rgb[3 * w * (h * 70 / 100)..3 * w * (h * 88 / 100)];
@@ -129,23 +128,20 @@ fn main() -> Result<()> {
         if lang.is_empty() || !lang.bytes().all(|c| c.is_ascii_lowercase() || c == b'-') {
             return Err(format!("Invalid site language {lang}").into());
         }
-        for (mode, suffix) in [("dark", ""), ("light", "-light")] {
-            let light = mode == "light";
-            let dir = Path::new(&input).join(mode);
-            let mut src = dir.join(format!("{lang}.png"));
-            if !check {
-                if !src.is_file() {
-                    src = dir.join(format!("{}.png", locale(&lang)))
-                }
-                inspect(&src, light)?;
+        let dir = Path::new(&input);
+        let mut src = dir.join(format!("{lang}.png"));
+        if !check {
+            if !src.is_file() {
+                src = dir.join(format!("{}.png", locale(&lang)))
             }
-            for ext in ["webp", "avif"] {
-                let file = PathBuf::from(format!("assets/dial-web-today-arc-{lang}{suffix}.{ext}"));
-                if check {
-                    inspect(&file, light)?
-                } else {
-                    jobs.push((src.clone(), file, light))
-                }
+            inspect(&src)?;
+        }
+        for ext in ["webp", "avif"] {
+            let file = PathBuf::from(format!("assets/dial-web-today-arc-{lang}.{ext}"));
+            if check {
+                inspect(&file)?
+            } else {
+                jobs.push((src.clone(), file))
             }
         }
     }
@@ -155,12 +151,12 @@ fn main() -> Result<()> {
     let stage = Path::new("assets").join(format!(".dial-today-{}", std::process::id()));
     fs::create_dir(&stage)?;
     let result = (|| -> Result<()> {
-        for (src, out, light) in &jobs {
+        for (src, out) in &jobs {
             let tmp = stage.join(out.file_name().unwrap());
             encode(src, &tmp)?;
-            inspect(&tmp, *light)?;
+            inspect(&tmp)?;
         }
-        for (_, out, _) in jobs {
+        for (_, out) in jobs {
             fs::rename(stage.join(out.file_name().unwrap()), out)?;
         }
         Ok(())

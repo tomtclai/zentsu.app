@@ -152,9 +152,11 @@
 }
 
 .dial-converter .dial-phone {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
   width: min(70%, 55vh, 630px);
   aspect-ratio: 1206 / 1414;
-  border: none;
   border-radius: 9.5% / 8.1%;
   box-shadow:
     0 0 0 3px #fff,
@@ -162,12 +164,10 @@
     0 30px 72px #004d4938;
 }
 
-.dial-converter .dial-phone::before {
-  content: none;
-}
-
 .dial-converter .dial-phone img {
   position: absolute;
+  width: 100%;
+  height: auto;
   top: -13.154%;
   left: 0;
 }

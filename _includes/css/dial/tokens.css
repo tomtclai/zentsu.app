@@ -1,21 +1,43 @@
+/* Every color comes from the app icon: a coral to crimson ribbon and a pearl on aubergine. */
 :root {
-  --dial-coral: #ef705f;
-  --dial-coral-dark: #b9463b;
-  --dial-coral-soft: #fff0ec;
-  --dial-cream: #fffaf6;
-  --dial-navy: #0b1423;
-  --dial-blue: #2f8cff;
-  --dial-kicker: var(--dial-coral-dark);
-  --dial-kicker-on-dark: #ff8d7d;
-  --dial-surface-tint: color-mix(in srgb, var(--dial-coral-soft) 52%, var(--bg));
-  --dial-stage-navy: #101823;
-  --dial-stage-coral: linear-gradient(155deg, #30202a, var(--dial-navy) 65%);
-  --dial-card: var(--dial-cream);
-  --dial-radius: 24px;
-  --dial-section-space: clamp(3rem, 6vw, 5.5rem);
-  --dial-panel: color-mix(in srgb, var(--dial-coral-soft) 60%, var(--surface));
+  --aubergine: #400d28;
+  --aubergine-deep: #220c20;
+  --aubergine-lit: #5e1535;
+  --coral: #ff8b6b;
+  --crimson: #f02d54;
+  --pearl: #fff7e2;
+  --on-dark: #fff;
+  --on-dark-soft: #f0d3dc;
+  --radius: 28px;
 }
 
 .dial-page {
-  --accent: var(--dial-coral-dark);
+  --bg: #fff;
+  --bg-alt: #fdf0f1;
+  --surface: #fff;
+  --border: #ebd3da;
+  --ink: #2c0a1f;
+  --ink-soft: #4b2a3e;
+  --text: var(--ink);
+  --body-text: #4b2a3e;
+  --muted: #75566a;
+  --accent: #c31a41;
+}
+
+@media (prefers-color-scheme: dark) {
+  .dial-page {
+    --bg: #17070f;
+    --bg-alt: #260d1a;
+    --surface: #260d1a;
+    --border: #4e2438;
+    --ink: #fff;
+    --ink-soft: #ecd3dc;
+    --body-text: #e4c8d3;
+    --muted: #bf9bab;
+    --accent: #ff8b8b;
+  }
+  .dial-page .nav-cta,
+  .dial-page .nav-cta:hover {
+    color: var(--aubergine);
+  }
 }

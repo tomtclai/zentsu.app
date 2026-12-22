@@ -1,0 +1,170 @@
+#dial-film {
+  margin: auto;
+  padding: 0;
+  background: transparent;
+  max-width: none;
+  width: min(94vw, calc((100dvh - 180px) * 1.77));
+  min-width: min(90vw, 340px);
+  border: 0;
+  overflow: visible;
+  color: #fff;
+  text-align: center;
+}
+#dial-film::backdrop {
+  background: #170911f5;
+  backdrop-filter: blur(18px);
+}
+#dial-film video,
+#dial-film iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  border: 0;
+  background: #140f11;
+  box-shadow: 0 16px 64px #0006;
+}
+#dial-film iframe {
+  min-height: 200px;
+}
+#dial-film button {
+  min-height: 44px;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  color: white;
+  font:
+    500 16px 'Inter Tight',
+    sans-serif;
+}
+#dial-film :focus-visible {
+  outline-color: white;
+  outline-offset: 1px;
+}
+#dial-film .dial-close {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+}
+.dial-film-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 clamp(12px, 4vw, 24px);
+  margin: 6px auto;
+}
+#dial-film p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #efdbdb;
+}
+.dial-film-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+#dial-film a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+body:has(#dial-film[open]) {
+  overflow: hidden;
+}
+@media (max-height: 540px) {
+  #dial-film {
+    overflow: auto;
+    max-height: 96dvh;
+  }
+  #dial-film .dial-close {
+    position: static;
+    display: block;
+    margin-inline-start: auto;
+  }
+}
+#studio-film {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  color: #fff;
+  background: #0d1317;
+  border-radius: 18px;
+  width: min(94vw, 990px, 140dvh);
+  max-height: 92dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+  border: 1px solid #455358;
+  box-shadow: 0 24px 100px #0007;
+}
+#studio-film::backdrop {
+  background: #030a0dd9;
+}
+html:has(#studio-film[open]) {
+  overflow: hidden;
+}
+.studio-top,
+.studio-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px;
+}
+#studio-title {
+  color: #fff;
+  font-size: clamp(1.05rem, 2vw, 1.5rem);
+  font-weight: 550;
+  letter-spacing: -0.018em;
+  line-height: 1.2;
+}
+.studio-close {
+  border: 1px solid #6d767a;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: #182126;
+  color: #fff;
+  cursor: pointer;
+}
+.studio-screen {
+  background: #04070a;
+}
+.studio-screen video {
+  display: block;
+  aspect-ratio: 16/9;
+  width: 100%;
+  object-fit: contain;
+}
+.studio-status,
+.studio-summary {
+  display: block;
+  padding: 15px 20px 0;
+  line-height: 1.45;
+  color: #d0d6db;
+  font-size: 0.98rem;
+}
+.studio-status[hidden] {
+  display: none;
+}
+.studio-links {
+  padding-block: 7px;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+.studio-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-underline-offset: 0.18em;
+  font-size: 0.95rem;
+  color: #fff;
+}
+#studio-film :focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}

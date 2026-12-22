@@ -1,74 +1,27 @@
-{%- if week -%}
-{% include dial/week.html %}
-{% include dial/plans.html %}
-{%- else -%}
 <section class="dial-hero" aria-labelledby="dial-title">
-  <div class="dial-intro">
-    <div class="dial-brandline">
-      <strong><img src="/assets/dial-icon-180.webp" width="48" height="48" alt="">Dial</strong>
-      <a href="{{ copy.privacy.policy_url }}">{{ strings.nav.privacy }}<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
-    </div>
-    <div class="dial-pitch">
-      {%- if page.lang == 'en' %}
-      <p class="dial-category">{{ copy.hero.category }}</p>
-      {%- endif %}
-      <h1 id="dial-title">{{ copy.hero.headline_lead }}{% if copy.hero.headline_accent != "" %} <span>{{ copy.hero.headline_accent }}</span>{% endif %}</h1>
-      {%- unless page.lang == 'en' %}
-      <p class="dial-category">{{ copy.hero.category }}</p>
-      {%- endunless %}
-      <p class="dial-hero-free">{{ copy.hero.free_line }}</p>
-      <div class="dial-actions dial-actions-primary">
-        <a class="app-store-badge-link" href="{{ app_store_url_landing | strip }}" rel="noopener noreferrer" id="hero-primary-cta" data-dial-store-link>
-          <img src="{{ app_store_badge }}" alt="{{ copy.app_store_badge_alt }}" width="{{ badge_dims.width }}" height="{{ badge_dims.height }}">
-        </a>
-        {%- if page.lang == 'en' %}
-        {% include dial/play.html film="arc" path="/assets/Dial-Arc.mp4" label=copy.hero.secondary_cta %}
-        {%- else %}
-        <a class="dial-play" href="#how-it-works">{{ copy.hero.secondary_cta }}</a>
-        {%- endif %}
-      </div>
-      {%- if page.converter_link %}
-      <a class="dial-converter-hero" href="/dial/unit-converter/">{{ page.converter_question }} <span>{{ page.converter_link }}</span></a>
+  <div class="hero-copy">
+    {%- if week %}
+    <p class="hero-category">{{ week.category }}</p>
+    <h1 id="dial-title">{{ week.title }} <span>{{ week.accent }}</span></h1>
+    <p class="hero-lede">{{ week.copy }}</p>
+    {%- else %}
+    <h1 id="dial-title">{{ copy.hero.headline_lead | replace: 'GLP-1', '<span class="nowrap">GLP-1</span>' }}{% if copy.hero.headline_accent != "" %} <span>{{ copy.hero.headline_accent }}</span>{% endif %}</h1>
+    <p class="hero-lede">{{ copy.hero.category }}</p>
+    <p class="hero-lede">{{ copy.hero.free_line }}</p>
+    {%- endif %}
+    <div class="hero-actions">
+      <a class="app-store-badge-link" href="{{ app_store_url_landing | strip }}" rel="noopener noreferrer" id="hero-primary-cta" data-dial-store-link>
+        <img src="{{ app_store_badge }}" alt="{{ copy.app_store_badge_alt }}" width="{{ badge_dims.width }}" height="{{ badge_dims.height }}">
+      </a>
+      {%- if week %}
+      <p class="hero-trust">{{ week.trust }}</p>
+      {%- else %}
+      <a class="hero-more" href="#how-it-works">{{ copy.hero.secondary_cta }}</a>
       {%- endif %}
     </div>
-  </div>
-  <div class="dial-stage">
-    <div class="dial-phone-hero">
-      <div class="phone">
-        <div class="rails" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-        <div class="glass">
-          <picture>
-            {%- if page.lang == 'en' %}
-            <source media="(prefers-color-scheme: light)" type="image/avif" srcset="/assets/dial-web-today-arc-en-light.avif">
-            <source media="(prefers-color-scheme: light)" type="image/webp" srcset="/assets/dial-web-today-arc-en-light.webp">
-            {%- endif %}
-            <source type="image/avif" srcset="/assets/dial-web-today-arc-{{ page.lang }}.avif">
-            <img src="/assets/dial-web-today-arc-{{ page.lang }}.webp" width="1320" height="2868" alt="{{ copy.images.today.alt | escape }}" fetchpriority="high">
-          </picture>
-          <canvas class="today-ribbon" width="540" height="540" aria-hidden="true"{% if page.lang == 'en' %} data-elapsed-days="5"{% endif %}></canvas>
-          <div class="island" aria-hidden="true"></div>
-        </div>
-      </div>
-    </div>
-    {%- if page.lang == 'en' %}
-    <span class="dial-sample">Sample data</span>
+    {%- if page.converter_link %}
+    <p class="hero-converter">{{ page.converter_question }} <a href="/dial/unit-converter/">{{ page.converter_link }}</a></p>
     {%- endif %}
   </div>
+  {% include dial/ribbon.html %}
 </section>
-{%- if page.lang == 'en' %}
-{% include dial/film.html %}
-{% include dial/example.html %}
-{%- endif %}
-{%- endif %}
-<div class="dial-wrap dial-details">
-  <p class="dial-quick-answer">{{ copy.hero.quick_answer }}</p>
-  <div>
-    <p class="dial-hero-detail">{{ copy.hero.detail }}</p>
-    <ul class="dial-platforms" aria-label="{{ copy.hero.platforms_label }}">
-      {%- for platform in copy.hero.platforms %}
-      <li>{{ platform }}</li>
-      {%- endfor %}
-    </ul>
-    <p class="dial-hero-legal">{{ copy.hero.legal }}</p>
-  </div>
-</div>

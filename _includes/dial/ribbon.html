@@ -1,0 +1,55 @@
+{%- comment -%}
+The sample month of estimated levels. The path is drawn here so the page works without JavaScript.
+dial-ribbon.js unrolls it, and lets a visitor drag the pearl.
+{%- endcomment -%}
+{%- assign curve = site.data.dial_curve -%}
+{%- assign sample = site.data.dial_ribbon[page.lang] -%}
+{%- assign now = sample.now | default: curve.now -%}
+{%- assign last = curve.mg.size | minus: 1 -%}
+{%- assign level_label = copy.level.kicker | split: ' · ' | last -%}
+{%- capture past -%}{%- for mg in curve.mg limit: 241 -%}{% if forloop.first %}M{% else %}L{% endif %}{{ forloop.index0 | times: 1000.0 | divided_by: last | round: 1 }} {{ mg | times: -1111.1 | plus: 1000 | round: 1 }}{%- endfor -%}{%- endcapture -%}
+{%- capture future -%}{%- for mg in curve.mg offset: 240 -%}{% if forloop.first %}M{% else %}L{% endif %}{{ forloop.index0 | plus: 240 | times: 1000.0 | divided_by: last | round: 1 }} {{ mg | times: -1111.1 | plus: 1000 | round: 1 }}{%- endfor -%}{%- endcapture -%}
+<figure class="ribbon" id="sample" aria-label="{{ week.sample_initial | default: level_label }}">
+  <div class="ribbon-phone">
+    <div class="phone">
+      <div class="rails" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="glass">
+        <picture>
+          {%- if week.capture %}
+          <img src="{{ week.capture }}" width="1320" height="2868" alt="{{ week.chart_alt | escape }}" fetchpriority="high">
+          {%- else %}
+          <source type="image/avif" srcset="/assets/dial-web-today-arc-{{ page.lang }}.avif">
+          <img src="/assets/dial-web-today-arc-{{ page.lang }}.webp" width="1320" height="2868" alt="{{ week.chart_alt | default: copy.images.today.alt | escape }}" fetchpriority="high">
+          {%- endif %}
+        </picture>
+        <div class="island" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+  <div class="ribbon-ground" aria-hidden="true"></div>
+  <svg class="ribbon-curve" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="ribbon-stroke" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="820" y2="0">
+        <stop offset="0" stop-color="#ff8b6b"/><stop offset=".5" stop-color="#ff5958"/><stop offset="1" stop-color="#f02d54"/>
+      </linearGradient>
+      <linearGradient id="ribbon-hill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#4b1233"/><stop offset="1" stop-color="#220c20"/>
+      </linearGradient>
+    </defs>
+    <path class="ribbon-hill" d="{{ past }}{{ future | replace_first: 'M', 'L' }}V1002H0Z" fill="url(#ribbon-hill)"/>
+    <path class="ribbon-future" d="{{ future }}"/>
+    <path class="ribbon-past" d="{{ past }}"/>
+  </svg>
+  <div class="ribbon-control" hidden>
+    <span class="ribbon-pearl"></span>
+    <p class="ribbon-reading" aria-hidden="true"><time></time><strong></strong><span></span></p>
+    <input id="chart-slider" type="range" min="0" max="{{ last }}" value="{{ now }}" step="1" aria-label="{{ week.chart_label | default: level_label }}">
+  </div>
+  <script type="application/json" id="dial-curve">{"start":{{ curve.start | jsonify }},"step":{{ curve.step_hours }},"shift":{{ sample.shift_days }},"now":{{ now }},"unit":{{ sample.unit | default: 'mg' | jsonify }},"estimated":{{ level_label | jsonify }},"projected":{{ sample.projected | jsonify }},"mg":{{ curve.mg | jsonify }}}</script>
+  <figcaption>
+    <span{% if week %} data-ready="{{ week.sample }}"{% endif %}>{{ week.sample_initial | default: copy.level.kicker }}</span>
+    {%- if week %}
+    <span class="ribbon-notice">{{ week.notice }}</span>
+    {%- endif %}
+  </figcaption>
+</figure>

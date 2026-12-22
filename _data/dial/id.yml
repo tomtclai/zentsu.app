@@ -61,14 +61,6 @@ hero:
     - "Penyimpanan iCloud pribadi opsional"
   legal: "Catatan pribadi, bukan nasihat medis."
 
-proof:
-  label: "Mengapa Dial"
-  points:
-    - "Cincin siklus dan pengingat berikutnya di Apple Watch"
-    - "Buka tanpa akun Dial"
-    - "Opsi Lifetime, sekali beli"
-    - "Tingkat perkiraan antar dosis (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Tingkat perkiraan"
   heading: "Lihat tingkat perkiraan antar dosis, berdasarkan waktu paruh."
@@ -77,7 +69,6 @@ level:
   boundary_body: "Grafik memodelkan penyerapan dan eliminasi setiap dosis semaglutide atau tirzepatide yang Anda catat, dengan waktu paruh dari label obat. Yang tampil adalah pola Anda sendiri antar dosis. Ini perkiraan, bukan kadar darah terukur. Aplikasi menjelaskan metodenya secara lengkap."
 
 boundary:
-  kicker: "Yang tidak dilakukan Dial"
   heading: "Dial menyimpan catatannya. Dosis ditentukan dokter Anda."
   body: "Dial tidak menghitung dosis, tidak menyarankan perubahan dosis, dan tidak mengatakan apa yang harus dilakukan setelah dosis terlewat. Tingkat perkiraan adalah estimasi dari model satu kompartemen untuk penyerapan dan eliminasi setiap dosis yang Anda catat, bukan pengukuran. Konverter satuan untuk vial racikan hanya melakukan perhitungan aritmetika atas mg dan mg/mL yang Anda masukkan dan tidak menyarankan jumlah apa pun. Tanyakan keputusan soal obat kepada dokter atau apoteker Anda."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "Laporan merangkum entri Anda. Bukan rekam medis atau rencana pengobatan."
 
 watch:
-  kicker: Apple Watch
   heading: "Catat dosis dari pergelangan tangan."
   body: "Aplikasi jam menampilkan cincin siklus yang menghitung mundur ke dosis berikutnya, dan kapan pengingat berikutnya muncul. Dial Pro mencatat dari layar itu. Atur jumlah dengan Digital Crown, pilih lokasi suntikan, lalu konfirmasi. Entri tersinkron ke iPhone."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "Di iPhone, Pro mengaktifkan pencatatan satu ketuk dari Pusat Kontrol, tombol aksi, Siri, atau Live Activity pada hari pengingat. Tindakan gratis membuka formulir."
 
 supporting:
-  kicker: "Semua dalam catatan"
   heading: "Riwayat, laporan, stok, pengingat, dan impor di satu tempat."
   features:
     - title: "Stok"
@@ -168,7 +157,6 @@ privacy:
   policy_url: /id/dial/privacy/
 
 availability:
-  kicker: "Unduh Dial"
   heading: "Sekarang di App Store."
   body: "Dial gratis diunduh, tanpa perlu membuat akun. Dial Pro menambah perkiraan kadar obat dalam mg menurut tanggal, grafik riwayat dosis, ekspor PDF dan CSV, dan pencatatan cepat dari Apple Watch dan iPhone."
 

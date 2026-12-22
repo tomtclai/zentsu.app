@@ -61,14 +61,6 @@ hero:
     - "Opcjonalna prywatna baza iCloud"
   legal: "Dial to osobisty zapis, nie porada medyczna."
 
-proof:
-  label: "Dlaczego Dial"
-  points:
-    - "Pierścień cyklu i następne przypomnienie na Apple Watch"
-    - "Otwiera się bez konta Dial"
-    - "Opcja Lifetime, jednorazowy zakup"
-    - "Szacowany poziom między dawkami (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Szacowany poziom"
   heading: "Szacowany poziom między dawkami, według okresu półtrwania."
@@ -77,7 +69,6 @@ level:
   boundary_body: "Wykres modeluje wchłanianie i eliminację każdej zapisanej dawki semaglutydu lub tirzepatydu z okresem półtrwania podanym w ulotce. Pokazuje Państwa własne wzorce między dawkami. To oszacowanie, nie zmierzony poziom we krwi. Aplikacja opisuje metodę w całości."
 
 boundary:
-  kicker: "Czego Dial nie robi"
   heading: "Dial prowadzi zapis. Dawkę ustala lekarz prowadzący."
   body: "Dial nie oblicza dawek, nie zaleca zmiany dawki i nie mówi, co robić po pominiętej dawce. Szacowany poziom to oszacowanie z modelu jednokompartmentowego wchłaniania i eliminacji każdej zapisanej dawki, a nie pomiar. Przelicznik jednostek dla fiolek leków recepturowych wykonuje działania arytmetyczne na wprowadzonych mg i mg/ml i niczego nie zaleca. O decyzjach dotyczących leków proszę pytać lekarza prowadzącego lub farmaceutę."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "Raport streszcza wpisy. To nie jest dokumentacja medyczna ani plan leczenia."
 
 watch:
-  kicker: Apple Watch
   heading: "Zapis dawki z nadgarstka."
   body: "Aplikacja na zegarku pokazuje pierścień cyklu odliczający do następnej dawki i kiedy przypada następne przypomnienie. Dial Pro zapisuje z tego ekranu. Ustawiają Państwo ilość za pomocą Digital Crown, wybierają miejsce wstrzyknięcia i potwierdzają. Wpis synchronizuje się z iPhonem."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "Na iPhonie Dial Pro umożliwia zapis jednym stuknięciem z Centrum sterowania, przycisku czynności, Siri albo Live Activity w dniu przypomnienia. W darmowym planie te skróty otwierają formularz zapisu."
 
 supporting:
-  kicker: "Wszystko w zapisie"
   heading: "Historia, raport, zapas, przypomnienia i import w jednym miejscu."
   features:
     - title: "Zapas"
@@ -168,7 +157,6 @@ privacy:
   policy_url: /pl/dial/privacy/
 
 availability:
-  kicker: "Dial"
   heading: "Już w App Store."
   body: "Dial pobierasz za darmo, bez konta do założenia. Dial Pro dodaje szacowany poziom leku w mg dla wybranej daty, wykres historii dawek, eksport PDF i CSV oraz szybki zapis z Apple Watch i iPhone’a."
 

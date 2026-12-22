@@ -1,4 +1,69 @@
 .dial-wrap {
-  width: min(100% - 3rem, 1120px);
+  width: min(100% - 3rem, 1312px);
   margin-inline: auto;
+}
+
+.dial-landing main > section {
+  padding-block: clamp(4rem, 8.5vw, 8rem);
+}
+
+.dial-landing h2 {
+  color: var(--ink);
+  font-size: clamp(2.1rem, 4.5vw, 3.9rem);
+  font-weight: 560;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.dial-landing h3 {
+  color: var(--ink);
+  font-size: 1.3rem;
+  font-weight: 620;
+  letter-spacing: -0.018em;
+  line-height: 1.25;
+}
+
+.dial-landing main p,
+.dial-checklist,
+.dial-guide-links {
+  color: var(--body-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.dial-landing main strong {
+  color: var(--ink);
+  font-weight: 620;
+}
+
+/* Scripts with tall marks or no letter case need room and no tight tracking. */
+.dial-landing:is(:lang(ar), :lang(he), :lang(hi), :lang(th)) :is(h1, h2, h3) {
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.dial-landing:is(:lang(ja), :lang(ko), :lang(zh), :lang(vi)) :is(h1, h2) {
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* Keep Japanese phrases whole where the browser can. */
+.dial-landing:lang(ja) :is(h1, h2) {
+  word-break: auto-phrase;
+}
+
+.dial-split {
+  display: grid;
+  gap: 1.75rem clamp(2rem, 7vw, 6.5rem);
+}
+@media (min-width: 761px) {
+  .dial-split {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+}
+@media (max-width: 760px) {
+  .dial-wrap {
+    width: min(100% - 2.5rem, 620px);
+  }
 }

@@ -1,13 +1,14 @@
 {%- assign strings = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
 {% include skip-link.html %}
-<nav{% if week %} class="week-nav"{% endif %}>
+{%- assign is_landing = false -%}{%- if page.alternate_group == 'dial' -%}{%- assign is_landing = true -%}{%- endif %}
+<nav{% if is_landing %} class="landing-nav"{% endif %}>
   <ul>
-    {%- if week %}
-    <li><a class="brand" href="#main-content" aria-label="{{ week.home }}"><img src="/assets/dial-icon-180.webp" width="36" height="36" alt="">Dial</a></li>
-    <li class="anchor"><a href="#how-it-works">{{ week.features }}</a></li>
-    <li class="anchor small"><a href="#plans">{{ week.compare }}</a></li>
-    <li class="anchor"><a href="#privacy-title">{{ week.privacy }}</a></li>
-    <li class="anchor"><a href="#faq-title">{{ week.faq }}</a></li>
+    {%- if is_landing %}
+    <li><a class="brand" href="#main-content"><img src="/assets/dial-icon-180.webp" width="36" height="36" alt="">Dial</a></li>
+    <li class="anchor"><a href="#how-it-works">{{ copy.logging.kicker }}</a></li>
+    <li class="anchor small"><a href="#plans">{{ copy.plans.kicker }}</a></li>
+    <li class="anchor"><a href="#privacy-title">{{ copy.privacy.kicker }}</a></li>
+    <li class="anchor"><a href="#faq-title">FAQ</a></li>
     {%- else %}
     <li><a href="/" class="{% if page.url == '/' %}active{% endif %}">{{ strings.nav.home }}</a></li>
     <li>

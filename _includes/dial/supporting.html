@@ -1,16 +1,27 @@
       <section class="dial-supporting" aria-labelledby="supporting-title">
         <div class="dial-wrap">
-          <div class="dial-section-heading">
-            <p class="dial-kicker">{{ copy.supporting.kicker }}</p>
-            <h2 id="supporting-title">{{ copy.supporting.heading }}</h2>
+          <h2 id="supporting-title">{{ copy.supporting.heading }}</h2>
+          <div class="dial-record">
+            <article class="dial-record-report">
+              <div class="dial-record-media">
+                <figure class="dial-paper">
+                  {% include dial-shot.html image=copy.images.report sizes=report_sizes %}
+                </figure>
+              </div>
+              <h3>{{ copy.report.card_title }} <span class="dial-pro-tag">{{ copy.plans.pro_name }}</span></h3>
+              <p>{{ copy.report.body }}</p>
+            </article>
+            <article class="dial-record-history">
+              <div class="dial-record-media">
+                {% include dial/phone-shot.html image=copy.images.history sizes=card_sizes %}
+              </div>
+              <h3>{{ copy.history.history_card_title }} <span class="dial-pro-tag">{{ copy.plans.pro_name }}</span></h3>
+              <p>{{ copy.history.body }}</p>
+            </article>
           </div>
-          {%- assign grid_card_sizes = '128px' -%}
-          {%- assign grid_paper_sizes = '190px' -%}
-          <div class="dial-feature-grid">
-            {% include dial/history.html sizes=grid_card_sizes %}
-            {% include dial/report.html sizes=grid_paper_sizes %}
+          <div class="dial-features">
             {%- for feature in copy.supporting.features %}
-            <article class="dial-grid-card">
+            <article>
               <h3>{{ feature.title }}</h3>
               <p>{{ feature.body }}</p>
               {%- if feature.link_url %}<p><a class="dial-import-guide-link" href="{{ feature.link_url }}">{{ feature.link_label }}</a></p>{%- endif %}

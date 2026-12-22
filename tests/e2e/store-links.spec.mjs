@@ -9,9 +9,7 @@ test('english App Store links and JSON-LD stay untagged', async ({ page }) => {
   const dial = new DialPage(page);
   await dial.goto('en');
 
-  const storeLinks = page.locator(
-    'main a[href*="apps.apple.com"], .dial-sticky-cta a[href*="apps.apple.com"]',
-  );
+  const storeLinks = page.locator('main a[href*="apps.apple.com"]');
   const hrefs = await storeLinks.evaluateAll((nodes) =>
     nodes.map((node) => ({
       href: node.href,
@@ -165,12 +163,11 @@ test('a tagged visit from the US Instagram profile carries ig-us', async ({ page
 for (const token of ['yt-shorts', 'yt-profile', 'yt-last-shot']) {
   test(`Dial links retain the ${token} campaign outside the converter`, async ({ page }) => {
     await expectCampaign(await storeHrefs(page, `/dial/?from=${token}`), token);
-    await expect(page.locator('.week-nav .nav-cta')).toHaveAttribute(
+    await expect(page.locator('.landing-nav .nav-cta')).toHaveAttribute(
       'href',
       new RegExp('ct=' + token + '&'),
     );
     await expectCampaign(await storeHrefs(page, '/de/dial/'), token);
-    await expect(page.locator('.dial-sticky-cta [data-dial-store-link]')).toHaveCount(2);
     await expectCampaign(
       await storeHrefs(page, `/dial/unit-converter/?from=${token}`),
       'site-us-01',
@@ -182,7 +179,7 @@ for (const token of ['yt-shorts', 'yt-profile', 'yt-last-shot']) {
 test('US converter keeps web and Reel campaigns separate from the session', async ({ page }) => {
   const path = '/dial/unit-converter/';
   await storeHrefs(page, '/dial/?from=x-en');
-  await expect(page.locator(`.week a[href="${path}"]`)).toBeVisible();
+  await expect(page.locator(`.dial-hero a[href="${path}"]`)).toBeVisible();
   await expectCampaign(await storeHrefs(page, path), 'site-us-01');
   await expectCampaign(await storeHrefs(page, `${path}?from=ig-us-01`), 'ig-us-01');
   await expectCampaign(await storeHrefs(page, `${path}?from=other`), 'site-us-01');

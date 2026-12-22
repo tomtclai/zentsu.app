@@ -1,4 +1,4 @@
-    {%- assign strings = site.data.i18n[page.lang] | default: site.data.i18n.en %}
+    {%- assign strings = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
     <script type="application/json" id="dial-price-data">
       {
         "lang": {{ page.lang | jsonify }},
@@ -13,15 +13,9 @@
       }
     </script>
     <script src="/dial-currency.js?v={{ site.time | date: '%s' }}"></script>
-    {%- if week %}
-    <script src="/dial-week.js?v={{ site.time | date: '%s' }}" defer></script>
-    {%- else %}
     <script src="/dial-ribbon.js?v={{ site.time | date: '%s' }}" defer></script>
-    {%- if page.lang == 'en' %}
-    <script src="/dial-rings.js?v={{ site.time | date: '%s' }}" defer></script>
-    <script src="/dial-chart.js?v={{ site.time | date: '%s' }}" defer></script>
-    {%- endif %}
-    <script src="/dial-sticky.js?v={{ site.time | date: '%s' }}" defer></script>
+    {%- if week %}
+    <script src="/dial-loop.js?v={{ site.time | date: '%s' }}" defer></script>
     {%- endif %}
     <script type="application/json" id="dial-referrers">{{ site.data.dial_campaign.referrers | jsonify }}</script>
     <script src="/dial-referrer.js?v={{ site.time | date: '%s' }}" defer></script>

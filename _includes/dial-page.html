@@ -7,37 +7,37 @@
 {%- capture app_store_url_landing -%}{% include dial-store-url.html campaign=site.data.dial_campaign.campaigns.landing %}{%- endcapture -%}
 {%- assign app_store_badge = '/assets/badges/download-on-the-app-store-' | append: resource_lang | append: '.svg' -%}
 {%- assign badge_dims = site.data.dial_badges[resource_lang] | default: site.data.dial_badges.en -%}
-{%- assign stage_sizes = '(max-width: 380px) 76vw, 280px' -%}
-{%- assign card_sizes = '(max-width: 680px) 76vw, 360px' -%}
-{%- assign report_sizes = '(max-width: 760px) 78vw, 420px' -%}
-{%- assign watch_sizes = '(max-width: 760px) 42vw, 190px' -%}
+{%- assign phone_sizes = '(max-width: 760px) 76vw, 400px' -%}
+{%- assign card_sizes = '(max-width: 760px) 62vw, 270px' -%}
+{%- assign report_sizes = '(max-width: 760px) 78vw, 480px' -%}
+{%- assign watch_sizes = '(max-width: 760px) 44vw, 270px' -%}
 <!doctype html>
 <html lang="{{ page.locale | default: page.lang }}" dir="{{ site.data.i18n[page.lang].dir | default: 'ltr' }}">
   <head>
     {% include head-common.html %}
     {% include dial/head.html %}
   </head>
-  <body class="dial-page">
+  <body class="dial-page dial-landing">
     {% include nav.html %}
 
     <main id="main-content" tabindex="-1">
       {% include dial/hero.html %}
-      {% include dial/proof.html %}
+      {% include dial/facts.html %}
       {% include dial/logging.html %}
       {% include dial/watch.html %}
       {% include dial/level.html %}
-      {%- include dial/boundary.html %}
+      {% include dial/boundary.html %}
       {% include dial/supporting.html %}
-      {%- if page.lang == 'en' %}{% include dial/guide.html %}{% else %}{% include dial/guide-list.html %}{% endif -%}
-      {% unless week %}{% include dial/plans.html %}{% endunless %}
+      {%- if page.lang == 'en' %}{% include dial/rings.html %}{% endif %}
+      {% include dial/plans.html %}
       {% include dial/privacy.html %}
       {% include dial/faq.html %}
+      {%- if page.lang == 'en' %}{% include dial/guide.html %}{% else %}{% include dial/guide-list.html %}{% endif -%}
       {% include dial/availability.html %}
-      {%- unless week %}{% include dial/sticky.html %}{% endunless %}
     </main>
-
+    {%- if page.lang == 'en' %}{% include dial/film.html %}{% endif %}
 
     {% include footer.html %}
-{%- include dial/scripts.html %}
+    {% include dial/scripts.html %}
   </body>
 </html>

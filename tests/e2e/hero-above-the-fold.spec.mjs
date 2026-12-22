@@ -4,16 +4,13 @@ import { chromium, test, expect } from '@playwright/test';
 import { DialPage } from '../support/dial-page.mjs';
 
 const weekLocales = ['en', 'zh-hant'];
-const introOrder = (lang) =>
-  weekLocales.includes(lang)
-    ? ['.week-nav .brand', '.week-category', '#dial-title', '.week-description', '.week-actions']
-    : [
-        '.dial-brandline',
-        '#dial-title',
-        '.dial-category',
-        '.dial-hero-free',
-        '.dial-actions-primary',
-      ];
+const introOrder = (lang) => [
+  '.landing-nav .brand',
+  ...(weekLocales.includes(lang) ? ['.hero-category'] : []),
+  '#dial-title',
+  '.hero-lede',
+  '.hero-actions',
+];
 
 async function heroTops(page, selectors) {
   const tops = [];
@@ -40,8 +37,8 @@ test('@mobile-only hero screenshot sits below CTA row', async ({ page, browserNa
   const dial = new DialPage(page);
   await dial.goto('en');
 
-  const ctaRow = page.locator('.week-actions');
-  const heroShot = page.locator('#sample');
+  const ctaRow = page.locator('.hero-actions');
+  const heroShot = page.locator('.ribbon-phone .phone');
 
   const ctaBox = await ctaRow.boundingBox();
   const shotBox = await heroShot.boundingBox();
@@ -66,13 +63,14 @@ for (const lang of [...weekLocales, 'de', 'ar', 'ja']) {
     assertAscending(
       await heroTops(page, [
         ...introOrder(lang),
-        ...(weekLocales.includes(lang)
-          ? ['#sample', '.example-band', '#plans']
-          : ['.dial-phone-hero']),
+        '#sample',
         '.dial-quick-answer',
         '.dial-hero-detail',
         '.dial-platforms',
         '.dial-hero-legal',
+        '#how-it-works',
+        '#plans',
+        '.dial-closer',
       ]),
     );
   });
@@ -92,7 +90,7 @@ test('desktop hero presents the question and download before the detailed answer
 
 test('the English hero links to the converter without a regional qualifier', async ({ page }) => {
   await new DialPage(page).goto('en');
-  const link = page.locator('.week a[href="/dial/unit-converter/"]');
+  const link = page.locator('.dial-hero a[href="/dial/unit-converter/"]');
   await expect(link).toBeVisible();
   await expect(link).toContainText(/unit converter/i);
   await expect(link).not.toContainText(/\b(?:US|U\.S|United States)\b/i);
@@ -102,7 +100,7 @@ const films = [
   {
     name: 'Watch the iPhone demo',
     section: '.dial-logging',
-    badgeSection: '.week-actions',
+    badgeSection: '.hero-actions',
     title: 'Dial on iPhone',
     id: 'P96crWinfRI',
     path: '/assets/Dial-Arc.mp4',
@@ -311,49 +309,23 @@ if (existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')) 
   }
 }
 
-test('the live ring yields to the still capture when reduced motion is enabled', async ({
-  page,
-}) => {
-  await page.emulateMedia({ reducedMotion: 'no-preference' });
-  const dial = new DialPage(page);
-  await dial.goto('de');
-  const ring = page.locator('canvas.today-ribbon');
-  await ring.scrollIntoViewIfNeeded();
-  const painted = () =>
-    ring.evaluate((el) =>
-      el
-        .getContext('2d')
-        .getImageData(0, 0, el.width, el.height)
-        .data.some((value) => value > 0),
-    );
-  await expect.poll(painted).toBe(true);
-  await page.emulateMedia({ reducedMotion: 'reduce' });
-  await expect.poll(painted).toBe(false);
-  await expect(page.locator('.dial-phone-hero')).toHaveCSS('animation-name', 'none');
-  await expect(page.locator('.dial-phone-hero img')).toBeVisible();
-  await page.emulateMedia({ reducedMotion: 'no-preference' });
-  await expect.poll(painted).toBe(true);
-});
-
-test('the German page retains its localized countdown and original hero actions', async ({
-  page,
-}) => {
+test('the German page has a localized chart, screen and hero actions', async ({ page }) => {
   const dial = new DialPage(page);
   await dial.goto('de');
   await expect(page.locator('.dial-hero #dial-title')).toHaveText(
     'Dein Tagebuch für die Abnehmspritze.',
   );
-  await expect(page.locator('.dial-hero .dial-phone-hero img')).toHaveAttribute(
+  await expect(page.locator('.dial-hero .phone img')).toHaveAttribute(
     'src',
     '/assets/dial-web-today-arc-de.webp',
   );
-  await expect(page.locator('.dial-hero .dial-play')).toHaveAttribute('href', '#how-it-works');
-  await expect(page.locator('.dial-hero .dial-actions-primary #hero-primary-cta')).toHaveAttribute(
+  await expect(page.locator('.dial-hero .hero-more')).toHaveAttribute('href', '#how-it-works');
+  await expect(page.locator('.dial-hero #hero-primary-cta')).toHaveAttribute(
     'href',
     /apps\.apple\.com\/de\/app\/id6789408903\?.*ct=site-dial/,
   );
-  await expect(page.locator('script[src^="/dial-ribbon.js"]')).toHaveCount(1);
-  await expect(page.locator('.week-nav, #sample, dial-paper-waves, dial-sample-chart')).toHaveCount(
-    0,
+  await expect(page.locator('#chart-slider')).toHaveAttribute(
+    'aria-valuetext',
+    /^15\. Nov\..*0,60 mg, Geschätzter Spiegel$/,
   );
 });

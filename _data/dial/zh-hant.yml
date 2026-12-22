@@ -61,14 +61,6 @@ hero:
     - "可選的私人 iCloud 儲存"
   legal: "Dial 是個人紀錄，不能取代醫療建議。"
 
-proof:
-  label: "為何選擇 Dial"
-  points:
-    - "Apple Watch 上的週期環和下次提醒"
-    - "不用 Dial 帳號就能打開"
-    - "永久買斷，一次購買"
-    - "不同日期的估計藥量（毫克，Dial Pro）"
-
 level:
   kicker: "Dial Pro · 估計水平"
   heading: "依半衰期，查看兩次劑量之間的估計水平。"
@@ -77,7 +69,6 @@ level:
   boundary_body: "圖表依藥品說明書上的半衰期，計算你記錄的每一劑司美格魯肽或替爾泊肽的吸收與排除，用來看劑量之間你自己的變化。這是估計值，不是測得的血藥濃度。方法在 App 裡有完整說明。"
 
 boundary:
-  kicker: "Dial 不做的事"
   heading: "Dial 負責記錄，劑量由你的醫師決定。"
   body: "Dial 不計算劑量，不建議調整劑量，也不會告訴你漏打一劑之後該怎麼辦。估計水平是以單室模型計算你記錄的每一劑吸收與排除所得的估計值，不是測量結果。調配型小瓶的單位換算器，只是對你輸入的 mg 和 mg/mL 做算術，不會建議劑量。用藥上的決定，請先問你的醫師或藥師。"
 
@@ -108,7 +99,6 @@ report:
   smallprint: "報告彙總你的紀錄。這不是病歷，也不是治療計畫。"
 
 watch:
-  kicker: Apple Watch
   heading: "從手腕記錄劑量。"
   body: "手錶 App 顯示倒數至下次劑量的週期環，以及下次提醒何時到。有 Dial Pro 就能從這個畫面記錄。用 Digital Crown 調整劑量，選注射部位，再確認。這一筆會同步到 iPhone。"
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "在 iPhone 上，Pro 可從控制中心、動作按鈕、Siri 或提醒日的 Live Activity 一鍵記錄。免費版則會打開記錄表單。"
 
 supporting:
-  kicker: "紀錄裡的全部"
   heading: "歷史、報告、庫存、提醒和匯入，都在同一處。"
   features:
     - title: "庫存"
@@ -170,7 +159,6 @@ privacy:
   policy_url: /zh-hant/dial/privacy/
 
 availability:
-  kicker: "下載 Dial"
   heading: "現已於 App Store 上架。"
   body: "Dial 可免費下載，不必建立帳號。Dial Pro 增加估計藥量（毫克）、劑量歷史圖表、PDF 與 CSV 匯出，以及從 Apple Watch 和 iPhone 快速記錄。"
 

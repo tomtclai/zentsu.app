@@ -82,7 +82,7 @@
     writeStored(language, country);
     window.dispatchEvent(new CustomEvent('zentsu-dial-country', { detail: { country, language } }));
     const target = new URL(link.href, location.origin);
-    if (document.querySelector('.week-nav')) {
+    if (['/dial/', '/zh-hant/dial/'].includes(location.pathname)) {
       // Dial locale changes carry only approved campaign keys and known section anchors.
       const config = document.getElementById('dial-referrers');
       const allowed = config ? JSON.parse(config.textContent) : {};
@@ -109,9 +109,9 @@
         '#plans-title',
         '#availability-title',
         '#supporting-title',
+        '#sample',
+        '#plans',
       ];
-      if (['/dial/', '/zh-hant/dial/'].includes(target.pathname))
-        sections.push('#sample', '#plans');
       target.search = '';
       if (known(source)) target.searchParams.set('from', source);
       target.hash = sections.includes(location.hash) ? location.hash : '';

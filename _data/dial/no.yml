@@ -61,14 +61,6 @@ hero:
     - "Valgfri privat iCloud-lagring"
   legal: "Dial er en personlig journal, ikke medisinske råd."
 
-proof:
-  label: "Hvorfor Dial"
-  points:
-    - "Syklusring og neste påminnelse på Apple Watch"
-    - "Åpner uten Dial-konto"
-    - "Lifetime-valg, ett kjøp"
-    - "Estimert nivå mellom doser (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Estimert nivå"
   heading: "Se et estimert nivå mellom dosene, ut fra halveringstiden."
@@ -77,7 +69,6 @@ level:
   boundary_body: "Grafen modellerer opptak og utskillelse av hver semaglutid- eller tirzepatiddose du har ført, med halveringstiden fra preparatomtalen. Den viser dine egne mønstre mellom doser. Det er et anslag, ikke et målt blodnivå. Appen forklarer hele metoden."
 
 boundary:
-  kicker: "Hva Dial ikke gjør"
   heading: "Dial fører journalen. Legen din setter dosen."
   body: "Dial beregner ikke doser, anbefaler ingen doseendring og sier ikke hva du bør gjøre etter en glemt dose. Estimert nivå er et anslag fra en enkompartmentmodell for opptak og utskillelse av hver dose du har logget, ikke en måling. Enhetsomregneren for hetteglass fra reseptfremstilling regner bare med mg og mg/ml du skriver inn, og foreslår ingen mengde. Spør legen din eller apoteket om medisinske valg."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "Rapporten oppsummerer postene dine. Den er ikke en pasientjournal eller en behandlingsplan."
 
 watch:
-  kicker: Apple Watch
   heading: "Før dosen fra håndleddet."
   body: "Apple Watch-appen viser en ring som teller ned til neste dose, og tidspunktet for neste påminnelse. Med Dial Pro fører du dosen derfra. Sett mengden med Digital Crown, velg injeksjonssted og bekreft. Posten synkroniseres til iPhone."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "På iPhone kan du med Pro føre med ett trykk fra Kontrollsenter, handlingsknappen, Siri eller en Live Activity på påminnelsesdagen. Uten Pro åpner de samme handlingene føringsskjemaet."
 
 supporting:
-  kicker: "Alt i oversikten"
   heading: "Historikk, rapport, lager, påminnelser og import på ett sted."
   features:
     - title: "Lagerbeholdning"
@@ -168,9 +157,7 @@ privacy:
   policy_url: /no/dial/privacy/
 
 availability:
-  kicker: "Last ned Dial"
   heading: "Nå i App Store."
   body: "Dial er gratis å laste ned, uten konto. Dial Pro legger til anslått nivå i mg for valgt dato, diagrammet over dosehistorikken, PDF- og CSV-eksport og rask føring fra Apple Watch og iPhone."
 
 trademarks: "Ozempic, Wegovy, Rybelsus, Mounjaro, Byetta og Bydureon er varemerker som tilhører sine respektive eiere. Zentsu er ikke tilknyttet noe legemiddelselskap."
-

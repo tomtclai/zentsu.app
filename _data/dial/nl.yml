@@ -70,14 +70,6 @@ hero:
     - Optionele privé-iCloud-opslag
   legal: "Dial is een persoonlijk logboek, geen medisch advies."
 
-proof:
-  label: Waarom Dial
-  points:
-    - Cyclusring en volgende herinnering op Apple Watch
-    - Opent zonder Dial-account
-    - Lifetime-optie, één aankoop
-    - Geschatte spiegel tussen doses (Dial Pro)
-
 level:
   kicker: Dial Pro · Geschatte spiegel
   heading: Bekijk een geschatte spiegel tussen doses, op basis van de halfwaardetijd.
@@ -88,7 +80,6 @@ level:
     vervanging van een gemeten bloedspiegel. De app legt de methode volledig uit.
 
 boundary:
-  kicker: Wat Dial niet doet
   heading: Dial houdt het logboek bij. Je voorschrijver stelt de dosis vast.
   body: "Dial berekent geen doses, beveelt geen dosiswijziging aan en zegt niet wat je na een vergeten dosis moet doen. Het geschatte niveau is een schatting uit een eencompartimentmodel voor opname en uitscheiding van elke vastgelegde dosis, geen meting. De eenhedenomzetter voor door de apotheek bereide flacons rekent alleen met de mg en mg/ml die je invoert en stelt niets voor. Bespreek beslissingen over je medicatie met je voorschrijver of apotheker."
 
@@ -125,7 +116,6 @@ report:
   smallprint: Het verslag vat je invoer samen. Het is geen medisch dossier en geen behandelplan.
 
 watch:
-  kicker: Apple Watch
   heading: De dosis vanaf de pols vastleggen.
   body: >-
     De Watch-app toont een cyclusring die aftelt tot de volgende dosis, en wanneer de
@@ -141,7 +131,6 @@ watch:
       het formulier.
 
 supporting:
-  kicker: Alles in het overzicht
   heading: Historie, verslag, voorraad, herinneringen en import op één plek.
   features:
     - title: Voorraad
@@ -194,7 +183,6 @@ privacy:
   policy_url: /nl/dial/privacy/
 
 availability:
-  kicker: Dial downloaden
   heading: Nu beschikbaar in de App Store.
   body: "Dial is gratis te downloaden, zonder account. Dial Pro voegt het geschatte niveau in mg op de gekozen datum, de grafiek van de dosisgeschiedenis, PDF- en CSV-export en snel vastleggen vanaf Apple Watch en iPhone toe."
 

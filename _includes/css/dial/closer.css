@@ -1,0 +1,46 @@
+.dial-landing .dial-closer {
+  --ink: #fff;
+  --body-text: var(--on-dark-soft);
+  overflow: clip;
+  background: radial-gradient(circle at 50% 24%, var(--aubergine-lit), var(--aubergine) 55%);
+  text-align: center;
+}
+.closer-ring {
+  display: block;
+  width: clamp(230px, 27vw, 380px);
+  aspect-ratio: 1;
+  margin: 0 auto clamp(2rem, 5vw, 4rem);
+  overflow: visible;
+}
+.closer-band {
+  fill: none;
+  stroke-width: 38px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.closer-pearl {
+  fill: var(--pearl);
+}
+.dial-closer h2 {
+  max-width: 14em;
+  margin-inline: auto;
+}
+.dial-closer p {
+  max-width: 36em;
+  margin: 1.4rem auto 0;
+}
+.dial-closer .app-store-badge-link {
+  margin-top: 1.9rem;
+}
+.dial-closer .app-store-badge-link img {
+  height: 56px;
+}
+.dial-landing .dial-closer .dial-trademarks {
+  max-width: 46em;
+  margin-top: 2.75rem;
+  font-size: 0.875rem;
+}
+.dial-closer :focus-visible {
+  outline: 3px solid var(--pearl);
+  outline-offset: 4px;
+}

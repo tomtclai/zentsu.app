@@ -66,14 +66,6 @@ hero:
     - iCloudへの任意保存
   legal: "Dialは個人の記録です。医療上の助言ではありません。"
 
-proof:
-  label: Dialについて
-  points:
-    - Apple Watchのサイクルリングと次のリマインダー
-    - Dialアカウントなしで開く
-    - 買い切り、一度の購入
-    - 投与と投与のあいだの推定レベル（Dial Pro）
-
 level:
   kicker: Dial Pro · 推定レベル
   heading: 半減期から、投与と投与のあいだの推定レベルを見る。
@@ -83,7 +75,6 @@ level:
     グラフは、記録したセマグルチドまたはチルゼパチドの投与ごとに、添付文書の半減期を使って吸収と消失を計算します。投与と投与のあいだの自分の推移を見るためのものです。血液の測定値の代わりになるものではありません。仕組みはアプリ内で説明します。
 
 boundary:
-  kicker: Dialがしないこと
   heading: 記録はDialが、用量の判断は処方医が。
   body: "Dialは用量を計算せず、用量の変更を勧めず、投与を打ち忘れたときの対応も指示しません。推定レベルは、記録した投与ごとに吸収と消失を1-コンパートメントモデルで計算した推定値であり、実測値ではありません。調製薬のバイアル向けの単位換算は、入力したmgとmg/mLを使った計算を表示するだけで、用量を提案するものではありません。薬に関する判断は、処方医や薬剤師にご確認ください。"
 
@@ -117,7 +108,6 @@ report:
   smallprint: 要約は入力した記録のまとめです。診療録でも治療計画でもありません。
 
 watch:
-  kicker: Apple Watch
   heading: 手首から投与を記録する。
   body: >-
     Apple Watchアプリは、次の投与までのサイクルリングと、次のリマインダーを表示します。Dial Proは、その画面から投与を記録します。Digital Crownで用量を合わせ、注射部位を選び、確定します。記録はiPhoneに同期します。
@@ -128,7 +118,6 @@ watch:
     - iPhoneでは、Proがコントロールセンター、アクションボタン、Siri、リマインダー当日のLive Activityからのワンタップ記録を有効にします。無料の操作では、記録フォームが開きます。
 
 supporting:
-  kicker: 記録のすべて
   heading: 履歴、PDF、在庫、リマインダー、取り込みを一箇所に。
   features:
     - title: 在庫
@@ -179,7 +168,6 @@ privacy:
   policy_url: /ja/dial/privacy/
 
 availability:
-  kicker: Dialを入手
   heading: App Storeで公開中。
   body: "Dialのダウンロードは無料です。アカウントは不要です。Dial Proでは、日付ごとの推定レベル（mg）と投与履歴のグラフを確認できます。PDF・CSVの書き出しや、Apple WatchとiPhoneでのクイック記録もできます。"
 

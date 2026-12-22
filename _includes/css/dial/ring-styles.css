@@ -55,7 +55,7 @@
   justify-items: center;
   gap: 0.5rem;
   background: #f5f3ef;
-  border-radius: var(--dial-radius);
+  border-radius: var(--radius);
   padding: 0 clamp(0.5rem, 2vw, 1.5rem) 1rem;
 }
 .ring-gallery legend {
@@ -163,9 +163,9 @@
   gap: 1.4rem;
   justify-content: space-between;
   align-items: center;
-  background: var(--dial-navy);
+  background: var(--aubergine);
   color: white;
-  border-radius: var(--dial-radius);
+  border-radius: var(--radius);
   padding: clamp(1.5rem, 3.5vw, 3rem);
   margin-top: 2rem;
 }
@@ -178,14 +178,14 @@
 }
 .ring-ad p {
   max-width: 52ch;
-  color: #e1e6ed;
+  color: var(--on-dark-soft);
   font-size: 1.1rem;
 }
 .ring-ad a {
   display: inline-block;
   padding: 0.85rem 1.35rem;
-  background: #ff9e91;
-  color: var(--dial-navy);
+  background: var(--pearl);
+  color: var(--aubergine);
   font-weight: 650;
   border-radius: 2rem;
   text-decoration: none;

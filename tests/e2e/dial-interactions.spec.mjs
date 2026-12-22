@@ -45,38 +45,78 @@ test('the dose log loop only plays in view and honors reduced motion', async ({ 
   await expect.poll(playing).toBe(false);
 });
 
-test('the sample chart scrubs, projects and resets to the current estimate', async ({
-  page,
-  isMobile,
-}) => {
+test('the sample chart scrubs, projects and resets to the current estimate', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await new DialPage(page).goto();
-  const chart = page.locator('#sample .plot');
-  const slider = chart.locator('#chart-slider');
-  const selection = chart.locator('.cursor');
+  const slider = page.locator('#chart-slider');
+  const pearl = page.locator('.ribbon-pearl');
+  const middle = async () => {
+    const box = await pearl.boundingBox();
+    return box.x + box.width / 2;
+  };
   await slider.scrollIntoViewIfNeeded();
   await settle(page);
-  await expect(slider).toHaveAttribute('aria-valuetext', /0\.60 mg estimated$/);
+  await expect(slider).toHaveAttribute('aria-valuetext', /0\.60 mg, Estimated level$/);
   const current = await slider.getAttribute('aria-valuetext');
-  const expectReset = async () => {
-    await expect(selection).toHaveAttribute('visibility', 'hidden');
-    await expect(slider).toHaveAttribute('aria-valuetext', current);
-  };
-  if (!isMobile) {
-    await slider.hover();
-    await expect(selection).toHaveAttribute('visibility', 'visible');
-    await expect(slider).not.toHaveAttribute('aria-valuetext', current);
-    await page.mouse.move(0, 0);
-    await expectReset();
-  }
+  const today = await middle();
+  const area = await slider.boundingBox();
+  await page.mouse.move(today, area.y + area.height / 2);
+  await page.mouse.down();
+  await page.mouse.move(area.x + area.width * 0.3, area.y + area.height / 2, { steps: 5 });
+  await page.mouse.up();
+  expect(await middle()).toBeCloseTo(area.x + area.width * 0.3, -1);
+  await expect(slider).not.toHaveAttribute('aria-valuetext', current);
+  await slider.press('Escape');
+  await expect(slider).toHaveAttribute('aria-valuetext', current);
+  expect(await middle()).toBeCloseTo(today, 0);
   await slider.press('ArrowRight');
-  await expect(selection).toHaveAttribute('visibility', 'visible');
-  await expect(slider).toHaveAttribute('aria-valuetext', /mg projected$/);
+  await expect(slider).toHaveAttribute('aria-valuetext', /mg, Projected$/);
   await slider.press('Home');
   await expect(slider).toHaveValue('0');
-  await expect(slider).toHaveAttribute('aria-valuetext', /mg estimated$/);
+  await expect(slider).toHaveAttribute('aria-valuetext', /mg, Estimated level$/);
   await slider.press('Escape');
-  await expectReset();
+  await expect(slider).toHaveAttribute('aria-valuetext', current);
+});
+
+test('the Arabic chart runs right to left, like the app', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await new DialPage(page).goto('ar');
+  const slider = page.locator('#chart-slider');
+  const pearl = page.locator('.ribbon-pearl');
+  await slider.press('Home');
+  const first = await pearl.boundingBox();
+  await slider.press('End');
+  const last = await pearl.boundingBox();
+  expect(first.x).toBeGreaterThan(last.x);
+});
+
+test('the opening roll settles on the finished chart', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await new DialPage(page).goto();
+  const sample = page.locator('#sample');
+  await expect(sample).toHaveClass('ribbon ready');
+  await expect(sample.locator('.ribbon-phone')).toHaveCSS('opacity', '1');
+  await expect(sample.locator('.ribbon-reading')).toHaveCSS('opacity', '1');
+  await expect(sample.locator('.ribbon-reading strong')).toHaveText('0.60 mg');
+});
+
+test('the closing ribbon rolls into the finished ring', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  const dial = new DialPage(page);
+  await dial.goto();
+  const ring = page.locator('.closer-band');
+  const width = () => ring.evaluate((el) => el.getBBox().width);
+  await page.locator('.dial-closer').evaluate((el) =>
+    window.scrollTo({
+      top: el.getBoundingClientRect().top + scrollY - innerHeight * 0.8,
+      behavior: 'instant',
+    }),
+  );
+  await expect.poll(width).toBeGreaterThan(210);
+  await dial.closerPrimaryCta.evaluate((el) =>
+    el.scrollIntoView({ block: 'center', behavior: 'instant' }),
+  );
+  await expect.poll(async () => Math.round(await width())).toBe(200);
 });
 
 test('ring film opens a single landscape player on demand and restores focus on close', async ({

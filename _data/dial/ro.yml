@@ -61,14 +61,6 @@ hero:
     - "Stocare iCloud privată opțională"
   legal: "Dial este o evidență personală, nu un sfat medical."
 
-proof:
-  label: "De ce Dial"
-  points:
-    - "Inel de ciclu și următoarea reamintire pe Apple Watch"
-    - "Se deschide fără un cont Dial"
-    - "Opțiune Lifetime, o singură achiziție"
-    - "Nivel estimat între doze (Dial Pro)"
-
 level:
   kicker: "Dial Pro · Nivel estimat"
   heading: "Vezi un nivel estimat între doze, după timpul de înjumătățire."
@@ -77,7 +69,6 @@ level:
   boundary_body: "Graficul modelează absorbția și eliminarea fiecărei doze de semaglutidă sau tirzepatidă pe care ai înregistrat-o, cu timpul de înjumătățire din prospect. Arată propriile tipare dintre doze. Este o estimare, nu un nivel măsurat în sânge. Aplicația explică metoda în detaliu."
 
 boundary:
-  kicker: "Ce nu face Dial"
   heading: "Dial ține evidența. Doza o stabilește medicul care ți-a prescris tratamentul."
   body: "Dial nu calculează doze, nu recomandă o schimbare a dozei și nu îți spune ce să faci după o doză ratată. Nivelul estimat este o estimare dintr-un model monocompartimental de absorbție și eliminare pentru fiecare doză înregistrată, nu o măsurătoare. Convertorul de unități pentru flacoanele preparate la rețetă face doar calcule aritmetice cu mg și mg/ml pe care le introduci și nu sugerează nicio cantitate. Întreabă medicul prescriptor sau farmacistul în privința deciziilor despre medicamente."
 
@@ -108,7 +99,6 @@ report:
   smallprint: "Raportul rezumă înregistrările. Nu este un dosar medical și nici un plan de tratament."
 
 watch:
-  kicker: Apple Watch
   heading: "Înregistrează doza de la încheietură."
   body: "Aplicația de pe ceas arată un inel de ciclu care numără zilele până la următoarea doză și când sosește următoarea reamintire. Dial Pro înregistrează de pe acel ecran. Setează cantitatea cu Digital Crown, alege locul de injecție și confirmă. Înregistrarea se sincronizează pe iPhone."
   checklist:
@@ -118,7 +108,6 @@ watch:
     - "Pe iPhone, Pro activează înregistrarea cu o atingere din Centrul de control, butonul de acțiune, Siri sau o Live Activity în ziua reamintirii. Acțiunile gratuite deschid formularul."
 
 supporting:
-  kicker: "Totul în evidență"
   heading: "Istoric, raport, stoc, reamintiri și importuri, în același loc."
   features:
     - title: "Stoc"
@@ -168,7 +157,6 @@ privacy:
   policy_url: /ro/dial/privacy/
 
 availability:
-  kicker: "Descarcă Dial"
   heading: "Acum în App Store."
   body: "Dial se descarcă gratuit, fără un cont de creat. Dial Pro adaugă nivelul estimat în mg pentru data aleasă, graficul istoricului dozelor, exportul PDF și CSV, și înregistrarea rapidă de pe Apple Watch și iPhone."
 

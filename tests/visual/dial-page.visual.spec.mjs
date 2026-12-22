@@ -29,26 +29,7 @@ async function prepareDialPage(page, lang, colorScheme) {
     );
     window.scrollTo(0, 0);
   });
-  await expect
-    .poll(() =>
-      page.evaluate(() => {
-        const intersectsViewport = (element) => {
-          const bounds = element.getBoundingClientRect();
-          return bounds.bottom > 0 && bounds.top < innerHeight;
-        };
-        const navAction = document.querySelector('.week-nav .nav-cta');
-        if (navAction)
-          return intersectsViewport(navAction) && !document.querySelector('.dial-sticky-cta');
-        const heroVisible = intersectsViewport(document.getElementById('hero-primary-cta'));
-        const closerVisible = intersectsViewport(document.getElementById('closer-primary-cta'));
-        const footerVisible = intersectsViewport(document.querySelector('body > footer'));
-        return (
-          document.querySelector('.dial-sticky-cta').hidden ===
-          (heroVisible || closerVisible || footerVisible)
-        );
-      }),
-    )
-    .toBe(true);
+  await expect(page.locator('.landing-nav .nav-cta')).toBeInViewport({ ratio: 1 });
   await settle(page);
 }
 

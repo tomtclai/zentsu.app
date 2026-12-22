@@ -1,38 +1,9 @@
 {%- assign strings = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
-      <section{% if week %} id="plans"{% endif %} class="dial-plans" aria-labelledby="plans-title">
+      <section id="plans" class="dial-plans" aria-labelledby="plans-title">
         <div class="dial-wrap">
-          <div class="dial-section-heading">
-            <p class="dial-kicker">{{ copy.plans.kicker }}</p>
+          <div class="dial-plans-heading">
             <h2 id="plans-title">{{ copy.plans.heading }}</h2>
-            <p>
-              {{ copy.plans.body }}
-              {%- if page.lang == "en" %}
-              <a
-                class="dial-text-link dial-ring-preview"
-                href="/dial/ring-styles/"
-                aria-labelledby="ring-preview-link"
-                aria-describedby="ring-preview-copy"
-              >
-                <span class="dial-ring-samples" aria-hidden="true">
-                  {%- assign rings = "seven-day-wedges,radial-dot-matrix,liquid-ribbon,harmonic-halo,liquid-reservoir" | split: "," -%}
-                  {%- for ring in rings -%}
-                  <img
-                    src="/assets/dial-rings/free/{{ ring }}.webp"
-                    alt=""
-                    width="240"
-                    height="240"
-                    loading="lazy"
-                  >
-                  {%- endfor -%}
-                </span>
-                <span id="ring-preview-copy">
-                  Five free rings in <strong>Settings → Appearance</strong>.
-                  Dial Pro adds eight more.
-                </span>
-                <span id="ring-preview-link">Preview free and Pro countdown rings</span>
-              </a>
-              {%- endif %}
-            </p>
+            <p>{{ copy.plans.body }}</p>
           </div>
           <div class="dial-plan-grid">
             <article class="dial-plan-card">

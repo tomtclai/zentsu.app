@@ -72,14 +72,6 @@ hero:
     - Almacenamiento privado opcional en iCloud
   legal: "Dial es un registro personal, no consejo médico."
 
-proof:
-  label: Por qué Dial
-  points:
-    - Anillo de ciclo y próximo recordatorio en Apple Watch
-    - Se abre sin una cuenta de Dial
-    - Opción Lifetime, una sola compra
-    - Nivel estimado entre dosis (Dial Pro)
-
 level:
   kicker: Dial Pro · Nivel estimado
   heading: Mira un nivel estimado entre dosis, según la vida media.
@@ -90,7 +82,6 @@ level:
     no un sustituto de un nivel medido en sangre. La app explica el método completo.
 
 boundary:
-  kicker: Lo que Dial no hace
   heading: Dial lleva el registro. Tu médico define la dosis.
   body: "Dial no calcula dosis, no recomienda cambiar la dosis ni te dice qué hacer si se te pasó una. El nivel estimado es una estimación de un modelo monocompartimental de absorción y eliminación de cada dosis que registraste, no una medición. El conversor de unidades para frascos de medicamento compuesto hace aritmética con los mg y mg/mL que ingresas y no sugiere ninguna cantidad. Consulta con tu médico o farmacéutico cualquier decisión sobre tu medicamento."
 
@@ -126,7 +117,6 @@ report:
   smallprint: El informe resume tus entradas. No es un expediente médico ni un plan de tratamiento.
 
 watch:
-  kicker: Apple Watch
   heading: Registra la dosis desde tu muñeca.
   body: >-
     La app del reloj muestra un anillo de ciclo que cuenta los días hasta tu próxima dosis
@@ -142,7 +132,6 @@ watch:
       gratuitas abren el formulario de registro.
 
 supporting:
-  kicker: Todo en el registro
   heading: Historial, informe, inventario, recordatorios e importaciones, en un solo sitio.
   features:
     - title: Inventario de suministros
@@ -197,7 +186,6 @@ privacy:
   policy_url: /es/dial/privacy/
 
 availability:
-  kicker: Obtén Dial
   heading: Ya disponible en el App Store.
   body: "Dial es gratis para descargar, sin cuenta que crear. Dial Pro agrega el nivel estimado en mg por fecha, el gráfico del historial de dosis, la exportación a PDF y CSV, y el registro rápido desde Apple Watch e iPhone."
 

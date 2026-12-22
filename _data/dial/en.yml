@@ -70,14 +70,6 @@ hero:
     - Optional private iCloud storage
   legal: "Dial is a personal record, not medical advice."
 
-proof:
-  label: Why Dial
-  points:
-    - Cycle ring and next dose on Apple Watch
-    - Opens without a Dial account
-    - Lifetime option, a single purchase
-    - Estimates in mg by date (Dial Pro)
-
 level:
   kicker: Dial Pro · Estimated level
   heading: Review an estimated level between doses.
@@ -88,7 +80,6 @@ level:
     for a measured blood level. The app explains the method in full.
 
 boundary:
-  kicker: What Dial does not do
   heading: Dial keeps the record. Your prescriber sets the dose.
   body: "Dial does not calculate doses, recommend a dose change, or tell you what to do after a missed dose. The estimated level is a one-compartment model estimate of absorption and elimination for each logged dose, not a measurement. For compounded medication, Dial converts the dose in mg and the concentration in mg/mL you enter to U-100 syringe units. It does not suggest a dose. Ask your prescriber or pharmacist about medication decisions."
 
@@ -124,7 +115,6 @@ report:
   smallprint: The report summarizes your entries. It is not a medical record or treatment plan.
 
 watch:
-  kicker: Apple Watch
   heading: Log a dose from your wrist.
   body: >-
     The watch app shows a cycle ring counting down to your next dose, and when the next
@@ -138,7 +128,6 @@ watch:
       Siri, or a reminder-day Live Activity. Free actions open the log form.
 
 supporting:
-  kicker: Everything in the record
   heading: Keep the rest of the record together.
   features:
     - title: Supply inventory
@@ -191,7 +180,6 @@ privacy:
   policy_url: /dial/privacy/
 
 availability:
-  kicker: Get Dial
   heading: Start your free phone log.
   body:
     Dial is free to download, with no account to create. Dial Pro adds Watch logging, the dose
