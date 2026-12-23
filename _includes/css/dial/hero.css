@@ -149,6 +149,41 @@
   left: -50%;
   filter: drop-shadow(0 24px 40px #22000f8c);
 }
+.phone-dates {
+  position: absolute;
+  inset: 0;
+  display: none;
+  width: 100%;
+  height: 100%;
+  fill: #f5f5f5;
+  font:
+    600 34.6px -apple-system,
+    system-ui,
+    sans-serif;
+}
+.ready .phone-dates {
+  display: block;
+}
+.phone-dates path {
+  fill: #161618;
+}
+.phone-dates path:first-of-type {
+  fill: #0a0a0a;
+}
+[dir='rtl'] .phone-dates path {
+  transform: scaleX(-1);
+  transform-origin: 450px 0;
+}
+.phone-dates text:first-of-type {
+  fill: #c8c7c3;
+  font-size: 31px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+.phone-dates tspan + tspan {
+  fill: #c8c7c3;
+  font-weight: 400;
+}
 .ribbon-control {
   position: absolute;
   z-index: 3;

@@ -1,0 +1,25 @@
+      <section class="dial-face-band" aria-labelledby="face-title">
+        <div class="dial-wrap">
+          <div class="dial-story-copy">
+            <h2 id="face-title">{{ copy.watch_face.heading }}</h2>
+            <p>{{ copy.watch_face.body }}</p>
+          </div>
+          <div class="dial-face">
+          <figure class="dial-watch">
+            <img src="/assets/dial-watch-face/{{ page.lang }}.webp" width="416" height="496" alt="{{ copy.level.kicker | escape }}" loading="lazy" decoding="async">
+            <svg viewBox="0 0 416 496" aria-hidden="true" hidden>
+              <circle class="face-date" cx="75" cy="75" r="51"/>
+              <text class="face-weekday" x="75" y="63"></text>
+              <text class="face-day" x="75" y="102"></text>
+              <circle class="face-dial" cx="267" cy="137" r="129"/>
+              <circle class="face-minutes" cx="267" cy="137" r="119" pathLength="60"/>
+              <circle class="face-hours" cx="267" cy="137" r="113.5" pathLength="12"/>
+              <path class="face-hour" d="M267 137V119M267 113V80"/>
+              <path class="face-minute" d="M267 137V119M267 113V34"/>
+              <path class="face-second" d="M267 153V16"/>
+              <circle class="face-pin" cx="267" cy="137" r="4.6"/>
+            </svg>
+          </figure>
+          </div>
+        </div>
+      </section>

@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Ciklusgyűrű, adagállapot és következő emlékeztető egy pillantásra (ingyenes)"
     - "Adag rögzítése a csuklóról Digital Crownnal (Dial Pro)"
-    - "A számlapon ingyen láthatod, mikor esedékes a következő adag. A Dial Pro a becsült gyógyszerszintet is megjeleníti a számlapon, az Intelligens pakliban pedig gyorsan rögzítheted az adagot."
     - "iPhone-on a Pro egy koppintásos rögzítést ad a Vezérlőközpontból, a műveletgombból, a Siriből vagy az emlékeztető napján megjelenő Live Activityből. Az ingyenes műveletek megnyitják az űrlapot."
+
+watch_face:
+  heading: "A számlapon ingyen láthatod, mikor esedékes a következő adag."
+  body: "A Dial Pro a becsült gyógyszerszintet is megjeleníti a számlapon, az Intelligens pakliban pedig gyorsan rögzítheted az adagot."
 
 supporting:
   heading: "Előzmény, jelentés, készlet, emlékeztetők és import egy helyen."

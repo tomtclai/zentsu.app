@@ -7,6 +7,8 @@ const schemes = [
 ];
 
 async function prepareDialPage(page, lang, colorScheme) {
+  // The page writes today’s date and time.
+  await page.clock.setFixedTime(new Date(2026, 11, 14, 10, 9));
   await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
   await page.addInitScript((language) => {
     localStorage.setItem('zentsu-locale', language);

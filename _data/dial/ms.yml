@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Cincin kitaran, status dos dan peringatan seterusnya sepintas lalu (percuma)"
     - "Rekod dos dari pergelangan dengan Digital Crown (Dial Pro)"
-    - "Anda boleh melihat jadual dos seterusnya pada muka jam secara percuma. Dengan Dial Pro, anda juga boleh melihat anggaran tahap ubat pada muka jam dan merekod dos dengan pantas melalui Tindanan Pintar."
     - "Pada iPhone, Pro membolehkan rekod satu ketikan dari Pusat Kawalan, butang tindakan, Siri atau Live Activity pada hari peringatan. Tindakan percuma membuka borang."
+
+watch_face:
+  heading: "Anda boleh melihat jadual dos seterusnya pada muka jam secara percuma."
+  body: "Dengan Dial Pro, anda juga boleh melihat anggaran tahap ubat pada muka jam dan merekod dos dengan pantas melalui Tindanan Pintar."
 
 supporting:
   heading: "Sejarah, laporan, stok, peringatan dan import di satu tempat."

@@ -125,10 +125,13 @@ watch:
   checklist:
     - Zyklusring, Dosisstatus und nächste Erinnerung auf einen Blick (kostenlos)
     - Eine Dosis vom Handgelenk mit der Digital Crown erfassen (Dial Pro)
-    - "Das Zifferblatt zeigt kostenlos, wann die nächste Dosis ansteht. Dial Pro ergänzt dort den Schätzwert und ermöglicht die Schnellerfassung im Smart-Stapel."
     - Auf dem iPhone ermöglicht Pro das Erfassen mit einem Tipp aus Kontrollzentrum,
       Aktionstaste, Siri oder einer Live Activity am Erinnerungstag. Kostenlose Aktionen
       öffnen das Erfassungsformular.
+
+watch_face:
+  heading: "Das Zifferblatt zeigt kostenlos, wann die nächste Dosis ansteht."
+  body: "Dial Pro ergänzt dort den Schätzwert und ermöglicht die Schnellerfassung im Smart-Stapel."
 
 supporting:
   heading: Verlauf, Bericht, Bestand, Erinnerungen und Importe an einem Ort.

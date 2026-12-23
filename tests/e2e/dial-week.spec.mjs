@@ -12,6 +12,7 @@ for (const [language, path] of [
     language + ' separates the free log, curve preview and Pro estimates',
     async ({ page, isMobile }) => {
       await page.setViewportSize({ width: 390, height: 844 });
+      await page.clock.setFixedTime(new Date(2027, 2, 9, 8));
       await page.goto(path);
       const slider = page.locator('#chart-slider');
       const sample = page.locator('#sample');
@@ -30,7 +31,7 @@ for (const [language, path] of [
         en ? 'supported injections' : '支援的注射藥物',
       );
       await expect(sample.locator('figcaption')).toContainText(
-        en ? 'Drag to Dec 10' : '拖曳曲線到 12 月 10 日',
+        en ? 'Drag to Mar 7' : '拖曳曲線到 3 月 7 日',
       );
       await expect(sample.locator('.ribbon-notice')).toContainText(
         en ? 'cannot measure blood levels' : '無法測量血中藥物濃度',
@@ -41,10 +42,10 @@ for (const [language, path] of [
       await expect(page.locator('#example-description')).toContainText(
         en ? 'separate fictional log' : '另一組虛構紀錄',
       );
-      for (let n = 0; n < (en ? 2 : 4); n++) await slider.press('Shift+ArrowLeft');
+      for (let n = 0; n < 2; n++) await slider.press('Shift+ArrowLeft');
       await expect(slider).toHaveAttribute(
         'aria-valuetext',
-        en ? /Dec 10.*0\.73 mg, Estimated level$/ : /12月10日.*0\.84 毫克, 估計水平$/,
+        en ? /Mar 7.*0\.73 mg, Estimated level$/ : /3月7日.*0\.70 毫克, 估計水平$/,
       );
       await slider.press('End');
       await expect(slider).toHaveAttribute('aria-valuetext', projected);
@@ -59,7 +60,7 @@ for (const [language, path] of [
       await slider.press('Home');
       await expect(slider).toHaveAttribute(
         'aria-valuetext',
-        en ? /Nov 12.*Estimated level$/ : /11月14日.*估計水平$/,
+        en ? /Feb 7.*Estimated level$/ : /2月7日.*估計水平$/,
       );
       await slider.press('Escape');
       await expect(slider).toHaveValue(en ? '240' : '243');
@@ -133,7 +134,8 @@ for (const [language, path] of [
   );
 }
 
-test('the Taiwan page shows the capture that matches its December 14 reading', async ({ page }) => {
+test('the Taiwan page shows the capture that matches its reading', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2027, 2, 9, 8));
   await page.goto('/zh-hant/dial/');
   await expect(page.locator('.ribbon-phone img')).toHaveAttribute(
     'src',
@@ -141,9 +143,76 @@ test('the Taiwan page shows the capture that matches its December 14 reading', a
   );
   await expect(page.locator('#chart-slider')).toHaveAttribute(
     'aria-valuetext',
-    /12月14日.*0\.57 毫克, 估計水平$/,
+    /3月9日.*0\.57 毫克, 估計水平$/,
   );
 });
+
+test.describe('dates', () => {
+  test.use({ timezoneId: 'Pacific/Auckland' });
+
+  test('the chart, the phone and the watch face follow the visitor’s own day', async ({ page }) => {
+    // Still March 8 in UTC.
+    await page.clock.setFixedTime(new Date('2027-03-08T20:30:00Z'));
+    await page.goto('/dial/');
+    await expect(page.locator('#chart-slider')).toHaveAttribute('aria-valuetext', /^Mar 9/);
+    await expect(page.locator('.phone-dates text')).toHaveText([
+      'Tuesday, March 9',
+      /^Mar 11 9:00\sAM$/,
+      'Mar 4',
+    ]);
+    await expect(page.locator('.dial-face text')).toHaveText(['TUE', '9']);
+    await expect(page.locator('.face-hour')).toHaveAttribute('style', /^--at: 0\.7916\d*turn;$/);
+  });
+});
+
+test('scrolling lays the record ribbon and leaves a pearl for each weekly shot', async ({
+  page,
+}) => {
+  await page.goto('/dial/');
+  const strip = page.locator('.record-strip');
+  const pearls = () =>
+    strip.locator('circle').evaluateAll((all) => all.map((pearl) => pearl.r.baseVal.value > 4));
+  expect(await pearls()).toEqual([false, false, false, false]);
+  await page.locator('.dial-supporting').scrollIntoViewIfNeeded();
+  await page
+    .locator('.dial-boundary-section p')
+    .evaluate((node) => node.scrollIntoView({ block: 'start', behavior: 'instant' }));
+  await expect.poll(pearls).toEqual([true, true, true, true]);
+});
+
+for (const [path, rings] of [
+  ['/dial/', 5],
+  ['/dial/ring-styles/', 14],
+]) {
+  const frame = (page) =>
+    page
+      .locator('[data-ring] canvas:visible')
+      .first()
+      .evaluate((canvas) => canvas.toDataURL());
+
+  test(path + ' moves its rings until the visitor pauses them', async ({ page }) => {
+    await page.goto(path);
+    const button = page.locator('.ring-toggle');
+    await page.locator('[data-ring]:visible').first().scrollIntoViewIfNeeded();
+    await expect(page.locator('[data-ring] canvas:visible')).toHaveCount(rings);
+    await expect(button).toHaveAccessibleName('Pause rings');
+    const first = await frame(page);
+    await expect.poll(() => frame(page)).not.toBe(first);
+    await button.click();
+    await expect(button).toHaveAccessibleName('Play rings');
+    const paused = await frame(page);
+    await page.waitForTimeout(300);
+    expect(await frame(page)).toBe(paused);
+  });
+
+  test(path + ' shows still rings with Reduce Motion', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto(path);
+    await expect(page.locator('[data-ring] img:visible')).toHaveCount(rings);
+    await expect(page.locator('[data-ring] canvas:visible')).toHaveCount(0);
+    await expect(page.locator('.ring-toggle')).toBeHidden();
+  });
+}
 
 test('switching to Taiwan carries only the approved campaign and section', async ({ page }) => {
   await page.goto('/dial/?from=ig-week-c&ignored=private#sample');

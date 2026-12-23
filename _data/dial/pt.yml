@@ -124,10 +124,13 @@ watch:
   checklist:
     - Anel de ciclo, estado da dose e próximo lembrete de relance (grátis)
     - Registre uma dose pelo pulso com a Digital Crown (Dial Pro)
-    - "Veja de graça no mostrador quando está prevista a próxima dose. Com o Dial Pro, você vê o nível estimado no mostrador e registra a dose pelo Conjunto Inteligente."
     - No iPhone, o Pro habilita o registro em um toque pela Central de Controle, o
       Botão de Ação, a Siri ou uma Atividade ao Vivo no dia do lembrete. As ações grátis
       abrem o formulário.
+
+watch_face:
+  heading: "Veja de graça no mostrador quando está prevista a próxima dose."
+  body: "Com o Dial Pro, você vê o nível estimado no mostrador e registra a dose pelo Conjunto Inteligente."
 
 supporting:
   heading: Histórico, relatório, estoque, lembretes e importações, no mesmo lugar.

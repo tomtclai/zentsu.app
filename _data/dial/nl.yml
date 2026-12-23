@@ -125,10 +125,13 @@ watch:
   checklist:
     - Cyclusring, dosisstatus en volgende herinnering in één oogopslag (gratis)
     - Een dosis vanaf de pols vastleggen met de Digital Crown (Dial Pro)
-    - "Op de wijzerplaat zie je gratis wanneer je volgende dosis gepland staat. Met Dial Pro zie je daar ook het geschatte niveau en leg je een dosis snel vast via de slimme stapel."
     - Op iPhone maakt Pro vastleggen met één tik mogelijk vanuit Bedieningspaneel,
       de Actieknop, Siri of een Live Activity op herinneringsdag. Gratis acties openen
       het formulier.
+
+watch_face:
+  heading: "Op de wijzerplaat zie je gratis wanneer je volgende dosis gepland staat."
+  body: "Met Dial Pro zie je daar ook het geschatte niveau en leg je een dosis snel vast via de slimme stapel."
 
 supporting:
   heading: Historie, verslag, voorraad, herinneringen en import op één plek.

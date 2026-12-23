@@ -123,10 +123,13 @@ watch:
   checklist:
     - Anneau de cycle, état de la dose et prochain rappel d'un coup d'œil (gratuit)
     - Enregistrer une dose depuis le poignet avec la Digital Crown (Dial Pro)
-    - "Le cadran indique gratuitement quand ta prochaine prise est prévue. Avec Dial Pro, tu peux aussi y voir le niveau estimé et noter rapidement une prise dans Défilement intelligent."
     - Sur iPhone, Pro active l'enregistrement en un geste depuis le Centre de contrôle,
       le bouton d'action, Siri ou une Live Activity le jour du rappel. Les actions
       gratuites ouvrent le formulaire.
+
+watch_face:
+  heading: "Le cadran indique gratuitement quand ta prochaine prise est prévue."
+  body: "Avec Dial Pro, tu peux aussi y voir le niveau estimé et noter rapidement une prise dans Défilement intelligent."
 
 supporting:
   heading: Historique, rapport, inventaire, rappels et imports, au même endroit.

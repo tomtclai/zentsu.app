@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Cykelring, dosstatus och nästa påminnelse i en blick (gratis)"
     - "Registrera en dos från handleden med Digital Crown (Dial Pro)"
-    - "På urtavlan ser du gratis när det är dags för nästa dos. Med Dial Pro ser du också den uppskattade nivån på urtavlan och kan snabbt registrera en dos i den smarta traven."
     - "På iPhone ger Pro registrering med ett tryck från Kontrollcenter, åtgärdsknappen, Siri eller en Live Activity på påminnelsedagen. Gratisåtgärder öppnar registreringsformuläret."
+
+watch_face:
+  heading: "På urtavlan ser du gratis när det är dags för nästa dos."
+  body: "Med Dial Pro ser du också den uppskattade nivån på urtavlan och kan snabbt registrera en dos i den smarta traven."
 
 supporting:
   heading: "Historik, rapport, lager, påminnelser och import på ett ställe."

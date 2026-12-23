@@ -68,7 +68,7 @@ groups:
         {%- for group in page.groups -%}
         <span class="ring-group">{{ group.label }}</span>
         {%- for ring in group.rings -%} {%- capture artwork -%}
-        <picture>
+        <picture data-ring="{{ ring.image | slice: 0 | downcase }}{{ ring.image | slice: 1, 40 }}">
           <source
             media="(prefers-color-scheme: dark)"
             srcset="/assets/dial-rings/{{ ring.image }}.dark.png"
@@ -96,7 +96,7 @@ groups:
           {{ artwork }}
           <figcaption><span>{{ group.label }}</span></figcaption>
         </figure>
-        {%- endfor %} {%- endfor %}
+        {%- endfor %} {%- endfor %} {% include dial/ring-toggle.html %}
       </fieldset>
       <div class="ring-offer">
         <p>
@@ -137,5 +137,7 @@ groups:
       </aside>
     </main>
     {% include dial/film.html rings=page.youtube_id %} {% include footer.html %}
+    <script src="/dial-rings.js?v={{ site.time | date: '%s' }}" defer></script>
+    <script src="/dial-rings-pro.js?v={{ site.time | date: '%s' }}" defer></script>
   </body>
 </html>

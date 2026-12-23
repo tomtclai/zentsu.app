@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Krúžok cyklu, stav dávky a ďalšia pripomienka na prvý pohľad (zadarmo)"
     - "Záznam dávky zo zápästia s Digital Crown (Dial Pro)"
-    - "Na ciferníku bezplatne uvidíš, kedy ťa čaká ďalšia dávka. S Dial Pro sa na ciferníku zobrazí aj odhadovaná hladina a v dynamickej sade si môžeš rýchlo zaznamenať dávku."
     - "Na iPhone Dial Pro zapne záznam jedným klepnutím z Ovládacieho centra, akčného tlačidla, Siri alebo Live Activity v deň pripomienky. Vo verzii zadarmo sa otvorí formulár záznamu."
+
+watch_face:
+  heading: "Na ciferníku bezplatne uvidíš, kedy ťa čaká ďalšia dávka."
+  body: "S Dial Pro sa na ciferníku zobrazí aj odhadovaná hladina a v dynamickej sade si môžeš rýchlo zaznamenať dávku."
 
 supporting:
   heading: "História, správa, zásoby, pripomienky a import na jednom mieste."

@@ -46,6 +46,7 @@
   text-wrap: pretty;
 }
 .ring-gallery {
+  position: relative;
   min-width: 0;
   border: 0;
   grid-area: 1/2/3/3;
@@ -82,6 +83,12 @@
 }
 .ring-gallery figure picture {
   width: min(74%, 292px);
+}
+.ring-gallery .ring-toggle {
+  inset-inline-end: 12px;
+  border-color: var(--border);
+  background: none;
+  color: var(--ink);
 }
 .ring-gallery figcaption {
   font-size: 1.14rem;

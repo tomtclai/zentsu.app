@@ -32,6 +32,17 @@
   const last = mg.length - 1;
   const top = 0.9;
 
+  const DAY = 864e5;
+  const local = new Date();
+  const today = Date.UTC(local.getFullYear(), local.getMonth(), local.getDate());
+  const locale = document.documentElement.lang;
+  // A date the way the app writes it, counted from the visitor’s own today at nine.
+  const written = (days, options) =>
+    new Intl.DateTimeFormat(locale.startsWith('ar') ? 'ar-SA' : locale, {
+      timeZone: 'UTC',
+      ...options,
+    }).format(today + days * DAY + 9 * 36e5);
+
   function setupHero() {
     const svg = stage.querySelector('.ribbon-curve');
     const past = svg.querySelector('.ribbon-past');
@@ -45,7 +56,6 @@
     const slider = stage.querySelector('#chart-slider');
     const caption = stage.querySelector('figcaption span');
     const mirrored = document.documentElement.dir === 'rtl';
-    const locale = document.documentElement.lang;
     const amount = new Intl.NumberFormat(locale, {
       minimumFractionDigits: 2,
       maximumFractionDigits: 2,
@@ -57,7 +67,9 @@
       minute: '2-digit',
       timeZone: 'UTC',
     });
-    const start = Date.parse(data.start + 'Z') + data.shift * 864e5;
+    // The sample month ends today, wherever the visitor is. Its clock times stay as logged.
+    const sampled = Date.parse(data.start + 'Z');
+    const start = sampled + today - Math.floor((sampled + now * data.step * 36e5) / DAY) * DAY;
     let width = 0;
     let height = 0;
     let points = [];
@@ -171,15 +183,115 @@
       show(slider.valueAsNumber + (forward ? 24 : -24) / data.step);
     });
 
+    // The screenshot in the phone carries the day it was taken, so its dates are written again.
+    const [heading, next, hour, previous] = stage.querySelectorAll('.phone-dates tspan');
+    const short = { month: 'short', day: 'numeric' };
+    heading.textContent = written(0, { weekday: 'long', month: 'long', day: 'numeric' });
+    next.textContent = written(2, short);
+    hour.textContent = written(2, { hour: 'numeric', minute: '2-digit' }).replace(/^0/, '');
+    previous.textContent = written(-5, short);
+
     control.hidden = false;
     stage.classList.add('ready');
     if (caption.dataset.ready) {
-      caption.textContent = caption.dataset.ready;
-      stage.setAttribute('aria-label', caption.dataset.ready);
+      const date = written(-2, short).replace(/(\d)(?=\p{L})|(\p{L})(?=\d)/gu, '$& ');
+      caption.textContent = caption.dataset.ready.replace('{date}', date);
+      stage.setAttribute('aria-label', caption.textContent);
     }
     layout();
     new ResizeObserver(layout).observe(svg);
     if (!reduce.matches && scrollY < innerHeight / 2) unroll();
+  }
+
+  function setupFace() {
+    const face = document.querySelector('.dial-face svg');
+    const [weekday, day] = face.querySelectorAll('text');
+    weekday.textContent = written(0, { weekday: 'short' }).toLocaleUpperCase(locale);
+    day.textContent = written(0, { day: 'numeric' }).match(/\p{N}+/u);
+    const minutes = local.getMinutes() + local.getSeconds() / 60;
+    for (const [hand, turn] of [
+      ['.face-hour', (local.getHours() + minutes / 60) / 12],
+      ['.face-minute', minutes / 60],
+      ['.face-second', local.getSeconds() / 60],
+    ])
+      face.querySelector(hand).style.setProperty('--at', turn + 'turn');
+    face.removeAttribute('hidden');
+  }
+
+  // Repaint with the scroll while a section is near the screen, and whenever its size changes.
+  function followScroll(section, layout, paint) {
+    let queued = 0;
+    const request = () => {
+      queued ||= requestAnimationFrame(() => {
+        queued = 0;
+        paint();
+      });
+    };
+    new IntersectionObserver(
+      ([entry]) => {
+        (entry.isIntersecting ? addEventListener : removeEventListener)('scroll', request, {
+          passive: true,
+        });
+        request();
+      },
+      { rootMargin: '20%' },
+    ).observe(section);
+    new ResizeObserver(layout).observe(section);
+    reduce.addEventListener('change', layout);
+  }
+  // How far a drawing has come from entering the screen to resting at `rest` of its height.
+  function progress(svg, rest) {
+    if (reduce.matches) return 1;
+    const box = svg.getBoundingClientRect();
+    const reach = document.documentElement.scrollHeight - innerHeight;
+    const enter = box.top + scrollY - innerHeight * 0.92;
+    const finish = Math.min(box.top + box.height / 2 + scrollY - innerHeight * rest, reach);
+    return clamp((scrollY - enter) / (finish - enter), 0, 1);
+  }
+
+  // “Dial keeps the record”: the ring rolls across the page, lays the month down and leaves a pearl
+  // at each weekly shot.
+  function setupRecord() {
+    const section = document.querySelector('.dial-boundary-section');
+    const svg = section.querySelector('.record-strip');
+    const band = svg.querySelector('path');
+    const pearls = [];
+    const low = Math.min(...mg.slice(30, now));
+    let points;
+
+    for (let i = 1; i < now; i++) {
+      if (mg[i] > mg[i - 1] || mg[i + 1] <= mg[i]) continue;
+      const pearl = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      svg.append(pearl);
+      pearls.push([i, pearl]);
+    }
+    function paint() {
+      const at = Math.max(1, now * progress(svg, 0.42));
+      const whole = Math.floor(at);
+      const [x, y] = points[whole];
+      const [ahead, above] = points[Math.min(whole + 1, now)];
+      const tip = [mix(x, ahead, at - whole), mix(y, above, at - whole)];
+      const radius = mix(44, 25, at / now);
+      const center = [tip[0], tip[1] - radius];
+      band.setAttribute('d', draw(wind([...points.slice(0, whole + 1), tip], center, radius)));
+      for (const [i, pearl] of pearls)
+        pearl.setAttribute('r', 4.2 * smooth(clamp((at - i) / 14, 0, 1)));
+    }
+    function layout() {
+      const { width } = svg.getBoundingClientRect();
+      const end = width - Math.max(20, (width - 1120) / 2) - 32;
+      const swell = Math.min(30 + width / 18, 110);
+      points = mg
+        .slice(0, now + 1)
+        .map((level, i) => [mix(-20, end, i / now), 122 - Math.max(level - low, 0) * swell]);
+      for (const [i, pearl] of pearls) {
+        pearl.setAttribute('cx', points[i][0]);
+        pearl.setAttribute('cy', points[i][1]);
+      }
+      paint();
+    }
+    svg.removeAttribute('hidden');
+    followScroll(section, layout, paint);
   }
 
   // At the end of the page the strip winds back into the app icon as the visitor scrolls: the ring
@@ -195,11 +307,7 @@
     let previous = -1;
 
     function paint() {
-      const box = svg.getBoundingClientRect();
-      const reach = document.documentElement.scrollHeight - innerHeight;
-      const enter = box.top + scrollY - innerHeight * 0.92;
-      const finish = Math.min(box.top + box.height / 2 + scrollY - innerHeight * 0.46, reach);
-      const t = reduce.matches ? 1 : clamp((scrollY - enter) / (finish - enter), 0, 1);
+      const t = progress(svg, 0.46);
       if (t === previous) return;
       previous = t;
       const gather = smooth(clamp(t / 0.75, 0, 1));
@@ -225,26 +333,11 @@
       previous = -1;
       paint();
     }
-    let queued = 0;
-    const request = () => {
-      queued ||= requestAnimationFrame(() => {
-        queued = 0;
-        paint();
-      });
-    };
-    new IntersectionObserver(
-      ([entry]) => {
-        (entry.isIntersecting ? addEventListener : removeEventListener)('scroll', request, {
-          passive: true,
-        });
-        request();
-      },
-      { rootMargin: '20%' },
-    ).observe(section);
-    new ResizeObserver(layout).observe(section);
-    reduce.addEventListener('change', layout);
+    followScroll(section, layout, paint);
   }
 
   setupHero();
+  setupFace();
+  setupRecord();
   setupCloser();
 })();

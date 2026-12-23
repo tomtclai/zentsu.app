@@ -1,0 +1,75 @@
+/* Scroll moves the page’s own objects: the phones and the report slide into place and the second
+   watch comes out from behind the first. Browsers without scroll timelines show the final layout.
+   Timelines are named on the section because its media boxes clip, which hides them from view(). */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    :is(.dial-hero, .dial-logging, .dial-watch-visual, .dial-level, .dial-record article) {
+      view-timeline: --section;
+    }
+    .ribbon-phone .phone,
+    .dial-peek .phone,
+    .dial-watch,
+    .dial-watch::after,
+    .dial-level-media .phone,
+    .dial-record-media > * {
+      animation: slide-in linear both;
+      animation-timeline: --section;
+      animation-range: entry 15% cover 48%;
+    }
+    .ribbon-phone .phone {
+      animation-name: sink;
+      animation-range: exit 0% exit 100%;
+    }
+    .dial-peek .phone {
+      --from: 0 30%;
+      animation-range: entry 0% entry 100%;
+    }
+    .dial-watch-front {
+      --from: 34% 14%;
+    }
+    .dial-watch-back {
+      --from: -58% -24%;
+    }
+    [dir='rtl'] .dial-watch-front {
+      --from: -34% 14%;
+    }
+    [dir='rtl'] .dial-watch-back {
+      --from: 58% -24%;
+    }
+    .dial-watch-visual .dial-watch::after {
+      animation-name: crown;
+      animation-range: cover;
+    }
+    .dial-face .dial-watch,
+    .dial-face .dial-watch::after {
+      animation: none;
+    }
+    .dial-level-media .phone {
+      --from: 0 16%;
+    }
+    .dial-record-media > * {
+      --from: 0 34%;
+      --tilt: 0deg;
+    }
+    .dial-record-media > .dial-paper {
+      --from: 0 24%;
+      --tilt: 3deg;
+    }
+  }
+}
+@keyframes slide-in {
+  from {
+    translate: var(--from);
+    rotate: var(--tilt, 0deg);
+  }
+}
+@keyframes sink {
+  to {
+    translate: 0 34%;
+  }
+}
+@keyframes crown {
+  to {
+    background-position: 0 72px;
+  }
+}

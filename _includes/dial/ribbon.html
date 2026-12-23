@@ -22,6 +22,16 @@ dial-ribbon.js unrolls it, and lets a visitor drag the pearl.
           <img src="/assets/dial-web-today-arc-{{ page.lang }}.webp" width="1320" height="2868" alt="{{ week.chart_alt | default: copy.images.today.alt | escape }}" fetchpriority="high">
           {%- endif %}
         </picture>
+        {%- assign rows = sample.rows | default: '191 432 574' | split: ' ' %}
+        <svg class="phone-dates" viewBox="0 0 900 1956" aria-hidden="true">
+          <path d="M36 {{ rows[0] | minus: 33 }}h720v44H36z"/>
+          <path d="M412 {{ rows[1] | minus: 32 }}h430v44H412zM412 {{ rows[2] | minus: 32 }}h270v44H412z"/>
+          {%- if site.data.i18n[page.lang].dir == 'rtl' %}{% assign edges = '858 482 482' %}{% else %}{% assign edges = '42 418 418' %}{% endif %}
+          {%- assign edges = edges | split: ' ' %}
+          <text x="{{ edges[0] }}" y="{{ rows[0] }}"><tspan></tspan></text>
+          <text x="{{ edges[1] }}" y="{{ rows[1] }}"><tspan></tspan> <tspan></tspan></text>
+          <text x="{{ edges[2] }}" y="{{ rows[2] }}"><tspan></tspan></text>
+        </svg>
         <div class="island" aria-hidden="true"></div>
       </div>
     </div>
@@ -45,7 +55,7 @@ dial-ribbon.js unrolls it, and lets a visitor drag the pearl.
     <p class="ribbon-reading" aria-hidden="true"><time></time><strong></strong><span></span></p>
     <input id="chart-slider" type="range" min="0" max="{{ last }}" value="{{ now }}" step="1" aria-label="{{ week.chart_label | default: level_label }}">
   </div>
-  <script type="application/json" id="dial-curve">{"start":{{ curve.start | jsonify }},"step":{{ curve.step_hours }},"shift":{{ sample.shift_days }},"now":{{ now }},"unit":{{ sample.unit | default: 'mg' | jsonify }},"estimated":{{ level_label | jsonify }},"projected":{{ sample.projected | jsonify }},"mg":{{ curve.mg | jsonify }}}</script>
+  <script type="application/json" id="dial-curve">{"start":{{ curve.start | jsonify }},"step":{{ curve.step_hours }},"now":{{ now }},"unit":{{ sample.unit | default: 'mg' | jsonify }},"estimated":{{ level_label | jsonify }},"projected":{{ sample.projected | jsonify }},"mg":{{ curve.mg | jsonify }}}</script>
   <figcaption>
     <span{% if week %} data-ready="{{ week.sample }}"{% endif %}>{{ week.sample_initial | default: copy.level.kicker }}</span>
     {%- if week %}

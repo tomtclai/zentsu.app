@@ -12,5 +12,6 @@
 {% include css/dial/plans.css %}
 {% include css/dial/faq.css %}
 {% include css/dial/closer.css %}
+{% include css/dial/motion.css %}
 {% include css/dial/converter.css %}
 {% include css/dial/ring-styles.css %}

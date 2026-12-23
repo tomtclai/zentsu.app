@@ -123,9 +123,12 @@ watch:
   checklist:
     - Cycle ring, dose status, and next dose at a glance (free)
     - Log a dose from the wrist with the Digital Crown (Dial Pro)
-    - "The next-dose countdown is free on your watch face. Dial Pro adds a level estimate on the watch face and quick logging in the Smart Stack."
     - On iPhone, Pro enables one-tap logging from Control Center, the Action Button,
       Siri, or a reminder-day Live Activity. Free actions open the log form.
+
+watch_face:
+  heading: "The next-dose countdown is free on your watch face."
+  body: "Dial Pro adds a level estimate on the watch face and quick logging in the Smart Stack."
 
 supporting:
   heading: Keep the rest of the record together.

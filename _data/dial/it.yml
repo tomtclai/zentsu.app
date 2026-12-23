@@ -125,10 +125,13 @@ watch:
   checklist:
     - Anello di ciclo, stato della dose e prossimo promemoria a colpo d'occhio (gratis)
     - Registra una dose dal polso con la Digital Crown (Dial Pro)
-    - "Sul quadrante puoi vedere gratis quando è prevista la prossima dose. Con Dial Pro puoi anche vedere il livello stimato sul quadrante e registrare una dose rapidamente dalla raccolta smart."
     - Su iPhone, Pro abilita la registrazione con un tocco da Centro di Controllo,
       pulsante Azione, Siri o una Live Activity nel giorno del promemoria. Le
       azioni gratuite aprono il modulo.
+
+watch_face:
+  heading: "Sul quadrante puoi vedere gratis quando è prevista la prossima dose."
+  body: "Con Dial Pro puoi anche vedere il livello stimato sul quadrante e registrare una dose rapidamente dalla raccolta smart."
 
 supporting:
   heading: Cronologia, riepilogo, scorte, promemoria e importazioni, in un unico posto.

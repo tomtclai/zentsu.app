@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Cincin siklus, status dosis, dan pengingat berikutnya sekilas (gratis)"
     - "Catat dosis dari pergelangan tangan dengan Digital Crown (Dial Pro)"
-    - "Anda bisa melihat jadwal dosis berikutnya di tampilan jam secara gratis. Dengan Dial Pro, Anda juga bisa melihat perkiraan kadar obat di tampilan jam dan mencatat dosis dengan cepat lewat Smart Stack."
     - "Di iPhone, Pro mengaktifkan pencatatan satu ketuk dari Pusat Kontrol, tombol aksi, Siri, atau Live Activity pada hari pengingat. Tindakan gratis membuka formulir."
+
+watch_face:
+  heading: "Anda bisa melihat jadwal dosis berikutnya di tampilan jam secara gratis."
+  body: "Dengan Dial Pro, Anda juga bisa melihat perkiraan kadar obat di tampilan jam dan mencatat dosis dengan cepat lewat Smart Stack."
 
 supporting:
   heading: "Riwayat, laporan, stok, pengingat, dan impor di satu tempat."

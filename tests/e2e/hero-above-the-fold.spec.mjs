@@ -310,6 +310,7 @@ if (existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')) 
 }
 
 test('the German page has a localized chart, screen and hero actions', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2027, 2, 9, 8));
   const dial = new DialPage(page);
   await dial.goto('de');
   await expect(page.locator('.dial-hero #dial-title')).toHaveText(
@@ -326,6 +327,6 @@ test('the German page has a localized chart, screen and hero actions', async ({ 
   );
   await expect(page.locator('#chart-slider')).toHaveAttribute(
     'aria-valuetext',
-    /^15\. Nov\..*0,60 mg, Geschätzter Spiegel$/,
+    /^9\. März.*0,60 mg, Geschätzter Spiegel$/,
   );
 });

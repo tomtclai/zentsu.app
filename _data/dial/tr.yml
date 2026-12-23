@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Döngü halkası, doz durumu ve sonraki anımsatıcı bir bakışta (ücretsiz)"
     - "Digital Crown ile bilekten doz kaydı (Dial Pro)"
-    - "Sonraki dozun ne zamana planlandığını kadranda ücretsiz görebilirsiniz. Dial Pro ile kadranda tahmini ilaç düzeyini de görebilir ve Akıllı Gruplama’dan hızlıca doz kaydedebilirsiniz."
     - "iPhone'da Dial Pro; Denetim Merkezi, eylem düğmesi, Siri veya anımsatıcı günü Live Activity'den tek dokunuşla kaydı açar. Ücretsiz eylemler formu açar."
+
+watch_face:
+  heading: "Sonraki dozun ne zamana planlandığını kadranda ücretsiz görebilirsiniz."
+  body: "Dial Pro ile kadranda tahmini ilaç düzeyini de görebilir ve Akıllı Gruplama’dan hızlıca doz kaydedebilirsiniz."
 
 supporting:
   heading: "Geçmiş, rapor, stok, anımsatıcılar ve içe aktarma aynı yerde."

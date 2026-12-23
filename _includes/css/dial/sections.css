@@ -135,9 +135,9 @@
   inset: 0;
   object-fit: cover;
 }
-.loop-toggle {
+.loop-toggle,
+.ring-toggle {
   position: absolute;
-  bottom: 20px;
   inset-inline-end: 20px;
   display: grid;
   place-items: center;
@@ -149,15 +149,18 @@
   color: #fff;
   cursor: pointer;
 }
-.loop-toggle[hidden],
-.loop-toggle .stop,
-.loop-toggle.playing .start {
+.loop-toggle {
+  bottom: 20px;
+}
+:is(.loop-toggle, .ring-toggle)[hidden],
+:is(.loop-toggle, .ring-toggle) .stop,
+:is(.loop-toggle, .ring-toggle).playing .start {
   display: none;
 }
-.loop-toggle.playing .stop {
+:is(.loop-toggle, .ring-toggle).playing .stop {
   display: block;
 }
-.loop-toggle:focus-visible {
+:is(.loop-toggle, .ring-toggle):focus-visible {
   outline: 3px solid var(--pearl);
 }
 @media (min-width: 961px) {
@@ -190,9 +193,30 @@
   letter-spacing: -0.045em;
   line-height: 0.99;
 }
+.record-strip {
+  display: block;
+  width: 100%;
+  height: 130px;
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+:is(.record-strip, .dial-face svg)[hidden] {
+  display: none;
+}
+[dir='rtl'] .record-strip {
+  scale: -1 1;
+}
+.record-strip path {
+  fill: none;
+  stroke-width: 13px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.record-strip circle {
+  fill: var(--pearl);
+}
 .dial-landing .dial-boundary-section p {
   max-width: 44em;
-  margin-top: clamp(1.75rem, 4vw, 3.25rem);
+  margin-top: clamp(1.25rem, 3vw, 2.25rem);
   margin-inline-start: auto;
 }
 
@@ -276,6 +300,7 @@
 }
 
 .dial-landing .dial-rings-band {
+  position: relative;
   padding-block: 0;
   background: var(--aubergine-deep);
 }
@@ -296,6 +321,31 @@
   display: block;
   width: 100%;
   height: auto;
+}
+.dial-ring-samples > span,
+.ring-gallery picture {
+  position: relative;
+}
+[data-ring] canvas {
+  position: absolute;
+  inset: 0;
+  display: none;
+  width: 100%;
+  height: 100%;
+}
+.dial-ring-samples canvas {
+  inset: -6%;
+  width: 112%;
+  height: 112%;
+}
+.live canvas {
+  display: block;
+}
+.live img {
+  opacity: 0;
+}
+.ring-toggle {
+  top: 12px;
 }
 .dial-ring-text {
   display: flex;

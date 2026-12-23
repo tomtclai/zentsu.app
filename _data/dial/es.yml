@@ -126,10 +126,13 @@ watch:
   checklist:
     - Anillo de ciclo, estado de la dosis y próximo recordatorio de un vistazo (gratis)
     - Registra una dosis desde la muñeca con la Digital Crown (Dial Pro)
-    - "Consulta gratis cuándo toca tu próxima dosis en la carátula del reloj. Con Dial Pro puedes ver el nivel estimado en la carátula y registrar la dosis desde la pila inteligente."
     - En el iPhone, Pro habilita el registro en un toque desde el Centro de Control, el
       botón de acción, Siri o una Live Activity el día del recordatorio. Las acciones
       gratuitas abren el formulario de registro.
+
+watch_face:
+  heading: "Consulta gratis cuándo toca tu próxima dosis en la carátula del reloj."
+  body: "Con Dial Pro puedes ver el nivel estimado en la carátula y registrar la dosis desde la pila inteligente."
 
 supporting:
   heading: Historial, informe, inventario, recordatorios e importaciones, en un solo sitio.

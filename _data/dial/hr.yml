@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Prsten ciklusa, stanje doze i sljedeći podsjetnik na prvi pogled (besplatno)"
     - "Unos doze sa zapešća Digital Crownom (Dial Pro)"
-    - "Na brojčaniku besplatno vidiš kad je predviđena sljedeća doza. Uz Dial Pro na brojčaniku vidiš i procijenjenu razinu, a u Pametnom stogu možeš brzo zabilježiti dozu."
     - "Na iPhoneu Dial Pro omogućuje unos jednim dodirom iz Kontrolnog centra, tipke za radnju, Siri ili Live Activity na dan podsjetnika. Besplatne radnje otvaraju obrazac."
+
+watch_face:
+  heading: "Na brojčaniku besplatno vidiš kad je predviđena sljedeća doza."
+  body: "Uz Dial Pro na brojčaniku vidiš i procijenjenu razinu, a u Pametnom stogu možeš brzo zabilježiti dozu."
 
 supporting:
   heading: "Povijest, izvješće, zalihe, podsjetnici i uvoz na jednom mjestu."

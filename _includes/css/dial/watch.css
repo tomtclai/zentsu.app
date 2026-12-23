@@ -1,4 +1,4 @@
-.dial-landing .dial-watch-band {
+.dial-landing :is(.dial-watch-band, .dial-face-band) {
   --ink: #fff;
   --body-text: var(--on-dark-soft);
   --border: #ffffff2b;
@@ -6,7 +6,10 @@
   background: var(--aubergine);
   color: var(--on-dark);
 }
-.dial-watch-band .dial-wrap {
+.dial-landing .dial-face-band {
+  background: var(--aubergine-deep);
+}
+:is(.dial-watch-band, .dial-face-band) .dial-wrap {
   display: grid;
   align-items: center;
   gap: 3.5rem clamp(2rem, 6vw, 5.5rem);
@@ -51,8 +54,89 @@
   width: 104%;
   margin: 42% 0 0 -8%;
 }
-.dial-watch-band .dial-wrap {
+:is(.dial-watch-band, .dial-face-band) .dial-wrap {
   isolation: isolate;
+}
+.dial-face {
+  justify-self: center;
+  width: min(72%, 330px);
+}
+/* The clock and date run over a real capture, so the face shows the visitor’s own time. */
+.dial-face .dial-watch {
+  display: grid;
+}
+.dial-face .dial-watch > * {
+  grid-area: 1 / 1;
+}
+.dial-face svg {
+  font-family:
+    ui-rounded,
+    -apple-system,
+    system-ui,
+    sans-serif;
+  text-anchor: middle;
+}
+.face-date {
+  fill: #191919;
+}
+.face-weekday {
+  fill: #ff4245;
+  font-size: 21px;
+  font-weight: 500;
+}
+.face-day {
+  fill: #fff;
+  font-size: 44px;
+  font-weight: 500;
+}
+.face-dial {
+  fill: #2e2e2e;
+}
+:is(.face-minutes, .face-hours) {
+  fill: none;
+  stroke: #7c7c7c;
+  stroke-width: 10;
+  stroke-dasharray: 0.18 0.82;
+  stroke-dashoffset: 0.09;
+}
+.face-hours {
+  stroke: #e5e5e5;
+  stroke-width: 21;
+  stroke-dasharray: 0.058 0.942;
+  stroke-dashoffset: 0.029;
+}
+:is(.face-hour, .face-minute, .face-second) {
+  transform-origin: 267px 137px;
+  fill: none;
+  stroke: #ededed;
+  stroke-width: 10;
+  stroke-linecap: round;
+  rotate: var(--at);
+}
+.face-second {
+  stroke: #f08d2c;
+  stroke-width: 1.8;
+}
+.face-pin {
+  fill: #2e2e2e;
+  stroke: #f08d2c;
+  stroke-width: 3;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.face-hour, .face-minute, .face-second) {
+    animation: face-turn 60s linear infinite;
+  }
+  .face-minute {
+    animation-duration: 3600s;
+  }
+  .face-hour {
+    animation-duration: 43200s;
+  }
+}
+@keyframes face-turn {
+  to {
+    rotate: calc(var(--at) + 1turn);
+  }
 }
 .dial-watch-actions {
   display: flex;
@@ -64,6 +148,9 @@
 @media (min-width: 761px) {
   .dial-watch-band .dial-wrap {
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  }
+  .dial-face-band .dial-wrap {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
   }
 }
 @media (max-width: 760px) {

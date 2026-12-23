@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Anell de cicle, estat de la dosi i proper recordatori d’un cop d’ull (gratuït)"
     - "Registra una dosi des del canell amb la Digital Crown (Dial Pro)"
-    - "Pots consultar de franc a l’esfera quan et toca la dosi següent. Amb Dial Pro també hi veus el nivell estimat i pots registrar la dosi ràpidament des de la pila intel·ligent."
     - "A l’iPhone, Pro permet el registre amb un toc des del Centre de control, el botó d’acció, Siri o una Live Activity el dia del recordatori. Les accions gratuïtes obren el formulari."
+
+watch_face:
+  heading: "Pots consultar de franc a l’esfera quan et toca la dosi següent."
+  body: "Amb Dial Pro també hi veus el nivell estimat i pots registrar la dosi ràpidament des de la pila intel·ligent."
 
 supporting:
   heading: "Historial, informe, inventari, recordatoris i importacions, en un sol lloc."

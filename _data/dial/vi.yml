@@ -104,8 +104,11 @@ watch:
   checklist:
     - "Vòng chu kỳ, trạng thái liều và lời nhắc tiếp theo, nhìn thoáng qua (miễn phí)"
     - "Ghi liều từ cổ tay bằng Digital Crown (Dial Pro)"
-    - "Bạn có thể xem miễn phí lịch dùng liều tiếp theo trên mặt đồng hồ. Với Dial Pro, bạn còn xem được mức thuốc ước tính trên mặt đồng hồ và ghi nhanh liều dùng từ Ngăn xếp thông minh."
     - "Trên iPhone, Dial Pro cho phép ghi một chạm từ Trung tâm điều khiển, nút tác vụ, Siri hoặc Live Activity trong ngày lời nhắc. Bản miễn phí mở biểu mẫu ghi."
+
+watch_face:
+  heading: "Bạn có thể xem miễn phí lịch dùng liều tiếp theo trên mặt đồng hồ."
+  body: "Với Dial Pro, bạn còn xem được mức thuốc ước tính trên mặt đồng hồ và ghi nhanh liều dùng từ Ngăn xếp thông minh."
 
 supporting:
   heading: "Lịch sử, báo cáo, tồn kho, lời nhắc và nhập, cùng một chỗ."

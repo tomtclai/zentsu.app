@@ -1,9 +1,10 @@
       <section class="dial-rings-band">
         <a class="dial-wrap dial-ring-preview" href="/dial/ring-styles/" aria-labelledby="ring-preview-link" aria-describedby="ring-preview-copy">
           <span class="dial-ring-samples" aria-hidden="true">
-            {%- assign rings = "seven-day-wedges,radial-dot-matrix,liquid-ribbon,harmonic-halo,liquid-reservoir" | split: "," -%}
+            {%- assign rings = "kineticWedges seven-day-wedges,radialDotMatrix radial-dot-matrix,liquidRibbon liquid-ribbon,harmonicHalo harmonic-halo,liquidReservoir liquid-reservoir" | split: "," -%}
             {%- for ring in rings -%}
-            <img src="/assets/dial-rings/free/{{ ring }}.webp" alt="" width="240" height="240" loading="lazy">
+            {%- assign names = ring | split: " " -%}
+            <span data-ring="{{ names[0] }}"><img src="/assets/dial-rings/free/{{ names[1] }}.webp" alt="" width="240" height="240" loading="lazy"></span>
             {%- endfor -%}
           </span>
           <span class="dial-ring-text">
@@ -11,4 +12,5 @@
             <span id="ring-preview-link">Preview free and Pro countdown rings</span>
           </span>
         </a>
+        {% include dial/ring-toggle.html %}
       </section>
