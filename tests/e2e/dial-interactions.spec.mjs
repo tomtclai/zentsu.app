@@ -85,6 +85,20 @@ for (const locale of ['en', 'ar'])
     expect(crossed.heights).toBe(1);
   });
 
+test('a laptop shows the whole reading without scrolling', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'Laptop first screen');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  for (const [width, height] of [
+    [1280, 800],
+    [1366, 768],
+    [1440, 789],
+  ]) {
+    await page.setViewportSize({ width, height });
+    await new DialPage(page).goto();
+    await expect(page.locator('.ribbon-reading')).toBeInViewport({ ratio: 1 });
+  }
+});
+
 test('the sample chart scrubs, projects and resets to the current estimate', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await new DialPage(page).goto();

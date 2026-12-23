@@ -62,6 +62,7 @@
     let height = 0;
     let points = [];
     let floor = 0;
+    let edge = 0;
     let frame = 0;
 
     function show(index) {
@@ -77,9 +78,11 @@
       date.textContent = when;
       value.textContent = text;
       kind.textContent = label;
-      // The reading slides along one line below the whole curve.
+      // The reading slides along one line below the logged month and stops where the
+      // projected pearl would sink into it.
       const half = reading.offsetWidth / 2 + 12;
-      reading.style.translate = clamp(left, half, width - half) + 'px ' + floor + 'px';
+      const under = clamp(x, half, edge - half);
+      reading.style.translate = (mirrored ? width - under : under) + 'px ' + floor + 'px';
     }
     function paint(laid) {
       const strip = points.slice(0, Math.floor(laid) + 1);
@@ -102,7 +105,8 @@
       if (box.width === width && box.height === height) return;
       ({ width, height } = box);
       points = mg.map((level, i) => [(i / last) * width, height * (1 - level / top)]);
-      floor = Math.max(...points.map(([, y]) => y)) - 10;
+      floor = Math.max(...points.slice(0, now + 1).map(([, y]) => y)) - 10;
+      edge = points.find(([, y]) => y > floor + 12)?.[0] ?? width;
       svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
       shade(gradient, points[0], [points[now][0], points[0][1]]);
       settle();

@@ -18,7 +18,7 @@
   z-index: 3;
   width: min(100% - 3rem, 1312px);
   margin-inline: auto;
-  padding-block: clamp(1.5rem, 4.6svh, 4rem) 0.75rem;
+  padding-block: clamp(1.5rem, 4svh, 4rem) 0.75rem;
   pointer-events: none;
 }
 .hero-copy > * {
@@ -46,7 +46,7 @@
   text-wrap: balance;
 }
 .dial-landing:is(:lang(en), :lang(zh-hant)) .hero-copy h1 {
-  font-size: clamp(2.9rem, min(7.5vw, 13svh), 8rem);
+  font-size: clamp(2.9rem, min(7.5vw, 20svh - 4.3rem), 8rem);
 }
 .dial-landing:lang(zh-hant) .hero-copy h1 {
   font-size: clamp(2.6rem, min(6.2vw, 11svh), 6.5rem);
@@ -182,7 +182,7 @@
 }
 .ribbon-control:has(input:focus-visible) .ribbon-pearl {
   outline: 3px solid var(--on-dark);
-  outline-offset: 4px;
+  outline-offset: 2px;
 }
 .dial-landing .ribbon-reading {
   position: absolute;
@@ -211,8 +211,7 @@
   gap: 0.35rem;
   width: min(100% - 2 * var(--edge), 1312px);
   margin-inline: auto;
-  /* The lowest readings hang into this space. */
-  padding-block: 3.5rem 1.4rem;
+  padding-block: 1.5rem 1.4rem;
   color: var(--on-dark-soft);
   font-size: 0.95rem;
   line-height: 1.4;
