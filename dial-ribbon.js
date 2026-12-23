@@ -61,6 +61,7 @@
     let width = 0;
     let height = 0;
     let points = [];
+    let floor = 0;
     let frame = 0;
 
     function show(index) {
@@ -76,16 +77,9 @@
       date.textContent = when;
       value.textContent = text;
       kind.textContent = label;
-      // The reading stays under the curve: left of the pearl on the way down, right on the way up.
-      const slope = mg[Math.min(index + 6, last)] - mg[Math.max(index - 6, 0)];
-      const lean = clamp(slope * 8, -1, 1) * (mirrored ? -1 : 1);
+      // The reading slides along one line below the whole curve.
       const half = reading.offsetWidth / 2 + 12;
-      const under = clamp(left + lean * half * 0.6, half, width - half);
-      // On a steep rise the curve dips beside the pearl, so the reading clears its lowest point there.
-      const center = mirrored ? width - under : under;
-      const above = points.filter(([px]) => Math.abs(px - center) <= half);
-      const floor = Math.max(y, ...above.map(([, py]) => py - 10));
-      reading.style.translate = under + 'px ' + floor + 'px';
+      reading.style.translate = clamp(left, half, width - half) + 'px ' + floor + 'px';
     }
     function paint(laid) {
       const strip = points.slice(0, Math.floor(laid) + 1);
@@ -108,6 +102,7 @@
       if (box.width === width && box.height === height) return;
       ({ width, height } = box);
       points = mg.map((level, i) => [(i / last) * width, height * (1 - level / top)]);
+      floor = Math.max(...points.map(([, y]) => y)) - 10;
       svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
       shade(gradient, points[0], [points[now][0], points[0][1]]);
       settle();
