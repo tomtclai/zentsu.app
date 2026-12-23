@@ -76,10 +76,16 @@
     let floor = 0;
     let edge = 0;
     let frame = 0;
+    // The pearl rests at the time the visitor picked, today at first. `goal` is where it is heading.
+    let picked = now;
+    let goal = now;
+    let shown = now;
 
-    function show(index) {
-      index = clamp(Math.round(index), 0, last);
-      const [x, y] = points[index];
+    function show(at) {
+      shown = clamp(at, 0, last);
+      const index = Math.round(shown);
+      const whole = Math.min(Math.floor(shown), last - 1);
+      const [x, y] = points[whole].map((from, i) => mix(from, points[whole + 1][i], shown - whole));
       const left = mirrored ? width - x : x;
       const label = index > now ? data.projected : data.estimated;
       const text = amount.format(mg[index]) + ' ' + data.unit;
@@ -110,7 +116,22 @@
       stage.classList.remove('rolled', 'laying');
       past.setAttribute('d', draw(points.slice(0, now + 1)));
       paint(last);
-      show(slider.valueAsNumber);
+      show(goal);
+    }
+    function pick(index) {
+      picked = goal = clamp(Math.round(index), 0, last);
+      settle();
+    }
+    // Roll the pearl along the curve.
+    function glide(index) {
+      cancelAnimationFrame(frame);
+      goal = index;
+      const tick = () => {
+        if (reduce.matches || Math.abs(goal - shown) < 0.1) return show(goal);
+        show(mix(shown, goal, 0.3));
+        frame = requestAnimationFrame(tick);
+      };
+      tick();
     }
     function layout() {
       const box = svg.getBoundingClientRect();
@@ -147,40 +168,80 @@
       frame = requestAnimationFrame(tick);
     }
 
+    // Hovering moves the pearl, leaving brings it back and a click or a drag keeps it. A finger has to
+    // tap or drag sideways, so swiping down the page past the chart leaves the pearl alone.
     // On iOS a tap on a range track can focus the input without moving it, so every pointer uses
     // the chart's own coordinates. Keys keep the native range behavior.
     let active = null;
-    const follow = (event) => {
+    let touch = null;
+    const under = (event) => {
       const box = svg.getBoundingClientRect();
-      const x = (event.clientX - box.left) / box.width;
-      settle();
-      show((mirrored ? 1 - x : x) * last);
+      const x = clamp((event.clientX - box.left) / box.width, 0, 1);
+      return (mirrored ? 1 - x : x) * last;
     };
-    slider.addEventListener('pointerdown', (event) => {
-      if (!event.isPrimary || event.button !== 0) return;
-      event.preventDefault();
+    const grab = (event) => {
+      touch = null;
       active = event.pointerId;
       slider.focus({ preventScroll: true });
       slider.setPointerCapture(event.pointerId);
-      follow(event);
+      pick(under(event));
+    };
+    // Browsers also report a pointer that rests while the page scrolls beneath it.
+    let resting = true;
+    let place;
+    let scrolled = -Infinity;
+    addEventListener('scroll', () => (scrolled = performance.now()), { passive: true });
+    addEventListener(
+      'pointermove',
+      (event) => {
+        const spot = event.screenX + ' ' + event.screenY;
+        resting = spot === (place ?? spot) || performance.now() - scrolled < 200;
+        place = spot;
+      },
+      { capture: true, passive: true },
+    );
+    slider.addEventListener('pointerdown', (event) => {
+      if (!event.isPrimary || event.button !== 0) return;
+      event.preventDefault();
+      if (event.pointerType === 'touch') touch = [event.clientX, event.clientY];
+      else grab(event);
     });
     slider.addEventListener('pointermove', (event) => {
-      if (active === event.pointerId) follow(event);
+      if (active === event.pointerId) return pick(under(event));
+      if (event.pointerType !== 'touch') {
+        if (!resting && !stage.classList.contains('laying')) glide(under(event));
+        return;
+      }
+      if (!touch || !event.isPrimary) return;
+      const across = Math.abs(event.clientX - touch[0]);
+      if (across > 8 && across > Math.abs(event.clientY - touch[1])) grab(event);
     });
-    for (const type of ['pointerup', 'pointercancel'])
-      slider.addEventListener(type, () => (active = null));
+    slider.addEventListener('pointerup', (event) => {
+      if (touch && event.isPrimary) grab(event);
+      active = null;
+    });
+    slider.addEventListener('pointercancel', () => (active = touch = null));
+    slider.addEventListener('pointerleave', () => {
+      if (active === null && goal !== picked) glide(picked);
+    });
+    // Chrome’s own slider jumps to a finger as soon as it lands, even when the finger then scrolls.
+    let finger = false;
+    for (const type of ['touchstart', 'touchend', 'touchcancel'])
+      slider.addEventListener(type, (event) => (finger = event.touches.length > 0), {
+        passive: true,
+      });
     slider.addEventListener('input', () => {
-      settle();
-      show(slider.valueAsNumber);
+      if (finger) slider.value = String(goal);
+      else pick(slider.valueAsNumber);
     });
     slider.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') return show(now);
+      if (event.key === 'Escape') return pick(now);
       const day = event.shiftKey && ['ArrowLeft', 'ArrowRight'].includes(event.key);
       if (!day && !['PageUp', 'PageDown'].includes(event.key)) return;
       event.preventDefault();
       const forward =
         event.key === 'PageUp' || event.key === (mirrored ? 'ArrowLeft' : 'ArrowRight');
-      show(slider.valueAsNumber + (forward ? 24 : -24) / data.step);
+      pick(slider.valueAsNumber + (forward ? 24 : -24) / data.step);
     });
 
     // The screenshot in the phone carries the day it was taken, so its dates are written again.
@@ -218,82 +279,6 @@
     face.removeAttribute('hidden');
   }
 
-  // Repaint with the scroll while a section is near the screen, and whenever its size changes.
-  function followScroll(section, layout, paint) {
-    let queued = 0;
-    const request = () => {
-      queued ||= requestAnimationFrame(() => {
-        queued = 0;
-        paint();
-      });
-    };
-    new IntersectionObserver(
-      ([entry]) => {
-        (entry.isIntersecting ? addEventListener : removeEventListener)('scroll', request, {
-          passive: true,
-        });
-        request();
-      },
-      { rootMargin: '20%' },
-    ).observe(section);
-    new ResizeObserver(layout).observe(section);
-    reduce.addEventListener('change', layout);
-  }
-  // How far a drawing has come from entering the screen to resting at `rest` of its height.
-  function progress(svg, rest) {
-    if (reduce.matches) return 1;
-    const box = svg.getBoundingClientRect();
-    const reach = document.documentElement.scrollHeight - innerHeight;
-    const enter = box.top + scrollY - innerHeight * 0.92;
-    const finish = Math.min(box.top + box.height / 2 + scrollY - innerHeight * rest, reach);
-    return clamp((scrollY - enter) / (finish - enter), 0, 1);
-  }
-
-  // “Dial keeps the record”: the ring rolls across the page, lays the month down and leaves a pearl
-  // at each weekly shot.
-  function setupRecord() {
-    const section = document.querySelector('.dial-boundary-section');
-    const svg = section.querySelector('.record-strip');
-    const band = svg.querySelector('path');
-    const pearls = [];
-    const low = Math.min(...mg.slice(30, now));
-    let points;
-
-    for (let i = 1; i < now; i++) {
-      if (mg[i] > mg[i - 1] || mg[i + 1] <= mg[i]) continue;
-      const pearl = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      svg.append(pearl);
-      pearls.push([i, pearl]);
-    }
-    function paint() {
-      const at = Math.max(1, now * progress(svg, 0.42));
-      const whole = Math.floor(at);
-      const [x, y] = points[whole];
-      const [ahead, above] = points[Math.min(whole + 1, now)];
-      const tip = [mix(x, ahead, at - whole), mix(y, above, at - whole)];
-      const radius = mix(44, 25, at / now);
-      const center = [tip[0], tip[1] - radius];
-      band.setAttribute('d', draw(wind([...points.slice(0, whole + 1), tip], center, radius)));
-      for (const [i, pearl] of pearls)
-        pearl.setAttribute('r', 4.2 * smooth(clamp((at - i) / 14, 0, 1)));
-    }
-    function layout() {
-      const { width } = svg.getBoundingClientRect();
-      const end = width - Math.max(20, (width - 1120) / 2) - 32;
-      const swell = Math.min(30 + width / 18, 110);
-      points = mg
-        .slice(0, now + 1)
-        .map((level, i) => [mix(-20, end, i / now), 122 - Math.max(level - low, 0) * swell]);
-      for (const [i, pearl] of pearls) {
-        pearl.setAttribute('cx', points[i][0]);
-        pearl.setAttribute('cy', points[i][1]);
-      }
-      paint();
-    }
-    svg.removeAttribute('hidden');
-    followScroll(section, layout, paint);
-  }
-
   // At the end of the page the strip winds back into the app icon as the visitor scrolls: the ring
   // rolls to the middle, gathers the strip, then turns its gap to the top right for the pearl.
   function setupCloser() {
@@ -307,7 +292,11 @@
     let previous = -1;
 
     function paint() {
-      const t = progress(svg, 0.46);
+      const box = svg.getBoundingClientRect();
+      const reach = document.documentElement.scrollHeight - innerHeight;
+      const enter = box.top + scrollY - innerHeight * 0.92;
+      const finish = Math.min(box.top + box.height / 2 + scrollY - innerHeight * 0.46, reach);
+      const t = reduce.matches ? 1 : clamp((scrollY - enter) / (finish - enter), 0, 1);
       if (t === previous) return;
       previous = t;
       const gather = smooth(clamp(t / 0.75, 0, 1));
@@ -333,11 +322,27 @@
       previous = -1;
       paint();
     }
-    followScroll(section, layout, paint);
+    let queued = 0;
+    const request = () => {
+      queued ||= requestAnimationFrame(() => {
+        queued = 0;
+        paint();
+      });
+    };
+    new IntersectionObserver(
+      ([entry]) => {
+        (entry.isIntersecting ? addEventListener : removeEventListener)('scroll', request, {
+          passive: true,
+        });
+        request();
+      },
+      { rootMargin: '20%' },
+    ).observe(section);
+    new ResizeObserver(layout).observe(section);
+    reduce.addEventListener('change', layout);
   }
 
   setupHero();
   setupFace();
-  setupRecord();
   setupCloser();
 })();

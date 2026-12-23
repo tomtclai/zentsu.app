@@ -3,10 +3,9 @@
    Timelines are named on the section because its media boxes clip, which hides them from view(). */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    :is(.dial-hero, .dial-logging, .dial-watch-visual, .dial-level, .dial-record article) {
+    :is(.dial-logging, .dial-watch-visual, .dial-level, .dial-record article) {
       view-timeline: --section;
     }
-    .ribbon-phone .phone,
     .dial-peek .phone,
     .dial-watch,
     .dial-watch::after,
@@ -15,10 +14,6 @@
       animation: slide-in linear both;
       animation-timeline: --section;
       animation-range: entry 15% cover 48%;
-    }
-    .ribbon-phone .phone {
-      animation-name: sink;
-      animation-range: exit 0% exit 100%;
     }
     .dial-peek .phone {
       --from: 0 30%;
@@ -61,11 +56,6 @@
   from {
     translate: var(--from);
     rotate: var(--tilt, 0deg);
-  }
-}
-@keyframes sink {
-  to {
-    translate: 0 34%;
   }
 }
 @keyframes crown {

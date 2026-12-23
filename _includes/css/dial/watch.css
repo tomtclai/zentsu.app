@@ -76,6 +76,9 @@
     sans-serif;
   text-anchor: middle;
 }
+.dial-face svg[hidden] {
+  display: none;
+}
 .face-date {
   fill: #191919;
 }

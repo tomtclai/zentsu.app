@@ -165,19 +165,97 @@ test.describe('dates', () => {
   });
 });
 
-test('scrolling lays the record ribbon and leaves a pearl for each weekly shot', async ({
-  page,
-}) => {
-  await page.goto('/dial/');
-  const strip = page.locator('.record-strip');
-  const pearls = () =>
-    strip.locator('circle').evaluateAll((all) => all.map((pearl) => pearl.r.baseVal.value > 4));
-  expect(await pearls()).toEqual([false, false, false, false]);
-  await page.locator('.dial-supporting').scrollIntoViewIfNeeded();
-  await page
-    .locator('.dial-boundary-section p')
-    .evaluate((node) => node.scrollIntoView({ block: 'start', behavior: 'instant' }));
-  await expect.poll(pearls).toEqual([true, true, true, true]);
+for (const path of ['/dial/', '/ar/dial/']) {
+  test(path + ' moves the pearl on hover, not on scroll', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'A phone has no hover');
+    await page.goto(path);
+    const slider = page.locator('#chart-slider');
+    const value = async () => Number(await slider.inputValue());
+    await expect(page.locator('#sample')).not.toHaveClass(/laying/);
+    const today = await value();
+    const box = await slider.boundingBox();
+    const spot = (share) => [box.x + box.width * share, box.y + box.height / 2];
+    const from = path === '/dial/' ? (share) => share : (share) => 1 - share;
+
+    await page.mouse.move(640, 10);
+    await page.mouse.move(...spot(from(0.2)));
+    await expect.poll(value).toBeLessThan(80);
+    await page.mouse.move(640, 10, { steps: 3 });
+    await expect.poll(value).toBe(today);
+    // The chart scrolls under a mouse that a hand keeps nudging.
+    await page.mouse.move(640, box.y - 40);
+    for (let n = 1; n <= 10; n++) {
+      await page.mouse.wheel(0, 12);
+      await page.mouse.move(640 + (n % 2), box.y - 40);
+      expect(await value()).toBe(today);
+    }
+    await expect.poll(() => page.evaluate(() => scrollY)).toBe(120);
+    await page.waitForTimeout(400);
+    expect(await value()).toBe(today);
+    await page.mouse.wheel(0, -120);
+    await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
+    await page.waitForTimeout(250);
+
+    // A click keeps the reading after the pointer leaves.
+    await page.mouse.move(...spot(from(0.5)), { steps: 3 });
+    await page.mouse.down();
+    await page.mouse.up();
+    const kept = await value();
+    expect(kept).toBeLessThan(today);
+    await page.mouse.move(...spot(from(0.3)), { steps: 3 });
+    await expect.poll(value).toBeLessThan(kept - 20);
+    await page.mouse.move(640, 10, { steps: 3 });
+    await expect.poll(value).toBe(kept);
+  });
+}
+
+test.describe('touch', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
+
+  test('a finger moves the pearl sideways and scrolls past it', async ({ page, browserName }) => {
+    test.skip(browserName !== 'chromium', 'Only Chromium can send real touches');
+    await page.goto('/dial/');
+    const slider = page.locator('#chart-slider');
+    const today = await slider.inputValue();
+    await expect(page.locator('#sample')).not.toHaveClass(/laying/);
+    const client = await page.context().newCDPSession(page);
+    const touch = (type, ...touchPoints) =>
+      client.send('Input.dispatchTouchEvent', { type, touchPoints });
+    const land = async () => {
+      await slider.evaluate((node) =>
+        node.scrollIntoView({ block: 'center', behavior: 'instant' }),
+      );
+      const box = await slider.boundingBox();
+      const start = { x: box.x + box.width * 0.3, y: box.y + box.height / 2 };
+      await touch('touchStart', start);
+      return start;
+    };
+
+    for (const drift of [0, 0.5, 0.9]) {
+      const { x, y } = await land();
+      const before = await page.evaluate(() => scrollY);
+      for (let n = 1; n <= 12; n++) {
+        await touch('touchMove', { x: x + n * 14 * drift, y: y - n * 14 });
+        await page.waitForTimeout(16);
+      }
+      await touch('touchEnd');
+      expect(await page.evaluate(() => scrollY)).toBeGreaterThan(before + 60);
+      await expect(slider).toHaveValue(today);
+    }
+
+    const { x, y } = await land();
+    await touch('touchMove', { x: x + 4, y });
+    await expect(slider).toHaveValue(today);
+    for (let n = 1; n <= 6; n++) await touch('touchMove', { x: x + n * 10, y: y + n });
+    await expect.poll(async () => Number(await slider.inputValue())).toBeLessThan(150);
+    const dragged = await slider.inputValue();
+    await touch('touchEnd');
+    await expect(slider).toHaveValue(dragged);
+
+    await land();
+    await touch('touchEnd');
+    await expect.poll(async () => Number(await slider.inputValue())).toBeLessThan(95);
+  });
 });
 
 for (const [path, rings] of [

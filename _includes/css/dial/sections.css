@@ -193,30 +193,9 @@
   letter-spacing: -0.045em;
   line-height: 0.99;
 }
-.record-strip {
-  display: block;
-  width: 100%;
-  height: 130px;
-  margin-top: clamp(1.5rem, 4vw, 3rem);
-}
-:is(.record-strip, .dial-face svg)[hidden] {
-  display: none;
-}
-[dir='rtl'] .record-strip {
-  scale: -1 1;
-}
-.record-strip path {
-  fill: none;
-  stroke-width: 13px;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-.record-strip circle {
-  fill: var(--pearl);
-}
 .dial-landing .dial-boundary-section p {
   max-width: 44em;
-  margin-top: clamp(1.25rem, 3vw, 2.25rem);
+  margin-top: clamp(1.75rem, 4vw, 3.25rem);
   margin-inline-start: auto;
 }
 
