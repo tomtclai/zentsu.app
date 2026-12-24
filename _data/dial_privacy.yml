@@ -1,7 +1,7 @@
 cs:
   page_label: "Právní informace"
   h1: "Zásady ochrany osobních údajů"
-  effective: "Datum účinnosti: 16. prosince 2026"
+  effective: "Datum účinnosti: 24. prosince 2026"
   notice_before: ""
   notice_link: "Anglická verze"
   notice_after: "je závazný text těchto zásad. Tato stránka je poskytnuta pro pohodlí."
@@ -21,7 +21,7 @@ cs:
         - "Vypnutí ovládacího prvku v aplikaci nechá tyto záznamy jen na daném zařízení po příštím otevření Dial. Nastavení iCloud na zařízení také ovlivňuje, zda je CloudKit dostupný. Úložiště a přenos iCloud se řídí podmínkami a zásadami ochrany osobních údajů společnosti Apple."
     - heading: "Kde se ukládají údaje o hmotnosti?"
       paragraphs:
-        - "Záznam hmotnosti je v samostatném, pouze místním úložišti na zařízení. Není součástí volitelného úložiště CloudKit výše a Aplikací zařízení neopouští. Pokud Dial používáte na více zařízeních, záznamy hmotnosti na každém zařízení zůstávají nezávislé."
+        - "Záznam hmotnosti je v samostatném, pouze místním úložišti na zařízení. Není součástí volitelného úložiště CloudKit výše a zařízení prostřednictvím Aplikace opustí jen tehdy, když sdílíte export ve formátu CSV nebo PDF. Pokud Dial používáte na více zařízeních, záznamy hmotnosti na každém zařízení zůstávají nezávislé."
     - heading: "Kde se ukládají fotky pokroku?"
       paragraphs:
         - "Fotky pokroku a data jejich pořízení se ukládají v adresáři dokumentů Aplikace na zařízení. Nejsou součástí záznamů CloudKit Dial. Pokud použijete skener štítků zásob, Dial zpracuje vybraný nebo pořízený snímek štítku k vyplnění polí a tento snímek jako záznam zásoby neukládá."
@@ -42,11 +42,11 @@ cs:
         - "Protože Aplikace neodesílá záznamy Dial Poskytovateli služby, Poskytovatel služby nemá takové záznamy, které by mohl sdílet s třetími stranami. Volitelné nákupy a předplatné Dial Pro zpracovává Apple přes StoreKit. Poskytovatel služby z těchto transakcí nedostává údaje o platební kartě."
     - heading: "Jaká mám práva na odhlášení a jak data smažu?"
       paragraphs:
-        - "Veškeré ukládání informací Aplikací zastavíte jejím smazáním. Můžete použít standardní odinstalaci zařízení nebo obchodu. Smazání záznamu ho odebere z aktivního úložiště Dial. Když je v aplikaci zapnutý iCloud, smazání se může projevit v soukromé databázi CloudKit připojené k vašemu Apple Account. Ovládací prvek můžete v nastavení Dial vypnout. Oprávnění Dial pro Zdraví můžete kdykoli změnit v aplikaci Zdraví nebo v Nastavení. Hmotnosti, které Dial uložil do Zdraví, si v aplikaci Zdraví můžete zobrazit i smazat. Když je synchronizace hmotnosti se Zdravím zapnutá a v Dial smažete hmotnost, kterou jste v něm zadali, Dial smaže i kopii, kterou uložil do Zdraví. Fotky pokroku lze smazat v Dial."
+        - "Smazáním Aplikace odeberete záznamy uložené na daném zařízení. Záznamy, které se už synchronizovaly přes iCloud, mohou zůstat ve vaší soukromé databázi CloudKit. Můžete použít standardní odinstalaci zařízení nebo obchodu. Smazání záznamu ho odebere z aktivního úložiště Dial. Když je v aplikaci zapnutý iCloud, smazání se může projevit v soukromé databázi CloudKit připojené k vašemu Apple Account. Ovládací prvek můžete v nastavení Dial vypnout. Oprávnění Dial pro Zdraví můžete kdykoli změnit v aplikaci Zdraví nebo v Nastavení. Hmotnosti, které Dial uložil do Zdraví, si v aplikaci Zdraví můžete zobrazit i smazat. Když je synchronizace hmotnosti se Zdravím zapnutá a v Dial smažete hmotnost, kterou jste v něm zadali, Dial smaže i kopii, kterou uložil do Zdraví. Fotky pokroku lze smazat v Dial."
     - heading: "Děti"
       paragraphs:
         - "Aplikace se vědomě nepoužívá k získávání dat od dětí mladších 13 let ani k marketingu vůči nim."
-      email_before: "Poskytovatel služby vědomě neshromažďuje osobní údaje dětí. Vyzývá všechny děti, aby takové údaje přes Aplikaci ani Služby neposílaly. Vyzývá rodiče a zákonné zástupce, aby sledovali používání internetu dětmi a pomáhali tyto zásady vymáhat tím, že dětem řeknou, aby bez svolení osobní údaje přes Aplikaci ani Služby neposkytovaly. Máte-li důvod se domnívat, že dítě poskytlo osobní údaje Poskytovateli služby přes Aplikaci nebo Služby, napište na"
+      email_before: "Poskytovatel služby vědomě neshromažďuje osobní údaje dětí. Vyzývá všechny děti, aby takové údaje přes Aplikaci ani Služby neposílaly. Vyzývá rodiče a zákonné zástupce, aby sledovali používání internetu dětmi a pomáhali tyto zásady vymáhat tím, že dětem řeknou, aby bez svolení osobní údaje přes Aplikaci ani Služby neposkytovaly. Máte-li důvod se domnívat, že dítě poskytlo osobní údaje Poskytovateli služby přes Aplikaci nebo Služby, napište na "
       email_after: ", aby mohl přijmout potřebné kroky. Musíte mít také alespoň 16 let, abyste mohli souhlasit se zpracováním osobních údajů ve své zemi (v některých zemích to může za vás udělat rodič nebo zákonný zástupce)."
     - heading: "Zabezpečení"
       paragraphs:
@@ -66,13 +66,13 @@ cs:
     - heading: "Kontakt"
       paragraphs:
         []
-      email_before: "Máte-li otázky k soukromí při používání Aplikace nebo k našim postupům, napište Poskytovateli služby na"
+      email_before: "Máte-li otázky k soukromí při používání Aplikace nebo k našim postupům, napište Poskytovateli služby na "
       email_after: "."
 
 pl:
   page_label: "Informacje prawne"
   h1: "Polityka prywatności"
-  effective: "Data wejścia w życie: 16 grudnia 2026"
+  effective: "Data wejścia w życie: 24 grudnia 2026"
   notice_before: ""
   notice_link: "Angielska wersja"
   notice_after: "jest wiążąca. To tłumaczenie jest pomocą."
@@ -92,7 +92,7 @@ pl:
         - "Wyłączenie tego przełącznika w aplikacji zostawia te zapisy tylko na danym urządzeniu po następnym otwarciu Dial. Ustawienia iCloud na urządzeniu też wpływają na to, czy CloudKit jest dostępny. Przechowywanie i przesyłanie iCloud regulują warunki i polityka prywatności Apple."
     - heading: "Gdzie są przechowywane dane o wadze?"
       paragraphs:
-        - "Dziennik wagi jest w osobnym, wyłącznie lokalnym magazynie na urządzeniu. Nie jest częścią opcjonalnego magazynu CloudKit powyżej i nie opuszcza urządzenia przez Aplikację. Jeśli Państwo używają Dial na więcej niż jednym urządzeniu, wpisy wagi na każdym urządzeniu pozostają niezależne."
+        - "Dziennik wagi jest w osobnym, wyłącznie lokalnym magazynie na urządzeniu. Nie jest częścią opisanego wyżej opcjonalnego magazynu CloudKit i opuszcza urządzenie przez Aplikację tylko wtedy, gdy udostępnią Państwo eksport w formacie CSV lub PDF. Jeśli Państwo używają Dial na więcej niż jednym urządzeniu, wpisy wagi na każdym urządzeniu pozostają niezależne."
     - heading: "Gdzie są przechowywane zdjęcia postępów?"
       paragraphs:
         - "Zdjęcia postępów i ich daty są przechowywane w katalogu dokumentów Aplikacji na urządzeniu. Nie są częścią zapisów CloudKit Dial. Jeśli Państwo użyją skanera etykiet zapasu, Dial przetwarza wybrany lub zrobiony obraz etykiety, żeby wypełnić pola, i nie zapisuje tego obrazu jako zapisu zapasu."
@@ -113,11 +113,11 @@ pl:
         - "Ponieważ Aplikacja nie wysyła zapisów Dial do Dostawcy usługi, Dostawca usługi nie ma takich zapisów, które mógłby udostępnić stronom trzecim. Opcjonalne zakupy i subskrypcje Dial Pro przetwarza Apple przez StoreKit. Dostawca usługi nie otrzymuje z tych transakcji danych karty płatniczej."
     - heading: "Jakie mam prawa rezygnacji i jak usunąć dane?"
       paragraphs:
-        - "Wszelkie przechowywanie informacji przez Aplikację zatrzymują Państwo, usuwając ją. Można użyć standardowego odinstalowania urządzenia lub sklepu. Usunięcie wpisu usuwa go z aktywnego magazynu Dial. Gdy przełącznik iCloud w aplikacji jest włączony, usunięcie może się odzwierciedlić w prywatnej bazie CloudKit powiązanej z Państwa kontem Apple. Przełącznik można wyłączyć w ustawieniach Dial. Uprawnienia Dial w Zdrowiu można w każdej chwili zmienić w aplikacji Zdrowie lub w Ustawieniach. Pomiary wagi zapisane przez Dial w Zdrowiu można przejrzeć i usunąć w aplikacji Zdrowie. Gdy synchronizacja wagi ze Zdrowiem jest włączona, usunięcie w Dial wpisu wagi dodanego w Dial usuwa też kopię, którą Dial zapisał w Zdrowiu. Zdjęcia postępów można usunąć w Dial."
+        - "Usunięcie Aplikacji usuwa zapisy przechowywane na danym urządzeniu. Zapisy już zsynchronizowane przez iCloud mogą pozostać w Państwa prywatnej bazie CloudKit. Można użyć standardowego odinstalowania urządzenia lub sklepu. Usunięcie wpisu usuwa go z aktywnego magazynu Dial. Gdy przełącznik iCloud w aplikacji jest włączony, usunięcie może się odzwierciedlić w prywatnej bazie CloudKit powiązanej z Państwa kontem Apple. Przełącznik można wyłączyć w ustawieniach Dial. Uprawnienia Dial w Zdrowiu można w każdej chwili zmienić w aplikacji Zdrowie lub w Ustawieniach. Pomiary wagi zapisane przez Dial w Zdrowiu można przejrzeć i usunąć w aplikacji Zdrowie. Gdy synchronizacja wagi ze Zdrowiem jest włączona, usunięcie w Dial wpisu wagi dodanego w Dial usuwa też kopię, którą Dial zapisał w Zdrowiu. Zdjęcia postępów można usunąć w Dial."
     - heading: "Dzieci"
       paragraphs:
         - "Aplikacja nie jest świadomie używana do pozyskiwania danych od dzieci poniżej 13. roku życia ani do marketingu wobec nich."
-      email_before: "Dostawca usługi świadomie nie zbiera danych osobowych dzieci. Zachęca wszystkie dzieci, żeby takich danych nie wysyłały przez Aplikację ani Usługi. Rodziców i opiekunów prawnych zachęca do nadzorowania korzystania z internetu przez dzieci i do egzekwowania tej polityki, prosząc dzieci, by bez zgody nie podawały danych osobowych przez Aplikację ani Usługi. Jeśli mają Państwo powód sądzić, że dziecko przekazało dane osobowe Dostawcy usługi przez Aplikację lub Usługi, prosimy napisać na"
+      email_before: "Dostawca usługi świadomie nie zbiera danych osobowych dzieci. Zachęca wszystkie dzieci, żeby takich danych nie wysyłały przez Aplikację ani Usługi. Rodziców i opiekunów prawnych zachęca do nadzorowania korzystania z internetu przez dzieci i do egzekwowania tej polityki, prosząc dzieci, by bez zgody nie podawały danych osobowych przez Aplikację ani Usługi. Jeśli mają Państwo powód sądzić, że dziecko przekazało dane osobowe Dostawcy usługi przez Aplikację lub Usługi, prosimy napisać na "
       email_after: ", żeby mógł podjąć potrzebne kroki. Trzeba też mieć co najmniej 16 lat, żeby wyrazić zgodę na przetwarzanie danych osobowych w swoim kraju (w niektórych krajach może to zrobić rodzic lub opiekun prawny)."
     - heading: "Bezpieczeństwo"
       paragraphs:
@@ -137,13 +137,13 @@ pl:
     - heading: "Kontakt"
       paragraphs:
         []
-      email_before: "Jeśli mają Państwo pytania o prywatność podczas korzystania z Aplikacji albo o nasze praktyki, prosimy napisać do Dostawcy usługi na"
+      email_before: "Jeśli mają Państwo pytania o prywatność podczas korzystania z Aplikacji albo o nasze praktyki, prosimy napisać do Dostawcy usługi na "
       email_after: "."
 
 da:
   page_label: "Juridisk"
   h1: "Privatlivspolitik"
-  effective: "Ikrafttrædelsesdato: 16. december 2026"
+  effective: "Ikrafttrædelsesdato: 24. december 2026"
   notice_before: ""
   notice_link: "Den engelske version"
   notice_after: "er den gældende tekst. Denne oversættelse er til orientering."
@@ -163,7 +163,7 @@ da:
         - "Hvis du slår kontrollen i appen fra, bliver disse poster kun på den enhed, næste gang du åbner Dial. Enhedens iCloud-indstillinger påvirker også, om CloudKit er tilgængelig. Apples vilkår og privatlivspolitik gælder for iCloud-lagring og -overførsel."
     - heading: "Hvor gemmes mine vægtdata?"
       paragraphs:
-        - "Din vægtjournal ligger i et separat, kun-lokalt lager på enheden. Den er ikke del af det valgfrie CloudKit-lager ovenfor og forlader ikke enheden via Applikationen. Hvis du bruger Dial på flere enheder, forbliver vægtposter på hver enhed uafhængige."
+        - "Din vægtjournal ligger i et separat, kun-lokalt lager på enheden. Den er ikke del af det valgfrie CloudKit-lager ovenfor og forlader kun enheden via Applikationen, hvis du deler en eksport i CSV- eller PDF-format. Hvis du bruger Dial på flere enheder, forbliver vægtposter på hver enhed uafhængige."
     - heading: "Hvor gemmes udviklingsfotos?"
       paragraphs:
         - "Udviklingsfotos og deres datoer gemmes i Applikationens dokumentmappe på enheden. De er ikke del af Dials CloudKit-poster. Hvis du bruger lageretiketscanneren, behandler Dial det valgte eller optagne etiketbillede for at udfylde felter og gemmer ikke det billede som en lagerpost."
@@ -184,7 +184,7 @@ da:
         - "Da Applikationen ikke sender Dial-poster til Tjenesteudbyderen, har Tjenesteudbyderen ingen sådanne poster at dele med tredjeparter. Valgfrie Dial Pro-køb og -abonnementer behandles af Apple via StoreKit. Tjenesteudbyderen modtager ingen betalingskortoplysninger fra de transaktioner."
     - heading: "Hvilke fravalg har jeg, og hvordan sletter jeg mine data?"
       paragraphs:
-        - "Du kan stoppe al lagring af oplysninger ved at slette Applikationen. Brug den almindelige afinstallation på enheden eller i butikken. Sletning af en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slået til, kan sletningen slå igennem i den private CloudKit-database knyttet til din Apple-konto. Du kan slå kontrollen fra i Dial-indstillinger. Du kan til enhver tid ændre Dials tilladelser til Sundhed i appen Sundhed eller i Indstillinger. Vægte, som Dial har gemt i Sundhed, kan du se og slette i appen Sundhed. Hvis du sletter en vægt, du har registreret i Dial, mens synkronisering af vægt med Sundhed er slået til, sletter Dial også den kopi, den har gemt i Sundhed. Udviklingsfotos kan slettes i Dial."
+        - "Når du sletter Applikationen, fjernes de poster, der er gemt på den pågældende enhed. Poster, der allerede er synkroniseret via iCloud, kan blive liggende i din private CloudKit-database. Brug den almindelige afinstallation på enheden eller i butikken. Sletning af en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slået til, kan sletningen slå igennem i den private CloudKit-database knyttet til din Apple-konto. Du kan slå kontrollen fra i Dial-indstillinger. Du kan til enhver tid ændre Dials tilladelser til Sundhed i appen Sundhed eller i Indstillinger. Vægte, som Dial har gemt i Sundhed, kan du se og slette i appen Sundhed. Hvis du sletter en vægt, du har registreret i Dial, mens synkronisering af vægt med Sundhed er slået til, sletter Dial også den kopi, den har gemt i Sundhed. Udviklingsfotos kan slettes i Dial."
     - heading: "Børn"
       paragraphs:
         - "Applikationen bruges ikke bevidst til at indhente data fra eller markedsføre til børn under 13 år."
@@ -214,7 +214,7 @@ da:
 "no":
   page_label: "Juridisk"
   h1: "Personvernerklæring"
-  effective: "Ikrafttredelsesdato: 16. desember 2026"
+  effective: "Ikrafttredelsesdato: 24. desember 2026"
   notice_before: ""
   notice_link: "Den engelske versjonen"
   notice_after: "er den offisielle teksten i denne erklæringen. Denne siden er til orientering."
@@ -234,7 +234,7 @@ da:
         - "Hvis du slår kontrollen i appen av, blir disse postene bare på den enheten neste gang du åpner Dial. Enhetens iCloud-innstillinger påvirker også om CloudKit er tilgjengelig. Apples vilkår og personvernerklæring gjelder for iCloud-lagring og -overføring."
     - heading: "Hvor lagres vektdataene mine?"
       paragraphs:
-        - "Vektjournalen din ligger i et separat, kun lokalt lager på enheten. Den er ikke del av det valgfrie CloudKit-lageret ovenfor og forlater ikke enheten via Applikasjonen. Hvis du bruker Dial på flere enheter, forblir vektposter på hver enhet uavhengige."
+        - "Vektjournalen din ligger i et separat, kun lokalt lager på enheten. Den er ikke del av det valgfrie CloudKit-lageret ovenfor og forlater enheten via Applikasjonen bare hvis du deler en eksport i CSV- eller PDF-format. Hvis du bruker Dial på flere enheter, forblir vektposter på hver enhet uavhengige."
     - heading: "Hvor lagres fremgangsfoto?"
       paragraphs:
         - "Fremgangsfoto og datoene deres lagres i Applikasjonens dokumentmappe på enheten. De er ikke del av Dials CloudKit-poster. Hvis du bruker lageretikettskanneren, behandler Dial det valgte eller fotograferte etikettbildet for å fylle ut felt og lagrer ikke det bildet som en lagerpost."
@@ -255,7 +255,7 @@ da:
         - "Siden Applikasjonen ikke sender Dial-poster til Tjenesteleverandøren, har Tjenesteleverandøren ingen slike poster å dele med tredjeparter. Valgfrie Dial Pro-kjøp og -abonnementer behandles av Apple via StoreKit. Tjenesteleverandøren mottar ingen betalingskortopplysninger fra de transaksjonene."
     - heading: "Hvilke reservasjonsrettigheter har jeg, og hvordan sletter jeg dataene mine?"
       paragraphs:
-        - "Du kan stanse all lagring av opplysninger ved å slette Applikasjonen. Bruk den vanlige avinstallasjonen på enheten eller i butikken. Sletting av en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slått på, kan slettingen speiles i den private CloudKit-databasen knyttet til Apple-kontoen din. Du kan slå kontrollen av i Dial-innstillingene. Du kan når som helst endre Dials tillatelser for Helse i Helse-appen eller i Innstillinger. Vekter som Dial har lagret i Helse, kan du se og slette i Helse-appen. Sletter du en vekt du har ført i Dial mens synkronisering av vekt med Helse er på, sletter Dial også kopien den lagret i Helse. Fremgangsfoto kan slettes i Dial."
+        - "Når du sletter Applikasjonen, fjernes postene som er lagret på den enheten. Poster som allerede er synkronisert via iCloud, kan bli liggende i den private CloudKit-databasen din. Bruk den vanlige avinstallasjonen på enheten eller i butikken. Sletting av en post fjerner den fra Dials aktive lager. Når iCloud-kontrollen i appen er slått på, kan slettingen speiles i den private CloudKit-databasen knyttet til Apple-kontoen din. Du kan slå kontrollen av i Dial-innstillingene. Du kan når som helst endre Dials tillatelser for Helse i Helse-appen eller i Innstillinger. Vekter som Dial har lagret i Helse, kan du se og slette i Helse-appen. Sletter du en vekt du har ført i Dial mens synkronisering av vekt med Helse er på, sletter Dial også kopien den lagret i Helse. Fremgangsfoto kan slettes i Dial."
     - heading: "Barn"
       paragraphs:
         - "Applikasjonen brukes ikke bevisst til å innhente data fra eller markedsføre mot barn under 13 år."
@@ -285,7 +285,7 @@ da:
 el:
   page_label: "Νομικά"
   h1: "Πολιτική απορρήτου"
-  effective: "Ημερομηνία ισχύος: 16 Δεκεμβρίου 2026"
+  effective: "Ημερομηνία ισχύος: 24 Δεκεμβρίου 2026"
   notice_before: ""
   notice_link: "Η αγγλική έκδοση"
   notice_after: "είναι το επίσημο κείμενο αυτής της πολιτικής. Η σελίδα παρέχεται για διευκόλυνση."
@@ -305,7 +305,7 @@ el:
         - "Αν απενεργοποιήσετε τον διακόπτη στην εφαρμογή, αυτές οι εγγραφές μένουν μόνο σε εκείνη τη συσκευή μετά το επόμενο άνοιγμα του Dial. Οι ρυθμίσεις iCloud της συσκευής επηρεάζουν επίσης αν το CloudKit είναι διαθέσιμο. Οι όροι και η πολιτική απορρήτου της Apple διέπουν την αποθήκευση και τη μετάδοση iCloud."
     - heading: "Πού αποθηκεύονται τα δεδομένα βάρους;"
       paragraphs:
-        - "Το ημερολόγιο βάρους βρίσκεται σε χωριστή, μόνο τοπική αποθήκευση στη συσκευή. Δεν είναι μέρος της προαιρετικής αποθήκευσης CloudKit παραπάνω και δεν φεύγει από τη συσκευή μέσω της Εφαρμογής. Αν χρησιμοποιείτε το Dial σε περισσότερες συσκευές, οι εγγραφές βάρους σε κάθε συσκευή μένουν ανεξάρτητες."
+        - "Το ημερολόγιο βάρους βρίσκεται σε χωριστή, μόνο τοπική αποθήκευση στη συσκευή. Δεν είναι μέρος της προαιρετικής αποθήκευσης CloudKit παραπάνω και φεύγει από τη συσκευή μέσω της Εφαρμογής μόνο αν μοιραστείτε εξαγωγή σε μορφή CSV ή PDF. Αν χρησιμοποιείτε το Dial σε περισσότερες συσκευές, οι εγγραφές βάρους σε κάθε συσκευή μένουν ανεξάρτητες."
     - heading: "Πού αποθηκεύονται οι φωτογραφίες προόδου;"
       paragraphs:
         - "Οι φωτογραφίες προόδου και οι ημερομηνίες τους αποθηκεύονται στον φάκελο εγγράφων της Εφαρμογής στη συσκευή. Δεν είναι μέρος των εγγραφών CloudKit του Dial. Αν χρησιμοποιείτε τον σαρωτή ετικέτας αποθέματος, το Dial επεξεργάζεται την επιλεγμένη ή τραβηγμένη εικόνα ετικέτας για να συμπληρώσει πεδία και δεν αποθηκεύει εκείνη την εικόνα ως εγγραφή αποθέματος."
@@ -330,7 +330,7 @@ el:
     - heading: "Παιδιά"
       paragraphs:
         - "Η Εφαρμογή δεν χρησιμοποιείται εν γνώσει μας για συλλογή δεδομένων από παιδιά κάτω των 13 ετών ούτε για διαφήμιση προς αυτά."
-      email_before: "Ο Πάροχος υπηρεσίας δεν συλλέγει εν γνώσει του προσωπικά αναγνωρίσιμες πληροφορίες από παιδιά. Ενθαρρύνει όλα τα παιδιά να μην υποβάλλουν τέτοιες πληροφορίες μέσω της Εφαρμογής ή των Υπηρεσιών. Οι γονείς και κηδεμόνες ενθαρρύνονται να παρακολουθούν τη χρήση διαδικτύου των παιδιών και να βοηθούν στην εφαρμογή αυτής της πολιτικής, λέγοντάς τους να μην δίνουν προσωπικά αναγνωρίσιμες πληροφορίες μέσω της Εφαρμογής ή των Υπηρεσιών χωρίς άδεια. Αν έχετε λόγο να πιστεύετε ότι παιδί έδωσε τέτοιες πληροφορίες στον Πάροχο υπηρεσίας μέσω της Εφαρμογής ή των Υπηρεσιών, γράψτε στο"
+      email_before: "Ο Πάροχος υπηρεσίας δεν συλλέγει εν γνώσει του προσωπικά αναγνωρίσιμες πληροφορίες από παιδιά. Ενθαρρύνει όλα τα παιδιά να μην υποβάλλουν τέτοιες πληροφορίες μέσω της Εφαρμογής ή των Υπηρεσιών. Οι γονείς και κηδεμόνες ενθαρρύνονται να παρακολουθούν τη χρήση διαδικτύου των παιδιών και να βοηθούν στην εφαρμογή αυτής της πολιτικής, λέγοντάς τους να μην δίνουν προσωπικά αναγνωρίσιμες πληροφορίες μέσω της Εφαρμογής ή των Υπηρεσιών χωρίς άδεια. Αν έχετε λόγο να πιστεύετε ότι παιδί έδωσε τέτοιες πληροφορίες στον Πάροχο υπηρεσίας μέσω της Εφαρμογής ή των Υπηρεσιών, γράψτε στο "
       email_after: ", ώστε να ληφθούν τα απαραίτητα μέτρα. Πρέπει επίσης να είστε τουλάχιστον 16 ετών για να συναινέσετε στην επεξεργασία προσωπικά αναγνωρίσιμων πληροφοριών στη χώρα σας (σε ορισμένες χώρες γονέας ή κηδεμόνας μπορεί να το κάνει εκ μέρους σας)."
     - heading: "Ασφάλεια"
       paragraphs:
@@ -350,13 +350,13 @@ el:
     - heading: "Επικοινωνία"
       paragraphs:
         []
-      email_before: "Για ερωτήσεις απορρήτου κατά τη χρήση της Εφαρμογής ή για τις πρακτικές μας, επικοινωνήστε με τον Πάροχο υπηρεσίας στο"
+      email_before: "Για ερωτήσεις απορρήτου κατά τη χρήση της Εφαρμογής ή για τις πρακτικές μας, επικοινωνήστε με τον Πάροχο υπηρεσίας στο "
       email_after: "."
 
 zh:
   page_label: "法律"
   h1: "隐私政策"
-  effective: "生效日期：2026 年 12 月 16 日"
+  effective: "生效日期：2026 年 12 月 24 日"
   notice_before: ""
   notice_link: "英文版本"
   notice_after: "是本政策的正式文本。本页仅供阅读。"
@@ -397,7 +397,7 @@ zh:
         - "由于本应用不向服务提供方传输 Dial 记录，服务提供方没有此类记录可与第三方共享。可选的 Dial Pro 购买和订阅由 Apple 通过 StoreKit 处理。服务提供方不会从这些交易中收到支付卡详情。"
     - heading: "如何退出，如何删除数据？"
       paragraphs:
-        - "删除本应用即可停止其存储任何信息。可使用设备或商店的标准卸载流程。删除一条记录会将其从 Dial 的活动存储中移除。应用内 iCloud 控件打开时，删除可通过绑定到您 Apple 账户的私人 CloudKit 数据库反映。可在 Dial 设置中关闭该控件。可随时在健康 App 或设置中更改 Dial 的健康权限。Dial 写入健康的体重，可在健康 App 中查看和删除。与 Apple 健康同步体重打开时，在 Dial 中删除一条在 Dial 记录的体重，也会删除 Dial 写入健康的那份副本。进展照片可在 Dial 内删除。"
+        - "删除本应用会移除存储在该设备上的记录。已通过 iCloud 同步的记录可能仍保留在您的私人 CloudKit 数据库中。可使用设备或商店的标准卸载流程。删除一条记录会将其从 Dial 的活动存储中移除。应用内 iCloud 控件打开时，删除可通过绑定到您 Apple 账户的私人 CloudKit 数据库反映。可在 Dial 设置中关闭该控件。可随时在健康 App 或设置中更改 Dial 的健康权限。Dial 写入健康的体重，可在健康 App 中查看和删除。与 Apple 健康同步体重打开时，在 Dial 中删除一条在 Dial 记录的体重，也会删除 Dial 写入健康的那份副本。进展照片可在 Dial 内删除。"
     - heading: "儿童"
       paragraphs:
         - "本应用不会故意向 13 岁以下儿童征求数据或向其营销。"
@@ -427,7 +427,7 @@ zh:
 zh-hant:
   page_label: "法律"
   h1: "隱私權政策"
-  effective: "生效日期：2026 年 12 月 16 日"
+  effective: "生效日期：2026 年 12 月 24 日"
   notice_before: ""
   notice_link: "英文版本"
   notice_after: "是本政策的正式正文。本頁為便利而提供。"
@@ -468,7 +468,7 @@ zh-hant:
         - "由於本 App 不向服務提供者傳輸 Dial 紀錄，服務提供者沒有此類紀錄可與第三方分享。可選的 Dial Pro 購買和訂閱由 Apple 透過 StoreKit 處理。服務提供者不會從這些交易中收到付款卡資料。"
     - heading: "我有哪些退出權，如何刪除資料？"
       paragraphs:
-        - "刪除本 App 即可停止其儲存任何資訊。可使用裝置或商店的標準解除安裝流程。刪除一筆紀錄會將其從 Dial 的活動儲存中移除。App 內 iCloud 控制項打開時，刪除可透過綁定到你 Apple 帳號的私人 CloudKit 資料庫反映。可在 Dial 設定中關閉該控制項。可隨時在健康 App 或設定中更改 Dial 的健康權限。Dial 寫入健康的體重，可在健康 App 中查看和刪除。與 Apple 健康同步體重開啟時，在 Dial 中刪除一筆在 Dial 記錄的體重，也會刪除 Dial 寫入健康的那份副本。進展照片可在 Dial 內刪除。"
+        - "刪除本 App 會移除儲存在該裝置上的紀錄。已透過 iCloud 同步的紀錄，可能仍會留在你的私人 CloudKit 資料庫中。可使用裝置或商店的標準解除安裝流程。刪除一筆紀錄會將其從 Dial 的活動儲存中移除。App 內 iCloud 控制項打開時，刪除可透過綁定到你 Apple 帳號的私人 CloudKit 資料庫反映。可在 Dial 設定中關閉該控制項。可隨時在健康 App 或設定中更改 Dial 的健康權限。Dial 寫入健康的體重，可在健康 App 中查看和刪除。與 Apple 健康同步體重開啟時，在 Dial 中刪除一筆在 Dial 記錄的體重，也會刪除 Dial 寫入健康的那份副本。進展照片可在 Dial 內刪除。"
     - heading: "兒童"
       paragraphs:
         - "本 App 不會故意向 13 歲以下兒童徵求資料或向其行銷。"
@@ -498,7 +498,7 @@ zh-hant:
 ko:
   page_label: "법률"
   h1: "개인정보 처리방침"
-  effective: "시행일: 2026년 12월 16일"
+  effective: "시행일: 2026년 12월 24일"
   notice_before: ""
   notice_link: "영어 버전은"
   notice_after: "이 정책의 공식 텍스트입니다. 이 페이지는 편의를 위해 제공됩니다."
@@ -518,7 +518,7 @@ ko:
         - "설정에서 'iCloud와 동기화'를 끄면 다음에 Dial을 열 때 이 기록은 그 기기에만 남습니다. 기기의 iCloud 설정도 CloudKit 사용 가능 여부에 영향을 줍니다. iCloud 저장과 전송은 Apple 약관과 개인정보 처리방침이 규율합니다."
     - heading: "체중 데이터는 어디에 저장됩니까?"
       paragraphs:
-        - "체중 일기는 기기의 별도 로컬 전용 저장에 있습니다. 위의 선택적 CloudKit 저장에 포함되지 않으며 본 애플리케이션을 통해 기기를 떠나지 않습니다. 여러 기기에서 Dial을 쓰면 각 기기의 체중 항목은 독립적입니다."
+        - "체중 일기는 기기의 별도 로컬 전용 저장에 있습니다. 위의 선택적 CloudKit 저장에 포함되지 않으며, CSV 또는 PDF 형식으로 내보낸 파일을 공유할 때만 본 애플리케이션을 통해 기기 밖으로 나갑니다. 여러 기기에서 Dial을 쓰면 각 기기의 체중 항목은 독립적입니다."
     - heading: "경과 사진은 어디에 저장됩니까?"
       paragraphs:
         - "경과 사진과 날짜는 본 애플리케이션의 기기 문서 디렉터리에 저장됩니다. Dial CloudKit 기록의 일부가 아닙니다. 재고 라벨 스캐너를 쓰면 Dial은 선택하거나 촬영한 라벨 이미지를 처리해 필드를 채우고 그 이미지를 재고 기록으로 저장하지 않습니다."
@@ -539,11 +539,11 @@ ko:
         - "본 애플리케이션이 Dial 기록을 서비스 제공자에게 전송하지 않으므로 서비스 제공자는 제3자와 공유할 그런 기록이 없습니다. 선택적 Dial Pro 구매와 구독은 Apple이 StoreKit으로 처리합니다. 서비스 제공자는 그 거래에서 결제 카드 정보를 받지 않습니다."
     - heading: "거부 권리는 무엇이며 데이터는 어떻게 삭제합니까?"
       paragraphs:
-        - "본 애플리케이션을 삭제하면 정보 저장이 모두 멈춥니다. 기기나 스토어의 표준 삭제 절차를 쓰면 됩니다. 항목을 삭제하면 Dial의 활성 저장에서 제거됩니다. 앱 안 iCloud 제어가 켜져 있으면 삭제가 Apple 계정에 연결된 비공개 CloudKit 데이터베이스에 반영될 수 있습니다. Dial 설정에서 그 제어를 끌 수 있습니다. Dial의 건강 권한은 건강 앱이나 설정에서 언제든 바꿀 수 있습니다. Dial이 건강에 저장한 체중은 건강 앱에서 보고 삭제할 수 있습니다. Apple 건강과 체중 동기화가 켜져 있을 때 Dial에서 기록한 체중을 Dial에서 삭제하면 Dial이 건강에 저장한 사본도 함께 삭제됩니다. 경과 사진은 Dial 안에서 삭제할 수 있습니다."
+        - "본 애플리케이션을 삭제하면 해당 기기에 저장된 기록이 제거됩니다. 이미 iCloud로 동기화된 기록은 비공개 CloudKit 데이터베이스에 남을 수 있습니다. 기기나 스토어의 표준 삭제 절차를 쓰면 됩니다. 항목을 삭제하면 Dial의 활성 저장에서 제거됩니다. 앱 안 iCloud 제어가 켜져 있으면 삭제가 Apple 계정에 연결된 비공개 CloudKit 데이터베이스에 반영될 수 있습니다. Dial 설정에서 그 제어를 끌 수 있습니다. Dial의 건강 권한은 건강 앱이나 설정에서 언제든 바꿀 수 있습니다. Dial이 건강에 저장한 체중은 건강 앱에서 보고 삭제할 수 있습니다. Apple 건강과 체중 동기화가 켜져 있을 때 Dial에서 기록한 체중을 Dial에서 삭제하면 Dial이 건강에 저장한 사본도 함께 삭제됩니다. 경과 사진은 Dial 안에서 삭제할 수 있습니다."
     - heading: "아동"
       paragraphs:
         - "본 애플리케이션은 13세 미만 아동에게 고의로 데이터를 요청하거나 마케팅하지 않습니다."
-      email_before: "서비스 제공자는 아동의 개인 식별 정보를 고의로 수집하지 않습니다. 모든 아동이 본 애플리케이션이나 서비스를 통해 그런 정보를 제출하지 않도록 권합니다. 부모와 법정 대리인은 아동의 인터넷 사용을 감독하고, 허가 없이 본 애플리케이션이나 서비스를 통해 개인 식별 정보를 제공하지 말라고 알려 이 정책 준수를 돕도록 권합니다. 아동이 본 애플리케이션이나 서비스를 통해 서비스 제공자에게 개인 식별 정보를 제공했다고 믿을 이유가 있으면"
+      email_before: "서비스 제공자는 아동의 개인 식별 정보를 고의로 수집하지 않습니다. 모든 아동이 본 애플리케이션이나 서비스를 통해 그런 정보를 제출하지 않도록 권합니다. 부모와 법정 대리인은 아동의 인터넷 사용을 감독하고, 허가 없이 본 애플리케이션이나 서비스를 통해 개인 식별 정보를 제공하지 말라고 알려 이 정책 준수를 돕도록 권합니다. 아동이 본 애플리케이션이나 서비스를 통해 서비스 제공자에게 개인 식별 정보를 제공했다고 믿을 이유가 있으면 "
       email_after: "로 연락해 필요한 조치를 취할 수 있게 하세요. 또한 해당 국가에서 개인 식별 정보 처리에 동의하려면 만 16세 이상이어야 합니다(일부 국가에서는 부모나 보호자가 대신할 수 있습니다)."
     - heading: "보안"
       paragraphs:
@@ -569,7 +569,7 @@ ko:
 hi:
   page_label: "कानूनी"
   h1: "गोपनीयता नीति"
-  effective: "प्रभावी तिथि: 16 दिसंबर 2026"
+  effective: "प्रभावी तिथि: 24 दिसंबर 2026"
   notice_before: ""
   notice_link: "अंग्रेज़ी संस्करण"
   notice_after: "इस नीति का आधिकारिक पाठ है। यह पृष्ठ सुविधा के लिए है।"
@@ -589,7 +589,7 @@ hi:
         - "ऐप में नियंत्रण बंद करने पर अगली बार Dial खोलने पर ये रिकॉर्ड केवल उसी डिवाइस पर रहते हैं। डिवाइस की iCloud सेटिंग भी CloudKit उपलब्धता प्रभावित करती है। iCloud संग्रहण और प्रेषण Apple की शर्तों और गोपनीयता नीति से शासित हैं।"
     - heading: "वजन डेटा कहाँ संग्रहीत होता है?"
       paragraphs:
-        - "वजन लॉग डिवाइस पर अलग, केवल-स्थानीय संग्रहण में है। यह ऊपर के वैकल्पिक CloudKit संग्रहण का भाग नहीं है और अनुप्रयोग के माध्यम से डिवाइस नहीं छोड़ता। एक से अधिक डिवाइस पर Dial इस्तेमाल करने पर प्रत्येक पर वजन प्रविष्टियाँ स्वतंत्र रहती हैं।"
+        - "वजन लॉग डिवाइस पर अलग, केवल-स्थानीय संग्रहण में है। यह ऊपर के वैकल्पिक CloudKit संग्रहण का भाग नहीं है और अनुप्रयोग के माध्यम से डिवाइस से बाहर तभी जाता है जब आप CSV या PDF निर्यात साझा करते हैं। एक से अधिक डिवाइस पर Dial इस्तेमाल करने पर प्रत्येक पर वजन प्रविष्टियाँ स्वतंत्र रहती हैं।"
     - heading: "प्रगति फ़ोटो कहाँ संग्रहीत होती हैं?"
       paragraphs:
         - "प्रगति फ़ोटो और उनकी तिथियाँ अनुप्रयोग के दस्तावेज़ फ़ोल्डर में डिवाइस पर संग्रहीत होती हैं। वे Dial CloudKit रिकॉर्ड का भाग नहीं हैं। भंडार लेबल स्कैनर इस्तेमाल करने पर Dial चुनी या ली गई लेबल छवि से फ़ील्ड भरता है और उस छवि को भंडार रिकॉर्ड के रूप में नहीं रखता।"
@@ -610,11 +610,11 @@ hi:
         - "चूँकि अनुप्रयोग Dial रिकॉर्ड सेवा प्रदाता को नहीं भेजता, सेवा प्रदाता के पास तीसरे पक्ष से साझा करने के लिए ऐसे रिकॉर्ड नहीं हैं। वैकल्पिक Dial Pro खरीद और सदस्यता Apple StoreKit से संसाधित करती है। सेवा प्रदाता उन लेनदेन से भुगतान कार्ड विवरण नहीं प्राप्त करती।"
     - heading: "मेरे ऑप्ट-आउट अधिकार क्या हैं और डेटा कैसे हटाऊँ?"
       paragraphs:
-        - "अनुप्रयोग हटाकर सारी जानकारी संग्रहण रोक सकते हैं। डिवाइस या स्टोर की मानक अनइंस्टॉल प्रक्रिया इस्तेमाल करें। प्रविष्टि हटाने से वह Dial के सक्रिय संग्रहण से हटती है। ऐप में iCloud नियंत्रण चालू होने पर हटाना आपके Apple खाते के निजी CloudKit डेटाबेस में दिख सकता है। Dial सेटिंग में यह नियंत्रण बंद कर सकते हैं। Dial की सेहत अनुमतियाँ सेहत ऐप या सेटिंग में कभी भी बदल सकते हैं। Dial ने सेहत में जो वज़न सहेजे हैं, उन्हें सेहत ऐप में देख और हटा सकते हैं। सेहत के साथ वज़न सिंक चालू होने पर, Dial में दर्ज किया वज़न Dial में हटाने से Dial की सेहत में सहेजी कॉपी भी हट जाती है। प्रगति फ़ोटो Dial में हटा सकते हैं।"
+        - "अनुप्रयोग हटाने से उस डिवाइस पर संग्रहीत रिकॉर्ड हट जाते हैं। iCloud से पहले ही सिंक हो चुके रिकॉर्ड आपके निजी CloudKit डेटाबेस में रह सकते हैं। डिवाइस या स्टोर की मानक अनइंस्टॉल प्रक्रिया इस्तेमाल करें। प्रविष्टि हटाने से वह Dial के सक्रिय संग्रहण से हटती है। ऐप में iCloud नियंत्रण चालू होने पर हटाना आपके Apple खाते के निजी CloudKit डेटाबेस में दिख सकता है। Dial सेटिंग में यह नियंत्रण बंद कर सकते हैं। Dial की सेहत अनुमतियाँ सेहत ऐप या सेटिंग में कभी भी बदल सकते हैं। Dial ने सेहत में जो वज़न सहेजे हैं, उन्हें सेहत ऐप में देख और हटा सकते हैं। सेहत के साथ वज़न सिंक चालू होने पर, Dial में दर्ज किया वज़न Dial में हटाने से Dial की सेहत में सहेजी कॉपी भी हट जाती है। प्रगति फ़ोटो Dial में हटा सकते हैं।"
     - heading: "बच्चे"
       paragraphs:
         - "अनुप्रयोग जानबूझकर 13 वर्ष से कम बच्चों से डेटा नहीं माँगता और न उन पर विपणन करता है।"
-      email_before: "सेवा प्रदाता जानबूझकर बच्चों की व्यक्तिगत पहचान योग्य जानकारी एकत्र नहीं करती। सभी बच्चों को अनुप्रयोग या सेवाओं के माध्यम से ऐसी जानकारी न भेजने को कहती है। अभिभावकों से बच्चों के इंटरनेट उपयोग पर नज़र रखने और बिना अनुमति व्यक्तिगत जानकारी न देने को कहने का अनुरोध है। यदि विश्वास है कि बच्चे ने अनुप्रयोग या सेवाओं से सेवा प्रदाता को ऐसी जानकारी दी है, लिखें"
+      email_before: "सेवा प्रदाता जानबूझकर बच्चों की व्यक्तिगत पहचान योग्य जानकारी एकत्र नहीं करती। सभी बच्चों को अनुप्रयोग या सेवाओं के माध्यम से ऐसी जानकारी न भेजने को कहती है। अभिभावकों से बच्चों के इंटरनेट उपयोग पर नज़र रखने और बिना अनुमति व्यक्तिगत जानकारी न देने को कहने का अनुरोध है। यदि विश्वास है कि बच्चे ने अनुप्रयोग या सेवाओं से सेवा प्रदाता को ऐसी जानकारी दी है, लिखें "
       email_after: ", ताकि आवश्यक कदम उठाए जा सकें। अपने देश में व्यक्तिगत जानकारी प्रसंस्करण की सहमति के लिए आपकी आयु कम से कम 16 वर्ष होनी चाहिए (कुछ देशों में अभिभावक आपकी ओर से कर सकते हैं)।"
     - heading: "सुरक्षा"
       paragraphs:
@@ -634,13 +634,13 @@ hi:
     - heading: "संपर्क"
       paragraphs:
         []
-      email_before: "अनुप्रयोग इस्तेमाल करते समय गोपनीयता या हमारी प्रथाओं पर प्रश्न हों तो सेवा प्रदाता को लिखें"
+      email_before: "अनुप्रयोग इस्तेमाल करते समय गोपनीयता या हमारी प्रथाओं पर प्रश्न हों तो सेवा प्रदाता को लिखें "
       email_after: "."
 
 ru:
   page_label: "Правовая информация"
   h1: "Политика конфиденциальности"
-  effective: "Дата вступления в силу: 16 декабря 2026 г."
+  effective: "Дата вступления в силу: 24 декабря 2026 г."
   notice_before: ""
   notice_link: "Английская версия"
   notice_after: "является официальным текстом этой политики. Эта страница предоставлена для удобства."
@@ -660,7 +660,7 @@ ru:
         - "Если выключить переключатель «Хранить в iCloud» в приложении, эти записи останутся только на том устройстве после следующего открытия Dial. Настройки iCloud устройства также влияют на доступность CloudKit. Хранение и передача iCloud регулируются условиями и политикой конфиденциальности Apple."
     - heading: "Где хранятся данные о весе?"
       paragraphs:
-        - "Журнал веса находится в отдельном, только локальном хранилище на устройстве. Он не входит в необязательное хранение CloudKit выше и не покидает устройство через Приложение. Если вы используете Dial на нескольких устройствах, записи веса на каждом остаются независимыми."
+        - "Журнал веса находится в отдельном, только локальном хранилище на устройстве. Он не входит в необязательное хранение CloudKit, описанное выше, и покидает устройство через Приложение, только если вы сами поделитесь экспортом в формате CSV или PDF. Если вы используете Dial на нескольких устройствах, записи веса на каждом остаются независимыми."
     - heading: "Где хранятся фото прогресса?"
       paragraphs:
         - "Фото прогресса и их даты хранятся в папке документов Приложения на устройстве. Они не входят в записи CloudKit Dial. Если вы используете сканер этикетки запаса, Dial обрабатывает выбранное или снятое изображение этикетки, чтобы заполнить поля, и не сохраняет это изображение как запись запаса."
@@ -681,11 +681,11 @@ ru:
         - "Поскольку Приложение не передаёт записи Dial Поставщику услуги, у Поставщика услуги нет таких записей, которыми можно поделиться с третьими лицами. Необязательные покупки и подписки Dial Pro обрабатывает Apple через StoreKit. Поставщик услуги не получает данные платёжной карты из этих транзакций."
     - heading: "Как отказаться от хранения и удалить данные?"
       paragraphs:
-        - "Вы можете остановить любое хранение информации Приложением, удалив его. Используйте стандартное удаление устройства или магазина. Удаление записи убирает её из активного хранилища Dial. Когда переключатель «Хранить в iCloud» в приложении включён, удаление может отразиться в частной базе CloudKit, привязанной к аккаунту Apple. Переключатель можно выключить в настройках Dial. Разрешения Dial для Здоровья можно в любой момент изменить в приложении «Здоровье» или в Настройках. Вес, который Dial сохранил в Здоровье, можно посмотреть и удалить в приложении «Здоровье». Если синхронизация веса со Здоровьем включена, удаление в Dial веса, внесённого в Dial, удаляет и копию, которую Dial сохранил в Здоровье. Фото прогресса можно удалить в Dial."
+        - "При удалении Приложения удаляются записи, хранящиеся на этом устройстве. Записи, уже синхронизированные через iCloud, могут остаться в вашей частной базе CloudKit. Используйте стандартное удаление устройства или магазина. Удаление записи убирает её из активного хранилища Dial. Когда переключатель «Хранить в iCloud» в приложении включён, удаление может отразиться в частной базе CloudKit, привязанной к аккаунту Apple. Переключатель можно выключить в настройках Dial. Разрешения Dial для Здоровья можно в любой момент изменить в приложении «Здоровье» или в Настройках. Вес, который Dial сохранил в Здоровье, можно посмотреть и удалить в приложении «Здоровье». Если синхронизация веса со Здоровьем включена, удаление в Dial веса, внесённого в Dial, удаляет и копию, которую Dial сохранил в Здоровье. Фото прогресса можно удалить в Dial."
     - heading: "Дети"
       paragraphs:
         - "Приложение сознательно не собирает данные у детей младше 13 лет и не используется для маркетинга им."
-      email_before: "Поставщик услуги сознательно не собирает персональные данные детей. Поставщик услуги призывает всех детей не отправлять такие данные через Приложение или Услуги. Родителям и опекунам рекомендуется следить за использованием интернета детьми и помогать соблюдать эту политику, говоря им не предоставлять персональные данные через Приложение или Услуги без разрешения. Если есть основания полагать, что ребёнок предоставил такие данные Поставщику услуги через Приложение или Услуги, напишите на"
+      email_before: "Поставщик услуги сознательно не собирает персональные данные детей. Поставщик услуги призывает всех детей не отправлять такие данные через Приложение или Услуги. Родителям и опекунам рекомендуется следить за использованием интернета детьми и помогать соблюдать эту политику, говоря им не предоставлять персональные данные через Приложение или Услуги без разрешения. Если есть основания полагать, что ребёнок предоставил такие данные Поставщику услуги через Приложение или Услуги, напишите на "
       email_after: ", чтобы можно было принять необходимые меры. Вам также должно быть не менее 16 лет, чтобы согласиться на обработку персональных данных в вашей стране (в некоторых странах это может сделать родитель или опекун)."
     - heading: "Безопасность"
       paragraphs:
@@ -705,13 +705,13 @@ ru:
     - heading: "Связаться с нами"
       paragraphs:
         []
-      email_before: "Если есть вопросы о конфиденциальности при использовании Приложения или о наших практиках, напишите Поставщику услуги на"
+      email_before: "Если есть вопросы о конфиденциальности при использовании Приложения или о наших практиках, напишите Поставщику услуги на "
       email_after: "."
 
 vi:
   page_label: "Pháp lý"
   h1: "Chính sách quyền riêng tư"
-  effective: "Ngày có hiệu lực: 16 tháng 12 năm 2026"
+  effective: "Ngày có hiệu lực: 24 tháng 12 năm 2026"
   notice_before: ""
   notice_link: "Bản tiếng Anh"
   notice_after: "là văn bản chính thức của chính sách này. Trang này được cung cấp để tiện tham khảo."
@@ -731,7 +731,7 @@ vi:
         - "Tắt điều khiển trong ứng dụng thì các bản ghi này chỉ ở trên thiết bị đó sau lần mở Dial tiếp theo. Cài đặt iCloud của thiết bị cũng ảnh hưởng CloudKit có sẵn hay không. Lưu trữ và truyền iCloud chịu điều khoản và chính sách quyền riêng tư của Apple."
     - heading: "Dữ liệu cân nặng lưu ở đâu?"
       paragraphs:
-        - "Nhật ký cân nặng nằm trong kho lưu trữ cục bộ riêng trên thiết bị. Không thuộc kho lưu trữ CloudKit tùy chọn ở trên và không rời thiết bị thông qua Ứng dụng. Nếu dùng Dial trên nhiều thiết bị, mục cân nặng trên mỗi thiết bị độc lập."
+        - "Nhật ký cân nặng nằm trong kho lưu trữ cục bộ riêng trên thiết bị. Không thuộc kho lưu trữ CloudKit tùy chọn ở trên và chỉ rời thiết bị thông qua Ứng dụng khi bạn chia sẻ bản xuất dạng CSV hoặc PDF. Nếu dùng Dial trên nhiều thiết bị, mục cân nặng trên mỗi thiết bị độc lập."
     - heading: "Ảnh tiến triển lưu ở đâu?"
       paragraphs:
         - "Ảnh tiến triển và ngày của chúng lưu trong thư mục tài liệu của Ứng dụng trên thiết bị. Chúng không thuộc bản ghi CloudKit của Dial. Nếu dùng máy quét nhãn tồn kho, Dial xử lý ảnh nhãn đã chọn hoặc chụp để điền trường và không lưu ảnh đó như bản ghi tồn kho."
@@ -752,11 +752,11 @@ vi:
         - "Vì Ứng dụng không truyền bản ghi Dial cho Nhà cung cấp dịch vụ, Nhà cung cấp dịch vụ không có bản ghi đó để chia sẻ với bên thứ ba. Mua và thuê bao Dial Pro tùy chọn do Apple xử lý qua StoreKit. Nhà cung cấp dịch vụ không nhận chi tiết thẻ thanh toán từ các giao dịch đó."
     - heading: "Quyền từ chối của tôi là gì và xóa dữ liệu thế nào?"
       paragraphs:
-        - "Bạn dừng mọi lưu trữ thông tin của Ứng dụng bằng cách xóa nó. Dùng cách gỡ cài đặt chuẩn của thiết bị hoặc cửa hàng. Xóa một mục sẽ gỡ nó khỏi kho lưu trữ đang dùng của Dial. Khi điều khiển iCloud trong ứng dụng bật, việc xóa có thể phản ánh qua cơ sở dữ liệu CloudKit riêng gắn với Tài khoản Apple. Bạn có thể tắt điều khiển trong cài đặt Dial. Bạn có thể đổi quyền Sức khỏe của Dial bất cứ lúc nào trong ứng dụng Sức khỏe hoặc trong Cài đặt. Cân nặng mà Dial đã lưu vào Sức khỏe có thể xem và xóa trong ứng dụng Sức khỏe. Khi đồng bộ cân nặng với Sức khỏe đang bật, xóa trong Dial một cân nặng bạn đã ghi trong Dial cũng xóa bản sao mà Dial đã lưu vào Sức khỏe. Ảnh tiến triển có thể xóa trong Dial."
+        - "Xóa Ứng dụng sẽ gỡ các bản ghi được lưu trên thiết bị đó. Các bản ghi đã đồng bộ qua iCloud có thể vẫn còn trong cơ sở dữ liệu CloudKit riêng của bạn. Dùng cách gỡ cài đặt chuẩn của thiết bị hoặc cửa hàng. Xóa một mục sẽ gỡ nó khỏi kho lưu trữ đang dùng của Dial. Khi điều khiển iCloud trong ứng dụng bật, việc xóa có thể phản ánh qua cơ sở dữ liệu CloudKit riêng gắn với Tài khoản Apple. Bạn có thể tắt điều khiển trong cài đặt Dial. Bạn có thể đổi quyền Sức khỏe của Dial bất cứ lúc nào trong ứng dụng Sức khỏe hoặc trong Cài đặt. Cân nặng mà Dial đã lưu vào Sức khỏe có thể xem và xóa trong ứng dụng Sức khỏe. Khi đồng bộ cân nặng với Sức khỏe đang bật, xóa trong Dial một cân nặng bạn đã ghi trong Dial cũng xóa bản sao mà Dial đã lưu vào Sức khỏe. Ảnh tiến triển có thể xóa trong Dial."
     - heading: "Trẻ em"
       paragraphs:
         - "Ứng dụng không cố ý dùng để lấy dữ liệu từ trẻ dưới 13 tuổi hay tiếp thị tới chúng."
-      email_before: "Nhà cung cấp dịch vụ không cố ý thu thập thông tin nhận dạng cá nhân từ trẻ em. Khuyến khích mọi trẻ không gửi thông tin đó qua Ứng dụng hoặc Dịch vụ. Cha mẹ và người giám hộ được khuyến khích theo dõi việc dùng internet của trẻ và giúp thực thi chính sách này bằng cách bảo trẻ không cung cấp thông tin nhận dạng cá nhân qua Ứng dụng hoặc Dịch vụ khi chưa được phép. Nếu có lý do tin rằng trẻ đã cung cấp thông tin đó cho Nhà cung cấp dịch vụ qua Ứng dụng hoặc Dịch vụ, hãy viết tới"
+      email_before: "Nhà cung cấp dịch vụ không cố ý thu thập thông tin nhận dạng cá nhân từ trẻ em. Khuyến khích mọi trẻ không gửi thông tin đó qua Ứng dụng hoặc Dịch vụ. Cha mẹ và người giám hộ được khuyến khích theo dõi việc dùng internet của trẻ và giúp thực thi chính sách này bằng cách bảo trẻ không cung cấp thông tin nhận dạng cá nhân qua Ứng dụng hoặc Dịch vụ khi chưa được phép. Nếu có lý do tin rằng trẻ đã cung cấp thông tin đó cho Nhà cung cấp dịch vụ qua Ứng dụng hoặc Dịch vụ, hãy viết tới "
       email_after: " để có thể thực hiện bước cần thiết. Bạn cũng phải ít nhất 16 tuổi để đồng ý xử lý thông tin nhận dạng cá nhân tại quốc gia bạn (ở một số nước cha mẹ hoặc người giám hộ có thể làm thay)."
     - heading: "Bảo mật"
       paragraphs:
@@ -776,13 +776,13 @@ vi:
     - heading: "Liên hệ"
       paragraphs:
         []
-      email_before: "Nếu có câu hỏi về quyền riêng tư khi dùng Ứng dụng hoặc về thực hành của chúng tôi, hãy liên hệ Nhà cung cấp dịch vụ tại"
+      email_before: "Nếu có câu hỏi về quyền riêng tư khi dùng Ứng dụng hoặc về thực hành của chúng tôi, hãy liên hệ Nhà cung cấp dịch vụ tại "
       email_after: "."
 
 hr:
   page_label: "Pravno"
   h1: "Pravila privatnosti"
-  effective: "Datum stupanja na snagu: 16. prosinca 2026."
+  effective: "Datum stupanja na snagu: 24. prosinca 2026."
   notice_before: ""
   notice_link: "Engleska verzija"
   notice_after: "službeni je tekst ovih pravila. Ova je stranica dana radi praktičnosti."
@@ -802,7 +802,7 @@ hr:
         - "Isključivanje kontrole u aplikaciji ostavlja te zapise samo na tom uređaju nakon sljedećeg otvaranja Diala. Postavke iClouda na uređaju također utječu na dostupnost CloudKita. Appleovi uvjeti i pravila privatnosti uređuju pohranu i prijenos iClouda."
     - heading: "Gdje se spremaju podaci o težini?"
       paragraphs:
-        - "Dnevnik težine je u odvojenoj, samo lokalnoj pohrani na uređaju. Nije dio neobavezne CloudKit pohrane gore i Aplikacijom ne napušta uređaj. Ako Dial koristite na više uređaja, unosi težine na svakom ostaju neovisni."
+        - "Dnevnik težine je u odvojenoj, samo lokalnoj pohrani na uređaju. Nije dio gore opisane neobavezne CloudKit pohrane, a putem Aplikacije napušta uređaj samo ako podijelite izvoz u formatu CSV ili PDF. Ako Dial koristite na više uređaja, unosi težine na svakom ostaju neovisni."
     - heading: "Gdje se spremaju fotografije napretka?"
       paragraphs:
         - "Fotografije napretka i njihovi datumi spremaju se u mapu dokumenata Aplikacije na uređaju. Nisu dio CloudKit zapisa Diala. Ako koristite skener naljepnice zalihe, Dial obradi odabranu ili snimljenu sliku naljepnice da popuni polja i ne sprema tu sliku kao zapis zalihe."
@@ -823,11 +823,11 @@ hr:
         - "Budući da Aplikacija ne šalje Dial zapise Pružatelju usluge, Pružatelj usluge nema takve zapise za dijeljenje s trećima. Neobavezne kupnje i pretplate Dial Pro obrađuje Apple preko StoreKita. Pružatelj usluge iz tih transakcija ne prima podatke o platnoj kartici."
     - heading: "Koja su moja prava odjave i kako brišem podatke?"
       paragraphs:
-        - "Svu pohranu informacija Aplikacijom zaustavite njezinim brisanjem. Koristite standardno deinstaliranje uređaja ili trgovine. Brisanje unosa uklanja ga iz aktivne pohrane Diala. Kad je kontrola iClouda u aplikaciji uključena, brisanje se može odraziti u privatnoj CloudKit bazi povezanoj s Apple računom. Kontrolu možete isključiti u postavkama Diala. Dopuštenja Diala za Zdravlje možete bilo kada promijeniti u aplikaciji Zdravlje ili u Postavkama. Težine koje je Dial spremio u Zdravlje možete pregledati i obrisati u aplikaciji Zdravlje. Kad je sinkronizacija težine sa Zdravljem uključena, brisanje u Dialu težine koju ste unijeli u Dial briše i kopiju koju je Dial spremio u Zdravlje. Fotografije napretka možete obrisati u Dialu."
+        - "Brisanjem Aplikacije uklanjaju se zapisi spremljeni na tom uređaju. Zapisi koji su već sinkronizirani putem iClouda mogu ostati u vašoj privatnoj CloudKit bazi. Koristite standardno deinstaliranje uređaja ili trgovine. Brisanje unosa uklanja ga iz aktivne pohrane Diala. Kad je kontrola iClouda u aplikaciji uključena, brisanje se može odraziti u privatnoj CloudKit bazi povezanoj s Apple računom. Kontrolu možete isključiti u postavkama Diala. Dopuštenja Diala za Zdravlje možete bilo kada promijeniti u aplikaciji Zdravlje ili u Postavkama. Težine koje je Dial spremio u Zdravlje možete pregledati i obrisati u aplikaciji Zdravlje. Kad je sinkronizacija težine sa Zdravljem uključena, brisanje u Dialu težine koju ste unijeli u Dial briše i kopiju koju je Dial spremio u Zdravlje. Fotografije napretka možete obrisati u Dialu."
     - heading: "Djeca"
       paragraphs:
         - "Aplikacija se svjesno ne koristi za prikupljanje podataka od djece mlađe od 13 godina niti za marketing prema njima."
-      email_before: "Pružatelj usluge svjesno ne prikuplja osobno prepoznatljive podatke od djece. Potiče svu djecu da takve podatke ne šalju putem Aplikacije ili Usluga. Roditelji i skrbnici potiču se da prate internetsku uporabu djece i pomognu provoditi ova pravila govoreći im da bez dopuštenja ne daju osobne podatke putem Aplikacije ili Usluga. Ako imate razloga vjerovati da je dijete dalo takve podatke Pružatelju usluge putem Aplikacije ili Usluga, pišite na"
+      email_before: "Pružatelj usluge svjesno ne prikuplja osobno prepoznatljive podatke od djece. Potiče svu djecu da takve podatke ne šalju putem Aplikacije ili Usluga. Roditelji i skrbnici potiču se da prate internetsku uporabu djece i pomognu provoditi ova pravila govoreći im da bez dopuštenja ne daju osobne podatke putem Aplikacije ili Usluga. Ako imate razloga vjerovati da je dijete dalo takve podatke Pružatelju usluge putem Aplikacije ili Usluga, pišite na "
       email_after: ", kako bi se poduzeli potrebni koraci. Također morate imati najmanje 16 godina da biste pristali na obradu osobno prepoznatljivih podataka u svojoj zemlji (u nekim zemljama to može učiniti roditelj ili skrbnik)."
     - heading: "Sigurnost"
       paragraphs:
@@ -847,13 +847,13 @@ hr:
     - heading: "Kontakt"
       paragraphs:
         []
-      email_before: "Ako imate pitanja o privatnosti tijekom korištenja Aplikacije ili o našim praksama, pišite Pružatelju usluge na"
+      email_before: "Ako imate pitanja o privatnosti tijekom korištenja Aplikacije ili o našim praksama, pišite Pružatelju usluge na "
       email_after: "."
 
 id:
   page_label: "Hukum"
   h1: "Kebijakan privasi"
-  effective: "Tanggal berlaku: 16 Desember 2026"
+  effective: "Tanggal berlaku: 24 Desember 2026"
   notice_before: ""
   notice_link: "Versi bahasa Inggris"
   notice_after: "adalah teks resmi kebijakan ini. Halaman ini disediakan untuk kemudahan."
@@ -894,7 +894,7 @@ id:
         - "Karena Aplikasi tidak mengirim catatan Dial ke Penyedia layanan, Penyedia layanan tidak punya catatan semacam itu untuk dibagikan ke pihak ketiga. Pembelian dan langganan Dial Pro opsional diproses Apple melalui StoreKit. Penyedia layanan tidak menerima rincian kartu pembayaran dari transaksi itu."
     - heading: "Apa hak opt-out saya dan bagaimana menghapus data?"
       paragraphs:
-        - "Anda menghentikan semua penyimpanan informasi oleh Aplikasi dengan menghapusnya. Gunakan proses uninstal standar perangkat atau toko. Menghapus entri mengeluarkannya dari penyimpanan aktif Dial. Saat kontrol iCloud dalam aplikasi menyala, penghapusan dapat tercermin di basis data CloudKit pribadi yang terhubung ke Akun Apple. Anda dapat mematikan kontrol di pengaturan Dial. Izin Kesehatan untuk Dial dapat diubah kapan saja di app Kesehatan atau di Pengaturan. Berat badan yang disimpan Dial ke Kesehatan dapat dilihat dan dihapus di app Kesehatan. Saat sinkronisasi berat badan dengan Kesehatan menyala, menghapus di Dial berat badan yang Anda catat di Dial juga menghapus salinan yang disimpan Dial ke Kesehatan. Foto perkembangan dapat dihapus di Dial."
+        - "Menghapus Aplikasi akan menghapus catatan yang tersimpan di perangkat itu. Catatan yang sudah disinkronkan melalui iCloud dapat tetap ada di basis data CloudKit pribadi Anda. Gunakan proses uninstal standar perangkat atau toko. Menghapus entri mengeluarkannya dari penyimpanan aktif Dial. Saat kontrol iCloud dalam aplikasi menyala, penghapusan dapat tercermin di basis data CloudKit pribadi yang terhubung ke Akun Apple. Anda dapat mematikan kontrol di pengaturan Dial. Izin Kesehatan untuk Dial dapat diubah kapan saja di app Kesehatan atau di Pengaturan. Berat badan yang disimpan Dial ke Kesehatan dapat dilihat dan dihapus di app Kesehatan. Saat sinkronisasi berat badan dengan Kesehatan menyala, menghapus di Dial berat badan yang Anda catat di Dial juga menghapus salinan yang disimpan Dial ke Kesehatan. Foto perkembangan dapat dihapus di Dial."
     - heading: "Anak-anak"
       paragraphs:
         - "Aplikasi tidak dipakai secara sadar untuk meminta data dari anak di bawah 13 tahun atau memasarkan kepada mereka."
@@ -924,7 +924,7 @@ id:
 hu:
   page_label: "Jogi információ"
   h1: "Adatvédelmi szabályzat"
-  effective: "Hatálybalépés: 2026. december 16."
+  effective: "Hatálybalépés: 2026. december 24."
   notice_before: ""
   notice_link: "Az angol változat"
   notice_after: "a szabályzat hivatalos szövege. Ez az oldal kényelmi fordítás."
@@ -944,7 +944,7 @@ hu:
         - "Az alkalmazásbeli vezérlő kikapcsolása után a bejegyzések csak azon a készüléken maradnak, amikor legközelebb megnyitja a Dialt. A készülék iCloud-beállításai is befolyásolják, elérhető-e a CloudKit. Az iCloud tárolását és továbbítását az Apple feltételei és adatvédelmi szabályzata szabályozza."
     - heading: "Hol tárolódnak a testsúlyadatok?"
       paragraphs:
-        - "A testsúlynapló külön, csak helyi tárolóban van a készüléken. Nem része a fenti választható CloudKit-tárolónak, és az Alkalmazáson keresztül nem hagyja el a készüléket. Ha több készüléken használja a Dialt, a testsúlybejegyzések minden készüléken függetlenek maradnak."
+        - "A testsúlynapló külön, csak helyi tárolóban van a készüléken. Nem része a fenti választható CloudKit-tárolónak, és az Alkalmazáson keresztül csak akkor hagyja el a készüléket, ha Ön CSV- vagy PDF-formátumú exportot oszt meg. Ha több készüléken használja a Dialt, a testsúlybejegyzések minden készüléken függetlenek maradnak."
     - heading: "Hol tárolódnak a fejlődési fotók?"
       paragraphs:
         - "A fejlődési fotók és dátumaik az Alkalmazás dokumentumkönyvtárában vannak a készüléken. Nem részei a Dial CloudKit-bejegyzéseinek. Ha a készletcímke-olvasót használja, a Dial a kiválasztott vagy készített címkeképet dolgozza fel a mezők kitöltéséhez, és nem menti azt készletbejegyzésként."
@@ -965,11 +965,11 @@ hu:
         - "Mivel az Alkalmazás nem küld Dial-bejegyzéseket a Szolgáltatónak, a Szolgáltatónak nincs ilyen bejegyzése, amelyet harmadik felekkel megoszthatna. A választható Dial Pro vásárlásokat és előfizetéseket az Apple StoreKiten keresztül dolgozza fel. A Szolgáltató ezekből a tranzakciókból nem kap bankkártyaadatot."
     - heading: "Milyen leiratkozási jogaim vannak, és hogyan törlöm az adatokat?"
       paragraphs:
-        - "Az Alkalmazás minden információtárolását a törlésével állítja le. Használja a készülék vagy az App Store szokásos eltávolítását. Egy bejegyzés törlése kiveszi a Dial aktív tárolójából. Ha az alkalmazásbeli iCloud-vezérlő be van kapcsolva, a törlés tükröződhet az Apple-fiókjához kötött privát CloudKit-adatbázisban. A vezérlőt a Dial beállításaiban kikapcsolhatja. A Dial Egészség-engedélyeit bármikor módosíthatja az Egészség appban vagy a Beállításokban. A Dial által az Egészségbe mentett testsúlyadatokat az Egészség appban megtekintheti és törölheti. Ha a testsúly szinkronizálása az Egészséggel be van kapcsolva, és a Dialban rögzített testsúlyt a Dialban törli, a Dial az Egészségbe mentett másolatot is törli. A fejlődési fotók a Dialban törölhetők."
+        - "Az Alkalmazás törlése eltávolítja az adott készüléken tárolt bejegyzéseket. Az iCloudon keresztül már szinkronizált bejegyzések megmaradhatnak az Ön privát CloudKit-adatbázisában. Használja a készülék vagy az App Store szokásos eltávolítását. Egy bejegyzés törlése kiveszi a Dial aktív tárolójából. Ha az alkalmazásbeli iCloud-vezérlő be van kapcsolva, a törlés tükröződhet az Apple-fiókjához kötött privát CloudKit-adatbázisban. A vezérlőt a Dial beállításaiban kikapcsolhatja. A Dial Egészség-engedélyeit bármikor módosíthatja az Egészség appban vagy a Beállításokban. A Dial által az Egészségbe mentett testsúlyadatokat az Egészség appban megtekintheti és törölheti. Ha a testsúly szinkronizálása az Egészséggel be van kapcsolva, és a Dialban rögzített testsúlyt a Dialban törli, a Dial az Egészségbe mentett másolatot is törli. A fejlődési fotók a Dialban törölhetők."
     - heading: "Gyermekek"
       paragraphs:
         - "Az Alkalmazást nem használják tudatosan 13 év alatti gyermekektől adatgyűjtésre vagy marketingre."
-      email_before: "A Szolgáltató nem gyűjt tudatosan személyazonosításra alkalmas adatot gyermekektől. Arra ösztönöz minden gyermeket, hogy ilyen adatot ne küldjön az Alkalmazáson vagy a Szolgáltatásokon keresztül. A szülőket és gyámokat arra kérik, hogy kísérjék figyelemmel a gyermekek internethasználatát, és segítsék e szabályzat betartását azzal, hogy megmondják a gyermekeknek: engedély nélkül ne adjanak személyazonosításra alkalmas adatot az Alkalmazáson vagy a Szolgáltatásokon keresztül. Ha oka van azt hinni, hogy egy gyermek ilyen adatot adott a Szolgáltatónak az Alkalmazáson vagy a Szolgáltatásokon keresztül, írjon ide:"
+      email_before: "A Szolgáltató nem gyűjt tudatosan személyazonosításra alkalmas adatot gyermekektől. Arra ösztönöz minden gyermeket, hogy ilyen adatot ne küldjön az Alkalmazáson vagy a Szolgáltatásokon keresztül. A szülőket és gyámokat arra kérik, hogy kísérjék figyelemmel a gyermekek internethasználatát, és segítsék e szabályzat betartását azzal, hogy megmondják a gyermekeknek: engedély nélkül ne adjanak személyazonosításra alkalmas adatot az Alkalmazáson vagy a Szolgáltatásokon keresztül. Ha oka van azt hinni, hogy egy gyermek ilyen adatot adott a Szolgáltatónak az Alkalmazáson vagy a Szolgáltatásokon keresztül, írjon ide: "
       email_after: ", hogy a szükséges lépéseket megtehessük. A személyazonosításra alkalmas adatok kezeléséhez az országában legalább 16 évesnek kell lennie (egyes országokban szülő vagy gyám teheti ezt az Ön nevében)."
     - heading: "Biztonság"
       paragraphs:
@@ -989,13 +989,13 @@ hu:
     - heading: "Kapcsolat"
       paragraphs:
         []
-      email_before: "Ha kérdése van az adatvédelemről az Alkalmazás használata közben, vagy a gyakorlatainkról, írjon a Szolgáltatónak ide:"
+      email_before: "Ha kérdése van az adatvédelemről az Alkalmazás használata közben, vagy a gyakorlatainkról, írjon a Szolgáltatónak ide: "
       email_after: "."
 
 sk:
   page_label: "Právne informácie"
   h1: "Zásady ochrany osobných údajov"
-  effective: "Dátum účinnosti: 16. decembra 2026"
+  effective: "Dátum účinnosti: 24. decembra 2026"
   notice_before: ""
   notice_link: "Anglická verzia"
   notice_after: "je záväzný text týchto zásad. Táto stránka je poskytnutá pre pohodlie."
@@ -1015,7 +1015,7 @@ sk:
         - "Vypnutie ovládacieho prvku v aplikácii nechá tieto záznamy len na danom zariadení po ďalšom otvorení Dial. Nastavenia iCloud na zariadení tiež ovplyvňujú, či je CloudKit dostupný. Úložisko a prenos iCloud sa riadia podmienkami a zásadami ochrany osobných údajov spoločnosti Apple."
     - heading: "Kde sa ukladajú údaje o hmotnosti?"
       paragraphs:
-        - "Záznam hmotnosti je v samostatnom, iba miestnom úložisku na zariadení. Nie je súčasťou voliteľného úložiska CloudKit vyššie a Aplikáciou zariadenie neopúšťa. Ak Dial používate na viacerých zariadeniach, záznamy hmotnosti na každom zariadení ostávajú nezávislé."
+        - "Záznam hmotnosti je v samostatnom, iba miestnom úložisku na zariadení. Nie je súčasťou voliteľného úložiska CloudKit opísaného vyššie a prostredníctvom Aplikácie opustí vaše zariadenie, len ak zdieľate export vo formáte CSV alebo PDF. Ak Dial používate na viacerých zariadeniach, záznamy hmotnosti na každom zariadení ostávajú nezávislé."
     - heading: "Kde sa ukladajú fotky pokroku?"
       paragraphs:
         - "Fotky pokroku a ich dátumy sa ukladajú v adresári dokumentov Aplikácie na zariadení. Nie sú súčasťou záznamov CloudKit Dial. Ak použijete skener štítkov zásob, Dial spracuje vybraný alebo nasnímaný snímok štítku na vyplnenie polí a tento snímok ako záznam zásoby neukladá."
@@ -1036,11 +1036,11 @@ sk:
         - "Pretože Aplikácia neodosiela záznamy Dial Poskytovateľovi služby, Poskytovateľ služby nemá také záznamy, ktoré by mohol zdieľať s tretími stranami. Voliteľné nákupy a predplatné Dial Pro spracúva Apple cez StoreKit. Poskytovateľ služby z týchto transakcií nedostáva údaje o platobnej karte."
     - heading: "Aké mám práva na odhlásenie a ako dáta zmažem?"
       paragraphs:
-        - "Všetko ukladanie informácií Aplikáciou zastavíte jej zmazaním. Môžete použiť štandardnú odinštaláciu zariadenia alebo obchodu. Zmazanie záznamu ho odoberie z aktívneho úložiska Dial. Keď je v aplikácii zapnutý iCloud, zmazanie sa môže prejaviť v súkromnej databáze CloudKit pripojenej k vášmu Apple Account. Ovládací prvok môžete v nastaveniach Dial vypnúť. Oprávnenia Dial pre Zdravie môžete kedykoľvek zmeniť v aplikácii Zdravie alebo v Nastaveniach. Hmotnosti, ktoré Dial uložil do Zdravia, si v aplikácii Zdravie môžete pozrieť aj zmazať. Keď je synchronizácia hmotnosti so Zdravím zapnutá a v Dial zmažete hmotnosť, ktorú ste v ňom zadali, Dial zmaže aj kópiu, ktorú uložil do Zdravia. Fotky pokroku možno zmazať v Dial."
+        - "Zmazaním Aplikácie sa odstránia záznamy uložené v danom zariadení. Záznamy, ktoré sa už synchronizovali cez iCloud, môžu zostať vo vašej súkromnej databáze CloudKit. Môžete použiť štandardnú odinštaláciu zariadenia alebo obchodu. Zmazanie záznamu ho odoberie z aktívneho úložiska Dial. Keď je v aplikácii zapnutý iCloud, zmazanie sa môže prejaviť v súkromnej databáze CloudKit pripojenej k vášmu Apple Account. Ovládací prvok môžete v nastaveniach Dial vypnúť. Oprávnenia Dial pre Zdravie môžete kedykoľvek zmeniť v aplikácii Zdravie alebo v Nastaveniach. Hmotnosti, ktoré Dial uložil do Zdravia, si v aplikácii Zdravie môžete pozrieť aj zmazať. Keď je synchronizácia hmotnosti so Zdravím zapnutá a v Dial zmažete hmotnosť, ktorú ste v ňom zadali, Dial zmaže aj kópiu, ktorú uložil do Zdravia. Fotky pokroku možno zmazať v Dial."
     - heading: "Deti"
       paragraphs:
         - "Aplikácia sa vedome nepoužíva na získavanie dát od detí mladších ako 13 rokov ani na marketing voči nim."
-      email_before: "Poskytovateľ služby vedome nezhromažďuje osobné údaje detí. Vyzýva všetky deti, aby také údaje cez Aplikáciu ani Služby neposielali. Vyzýva rodičov a zákonných zástupcov, aby sledovali používanie internetu deťmi a pomáhali tieto zásady vymáhať tým, že deťom povedia, aby bez súhlasu osobné údaje cez Aplikáciu ani Služby neposkytovali. Ak máte dôvod domnievať sa, že dieťa poskytlo osobné údaje Poskytovateľovi služby cez Aplikáciu alebo Služby, napíšte na"
+      email_before: "Poskytovateľ služby vedome nezhromažďuje osobné údaje detí. Vyzýva všetky deti, aby také údaje cez Aplikáciu ani Služby neposielali. Vyzýva rodičov a zákonných zástupcov, aby sledovali používanie internetu deťmi a pomáhali tieto zásady vymáhať tým, že deťom povedia, aby bez súhlasu osobné údaje cez Aplikáciu ani Služby neposkytovali. Ak máte dôvod domnievať sa, že dieťa poskytlo osobné údaje Poskytovateľovi služby cez Aplikáciu alebo Služby, napíšte na "
       email_after: ", aby mohol prijať potrebné kroky. Musíte mať tiež aspoň 16 rokov, aby ste mohli súhlasiť so spracovaním osobných údajov vo svojej krajine (v niektorých krajinách to môže za vás urobiť rodič alebo zákonný zástupca)."
     - heading: "Zabezpečenie"
       paragraphs:
@@ -1060,13 +1060,13 @@ sk:
     - heading: "Kontakt"
       paragraphs:
         []
-      email_before: "Ak máte otázky k súkromiu pri používaní Aplikácie alebo k našim postupom, napíšte Poskytovateľovi služby na"
+      email_before: "Ak máte otázky k súkromiu pri používaní Aplikácie alebo k našim postupom, napíšte Poskytovateľovi služby na "
       email_after: "."
 
 ms:
   page_label: "Undang-undang"
   h1: "Dasar privasi"
-  effective: "Tarikh berkuat kuasa: 16 Disember 2026"
+  effective: "Tarikh berkuat kuasa: 24 Disember 2026"
   notice_before: ""
   notice_link: "Versi bahasa Inggeris"
   notice_after: "ialah teks rasmi dasar ini. Halaman ini disediakan untuk kemudahan."
@@ -1107,7 +1107,7 @@ ms:
         - "Oleh kerana Aplikasi tidak menghantar rekod Dial kepada Penyedia perkhidmatan, Penyedia perkhidmatan tiada rekod sedemikian untuk dikongsi dengan pihak ketiga. Pembelian dan langganan Dial Pro pilihan diproses Apple melalui StoreKit. Penyedia perkhidmatan tidak menerima butiran kad pembayaran daripada transaksi itu."
     - heading: "Apakah hak opt-out saya dan bagaimana saya padamkan data?"
       paragraphs:
-        - "Anda menghentikan semua storan maklumat oleh Aplikasi dengan memadamkannya. Gunakan proses nyahpasang piawai peranti atau kedai. Memadam entri mengeluarkannya daripada storan aktif Dial. Apabila kawalan iCloud dalam aplikasi dihidupkan, pemadaman boleh tercermin dalam pangkalan data CloudKit peribadi yang terikat pada Akaun Apple. Anda boleh mematikan kawalan dalam tetapan Dial. Kebenaran Kesihatan untuk Dial boleh diubah pada bila-bila masa dalam app Kesihatan atau dalam Seting. Berat badan yang disimpan Dial ke Kesihatan boleh dilihat dan dipadam dalam app Kesihatan. Apabila penyegerakan berat badan dengan Kesihatan dihidupkan, memadam dalam Dial berat badan yang anda rekod dalam Dial turut memadam salinan yang disimpan Dial ke Kesihatan. Foto perkembangan boleh dipadam dalam Dial."
+        - "Memadamkan Aplikasi akan memadamkan rekod yang disimpan pada peranti itu. Rekod yang sudah disegerakkan melalui iCloud boleh kekal dalam pangkalan data CloudKit peribadi anda. Gunakan proses nyahpasang piawai peranti atau kedai. Memadam entri mengeluarkannya daripada storan aktif Dial. Apabila kawalan iCloud dalam aplikasi dihidupkan, pemadaman boleh tercermin dalam pangkalan data CloudKit peribadi yang terikat pada Akaun Apple. Anda boleh mematikan kawalan dalam tetapan Dial. Kebenaran Kesihatan untuk Dial boleh diubah pada bila-bila masa dalam app Kesihatan atau dalam Seting. Berat badan yang disimpan Dial ke Kesihatan boleh dilihat dan dipadam dalam app Kesihatan. Apabila penyegerakan berat badan dengan Kesihatan dihidupkan, memadam dalam Dial berat badan yang anda rekod dalam Dial turut memadam salinan yang disimpan Dial ke Kesihatan. Foto perkembangan boleh dipadam dalam Dial."
     - heading: "Kanak-kanak"
       paragraphs:
         - "Aplikasi tidak digunakan secara sedar untuk meminta data daripada kanak-kanak bawah 13 tahun atau memasarkan kepada mereka."
@@ -1137,7 +1137,7 @@ ms:
 ro:
   page_label: "Juridic"
   h1: "Politică de confidențialitate"
-  effective: "Data intrării în vigoare: 16 decembrie 2026"
+  effective: "Data intrării în vigoare: 24 decembrie 2026"
   notice_before: ""
   notice_link: "Versiunea în engleză"
   notice_after: "este versiunea oficială a acestei politici. Această pagină este oferită pentru comoditate."
@@ -1157,7 +1157,7 @@ ro:
         - "Dezactivarea controlului din aplicație lasă aceste înregistrări doar pe acel dispozitiv după următoarea deschidere a Dial. Setările iCloud ale dispozitivului influențează și ele dacă CloudKit este disponibil. Stocarea și transmisia iCloud sunt guvernate de termenii și politica de confidențialitate Apple."
     - heading: "Unde se stochează datele de greutate?"
       paragraphs:
-        - "Jurnalul de greutate stă într-un depozit separat, doar local, pe dispozitiv. Nu face parte din stocarea CloudKit opțională de mai sus și nu părăsește dispozitivul prin Aplicație. Dacă folosiți Dial pe mai multe dispozitive, înregistrările de greutate de pe fiecare rămân independente."
+        - "Jurnalul de greutate stă într-un depozit separat, doar local, pe dispozitiv. Nu face parte din stocarea CloudKit opțională de mai sus și părăsește dispozitivul prin Aplicație doar dacă distribuiți un export în format CSV sau PDF. Dacă folosiți Dial pe mai multe dispozitive, înregistrările de greutate de pe fiecare rămân independente."
     - heading: "Unde se stochează fotografiile de progres?"
       paragraphs:
         - "Fotografiile de progres și datele lor se stochează în directorul de documente al Aplicației pe dispozitiv. Nu fac parte din înregistrările CloudKit Dial. Dacă folosiți scanerul de etichete de stoc, Dial prelucrează imaginea de etichetă selectată sau capturată pentru a completa câmpurile și nu salvează acea imagine ca înregistrare de stoc."
@@ -1178,11 +1178,11 @@ ro:
         - "Deoarece Aplicația nu transmite înregistrări Dial Furnizorului de servicii, Furnizorul de servicii nu are astfel de înregistrări de partajat cu terți. Achizițiile și abonamentele Dial Pro opționale sunt procesate de Apple prin StoreKit. Furnizorul de servicii nu primește detalii de card de plată din acele tranzacții."
     - heading: "Ce drepturi de retragere am și cum șterg datele?"
       paragraphs:
-        - "Opriți toată stocarea de informații de către Aplicație ștergând-o. Folosiți dezinstalarea standard a dispozitivului sau a magazinului. Ștergerea unei înregistrări o scoate din depozitul activ Dial. Când controlul iCloud din aplicație este pornit, ștergerea se poate reflecta în baza CloudKit privată legată de contul Apple. Puteți opri controlul în setările Dial. Permisiunile Dial pentru Sănătate le puteți schimba oricând în aplicația Sănătate sau în Configurări. Greutățile salvate de Dial în Sănătate le puteți vedea și șterge în aplicația Sănătate. Când sincronizarea greutății cu Sănătate este pornită, ștergerea în Dial a unei greutăți introduse în Dial șterge și copia salvată de Dial în Sănătate. Fotografiile de progres se pot șterge în Dial."
+        - "Ștergerea Aplicației elimină înregistrările stocate pe dispozitivul respectiv. Înregistrările deja sincronizate prin iCloud pot rămâne în baza dumneavoastră de date CloudKit privată. Folosiți dezinstalarea standard a dispozitivului sau a magazinului. Ștergerea unei înregistrări o scoate din depozitul activ Dial. Când controlul iCloud din aplicație este pornit, ștergerea se poate reflecta în baza CloudKit privată legată de contul Apple. Puteți opri controlul în setările Dial. Permisiunile Dial pentru Sănătate le puteți schimba oricând în aplicația Sănătate sau în Configurări. Greutățile salvate de Dial în Sănătate le puteți vedea și șterge în aplicația Sănătate. Când sincronizarea greutății cu Sănătate este pornită, ștergerea în Dial a unei greutăți introduse în Dial șterge și copia salvată de Dial în Sănătate. Fotografiile de progres se pot șterge în Dial."
     - heading: "Copii"
       paragraphs:
         - "Aplicația nu este folosită în cunoștință de cauză pentru a solicita date de la copii sub 13 ani sau pentru marketing către ei."
-      email_before: "Furnizorul de servicii nu colectează în cunoștință de cauză informații de identificare personală de la copii. Încurajează toți copiii să nu trimită astfel de informații prin Aplicație sau Servicii. Părinții și tutorii sunt încurajați să supravegheze folosirea internetului de către copii și să ajute la aplicarea acestei politici cerându-le să nu furnizeze informații de identificare personală prin Aplicație sau Servicii fără permisiune. Dacă aveți motive să credeți că un copil a furnizat astfel de informații Furnizorului de servicii prin Aplicație sau Servicii, scrieți la"
+      email_before: "Furnizorul de servicii nu colectează în cunoștință de cauză informații de identificare personală de la copii. Încurajează toți copiii să nu trimită astfel de informații prin Aplicație sau Servicii. Părinții și tutorii sunt încurajați să supravegheze folosirea internetului de către copii și să ajute la aplicarea acestei politici cerându-le să nu furnizeze informații de identificare personală prin Aplicație sau Servicii fără permisiune. Dacă aveți motive să credeți că un copil a furnizat astfel de informații Furnizorului de servicii prin Aplicație sau Servicii, scrieți la "
       email_after: ", ca să poată fi luați pașii necesari. Trebuie să aveți și cel puțin 16 ani ca să consimțiți la prelucrarea informațiilor de identificare personală în țara dumneavoastră (în unele țări un părinte sau tutore o poate face în numele dumneavoastră)."
     - heading: "Securitate"
       paragraphs:
@@ -1202,19 +1202,19 @@ ro:
     - heading: "Contact"
       paragraphs:
         []
-      email_before: "Dacă aveți întrebări despre confidențialitate în timpul folosirii Aplicației sau despre practicile noastre, scrieți Furnizorului de servicii la"
+      email_before: "Dacă aveți întrebări despre confidențialitate în timpul folosirii Aplicației sau despre practicile noastre, scrieți Furnizorului de servicii la "
       email_after: "."
 
 tr:
   page_label: "Hukuki"
   h1: "Gizlilik politikası"
-  effective: "Yürürlük tarihi: 16 Aralık 2026"
+  effective: "Yürürlük tarihi: 24 Aralık 2026"
   notice_before: ""
   notice_link: "İngilizce sürüm"
   notice_after: "bu politikanın resmi metnidir. Bu sayfa kolaylık için sunulmuştur."
   overview_url: "/tr/dial/"
   overview_link: "Dial özetine dön"
-  intro: "Bu gizlilik politikası, Zentsu LLC (bundan sonra „Hizmet sağlayıcı“) tarafından ticari hizmet olarak yayımlanan Dial (bundan sonra „Uygulama“) için geçerlidir. Hizmet „OLDUĞU GİBİ“ kullanılmak üzere tasarlanmıştır."
+  intro: "Bu gizlilik politikası, Zentsu LLC (bundan sonra “Hizmet sağlayıcı”) tarafından ticari hizmet olarak yayımlanan Dial (bundan sonra “Uygulama”) için geçerlidir. Hizmet “OLDUĞU GİBİ” kullanılmak üzere tasarlanmıştır."
   short: "Kısaca: Dial kayıtları aygıtta saklar. Uygulama içi denetim, temel kayıtlar için Apple hesabınıza bağlı özel CloudKit veritabanını kullanmanıza veya bunları yalnızca aygıtta tutmanıza izin verir. Kilo girdileri ve ilerleme fotoğrafları ayrı yerel depolama kullanır. Hizmet sağlayıcı, Dial'de sakladığınızı okuyabilecek bir sunucu işletmez."
   copyright: "© 2026 Zentsu LLC. Tüm hakları saklıdır."
   sections:
@@ -1228,7 +1228,7 @@ tr:
         - "Uygulama içi denetimi kapatmak, Dial'i bir sonraki açışınızda bu kayıtları yalnızca o aygıtta tutar. Aygıtın iCloud ayarları da CloudKit'in kullanılabilirliğini etkiler. iCloud depolama ve iletimi Apple'ın koşulları ve gizlilik politikasına tabidir."
     - heading: "Kilo verileri nerede saklanır?"
       paragraphs:
-        - "Kilo günlüğü aygıttaki ayrı, yalnızca yerel bir depodadır. Yukarıdaki isteğe bağlı CloudKit depolamasının parçası değildir ve Uygulama aracılığıyla aygıttan çıkmaz. Dial'i birden fazla aygıtta kullanırsanız her aygıttaki kilo girdileri bağımsız kalır."
+        - "Kilo günlüğü aygıttaki ayrı, yalnızca yerel bir depodadır. Yukarıda açıklanan isteğe bağlı CloudKit depolamasının parçası değildir ve Uygulama aracılığıyla yalnızca CSV veya PDF biçiminde bir dışa aktarma paylaşırsanız aygıttan çıkar. Dial'i birden fazla aygıtta kullanırsanız her aygıttaki kilo girdileri bağımsız kalır."
     - heading: "İlerleme fotoğrafları nerede saklanır?"
       paragraphs:
         - "İlerleme fotoğrafları ve tarihleri Uygulamanın aygıttaki belgeler klasöründe saklanır. Dial CloudKit kayıtlarının parçası değildir. Stok etiketi tarayıcısını kullanırsanız Dial, alanları doldurmak için seçilen veya çekilen etiket görüntüsünü işler ve o görüntüyü stok kaydı olarak saklamaz."
@@ -1249,11 +1249,11 @@ tr:
         - "Uygulama Dial kayıtlarını Hizmet sağlayıcıya iletmediği için Hizmet sağlayıcının üçüncü taraflarla paylaşacağı böyle kayıtları yoktur. İsteğe bağlı Dial Pro satın alımları ve abonelikleri Apple tarafından StoreKit üzerinden işlenir. Hizmet sağlayıcı bu işlemlerden ödeme kartı ayrıntısı almaz."
     - heading: "Vazgeçme haklarım nelerdir ve verilerimi nasıl silerim?"
       paragraphs:
-        - "Uygulamayı silerek tüm bilgi depolamasını durdurursunuz. Aygıtın veya mağazanın standart kaldırma işlemini kullanın. Bir girdiyi silmek onu Dial'in etkin deposundan çıkarır. Uygulama içi iCloud denetimi açıkken silme, Apple hesabınıza bağlı özel CloudKit veritabanına yansıyabilir. Denetimi Dial Ayarlarında kapatabilirsiniz. Dial'in Sağlık izinlerini istediğiniz zaman Sağlık uygulamasından veya Ayarlar'dan değiştirebilirsiniz. Dial'in Sağlık'a kaydettiği kilo kayıtlarını Sağlık uygulamasında görüp silebilirsiniz. Kilonun Sağlık ile eşzamanlanması açıkken Dial'de girdiğiniz bir kiloyu Dial'de silerseniz, Dial'in Sağlık'a kaydettiği kopya da silinir. İlerleme fotoğrafları Dial içinde silinebilir."
+        - "Uygulamayı sildiğinizde o aygıtta saklanan kayıtlar kaldırılır. iCloud üzerinden daha önce eşitlenen kayıtlar özel CloudKit veritabanınızda kalabilir. Aygıtın veya mağazanın standart kaldırma işlemini kullanın. Bir girdiyi silmek onu Dial'in etkin deposundan çıkarır. Uygulama içi iCloud denetimi açıkken silme, Apple hesabınıza bağlı özel CloudKit veritabanına yansıyabilir. Denetimi Dial Ayarlarında kapatabilirsiniz. Dial'in Sağlık izinlerini istediğiniz zaman Sağlık uygulamasından veya Ayarlar'dan değiştirebilirsiniz. Dial'in Sağlık'a kaydettiği kilo kayıtlarını Sağlık uygulamasında görüp silebilirsiniz. Kilonun Sağlık ile eşzamanlanması açıkken Dial'de girdiğiniz bir kiloyu Dial'de silerseniz, Dial'in Sağlık'a kaydettiği kopya da silinir. İlerleme fotoğrafları Dial içinde silinebilir."
     - heading: "Çocuklar"
       paragraphs:
         - "Uygulama, 13 yaşın altındaki çocuklardan bilinçli olarak veri istemek veya onlara pazarlama yapmak için kullanılmaz."
-      email_before: "Hizmet sağlayıcı çocuklardan bilinçli olarak kişisel olarak tanımlanabilir bilgi toplamaz. Tüm çocukları Uygulama veya Hizmetler aracılığıyla böyle bilgi göndermemeye teşvik eder. Ebeveynler ve yasal vasiler, çocukların internet kullanımını izlemeye ve izin olmadan Uygulama veya Hizmetler aracılığıyla kişisel olarak tanımlanabilir bilgi vermemelerini söyleyerek bu politikayı uygulamaya yardımcı olmaya teşvik edilir. Bir çocuğun Uygulama veya Hizmetler aracılığıyla Hizmet sağlayıcıya böyle bilgi verdiğine inanmak için nedeniniz varsa şuraya yazın"
+      email_before: "Hizmet sağlayıcı çocuklardan bilinçli olarak kişisel olarak tanımlanabilir bilgi toplamaz. Tüm çocukları Uygulama veya Hizmetler aracılığıyla böyle bilgi göndermemeye teşvik eder. Ebeveynler ve yasal vasiler, çocukların internet kullanımını izlemeye ve izin olmadan Uygulama veya Hizmetler aracılığıyla kişisel olarak tanımlanabilir bilgi vermemelerini söyleyerek bu politikayı uygulamaya yardımcı olmaya teşvik edilir. Bir çocuğun Uygulama veya Hizmetler aracılığıyla Hizmet sağlayıcıya böyle bilgi verdiğine inanmak için nedeniniz varsa şuraya yazın "
       email_after: ", böylece gerekli adımlar atılabilir. Kişisel olarak tanımlanabilir bilgilerinizin işlenmesine ülkenizde rıza vermek için de en az 16 yaşında olmalısınız (bazı ülkelerde ebeveyn veya vasi sizin adınıza yapabilir)."
     - heading: "Güvenlik"
       paragraphs:
@@ -1273,13 +1273,13 @@ tr:
     - heading: "Bize ulaşın"
       paragraphs:
         []
-      email_before: "Uygulamayı kullanırken gizlilik veya uygulamalarımız hakkında sorularınız varsa Hizmet sağlayıcıya şuradan yazın"
+      email_before: "Uygulamayı kullanırken gizlilik veya uygulamalarımız hakkında sorularınız varsa Hizmet sağlayıcıya şuradan yazın "
       email_after: "."
 
 th:
   page_label: "กฎหมาย"
   h1: "นโยบายความเป็นส่วนตัว"
-  effective: "วันที่มีผล: 16 ธันวาคม 2026"
+  effective: "วันที่มีผล: 24 ธันวาคม 2026"
   notice_before: ""
   notice_link: "ฉบับภาษาอังกฤษ"
   notice_after: "เป็นข้อความทางการของนโยบายนี้ หน้านี้จัดไว้เพื่อความสะดวก"
@@ -1320,11 +1320,11 @@ th:
         - "เนื่องจากแอปพลิเคชันไม่ส่งบันทึก Dial ไปยังผู้ให้บริการ ผู้ให้บริการจึงไม่มีบันทึกเช่นนั้นที่จะแชร์กับบุคคลที่สาม การซื้อและสมัคร Dial Pro ที่เลือกได้ Apple ประมวลผลผ่าน StoreKit ผู้ให้บริการไม่ได้รับรายละเอียดบัตรชำระเงินจากธุรกรรมนั้น"
     - heading: "สิทธิ์ถอนตัวมีอะไรบ้าง และลบข้อมูลอย่างไร?"
       paragraphs:
-        - "คุณหยุดการเก็บข้อมูลทั้งหมดของแอปพลิเคชันด้วยการลบแอป ใช้ขั้นตอนถอนการติดตั้งมาตรฐานของอุปกรณ์หรือร้านค้า การลบรายการนำออกจากที่เก็บที่ใช้งานของ Dial เมื่อตัวควบคุม iCloud ในแอปเปิดอยู่ การลบอาจสะท้อนในฐาน CloudKit ส่วนตัวที่ผูกกับบัญชี Apple คุณปิดตัวควบคุมได้ในการตั้งค่า Dial คุณเปลี่ยนสิทธิ์สุขภาพของ Dial ได้ทุกเมื่อในแอปสุขภาพหรือในการตั้งค่า น้ำหนักที่ Dial บันทึกลงในสุขภาพ ดูและลบได้ในแอปสุขภาพ เมื่อเปิดการซิงค์น้ำหนักกับสุขภาพอยู่ การลบน้ำหนักที่คุณบันทึกใน Dial ออกจาก Dial จะลบสำเนาที่ Dial บันทึกไว้ในสุขภาพด้วย รูปความคืบหน้าลบใน Dial ได้"
+        - "การลบแอปพลิเคชันจะลบบันทึกที่เก็บไว้บนอุปกรณ์เครื่องนั้น บันทึกที่ซิงค์ผ่าน iCloud ไปแล้วอาจยังคงอยู่ในฐานข้อมูล CloudKit ส่วนตัวของคุณ ใช้ขั้นตอนถอนการติดตั้งมาตรฐานของอุปกรณ์หรือร้านค้า การลบรายการนำออกจากที่เก็บที่ใช้งานของ Dial เมื่อตัวควบคุม iCloud ในแอปเปิดอยู่ การลบอาจสะท้อนในฐาน CloudKit ส่วนตัวที่ผูกกับบัญชี Apple คุณปิดตัวควบคุมได้ในการตั้งค่า Dial คุณเปลี่ยนสิทธิ์สุขภาพของ Dial ได้ทุกเมื่อในแอปสุขภาพหรือในการตั้งค่า น้ำหนักที่ Dial บันทึกลงในสุขภาพ ดูและลบได้ในแอปสุขภาพ เมื่อเปิดการซิงค์น้ำหนักกับสุขภาพอยู่ การลบน้ำหนักที่คุณบันทึกใน Dial ออกจาก Dial จะลบสำเนาที่ Dial บันทึกไว้ในสุขภาพด้วย รูปความคืบหน้าลบใน Dial ได้"
     - heading: "เด็ก"
       paragraphs:
         - "แอปพลิเคชันไม่ได้ถูกใช้โดยเจตนาเพื่อขอข้อมูลจากเด็กอายุต่ำกว่า 13 ปี หรือทำการตลาดกับเด็ก"
-      email_before: "ผู้ให้บริการไม่ได้เก็บข้อมูลที่ระบุตัวตนได้จากเด็กโดยเจตนา ขอให้เด็กทุกคนไม่ส่งข้อมูลเช่นนั้นผ่านแอปพลิเคชันหรือบริการ ผู้ปกครองและผู้ดูแลควรติดตามการใช้เน็ตของเด็ก และช่วยบังคับใช้นโยบายนี้โดยบอกไม่ให้ให้ข้อมูลที่ระบุตัวตนได้ผ่านแอปพลิเคชันหรือบริการโดยไม่ได้รับอนุญาต หากมีเหตุให้เชื่อว่าเด็กได้ให้ข้อมูลเช่นนั้นแก่ผู้ให้บริการผ่านแอปพลิเคชันหรือบริการ ให้เขียนถึง"
+      email_before: "ผู้ให้บริการไม่ได้เก็บข้อมูลที่ระบุตัวตนได้จากเด็กโดยเจตนา ขอให้เด็กทุกคนไม่ส่งข้อมูลเช่นนั้นผ่านแอปพลิเคชันหรือบริการ ผู้ปกครองและผู้ดูแลควรติดตามการใช้เน็ตของเด็ก และช่วยบังคับใช้นโยบายนี้โดยบอกไม่ให้ให้ข้อมูลที่ระบุตัวตนได้ผ่านแอปพลิเคชันหรือบริการโดยไม่ได้รับอนุญาต หากมีเหตุให้เชื่อว่าเด็กได้ให้ข้อมูลเช่นนั้นแก่ผู้ให้บริการผ่านแอปพลิเคชันหรือบริการ ให้เขียนถึง "
       email_after: " เพื่อให้ดำเนินการที่จำเป็น คุณต้องมีอายุอย่างน้อย 16 ปีจึงจะยินยอมให้ประมวลผลข้อมูลที่ระบุตัวตนได้ในประเทศของคุณ (ในบางประเทศผู้ปกครองหรือผู้ดูแลทำแทนได้)"
     - heading: "ความปลอดภัย"
       paragraphs:
@@ -1344,13 +1344,13 @@ th:
     - heading: "ติดต่อเรา"
       paragraphs:
         []
-      email_before: "หากมีคำถามเรื่องความเป็นส่วนตัวขณะใช้แอปพลิเคชัน หรือเกี่ยวกับวิธีปฏิบัติของเรา ให้ติดต่อผู้ให้บริการที่"
+      email_before: "หากมีคำถามเรื่องความเป็นส่วนตัวขณะใช้แอปพลิเคชัน หรือเกี่ยวกับวิธีปฏิบัติของเรา ให้ติดต่อผู้ให้บริการที่ "
       email_after: "."
 
 uk:
   page_label: "Правова інформація"
   h1: "Політика конфіденційності"
-  effective: "Дата набрання чинності: 16 грудня 2026 року"
+  effective: "Дата набрання чинності: 24 грудня 2026 року"
   notice_before: ""
   notice_link: "Англійська версія"
   notice_after: "є офіційним текстом цієї політики. Цю сторінку надано для зручності."
@@ -1370,7 +1370,7 @@ uk:
         - "Вимкнення елемента в застосунку залишає ці записи лише на тому пристрої після наступного відкриття Dial. Налаштування iCloud на пристрої також впливають на доступність CloudKit. Зберігання та передавання iCloud регулюються умовами та політикою конфіденційності Apple."
     - heading: "Де зберігаються дані про вагу?"
       paragraphs:
-        - "Журнал ваги перебуває в окремому, лише локальному сховищі на пристрої. Він не є частиною необов’язкового сховища CloudKit вище і не залишає пристрій через Застосунок. Якщо ви використовуєте Dial на кількох пристроях, записи ваги на кожному залишаються незалежними."
+        - "Журнал ваги перебуває в окремому, лише локальному сховищі на пристрої. Він не є частиною необов’язкового сховища CloudKit вище і залишає пристрій через Застосунок, лише якщо ви ділитеся експортованим файлом CSV або PDF. Якщо ви використовуєте Dial на кількох пристроях, записи ваги на кожному залишаються незалежними."
     - heading: "Де зберігаються фото прогресу?"
       paragraphs:
         - "Фото прогресу та їхні дати зберігаються в теці документів Застосунку на пристрої. Вони не є частиною записів CloudKit Dial. Якщо ви використовуєте сканер етикетки запасів, Dial обробляє вибране або зняте зображення етикетки, щоб заповнити поля, і не зберігає це зображення як запис запасів."
@@ -1391,11 +1391,11 @@ uk:
         - "Оскільки Застосунок не надсилає записи Dial Постачальнику послуги, Постачальник послуги не має таких записів, щоб ділитися ними з третіми сторонами. Необов’язкові покупки та передплати Dial Pro обробляє Apple через StoreKit. Постачальник послуги не отримує реквізитів платіжної картки з цих транзакцій."
     - heading: "Які в мене права на відмову і як видалити дані?"
       paragraphs:
-        - "Ви зупиняєте все зберігання інформації Застосунком, видаливши його. Скористайтеся стандартним видаленням програми на пристрої або в App Store. Видалення запису прибирає його з активного сховища Dial. Коли елемент iCloud у застосунку ввімкнено, видалення може відобразитися в приватній базі CloudKit, прив’язаній до облікового запису Apple. Ви можете вимкнути елемент у налаштуваннях Dial. Дозволи Dial для Здоров’я можна будь-коли змінити в застосунку «Здоров’я» або в Параметрах. Вагу, яку Dial зберіг у Здоров’ї, можна переглянути й видалити в застосунку «Здоров’я». Коли синхронізацію ваги зі Здоров’ям увімкнено, видалення в Dial ваги, внесеної в Dial, видаляє й копію, яку Dial зберіг у Здоров’ї. Фото прогресу можна видалити в Dial."
+        - "Видалення Застосунку прибирає записи, збережені на цьому пристрої. Записи, уже синхронізовані через iCloud, можуть залишитися у вашій приватній базі CloudKit. Скористайтеся стандартним видаленням програми на пристрої або в App Store. Видалення запису прибирає його з активного сховища Dial. Коли елемент iCloud у застосунку ввімкнено, видалення може відобразитися в приватній базі CloudKit, прив’язаній до облікового запису Apple. Ви можете вимкнути елемент у налаштуваннях Dial. Дозволи Dial для Здоров’я можна будь-коли змінити в застосунку «Здоров’я» або в Параметрах. Вагу, яку Dial зберіг у Здоров’ї, можна переглянути й видалити в застосунку «Здоров’я». Коли синхронізацію ваги зі Здоров’ям увімкнено, видалення в Dial ваги, внесеної в Dial, видаляє й копію, яку Dial зберіг у Здоров’ї. Фото прогресу можна видалити в Dial."
     - heading: "Діти"
       paragraphs:
         - "Застосунок свідомо не збирає дані від дітей молодше 13 років і не використовує їх для маркетингу."
-      email_before: "Постачальник послуги свідомо не збирає персональні дані дітей. Він закликає всіх дітей не надсилати такі дані через Застосунок або Послуги. Батьків і опікунів просимо стежити, як діти користуються інтернетом, і пояснювати, що персональні дані не варто надсилати через Застосунок або Послуги без дозволу. Якщо є підстави вважати, що дитина надала такі дані Постачальнику послуги через Застосунок або Послуги, напишіть на"
+      email_before: "Постачальник послуги свідомо не збирає персональні дані дітей. Він закликає всіх дітей не надсилати такі дані через Застосунок або Послуги. Батьків і опікунів просимо стежити, як діти користуються інтернетом, і пояснювати, що персональні дані не варто надсилати через Застосунок або Послуги без дозволу. Якщо є підстави вважати, що дитина надала такі дані Постачальнику послуги через Застосунок або Послуги, напишіть на "
       email_after: ", щоб можна було вжити потрібних заходів. Вам також має бути щонайменше 16 років, щоб дати згоду на обробку персональних даних у вашій країні (у деяких країнах це може зробити батько, мати або опікун від вашого імені)."
     - heading: "Безпека"
       paragraphs:
@@ -1415,14 +1415,14 @@ uk:
     - heading: "Контакт"
       paragraphs:
         []
-      email_before: "Якщо маєте запитання про конфіденційність під час користування Застосунком або про наші практики, напишіть Постачальнику послуги на"
+      email_before: "Якщо маєте запитання про конфіденційність під час користування Застосунком або про наші практики, напишіть Постачальнику послуги на "
       email_after: "."
 
 
 sv:
   page_label: "Juridisk information"
   h1: "Integritetspolicy"
-  effective: "Ikraftträdandedatum: 16 december 2026"
+  effective: "Ikraftträdandedatum: 24 december 2026"
   notice_before: ""
   notice_link: "Den engelska versionen"
   notice_after: "är den officiella texten i den här policyn. Den här sidan finns som hjälp."
@@ -1442,7 +1442,7 @@ sv:
         - "Om du slår av reglaget i appen stannar de här posterna bara på den enheten nästa gång du öppnar Dial. Enhetens iCloud-inställningar påverkar också om CloudKit är tillgängligt. Apples villkor och integritetspolicy gäller för iCloud-lagring och överföring."
     - heading: "Var lagras mina viktuppgifter?"
       paragraphs:
-        - "Din viktjournal ligger i en separat, enbart lokal lagring på enheten. Den ingår inte i den valfria CloudKit-lagringen ovan och lämnar inte enheten via Applikationen. Om du använder Dial på flera enheter förblir viktposter på varje enhet oberoende."
+        - "Din viktjournal ligger i en separat, enbart lokal lagring på enheten. Den ingår inte i den valfria CloudKit-lagringen ovan och lämnar enheten via Applikationen endast om du delar en export i CSV- eller PDF-format. Om du använder Dial på flera enheter förblir viktposter på varje enhet oberoende."
     - heading: "Var lagras framstegsfoton?"
       paragraphs:
         - "Framstegsfoton och deras datum lagras i Applikationens dokumentmapp på enheten. De ingår inte i Dials CloudKit-poster. Om du använder skannern för lageretiketter behandlar Dial den valda eller tagna etikettbilden för att fylla i fält och sparar inte den bilden som en lagerpost."
@@ -1463,11 +1463,11 @@ sv:
         - "Eftersom Applikationen inte skickar Dial-poster till Tjänsteleverantören har Tjänsteleverantören inga sådana poster att dela med tredje parter. Valfria Dial Pro-köp och prenumerationer behandlas av Apple via StoreKit. Tjänsteleverantören får inga betalkortsuppgifter från de transaktionerna."
     - heading: "Vilka avval har jag, och hur raderar jag mina data?"
       paragraphs:
-        - "Du kan stoppa all lagring av uppgifter genom att radera Applikationen. Använd den vanliga avinstallationen på enheten eller i butiken. Radering av en post tar bort den från Dials aktiva lagring. När iCloud-reglaget i appen är påslaget kan raderingen slå igenom i den privata CloudKit-databasen kopplad till ditt Apple-konto. Du kan slå av reglaget i Dial-inställningarna. Du kan när som helst ändra Dials behörigheter för Hälsa i appen Hälsa eller i Inställningar. Vikter som Dial har sparat i Hälsa kan du visa och radera i appen Hälsa. Om du raderar en vikt som du har loggat i Dial medan synkning av vikt med Hälsa är på, raderar Dial även kopian som den sparade i Hälsa. Framstegsfoton kan raderas i Dial."
+        - "När du raderar Applikationen tas posterna som lagras på den enheten bort. Poster som redan har synkats via iCloud kan finnas kvar i din privata CloudKit-databas. Använd den vanliga avinstallationen på enheten eller i butiken. Radering av en post tar bort den från Dials aktiva lagring. När iCloud-reglaget i appen är påslaget kan raderingen slå igenom i den privata CloudKit-databasen kopplad till ditt Apple-konto. Du kan slå av reglaget i Dial-inställningarna. Du kan när som helst ändra Dials behörigheter för Hälsa i appen Hälsa eller i Inställningar. Vikter som Dial har sparat i Hälsa kan du visa och radera i appen Hälsa. Om du raderar en vikt som du har loggat i Dial medan synkning av vikt med Hälsa är på, raderar Dial även kopian som den sparade i Hälsa. Framstegsfoton kan raderas i Dial."
     - heading: "Barn"
       paragraphs:
         - "Applikationen används inte medvetet för att samla in data från eller marknadsföra till barn under 13 år."
-      email_before: "Tjänsteleverantören samlar inte medvetet in personuppgifter från barn. Tjänsteleverantören uppmanar alla barn att aldrig skicka sådana uppgifter via Applikationen eller Tjänsterna. Föräldrar och vårdnadshavare uppmanas att övervaka barns internetanvändning och hjälpa till att upprätthålla den här policyn genom att instruera dem att aldrig lämna personuppgifter via Applikationen eller Tjänsterna utan tillstånd. Om du har skäl att tro att ett barn har lämnat personuppgifter till Tjänsteleverantören via Applikationen eller Tjänsterna, skriv till"
+      email_before: "Tjänsteleverantören samlar inte medvetet in personuppgifter från barn. Tjänsteleverantören uppmanar alla barn att aldrig skicka sådana uppgifter via Applikationen eller Tjänsterna. Föräldrar och vårdnadshavare uppmanas att övervaka barns internetanvändning och hjälpa till att upprätthålla den här policyn genom att instruera dem att aldrig lämna personuppgifter via Applikationen eller Tjänsterna utan tillstånd. Om du har skäl att tro att ett barn har lämnat personuppgifter till Tjänsteleverantören via Applikationen eller Tjänsterna, skriv till "
       email_after: " så att nödvändiga åtgärder kan vidtas. Du måste också vara minst 16 år för att samtycka till behandling av dina personuppgifter i ditt land (i vissa länder kan en förälder eller vårdnadshavare göra det åt dig)."
     - heading: "Säkerhet"
       paragraphs:
@@ -1487,13 +1487,13 @@ sv:
     - heading: "Kontakta oss"
       paragraphs:
         []
-      email_before: "Har du frågor om integritet medan du använder Applikationen, eller om vår praxis, kontakta Tjänsteleverantören på"
+      email_before: "Har du frågor om integritet medan du använder Applikationen, eller om vår praxis, kontakta Tjänsteleverantören på "
       email_after: "."
 
 fi:
   page_label: "Oikeudellista"
   h1: "Tietosuojakäytäntö"
-  effective: "Voimaantulopäivä: 16. joulukuuta 2026"
+  effective: "Voimaantulopäivä: 24. joulukuuta 2026"
   notice_before: ""
   notice_link: "Englanninkielinen versio"
   notice_after: "on tämän käytännön virallinen teksti. Tämä sivu on tarjolla avuksi."
@@ -1513,7 +1513,7 @@ fi:
         - "Sovelluksen ohjaimen katkaiseminen jättää nämä merkinnät vain kyseiselle laitteelle, kun seuraavan kerran avaat Dialin. Laitteen iCloud-asetukset vaikuttavat myös siihen, onko CloudKit käytettävissä. iCloud-tallennusta ja -siirtoa koskevat Applen ehdot ja tietosuojakäytäntö."
     - heading: "Mihin painotiedot tallennetaan?"
       paragraphs:
-        - "Painokirjaus on erillisessä, vain paikallisessa tallennuksessa laitteella. Se ei kuulu yllä kuvattuun valinnaiseen CloudKit-tallennukseen eikä poistu laitteelta Sovelluksen kautta. Jos käytät Dialia usealla laitteella, painomerkinnät pysyvät kussakin laitteessa erillisinä."
+        - "Painokirjaus on erillisessä, vain paikallisessa tallennuksessa laitteella. Se ei kuulu yllä kuvattuun valinnaiseen CloudKit-tallennukseen, ja painotiedot poistuvat laitteelta Sovelluksen kautta vain, jos jaat viennin CSV- tai PDF-muodossa. Jos käytät Dialia usealla laitteella, painomerkinnät pysyvät kussakin laitteessa erillisinä."
     - heading: "Mihin edistymiskuvat tallennetaan?"
       paragraphs:
         - "Edistymiskuvat ja niiden päivämäärät tallennetaan Sovelluksen asiakirjahakemistoon laitteella. Ne eivät kuulu Dialin CloudKit-merkintöihin. Jos käytät varastoetiketin skanneria, Dial käsittelee valitun tai otetun etikettikuvan kenttien täyttämiseksi eikä tallenna kuvaa varastomerkinnäksi."
@@ -1534,11 +1534,11 @@ fi:
         - "Koska Sovellus ei lähetä Dial-merkintöjä Palveluntarjoajalle, Palveluntarjoajalla ei ole sellaisia merkintöjä jaettavaksi kolmansille osapuolille. Valinnaiset Dial Pro -ostot ja tilaukset käsittelee Apple StoreKitin kautta. Palveluntarjoaja ei saa näistä tapahtumista maksukorttitietoja."
     - heading: "Mitkä ovat kieltäytymisoikeuteni ja miten poistan tietoni?"
       paragraphs:
-        - "Lopetat kaiken Sovelluksen tiedontallennuksen poistamalla sen. Käytä laitteen tai kaupan tavanomaista asennuksen poistoa. Merkinnän poistaminen poistaa sen Dialin aktiivisesta tallennuksesta. Kun Sovelluksen iCloud-ohjain on päällä, poisto voi näkyä Apple-tiliisi sidotussa yksityisessä CloudKit-tietokannassa. Voit katkaista ohjaimen Dialin asetuksissa. Dialin Terveys-lupia voit muuttaa milloin tahansa Terveys-apissa tai Asetuksissa. Painot, jotka Dial on tallentanut Terveyteen, voit katsoa ja poistaa Terveys-apissa. Kun painon synkronointi Terveyden kanssa on päällä, Dialissa kirjatun painon poistaminen Dialista poistaa myös kopion, jonka Dial tallensi Terveyteen. Edistymiskuvat voi poistaa Dialissa."
+        - "Kun poistat Sovelluksen, kyseiselle laitteelle tallennetut merkinnät poistetaan. iCloudin kautta jo synkronoidut merkinnät voivat säilyä yksityisessä CloudKit-tietokannassasi. Käytä laitteen tai kaupan tavanomaista asennuksen poistoa. Merkinnän poistaminen poistaa sen Dialin aktiivisesta tallennuksesta. Kun Sovelluksen iCloud-ohjain on päällä, poisto voi näkyä Apple-tiliisi sidotussa yksityisessä CloudKit-tietokannassa. Voit katkaista ohjaimen Dialin asetuksissa. Dialin Terveys-lupia voit muuttaa milloin tahansa Terveys-apissa tai Asetuksissa. Painot, jotka Dial on tallentanut Terveyteen, voit katsoa ja poistaa Terveys-apissa. Kun painon synkronointi Terveyden kanssa on päällä, Dialissa kirjatun painon poistaminen Dialista poistaa myös kopion, jonka Dial tallensi Terveyteen. Edistymiskuvat voi poistaa Dialissa."
     - heading: "Lapset"
       paragraphs:
         - "Sovellusta ei käytetä tietoisesti tietojen keräämiseen alle 13-vuotiailta lapsilta eikä heille markkinointiin."
-      email_before: "Palveluntarjoaja ei tietoisesti kerää henkilötietoja lapsilta. Se kehottaa kaikkia lapsia olemaan lähettämättä sellaisia tietoja Sovelluksen tai Palvelujen kautta. Vanhempia ja huoltajia kehotetaan seuraamaan lasten internetin käyttöä ja auttamaan tämän käytännön noudattamisessa ohjaamalla lapsia olemaan antamatta henkilötietoja Sovelluksen tai Palvelujen kautta ilman lupaa. Jos sinulla on syytä uskoa, että lapsi on antanut henkilötietoja Palveluntarjoajalle Sovelluksen tai Palvelujen kautta, kirjoita osoitteeseen"
+      email_before: "Palveluntarjoaja ei tietoisesti kerää henkilötietoja lapsilta. Se kehottaa kaikkia lapsia olemaan lähettämättä sellaisia tietoja Sovelluksen tai Palvelujen kautta. Vanhempia ja huoltajia kehotetaan seuraamaan lasten internetin käyttöä ja auttamaan tämän käytännön noudattamisessa ohjaamalla lapsia olemaan antamatta henkilötietoja Sovelluksen tai Palvelujen kautta ilman lupaa. Jos sinulla on syytä uskoa, että lapsi on antanut henkilötietoja Palveluntarjoajalle Sovelluksen tai Palvelujen kautta, kirjoita osoitteeseen "
       email_after: ", jotta tarvittavat toimet voidaan tehdä. Sinun on oltava myös vähintään 16-vuotias suostuaksesi henkilötietojesi käsittelyyn maassasi (joissain maissa vanhempi tai huoltaja voi tehdä sen puolestasi)."
     - heading: "Tietoturva"
       paragraphs:
@@ -1556,13 +1556,13 @@ fi:
         - "Käyttämällä Sovellusta suostut tietojesi käsittelyyn tämän tietosuojakäytännön mukaisesti nyt ja siinä muodossa, johon Palveluntarjoaja sitä muuttaa."
     - heading: "Yhteystiedot"
       paragraphs: []
-      email_before: "Jos sinulla on kysymyksiä tietosuojasta Sovelluksen käytön aikana tai käytännöistämme, kirjoita Palveluntarjoajalle osoitteeseen"
+      email_before: "Jos sinulla on kysymyksiä tietosuojasta Sovelluksen käytön aikana tai käytännöistämme, kirjoita Palveluntarjoajalle osoitteeseen "
       email_after: "."
 
 ca:
   page_label: "Informació legal"
   h1: "Política de privadesa"
-  effective: "Data d'entrada en vigor: 16 de desembre de 2026"
+  effective: "Data d'entrada en vigor: 24 de desembre de 2026"
   notice_before: ""
   notice_link: "La versió anglesa"
   notice_after: "és el text oficial d'aquesta política. Aquesta pàgina es facilita per conveniència."
@@ -1582,7 +1582,7 @@ ca:
         - "Desactivar el control de l'app deixa aquests registres només en aquell dispositiu després de la pròxima obertura de Dial. La configuració d'iCloud del dispositiu també afecta si CloudKit està disponible. L'emmagatzematge i la transmissió d'iCloud es regeixen pels termes i la política de privadesa d'Apple."
     - heading: "On es desen les dades de pes?"
       paragraphs:
-        - "El registre de pes està en un magatzem separat, només local, al dispositiu. No forma part de l'emmagatzematge opcional de CloudKit d'aquí dalt i no surt del dispositiu a través de l'Aplicació. Si fa servir Dial en més d'un dispositiu, les entrades de pes de cada dispositiu resten independents."
+        - "El registre de pes està en un magatzem separat, només local, al dispositiu. No forma part de l'emmagatzematge opcional de CloudKit d'aquí dalt i només surt del dispositiu a través de l'Aplicació si vostè comparteix una exportació en format CSV o PDF. Si fa servir Dial en més d'un dispositiu, les entrades de pes de cada dispositiu resten independents."
     - heading: "On es desen les fotos de progrés?"
       paragraphs:
         - "Les fotos de progrés i les seves dates es desen al directori de documents de l'Aplicació al dispositiu. No formen part dels registres CloudKit de Dial. Si fa servir l'escàner d'etiquetes d'existències, Dial processa la imatge d'etiqueta seleccionada o capturada per omplir camps i no desa aquella imatge com a registre d'existències."
@@ -1603,11 +1603,11 @@ ca:
         - "Com que l'Aplicació no transmet registres de Dial al Proveïdor del servei, el Proveïdor del servei no té aquests registres per compartir amb tercers. Les compres i subscripcions opcionals de Dial Pro les processa Apple amb StoreKit. El Proveïdor del servei no en recull dades de targeta de pagament."
     - heading: "Com deixo de cedir dades i com les esborro?"
       paragraphs:
-        - "Pot aturar tot l'emmagatzematge d'informació de l'Aplicació esborrant-la. Faci servir la desinstal·lació estàndard del dispositiu o de la botiga. Esborrar una entrada la treu del magatzem actiu de Dial. Quan el control d'iCloud de l'app està activat, l'esborrat es pot reflectir a la base privada CloudKit vinculada al seu compte d'Apple. Pot desactivar aquest control a la configuració de Dial. Pot canviar els permisos de Dial a Salut en qualsevol moment a l'app Salut o a Configuració. Els pesos que Dial ha desat a Salut es poden veure i esborrar a l'app Salut. Quan la sincronització del pes amb Salut està activada, esborrar a Dial un pes que hi ha registrat també esborra la còpia que Dial va desar a Salut. Les fotos de progrés es poden esborrar dins de Dial."
+        - "Esborrar l'Aplicació elimina els registres desats en aquell dispositiu. Els registres que ja s'hagin sincronitzat a través de l'iCloud poden romandre a la seva base privada CloudKit. Faci servir la desinstal·lació estàndard del dispositiu o de la botiga. Esborrar una entrada la treu del magatzem actiu de Dial. Quan el control d'iCloud de l'app està activat, l'esborrat es pot reflectir a la base privada CloudKit vinculada al seu compte d'Apple. Pot desactivar aquest control a la configuració de Dial. Pot canviar els permisos de Dial a Salut en qualsevol moment a l'app Salut o a Configuració. Els pesos que Dial ha desat a Salut es poden veure i esborrar a l'app Salut. Quan la sincronització del pes amb Salut està activada, esborrar a Dial un pes que hi ha registrat també esborra la còpia que Dial va desar a Salut. Les fotos de progrés es poden esborrar dins de Dial."
     - heading: "Infants"
       paragraphs:
         - "L'Aplicació no s'usa de manera conscient per sol·licitar dades a infants menors de 13 anys ni per fer-hi publicitat."
-      email_before: "El Proveïdor del servei no recull de manera conscient informació d'identificació personal d'infants. Anima tots els infants a no enviar mai aquesta informació a través de l'Aplicació ni dels Serveis. Anima pares i tutors a vigilar l'ús d'internet dels infants i a ajudar a aplicar aquesta política demanant-los que no proporcionin informació d'identificació personal a través de l'Aplicació ni dels Serveis sense permís. Si té motius per creure que un infant ha proporcionat aquesta informació al Proveïdor del servei a través de l'Aplicació o dels Serveis, escrigui a"
+      email_before: "El Proveïdor del servei no recull de manera conscient informació d'identificació personal d'infants. Anima tots els infants a no enviar mai aquesta informació a través de l'Aplicació ni dels Serveis. Anima pares i tutors a vigilar l'ús d'internet dels infants i a ajudar a aplicar aquesta política demanant-los que no proporcionin informació d'identificació personal a través de l'Aplicació ni dels Serveis sense permís. Si té motius per creure que un infant ha proporcionat aquesta informació al Proveïdor del servei a través de l'Aplicació o dels Serveis, escrigui a "
       email_after: " perquè pugui prendre les mesures necessàries. També ha de tenir almenys 16 anys per consentir el tractament de la seva informació d'identificació personal al seu país (en alguns països un pare, una mare o un tutor ho pot fer en nom seu)."
     - heading: "Seguretat"
       paragraphs:
@@ -1625,13 +1625,13 @@ ca:
         - "En fer servir l'Aplicació, consent el tractament de la seva informació segons aquesta política de privadesa, ara i tal com la modifiqui el Proveïdor del servei."
     - heading: "Contacte"
       paragraphs: []
-      email_before: "Si té preguntes sobre privadesa mentre fa servir l'Aplicació, o sobre les nostres pràctiques, escrigui al Proveïdor del servei a"
+      email_before: "Si té preguntes sobre privadesa mentre fa servir l'Aplicació, o sobre les nostres pràctiques, escrigui al Proveïdor del servei a "
       email_after: "."
 
 he:
   page_label: "מידע משפטי"
   h1: "מדיניות פרטיות"
-  effective: "תאריך תחולה: 16 בדצמבר 2026"
+  effective: "תאריך תחולה: 24 בדצמבר 2026"
   notice_before: ""
   notice_link: "הגרסה האנגלית"
   notice_after: "היא הנוסח הרשמי של מדיניות זו. הדף הזה ניתן לנוחות."
@@ -1651,7 +1651,7 @@ he:
         - "כיבוי הפקד ביישום משאיר את הרישומים האלה במכשיר הזה בלבד אחרי הפתיחה הבאה של Dial. הגדרות iCloud במכשיר משפיעות גם הן על זמינות CloudKit. האחסון וההעברה ב-iCloud כפופים לתנאים ולמדיניות הפרטיות של Apple."
     - heading: "היכן נשמרים נתוני המשקל שלי?"
       paragraphs:
-        - "יומן המשקל נשמר במאגר מקומי נפרד במכשיר. הוא אינו חלק מאחסון CloudKit האופציונלי שתואר למעלה ואינו יוצא מהמכשיר דרך היישום. אם אתם משתמשים ב-Dial ביותר ממכשיר אחד, רשומות המשקל בכל מכשיר נשארות עצמאיות."
+        - "יומן המשקל נשמר במאגר מקומי נפרד במכשיר. הוא אינו חלק מאחסון CloudKit האופציונלי שתואר למעלה, והוא יוצא מהמכשיר דרך היישום רק אם אתם משתפים קובץ ייצוא בפורמט CSV או PDF. אם אתם משתמשים ב-Dial ביותר ממכשיר אחד, רשומות המשקל בכל מכשיר נשארות עצמאיות."
     - heading: "היכן נשמרות תמונות ההתקדמות?"
       paragraphs:
         - "תמונות התקדמות והתאריכים שלהן נשמרים בתיקיית המסמכים של היישום במכשיר. הן אינן חלק מרישומי CloudKit של Dial. אם אתם משתמשים בסורק תוויות המלאי, Dial מעבד את תמונת התווית שנבחרה או שצולמה כדי למלא שדות ואינו שומר את תמונת התווית כרשומת מלאי."
@@ -1672,11 +1672,11 @@ he:
         - "מכיוון שהיישום אינו מעביר רישומי Dial לספק השירות, לספק השירות אין רישומים כאלה לשתף עם צדדים שלישיים. רכישות ומנויים אופציונליים של Dial Pro מעובדים בידי Apple דרך StoreKit. ספק השירות אינו מקבל פרטי כרטיס תשלום מהעסקאות האלה."
     - heading: "מהן זכויות הביטול שלי וכיצד מוחקים את הנתונים?"
       paragraphs:
-        - "אפשר להפסיק כל אחסון מידע בידי היישום במחיקתו. אפשר להשתמש בהסרה הרגילה של המכשיר או החנות. מחיקת רשומה מסירה אותה מהמאגר הפעיל של Dial. כשפקד iCloud ביישום פועל, המחיקה יכולה להשתקף במסד הנתונים הפרטי של CloudKit המחובר לחשבון Apple שלכם. אפשר לכבות את הפקד בהגדרות Dial. אפשר לשנות בכל עת את הרשאות הבריאות של Dial ביישום בריאות או בהגדרות. משקלים ש-Dial שמר בבריאות אפשר להציג ולמחוק ביישום בריאות. כשסנכרון המשקל עם בריאות פועל, מחיקה ב-Dial של משקל שרשמתם ב-Dial מוחקת גם את העותק ש-Dial שמר בבריאות. תמונות התקדמות אפשר למחוק בתוך Dial."
+        - "מחיקת היישום מסירה את הרשומות השמורות באותו מכשיר. רשומות שכבר סונכרנו דרך iCloud עשויות להישאר במסד הנתונים הפרטי שלכם ב-CloudKit. אפשר להשתמש בהסרה הרגילה של המכשיר או החנות. מחיקת רשומה מסירה אותה מהמאגר הפעיל של Dial. כשפקד iCloud ביישום פועל, המחיקה יכולה להשתקף במסד הנתונים הפרטי של CloudKit המחובר לחשבון Apple שלכם. אפשר לכבות את הפקד בהגדרות Dial. אפשר לשנות בכל עת את הרשאות הבריאות של Dial ביישום בריאות או בהגדרות. משקלים ש-Dial שמר בבריאות אפשר להציג ולמחוק ביישום בריאות. כשסנכרון המשקל עם בריאות פועל, מחיקה ב-Dial של משקל שרשמתם ב-Dial מוחקת גם את העותק ש-Dial שמר בבריאות. תמונות התקדמות אפשר למחוק בתוך Dial."
     - heading: "ילדים"
       paragraphs:
         - "היישום אינו משמש ביודעין לאיסוף נתונים מילדים מתחת לגיל 13 או לשיווק אליהם."
-      email_before: "ספק השירות אינו אוסף ביודעין מידע אישי מזהה מילדים. ספק השירות מעודד את כל הילדים שלא לשלוח מידע אישי מזהה דרך היישום או השירותים. ספק השירות מעודד הורים ואפוטרופוסים לעקוב אחרי השימוש של ילדיהם באינטרנט ולסייע באכיפת מדיניות זו בכך שיורו לילדים שלא למסור מידע אישי מזהה דרך היישום או השירותים בלי רשות. אם יש לכם יסוד להניח שילד מסר מידע אישי מזהה לספק השירות דרך היישום או השירותים, כתבו אל"
+      email_before: "ספק השירות אינו אוסף ביודעין מידע אישי מזהה מילדים. ספק השירות מעודד את כל הילדים שלא לשלוח מידע אישי מזהה דרך היישום או השירותים. ספק השירות מעודד הורים ואפוטרופוסים לעקוב אחרי השימוש של ילדיהם באינטרנט ולסייע באכיפת מדיניות זו בכך שיורו לילדים שלא למסור מידע אישי מזהה דרך היישום או השירותים בלי רשות. אם יש לכם יסוד להניח שילד מסר מידע אישי מזהה לספק השירות דרך היישום או השירותים, כתבו אל "
       email_after: ", כדי שיוכל לנקוט את הצעדים הנדרשים. עליכם להיות גם בני 16 לפחות כדי להסכים לעיבוד מידע אישי מזהה במדינתכם (בחלק מהמדינות הורה או אפוטרופוס יכולים לעשות זאת בשמכם)."
     - heading: "אבטחה"
       paragraphs:
@@ -1694,13 +1694,13 @@ he:
         - "בשימוש ביישום אתם מסכימים לעיבוד המידע שלכם כמפורט במדיניות פרטיות זו עכשיו וכפי שספק השירות יעדכן אותה."
     - heading: "יצירת קשר"
       paragraphs: []
-      email_before: "אם יש לכם שאלות על פרטיות בזמן השימוש ביישום, או שאלות על הנוהגים שלנו, כתבו לספק השירות בכתובת"
+      email_before: "אם יש לכם שאלות על פרטיות בזמן השימוש ביישום, או שאלות על הנוהגים שלנו, כתבו לספק השירות בכתובת "
       email_after: "."
 
 ar:
   page_label: "معلومات قانونية"
   h1: "سياسة الخصوصية"
-  effective: "تاريخ السريان: 16 ديسمبر 2026"
+  effective: "تاريخ السريان: 24 ديسمبر 2026"
   notice_before: ""
   notice_link: "النسخة الإنجليزية"
   notice_after: "هي النص الملزم لهذه السياسة. هذه الصفحة مقدّمة للتيسير."
@@ -1729,7 +1729,7 @@ ar:
         - "إذا منحتم الإذن، يقرأ Dial وزن الجسم من صحتي لإبقاء سجل الوزن محدّثاً، ويمكنه كتابة الوزن الذي تسجّلونه في Dial إلى صحتي. لا يقرأ Dial ولا يكتب أي فئة بيانات أخرى في صحتي. لا تُنقل بيانات صحتي أبداً خارج الجهاز إلى مزوّد الخدمة أو إلى أي طرف آخر. لا تُستخدم للإعلان أو التسويق، ولا تُباع، ولا تُشارك مع أطراف ثالثة، ولا تُستخدم لشيء غير تتبع الوزن في التطبيق نفسه. تتحكمون بهذا الإذن في أي وقت من إعدادات صحتي على الجهاز."
     - heading: "هل يحل Dial محل المشورة الطبية؟"
       paragraphs:
-        - "Dial أداة سجل. ليس جهازاً طبياً ولا يقدّم مشورة طبية. لا يحسب الجرعات ولا يقدّم أي توصيات جرعة. كل جرعة وكل جدول في Dial يأتيان من معلومات أدخلتموها أو اخترتم استيرادها. أكّدوا أي أمر يتعلق بالعلاج، بما في ذلك الجرعات والجداول والآثار الجانبية، مع من يصف الدواء."
+        - "Dial أداة سجل. ليس جهازاً طبياً ولا يقدّم مشورة طبية. لا يوصي بأي جرعة. يقتصر محوّل الوحدات الاختياري على إجراء عمليات حسابية على الأرقام التي تدخلونها، وتستند أي قاعدة يعرضها التطبيق للجرعة الفائتة إلى النشرة الرسمية للدواء. كل جرعة وكل جدول في Dial يأتيان من معلومات أدخلتموها أو اخترتم استيرادها. أكّدوا أي أمر يتعلق بالعلاج، بما في ذلك الجرعات والجداول والآثار الجانبية، مع من يصف الدواء."
     - heading: "هل يرسل التطبيق إشعارات؟"
       paragraphs:
         - "يمكن للتطبيق جدولة تذكيرات محلية للجرعات والأحداث الأخرى التي تضبطونها، لكن فقط عندما تشغّلون التذكيرات وتمنحون إذن الإشعارات. هذه إشعارات محلية تُنشأ على الجهاز من البيانات التي أدخلتموها. لا تُرسل من أي خادم لمزوّد الخدمة ولا تمرّ عبره، ولا يغادر محتوى الإشعار الجهاز."
@@ -1741,11 +1741,11 @@ ar:
         - "لأن التطبيق لا يرسل سجلات Dial إلى مزوّد الخدمة، ليس لدى مزوّد الخدمة مثل هذه السجلات ليشاركها مع أطراف ثالثة. تُعالج مشتريات واشتراكات Dial Pro الاختيارية عبر Apple من خلال StoreKit. لا يستلم مزوّد الخدمة تفاصيل بطاقة الدفع من تلك المعاملات."
     - heading: "ما حقوق إلغاء الاشتراك وكيف أحذف بياناتي؟"
       paragraphs:
-        - "يمكنكم إيقاف كل تخزين للمعلومات من التطبيق بحذفه. استخدموا عملية إلغاء التثبيت القياسية على الجهاز أو المتجر. حذف إدخال يزيله من المخزن النشط في Dial. عندما يكون تحكم iCloud في التطبيق مشغّلاً، يمكن أن ينعكس الحذف في قاعدة CloudKit الخاصة المرتبطة بحساب Apple لديكم. يمكنكم إيقاف ذلك التحكم في إعدادات Dial. يمكنكم تغيير أذونات Dial في صحتي في أي وقت من تطبيق صحتي أو من الإعدادات. يمكن عرض قيم الوزن التي حفظها Dial في صحتي وحذفها من تطبيق صحتي. عندما تكون مزامنة الوزن مع صحتي مشغّلة، فإن حذف وزن سجّلتموه في Dial من داخل Dial يحذف أيضاً النسخة التي حفظها Dial في صحتي. يمكن حذف صور التقدّم داخل Dial."
+        - "حذف التطبيق يزيل السجلات المحفوظة على ذلك الجهاز. قد تبقى السجلات التي سبقت مزامنتها عبر iCloud في قاعدة CloudKit الخاصة المرتبطة بحساب Apple لديكم. استخدموا عملية إلغاء التثبيت القياسية على الجهاز أو المتجر. حذف إدخال يزيله من المخزن النشط في Dial. عندما يكون تحكم iCloud في التطبيق مشغّلاً، يمكن أن ينعكس الحذف في قاعدة CloudKit الخاصة المرتبطة بحساب Apple لديكم. يمكنكم إيقاف ذلك التحكم في إعدادات Dial. يمكنكم تغيير أذونات Dial في صحتي في أي وقت من تطبيق صحتي أو من الإعدادات. يمكن عرض قيم الوزن التي حفظها Dial في صحتي وحذفها من تطبيق صحتي. عندما تكون مزامنة الوزن مع صحتي مشغّلة، فإن حذف وزن سجّلتموه في Dial من داخل Dial يحذف أيضاً النسخة التي حفظها Dial في صحتي. يمكن حذف صور التقدّم داخل Dial."
     - heading: "الأطفال"
       paragraphs:
         - "لا يُستخدم التطبيق عن علم لجمع بيانات من أطفال دون 13 عاماً أو للتسويق إليهم."
-      email_before: "لا يجمع مزوّد الخدمة عن علم معلومات تعريف شخصية من الأطفال. يشجّع جميع الأطفال على عدم إرسال مثل هذه المعلومات عبر التطبيق أو الخدمات. يشجّع الآباء والأوصياء القانونيين على مراقبة استخدام أطفالهم للإنترنت والمساعدة في إنفاذ هذه السياسة بأن يوجّهوا أطفالهم إلى عدم تقديم معلومات تعريف شخصية عبر التطبيق أو الخدمات دون إذن. إذا كان لديكم سبب للاعتقاد أن طفلاً قدّم معلومات تعريف شخصية إلى مزوّد الخدمة عبر التطبيق أو الخدمات، اكتبوا إلى"
+      email_before: "لا يجمع مزوّد الخدمة عن علم معلومات تعريف شخصية من الأطفال. يشجّع جميع الأطفال على عدم إرسال مثل هذه المعلومات عبر التطبيق أو الخدمات. يشجّع الآباء والأوصياء القانونيين على مراقبة استخدام أطفالهم للإنترنت والمساعدة في إنفاذ هذه السياسة بأن يوجّهوا أطفالهم إلى عدم تقديم معلومات تعريف شخصية عبر التطبيق أو الخدمات دون إذن. إذا كان لديكم سبب للاعتقاد أن طفلاً قدّم معلومات تعريف شخصية إلى مزوّد الخدمة عبر التطبيق أو الخدمات، اكتبوا إلى "
       email_after: " حتى يتمكّن من اتخاذ الخطوات اللازمة. يجب أيضاً أن تبلغوا 16 عاماً على الأقل للموافقة على معالجة معلومات التعريف الشخصية في بلدكم (في بعض البلدان يمكن لوالد أو وصي أن يفعل ذلك نيابة عنكم)."
     - heading: "الأمان"
       paragraphs:
@@ -1763,5 +1763,5 @@ ar:
         - "باستخدام التطبيق توافقون على معالجة معلوماتكم وفق سياسة الخصوصية هذه الآن وكما يعدّلها مزوّد الخدمة."
     - heading: "التواصل"
       paragraphs: []
-      email_before: "إذا كانت لديكم أسئلة عن الخصوصية أثناء استخدام التطبيق، أو عن ممارساتنا، اكتبوا إلى مزوّد الخدمة على"
+      email_before: "إذا كانت لديكم أسئلة عن الخصوصية أثناء استخدام التطبيق، أو عن ممارساتنا، اكتبوا إلى مزوّد الخدمة على "
       email_after: "."

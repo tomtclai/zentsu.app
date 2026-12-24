@@ -58,7 +58,7 @@ hero:
   headline_accent: ""
   category: "Dial hält Dosen und Injektionsstellen deiner GLP-1-Medikamente auf dem iPhone fest."
   quick_answer: "Dial erfasst GLP-1-Injektionen und -Tabletten, darunter Ozempic, Wegovy, Rybelsus, Mounjaro und ärztlich verordnetes Semaglutid oder Tirzepatid aus der Rezeptur. Trag Dosis und Uhrzeit ein, bei Injektionen auch die Einstichstelle. Gewicht und Nebenwirkungen erfasst du separat. Das Tagebuch auf dem iPhone ist kostenlos und braucht kein Konto. Für unterstützte Injektionen ist auch die Kurvenvorschau kostenlos. Mit Dial Pro siehst du den Schätzwert in mg für das gewählte Datum, erfasst Dosen auf der Apple Watch und exportierst deine Daten als PDF oder CSV."
-  detail: "Medikamenteneinträge können über deine eigene iCloud synchronisiert werden. Gewicht und Fortschrittsfotos bleiben lokal."
+  detail: "Medikamenteneinträge können über deine eigene iCloud synchronisiert werden. Gewichtseinträge und Fortschrittsfotos bleiben lokal."
   free_line: "Kostenlos laden, ohne Konto. Die Anzahl deiner Dosiseinträge ist unbegrenzt."
   secondary_cta: So funktioniert Dial
   qr_caption: Scanne, um Dial im App Store auf deinem iPhone zu öffnen.
@@ -126,7 +126,7 @@ watch:
     - Zyklusring, Dosisstatus und nächste Erinnerung auf einen Blick (kostenlos)
     - Eine Dosis vom Handgelenk mit der Digital Crown erfassen (Dial Pro)
     - Auf dem iPhone ermöglicht Pro das Erfassen mit einem Tipp aus Kontrollzentrum, Aktionstaste,
-      Siri oder einer Live-Aktivität am Erinnerungstag. Kostenlose Aktionen
+      Siri oder dem Widget „Dial-Schnellerfassung“. Kostenlose Aktionen
       öffnen das Erfassungsformular.
 
 watch_face:

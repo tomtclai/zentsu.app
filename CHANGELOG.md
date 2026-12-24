@@ -40,6 +40,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Fixed
 
 - Dial's product, privacy and support pages correct claims that did not match the shipping app. One active medication applies to Free and Pro, so it is no longer listed as a Free limit. The privacy policies name the side effects, wellbeing ratings, treatment pauses and settings that Dial stores, say that iCloud sync starts on, and say what the unit converter does. Switch and plan names match the localized app.
+- Most of Dial's translated privacy policies now say that weight leaves the device when you share a CSV or PDF export, and that deleting the app does not remove records already in your private CloudKit database. The policies and the general privacy page take effect on December 24, 2026. Product pages offer one-tap logging from the Dial Quick Log widget, not from a Live Activity. Footer trademark lines and more FAQ headings are translated.
 - Dial guides no longer say that you must turn iCloud sync on. Japanese, Korean, Taiwanese and U.S. guides cite newer label revisions, with working PMDA links and corrected section numbers.
 - Dial prices in Russia and Malaysia use local number formats, and prices come from the current App Store.
 - The Arabic and Hebrew social images read in the right order, and the Vietnamese page has its own image.

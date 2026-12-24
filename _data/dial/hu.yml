@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "A Dial GLP-1-gyógyszerkövető iPhone-ra és Apple Watchra."
   quick_answer: "A Dial GLP-1-es injekciókat és tablettákat rögzít, így az Ozempic, Wegovy, Rybelsus, Mounjaro és a felírt szemaglutidot vagy tirzepatidot tartalmazó gyógyszertári készítményeket. Rögzítsd az adagot és az időpontot, injekció esetén a beadás helyét is. A testsúlyt és a mellékhatásokat külön jegyezheted fel. A telefonos napló ingyenes, és nem kell hozzá fiók. A támogatott injekcióknál a görbe előnézete is ingyenes. A Dial Pro segítségével megnézheted a kiválasztott napra becsült gyógyszerszintet mg-ban, Apple Watchon is rögzítheted az adagot, és PDF- vagy CSV-fájlba exportálhatod az adatokat."
-  detail: "A gyógyszerbejegyzések a saját iCloudodon keresztül szinkronizálhatók. A testsúly és a haladási fotók a készüléken maradnak."
+  detail: "A gyógyszerbejegyzések a saját iCloudodon keresztül szinkronizálhatók. A testsúlybejegyzések és a haladási fotók helyben maradnak."
   free_line: Ingyenes letöltés, nem kell fiókot nyitnod. Az adagnaplónak nincs felső határa.
   secondary_cta: "Nézd meg, hogyan működik a Dial"
   qr_caption: "Olvasd be, hogy a Dial megnyíljon az App Store-ban az iPhone-odon."
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Ciklusgyűrű, adagállapot és következő emlékeztető egy pillantásra (ingyenes)"
     - "Adag rögzítése a csuklóról Digital Crownnal (Dial Pro)"
-    - "iPhone-on a Pro egy koppintásos rögzítést ad a Vezérlőközpontból, a műveletgombból, a Siriből vagy az emlékeztető napján megjelenő élő tevékenységből. Az ingyenes műveletek megnyitják az űrlapot."
+    - "iPhone-on a Pro egy koppintásos rögzítést ad a Vezérlőközpontból, a műveletgombból, a Siriből vagy a „Dial gyors rögzítés” widgetből. Az ingyenes műveletek megnyitják az űrlapot."
 
 watch_face:
   heading: "A számlapon ingyen láthatod, mikor esedékes a következő adag."
@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Fiókok"
       detail: "Nem kell Dial-fiók ahhoz, hogy rögzíteni kezdj."
-  body: "A gyógyszer-, adag-, emlékeztető- és készletbejegyzések a saját iCloudodon keresztül szinkronizálhatók. A testsúly külön helyi tárolóban marad, opcionális kapcsolattal az Egészség apphoz. A haladási fotófájlok a készüléken maradnak."
+  body: "A gyógyszer-, adag-, emlékeztető- és készletbejegyzések a saját iCloudodon keresztül szinkronizálhatók. A testsúlybejegyzések külön helyi tárolóban maradnak, opcionális kapcsolattal az Egészség apphoz. A haladási fotófájlok a készüléken maradnak."
   policy_link: "Olvasd el a Dial adatvédelmi szabályzatát"
   policy_url: /hu/dial/privacy/
 

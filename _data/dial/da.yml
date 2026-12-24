@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Cyklusring, dosisstatus og næste påmindelse med et blik (gratis)"
     - "Registrer en dosis fra håndleddet med Digital Crown (Dial Pro)"
-    - "På iPhone giver Pro registrering med ét tryk fra Kontrolcenter, handlingsknappen, Siri eller en Live Activity på påmindelsesdagen. Gratis handlinger åbner registreringsformularen."
+    - "På iPhone giver Pro registrering med ét tryk fra Kontrolcenter, handlingsknappen, Siri eller widgetten til hurtig registrering. Gratis handlinger åbner registreringsformularen."
 
 watch_face:
   heading: "Du kan gratis se på urskiven, hvornår det er tid til næste dosis."

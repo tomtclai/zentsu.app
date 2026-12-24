@@ -100,11 +100,11 @@ report:
 
 watch:
   heading: "Registrera dosen från handleden."
-  body: "Apple Watch-appen visar en cykelring som räknar ner till nästa dos, och när nästa påminnelse kommer. Med Dial Pro registrerar du från den skärmen. Sätt mängden med Digital Crown, välj injektionsställe och bekräfta. Posten synkas till iPhone."
+  body: "Apple Watch-appen visar en ring som räknar ner till nästa dos, och när nästa påminnelse kommer. Med Dial Pro registrerar du från den skärmen. Sätt mängden med Digital Crown, välj injektionsställe och bekräfta. Posten synkas till iPhone."
   checklist:
-    - "Cykelring, dosstatus och nästa påminnelse i en blick (gratis)"
+    - "Nedräkningsring, dosstatus och nästa påminnelse i en blick (gratis)"
     - "Registrera en dos från handleden med Digital Crown (Dial Pro)"
-    - "På iPhone ger Pro registrering med ett tryck från Kontrollcenter, åtgärdsknappen, Siri eller en Live Activity på påminnelsedagen. Gratisåtgärder öppnar registreringsformuläret."
+    - "På iPhone ger Pro registrering med ett tryck från Kontrollcenter, åtgärdsknappen, Siri eller widgeten Dial snabbregistrering. Gratisåtgärder öppnar registreringsformuläret."
 
 watch_face:
   heading: "På urtavlan ser du gratis när det är dags för nästa dos."
@@ -128,7 +128,7 @@ plans:
   free_summary: "Gratis, utan tak på dosloggen. Dial följer ett läkemedel i taget, även med Dial Pro."
   free_features:
     - "Registrera doser, injektionsställen, vikt, biverkningar och foton på framsteg"
-    - "Ett aktivt läkemedel och en påminnelse"
+    - "En påminnelse"
     - "Förhandsvisning av kurvan för injektioner som stöds"
     - "Doslistor, viktdiagrammet, lager, import och Apple Watch-översikten"
     - "Nedräkningswidgetar och påminnelser som öppnar registreringsformuläret"

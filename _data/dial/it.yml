@@ -126,8 +126,8 @@ watch:
     - Anello di ciclo, stato della dose e prossimo promemoria a colpo d'occhio (gratis)
     - Registra una dose dal polso con la Digital Crown (Dial Pro)
     - Su iPhone, Pro abilita la registrazione con un tocco da Centro di Controllo,
-      pulsante Azione, Siri o una Live Activity nel giorno del promemoria. Le
-      azioni gratuite aprono il modulo.
+      pulsante Azione, Siri o widget Registrazione rapida Dial. Le azioni gratuite
+      aprono il modulo.
 
 watch_face:
   heading: "Sul quadrante puoi vedere gratis quando è prevista la prossima dose."

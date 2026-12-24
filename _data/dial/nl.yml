@@ -58,7 +58,7 @@ hero:
   headline_accent: ""
   category: Dial is een GLP-1-medicijntracker voor iPhone en Apple Watch.
   quick_answer: "Dial legt GLP-1-injecties en tabletten vast, waaronder Ozempic, Wegovy, Rybelsus, Mounjaro en voorgeschreven, door de apotheek bereide semaglutide of tirzepatide. Noteer de dosis en het tijdstip. Bij injecties noteer je ook de prikplek. Gewicht en bijwerkingen houd je apart bij. Het logboek op de telefoon is gratis, zonder account. Voor ondersteunde injecties is ook de voorvertoning van de curve gratis. Met Dial Pro zie je het geschatte niveau in mg op de gekozen datum, leg je doses vast op de Apple Watch en exporteer je de gegevens als PDF of CSV."
-  detail: "Medicatiegegevens kunnen via je eigen iCloud synchroniseren. Gewicht en voortgangsfoto's blijven op je apparaat."
+  detail: "Medicatiegegevens kunnen via je eigen iCloud synchroniseren. Gewichtsmetingen en voortgangsfoto's blijven lokaal."
   free_line: Gratis te downloaden, zonder account. Het dosislog heeft geen limiet.
   secondary_cta: Zo werkt Dial
   qr_caption: Scan om Dial in de App Store op je iPhone te openen.
@@ -180,7 +180,7 @@ privacy:
   specs:
     - term: Accounts
       detail: Je hebt geen Dial-account nodig om te beginnen.
-  body: "Medicatie-, dosis-, herinnerings- en voorraadgegevens kunnen via je eigen iCloud synchroniseren. Gewicht blijft in een aparte lokale opslag, met optionele koppeling met de Gezondheid-app. Voortgangsfoto's blijven op je apparaat."
+  body: "Medicatie-, dosis-, herinnerings- en voorraadgegevens kunnen via je eigen iCloud synchroniseren. Gewichtsmetingen blijven in een aparte lokale opslag, met optionele koppeling met de Gezondheid-app. Voortgangsfoto's blijven op je apparaat."
   policy_link: Het Dial-privacybeleid lezen
   policy_url: /nl/dial/privacy/
 

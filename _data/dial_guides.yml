@@ -14,7 +14,7 @@ en:
     end: '.'
   cta:
     title: 'Track your doses privately with Dial'
-    body: 'Log doses free on iPhone. On Apple Watch, check your next dose for free or log a dose with Dial Pro. No account or ads. Sync through your own iCloud if you choose.'
+    body: 'Log doses free on iPhone. On Apple Watch, check your next dose for free or log a dose with Dial Pro. No account or ads. Medication records sync through your own iCloud when you are signed in, unless you turn sync off.'
     badge_alt: 'Download Dial on the App Store'
     learn_more: 'See all Dial features'
     dial_url: /dial/
@@ -133,7 +133,7 @@ zh-hant:
     end: '。'
   cta:
     title: '用 Dial 私密記錄每一劑'
-    body: '在 iPhone 上記錄用藥、在 Apple Watch 上查看下次用藥時間都免費。從手錶記錄則需要 Dial Pro。不必註冊，沒有廣告。你可以選擇透過自己的 iCloud 同步用藥紀錄。'
+    body: '在 iPhone 上記錄用藥、在 Apple Watch 上查看下次用藥時間都免費。從手錶記錄則需要 Dial Pro。不必註冊，沒有廣告。登入 iCloud 後，用藥紀錄會透過你自己的 iCloud 同步，你可以在 Dial 的設定中關閉。'
     badge_alt: '在 App Store 下載 Dial'
     learn_more: '查看 Dial 功能'
     dial_url: /zh-hant/dial/

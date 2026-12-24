@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Inel de ciclu, starea dozei și următoarea reamintire dintr-o privire (gratuit)"
     - "Înregistrează o doză de la încheietură cu Digital Crown (Dial Pro)"
-    - "Pe iPhone, Pro activează înregistrarea cu o atingere din Centrul de control, butonul de acțiune, Siri sau o Live Activity în ziua reamintirii. Acțiunile gratuite deschid formularul."
+    - "Pe iPhone, Pro activează înregistrarea cu o atingere din Centrul de control, cu butonul de acțiune, cu Siri sau din widgetul „Înregistrare rapidă Dial”. Acțiunile gratuite deschid formularul."
 
 watch_face:
   heading: "Vezi gratuit pe cadran când este programată doza următoare."

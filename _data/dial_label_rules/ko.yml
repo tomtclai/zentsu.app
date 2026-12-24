@@ -20,7 +20,7 @@ products:
         section: (3. 이상사례, 표 3)
   - name: 오젬픽프리필드펜 (세마글루티드)
     source_url: https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202201737
-    source_revised: 2026년 10월 7일 변경, 2026년 11월 24일 열람
+    source_revised: 2026년 12월 9일 변경, 2026년 12월 24일 열람
     rules:
       missed_dose:
         text: "투여 예정일로부터 5일 이내면 가능한 빨리 투여하고, 5일을 넘겼으면 놓친 용량은 건너뛰고 다음 용량을 정기적으로 예정된 날에 투여한다고 적혀 있습니다."

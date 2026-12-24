@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial prati lijekove GLP-1 na iPhoneu i Apple Watchu."
   quick_answer: "Dial bilježi GLP-1 injekcije i tablete, uključujući Ozempic, Wegovy, Rybelsus, Mounjaro i propisani magistralni semaglutid ili tirzepatid. Zabilježi dozu i vrijeme, a za injekcije i mjesto uboda. Težinu i nuspojave bilježi zasebno. Dnevnik na telefonu je besplatan i ne treba račun. Za podržane injekcije besplatan je i pretpregled krivulje. Uz Dial Pro možeš provjeriti procijenjenu razinu u mg za odabrani datum, bilježiti doze na Apple Watchu i izvesti podatke u PDF ili CSV."
-  detail: "Zapisi lijekova mogu se sinkronizirati preko tvog iClouda. Težina i fotografije napretka ostaju na uređaju."
+  detail: "Zapisi lijekova mogu se sinkronizirati preko tvog iClouda. Unosi težine i fotografije napretka ostaju na uređaju."
   free_line: Preuzimanje je besplatno, račun ne otvaraš. Zapise doza vodiš bez ograničenja.
   secondary_cta: "Kako Dial radi"
   qr_caption: "Skeniraj da otvoriš Dial u App Storeu na iPhoneu."
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Prsten ciklusa, stanje doze i sljedeći podsjetnik na prvi pogled (besplatno)"
     - "Unos doze sa zapešća Digital Crownom (Dial Pro)"
-    - "Na iPhoneu Dial Pro omogućuje unos jednim dodirom iz Kontrolnog centra, tipke za radnju, Siri ili Live Activity na dan podsjetnika. Besplatne radnje otvaraju obrazac."
+    - "Na iPhoneu Dial Pro omogućuje unos jednim dodirom iz Kontrolnog centra, tipkom za radnju, putem Siri ili widgetom Brzi unos Dial. Besplatne radnje otvaraju obrazac."
 
 watch_face:
   heading: "Na brojčaniku besplatno vidiš kad je predviđena sljedeća doza."
@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Računi"
       detail: "Dial račun nije potreban da počneš unositi."
-  body: "Zapisi lijeka, doze, podsjetnika i zalihe mogu se sinkronizirati preko tvog iClouda. Težina ostaje u odvojenoj lokalnoj pohrani, uz neobaveznu integraciju s aplikacijom Zdravlje. Datoteke fotografija napretka ostaju na uređaju."
+  body: "Zapisi lijeka, doze, podsjetnika i zalihe mogu se sinkronizirati preko tvog iClouda. Unosi težine ostaju u odvojenoj lokalnoj pohrani, uz neobaveznu integraciju s aplikacijom Zdravlje. Datoteke fotografija napretka ostaju na uređaju."
   policy_link: "Pročitaj pravila privatnosti Diala"
   policy_url: /hr/dial/privacy/
 

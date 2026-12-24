@@ -18,9 +18,9 @@ Zentsu offers **Dial**, a GLP-1 medication tracker for iPhone and Apple Watch, a
 - Medications: works with Ozempic, Wegovy, Mounjaro, Zepbound, Rybelsus, Saxenda, Poviztra, Eppe (efpeglenatide), compounded semaglutide and tirzepatide vials, and custom entries.
 - The free iPhone log shows when you last recorded an injection and the site if you entered one. It includes one reminder, the weight chart, side-effect logging and [CSV import](https://zentsu.app/dial/import-dose-history/).
 - Dial Pro adds estimated medication levels in mg for supported injections, the dose history chart, side-effect trends, extra reminders, Apple Watch quick logging, PDF reports and CSV export. Choose a monthly or annual subscription or a one-time Lifetime purchase. Prices vary by storefront.
-- With iCloud sync enabled in Dial, medications, doses, injection sites, reminders, supplies and side effects can sync through your private iCloud database. Dial keeps weight and progress photos on the device, outside this sync. You can sync weight separately with Apple Health.
+- With iCloud sync enabled in Dial, medications, doses, injection sites, reminders, supplies and side effects can sync through your private iCloud database. Dial keeps weight entries and progress photos on the device, outside this sync. You can sync weight separately with Apple Health.
 - When switching phones, Dial Pro can export three separate CSV files for doses, weight and side effects. You can import each file for free. CSV transfers only supported records and leaves out reminders and settings. Importing side effects does not restore their notes. Keep the original files and check each imported log against them. Progress photos are excluded from both the PDF report and CSV files.
-- Not a medical device: Dial records entries and does not calculate doses or give medical advice.
+- Not a medical device: Dial records entries and does not recommend doses or give medical advice.
 - Publisher: Zentsu LLC. Contact: hello@zentsu.app.
 - App Store listing: [Download Dial on the App Store](https://apps.apple.com/app/id6789408903?pt=117700894&ct=llms-txt&mt=8)
 

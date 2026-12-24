@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial ialah penjejak ubat GLP-1 untuk iPhone dan Apple Watch."
   quick_answer: "Dial merekod suntikan dan tablet GLP-1, termasuk Ozempic, Wegovy, Rybelsus, Mounjaro serta semaglutide atau tirzepatide yang disebatikan oleh farmasi mengikut preskripsi. Catat dos dan masa. Untuk suntikan, nyatakan juga tapak suntikan. Berat badan dan kesan sampingan dicatat secara berasingan. Log pada telefon percuma, tanpa akaun. Pratonton lengkung untuk suntikan yang disokong juga percuma. Dengan Dial Pro, anda boleh melihat anggaran tahap ubat dalam mg pada tarikh yang dipilih, merekod dos pada Apple Watch dan mengeksport data dalam format PDF atau CSV."
-  detail: "Rekod ubat boleh disegerakkan melalui iCloud anda sendiri. Berat dan foto perkembangan kekal pada peranti."
+  detail: "Rekod ubat boleh disegerakkan melalui iCloud anda sendiri. Entri berat dan foto perkembangan disimpan secara setempat."
   free_line: Muat turun percuma, tanpa perlu membuat akaun. Log dos tiada had.
   secondary_cta: "Cara Dial berfungsi"
   qr_caption: "Imbas untuk buka Dial di App Store pada iPhone anda."
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Cincin kitaran, status dos dan peringatan seterusnya sepintas lalu (percuma)"
     - "Rekod dos dari pergelangan dengan Digital Crown (Dial Pro)"
-    - "Pada iPhone, Pro membolehkan rekod satu ketikan dari Pusat Kawalan, butang tindakan, Siri atau Live Activity pada hari peringatan. Tindakan percuma membuka borang."
+    - "Pada iPhone, Pro membolehkan rekod satu ketikan dari Pusat Kawalan, butang tindakan, Siri atau widget Rekod Pantas Dial. Tindakan percuma membuka borang."
 
 watch_face:
   heading: "Anda boleh melihat jadual dos seterusnya pada muka jam secara percuma."
@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Akaun"
       detail: "Akaun Dial tidak diperlukan untuk mula merekod."
-  body: "Rekod ubat, dos, peringatan dan bekalan boleh disegerakkan melalui iCloud anda sendiri. Berat kekal dalam storan setempat berasingan, dengan integrasi app Kesihatan pilihan. Fail foto perkembangan kekal pada peranti."
+  body: "Rekod ubat, dos, peringatan dan bekalan boleh disegerakkan melalui iCloud anda sendiri. Entri berat kekal dalam storan setempat berasingan, dengan integrasi app Kesihatan pilihan. Fail foto perkembangan kekal pada peranti."
   policy_link: "Baca dasar privasi Dial"
   policy_url: /ms/dial/privacy/
 

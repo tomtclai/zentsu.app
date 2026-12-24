@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial je záznam liekov GLP-1 pre iPhone a Apple Watch."
   quick_answer: "Dial zapisuje dávky GLP-1 v injekciách aj tabletách, vrátane Ozempic, Wegovy, Rybelsus, Mounjaro a predpísaného semaglutidu alebo tirzepatidu z liekovky pripraveného v lekárni. Zadaj dávku a čas, pri injekciách aj miesto vpichu. Hmotnosť a nežiaduce účinky sa zaznamenávajú osobitne. Záznam v telefóne je zadarmo a bez účtu. Pri podporovaných injekciách je zadarmo aj náhľad krivky. S Dial Pro si zobrazíš odhadovanú hladinu v mg k vybranému dátumu, zaznamenáš dávku na Apple Watch a exportuješ údaje do PDF alebo CSV."
-  detail: "Záznamy liekov sa môžu synchronizovať cez tvoj iCloud. Hmotnosť a fotky pokroku ostávajú v zariadení."
+  detail: "Záznamy liekov sa môžu synchronizovať cez tvoj iCloud. Záznamy hmotnosti a fotky pokroku ostávajú v zariadení."
   free_line: Na stiahnutie zadarmo, účet zakladať nemusíš. Záznam dávok môžeš viesť bez limitu.
   secondary_cta: "Ako Dial funguje"
   qr_caption: "Naskenuj a otvor Dial v App Store na iPhone."
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Krúžok cyklu, stav dávky a ďalšia pripomienka na prvý pohľad (zadarmo)"
     - "Záznam dávky zo zápästia s Digital Crown (Dial Pro)"
-    - "Na iPhone Dial Pro zapne záznam jedným klepnutím z Ovládacieho centra, akčného tlačidla, Siri alebo Live Activity v deň pripomienky. Vo verzii zadarmo sa otvorí formulár záznamu."
+    - "Na iPhone Dial Pro zapne záznam jedným klepnutím z Ovládacieho centra, akčného tlačidla, Siri alebo widgetu „Rýchly záznam Dial“. Vo verzii zadarmo sa otvorí formulár záznamu."
 
 watch_face:
   heading: "Na ciferníku bezplatne uvidíš, kedy ťa čaká ďalšia dávka."
@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Účty"
       detail: "Účet Dial na začatie záznamu nepotrebuješ."
-  body: "Záznamy liekov, dávok, pripomienok a zásob sa môžu synchronizovať cez tvoj iCloud. Hmotnosť ostáva v oddelenom miestnom úložisku, s voliteľným prepojením na aplikáciu Zdravie. Súbory fotiek pokroku ostávajú v zariadení."
+  body: "Záznamy liekov, dávok, pripomienok a zásob sa môžu synchronizovať cez tvoj iCloud. Záznamy hmotnosti ostávajú v oddelenom miestnom úložisku, s voliteľným prepojením na aplikáciu Zdravie. Súbory fotiek pokroku ostávajú v zariadení."
   policy_link: "Prečítať zásady ochrany osobných údajov Dial"
   policy_url: /sk/dial/privacy/
 

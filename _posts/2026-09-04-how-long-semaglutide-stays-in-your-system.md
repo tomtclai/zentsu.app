@@ -37,7 +37,7 @@ Dial Pro reads the doses you logged (medication, amount, date, and time) and mod
 
 The model is deliberate and limited. It is not a pharmacokinetic simulation of your body. It is a visual summary of your own log. For semaglutide it uses the one-week half-life from the Ozempic label cited above unless you set your own, and it applies the same curve to every dose in your history, whether you logged it in Dial or imported it.
 
-Dial explains the method in the app. The landing page states the boundary plainly: the chart shows your own patterns between doses. It is an estimate, not a measured blood level, and not a suggestion of what to take next. Dial does not calculate doses.
+Dial explains the method in the app. The landing page states the boundary plainly: the chart shows your own patterns between doses. It is an estimate, not a measured blood level, and not a suggestion of what to take next. Dial does not recommend a dose.
 
 ## What the chart is useful for
 

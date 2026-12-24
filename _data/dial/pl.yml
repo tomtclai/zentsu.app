@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Pierścień cyklu, status dawki i następne przypomnienie w jednym rzucie oka (za darmo)"
     - "Zapis dawki z nadgarstka z Digital Crown (Dial Pro)"
-    - "Na iPhonie Dial Pro umożliwia zapis jednym stuknięciem z Centrum sterowania, przycisku czynności, Siri albo Live Activity w dniu przypomnienia. W darmowym planie te skróty otwierają formularz zapisu."
+    - "Na iPhonie Dial Pro umożliwia zapis jednym stuknięciem z Centrum sterowania, przycisku czynności, Siri albo widżetu „Szybki zapis Dial”. W darmowym planie te skróty otwierają formularz zapisu."
 
 watch_face:
   heading: "Na tarczy zegarka bezpłatnie sprawdzisz termin kolejnej dawki."

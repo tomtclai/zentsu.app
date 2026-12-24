@@ -35,7 +35,7 @@ de:
   - q: Welche Medikamente unterstützt Dial?
     a: "Dial unterstützt Semaglutid, Tirzepatid, Liraglutid und Dulaglutid unter den Namen, die in deinem Land üblich sind, einschließlich Tabletten wie Rybelsus. Orforglipron und Exenatid kannst du ebenfalls eintragen, auch wenn Byetta und Bydureon in der EU seit dem 1. Januar 2026 nicht mehr zugelassen sind. Fehlt deins, legst du einen eigenen Eintrag an."
   - q: Berechnet Dial Dosen?
-    a: Dial berechnet keine Dosen und schlägt auch keine vor. Es speichert, was du erfasst, und
+    a: Dial berechnet deine nächste Dosis nicht und schlägt auch keine vor. Es speichert, was du erfasst, und
       kann daraus für unterstützte Injektionspräparate einen geschätzten Spiegel zeichnen.
       Tabletten haben keine Spiegelkurve. Der optionale Umrechner rechnet nur mit den mg- und
       mg/ml-Werten, die du eingibst.
@@ -289,7 +289,7 @@ sv:
     type: pricing
     a: ''
   - q: Fungerar Dial på Apple Watch?
-    a: Klockappen visar gratis en cykelring och din nästa påminnelse. Dial Pro lägger
+    a: Klockappen visar gratis en ring som räknar ner till nästa dos, och din nästa påminnelse. Dial Pro lägger
       till registrering från handleden samt komplikationer för nivå och snabb registrering.
   - q: Kan jag exportera mina data?
     a: Dial Pro innehåller en PDF-rapport och CSV-export. Dela dem via AirDrop, e-post
@@ -329,7 +329,7 @@ da:
   - q: Hvilke legemidler støtter Dial?
     a: "Dial støtter semaglutid, tirzepatid, liraglutid og dulaglutid under navnene som brukes i landet ditt, inkludert tabletter som Rybelsus. Orforglipron og eksenatid kan du også føre, selv om Byetta og Bydureon ikke lenger er godkjent i EU fra 1. januar 2026. Mangler ditt, legger du til en egen post."
   - q: Beregner Dial doser?
-    a: Dial beregner ikke doser og foreslår heller ikke neste dose. Den lagrer det du fører, og
+    a: Dial verken beregner eller foreslår neste dose. Den lagrer det du fører, og
       kan tegne et estimert nivå fra de postene for støttede injeksjonspreparater. Tablettene
       har ingen nivåkurve. Den valgfrie enhetsomregneren gjør bare regnestykker med mg- og
       mg/ml-verdiene du skriver inn.
@@ -529,7 +529,7 @@ hr:
   - q: Koje lijekove Dial podržava?
     a: "Dial poznaje semaglutid, tirzepatid, liraglutid i dulaglutid pod nazivima koji se koriste u tvojoj zemlji, uključujući tablete poput Rybelsusa. Možeš bilježiti i orforglipron i eksenatid, iako Byetta i Bydureon od 1. siječnja 2026. više nemaju odobrenje za stavljanje u promet u EU-u. Ako propisanog nema na popisu, dodaj vlastiti lijek."
   - q: Izračunava li Dial doze?
-    a: Dial ne izračunava doze i ne predlaže sljedeću. Sprema ono što zabilježiš i iz tih unosa
+    a: Dial ne izračunava ni ne predlaže sljedeću dozu. Sprema ono što zabilježiš i iz tih unosa
       može nacrtati procijenjenu razinu za podržane injekcijske pripravke. Tablete nemaju
       krivulju razine. Neobavezni pretvarač jedinica samo računa s mg i mg/ml vrijednostima koje
       uneseš.
@@ -560,7 +560,7 @@ tr:
       adlarla destekler; Rybelsus gibi tabletler de dahildir. Orforglipronu da kaydedebilirsin.
       İlacın listede yoksa özel bir kayıt ekleyebilirsin.
   - q: Dial doz hesaplar mı?
-    a: Dial doz hesaplamaz ve sonraki dozu önermez. Kaydettiğini tutar ve bu kayıtlardan
+    a: Dial sonraki dozu hesaplamaz ve önermez. Kaydettiğini tutar ve bu kayıtlardan
       desteklenen enjekte edilebilirler için tahmini bir düzey çizebilir. Tabletlerin düzey
       eğrisi yoktur. İsteğe bağlı birim dönüştürücü yalnızca girdiğin mg ve mg/ml değerleriyle
       aritmetik yapar.
@@ -589,7 +589,7 @@ el:
   - q: Ποια φάρμακα υποστηρίζει το Dial;
     a: "Το Dial υποστηρίζει σεμαγλουτίδη, τιρζεπατίδη, λιραγλουτίδη και ντουλαγλουτίδη με τις ονομασίες που ισχύουν στη χώρα σου, συμπεριλαμβανομένων δισκίων όπως το Rybelsus. Μπορείς επίσης να καταγράφεις ορφοργλιπρόνη και εξενατίδη, αν και τα Byetta και Bydureon δεν έχουν πλέον άδεια κυκλοφορίας στην ΕΕ από την 1η Ιανουαρίου 2026. Αν το δικό σου δεν είναι στη λίστα, πρόσθεσε προσαρμοσμένη εγγραφή."
   - q: Υπολογίζει το Dial τις δόσεις;
-    a: Το Dial δεν υπολογίζει δόσεις και δεν προτείνει την επόμενη. Καταγράφει ό,τι σημειώνεις
+    a: Το Dial δεν υπολογίζει ούτε προτείνει την επόμενη δόση. Καταγράφει ό,τι σημειώνεις
       και μπορεί να σχεδιάσει εκτιμώμενο επίπεδο από αυτές τις εγγραφές για τα υποστηριζόμενα
       ενέσιμα. Τα δισκία δεν έχουν καμπύλη επιπέδου. Ο προαιρετικός μετατροπέας μονάδων κάνει
       μόνο αριθμητική με τις τιμές mg και mg/mL που εισάγεις.
@@ -808,7 +808,7 @@ id:
   - q: Obat apa saja yang didukung Dial?
     a: "Dial mendukung semaglutide, tirzepatide, liraglutide, dan dulaglutide dengan nama yang dipakai di negara Anda, termasuk tablet seperti Rybelsus. Orforglipron dan exenatide juga bisa dicatat, meski tidak ada produk exenatide yang terdaftar di BPOM. Tambahkan entri kustom jika obat Anda tidak ada dalam daftar."
   - q: Apakah Dial menghitung dosis?
-    a: Dial tidak menghitung dosis dan tidak menyarankan dosis berikutnya. Dial menyimpan yang
+    a: Dial tidak menghitung atau menyarankan dosis berikutnya. Dial menyimpan yang
       Anda catat dan dapat menampilkan tingkat perkiraan dari entri itu untuk suntikan yang
       didukung. Tablet tidak punya kurva tingkat. Pengonversi unit opsional hanya berhitung
       dengan nilai mg dan mg/mL yang Anda masukkan.
@@ -838,7 +838,7 @@ ms:
   - q: Ubat apa yang disokong Dial?
     a: "Dial menyokong semaglutide, tirzepatide, liraglutide dan dulaglutide mengikut nama yang digunakan di negara anda, termasuk tablet seperti Rybelsus. Orforglipron dan exenatide juga boleh direkod. Tambah entri tersuai jika ubat anda tiada dalam senarai."
   - q: Adakah Dial mengira dos?
-    a: Dial tidak mengira dos dan tidak mencadangkan dos seterusnya. Dial menyimpan apa yang anda
+    a: Dial tidak mengira atau mencadangkan dos seterusnya. Dial menyimpan apa yang anda
       rekod dan boleh memaparkan tahap anggaran daripada entri itu untuk suntikan yang disokong.
       Tablet tiada lengkung tahap. Penukar unit pilihan hanya membuat aritmetik dengan nilai mg
       dan mg/mL yang anda masukkan.
@@ -866,7 +866,7 @@ ja:
   - q: Dialはどんな薬に対応していますか？
     a: "セマグルチド、チルゼパチド、リラグルチド、デュラグルチドを、国内の販売名で記録できます。リベルサスなどの錠剤も含みます。orforglipron（オルフォルグリプロン）とエキセナチドも記録できます。エキセナチドは、国内で現在販売されている製品がありません。一覧にない薬は自分で追加できます。"
   - q: Dialは用量を計算しますか？
-    a: Dialは用量を計算せず、次の用量も提案しません。記録した内容を残し、対応する注射薬についてはそこから推定レベルを描けます。錠剤にレベル曲線はありません。任意の単位換算は、入力したmgとmg/mLの値だけの算術です。
+    a: Dialは次の用量を計算することも、提案することもありません。記録した内容を残し、対応する注射薬についてはそこから推定レベルを描けます。錠剤にレベル曲線はありません。任意の単位換算は、入力したmgとmg/mLの値だけの算術です。
   - q: 記録はどこに保存されますか？
     a: "記録は端末に保存されます。iCloudにサインインしている場合、薬に関する記録は自分のプライベートiCloudデータベースにも同期されます。同期を止めるには、Dialの設定で「iCloudと同期」をオフにしてください。"
   - q: 機種変更するとどうなりますか？
@@ -885,7 +885,7 @@ ko:
   - q: Dial은 어떤 약을 지원하나요?
     a: "세마글루티드, 터제파타이드, 리라글루타이드, 둘라글루타이드를 국내에서 쓰는 제품명으로 기록합니다. 리벨서스 같은 알약도 포함됩니다. orforglipron(오르포글리프론)과 엑세나타이드도 기록할 수 있습니다. 국내에 허가된 엑세나타이드 주사제는 없습니다. 목록에 없으면 직접 넣을 수 있습니다."
   - q: Dial은 용량을 계산하나요?
-    a: Dial은 용량을 계산하지 않으며 다음 용량도 제안하지 않습니다. 남긴 내용을 기록하고, 지원되는 주사제에 한해 그 항목으로 추정 수준을 그릴 수 있습니다.
+    a: Dial은 다음 용량을 계산하거나 제안하지 않습니다. 남긴 내용을 기록하고, 지원되는 주사제에 한해 그 항목으로 추정 수준을 그릴 수 있습니다.
       알약에는 수준 곡선이 없습니다. 선택적 단위 변환기는 입력한 mg과 mg/mL 값으로만 산술합니다.
   - q: 기록은 어디에 저장되나요?
     a: "기록은 기기에 저장됩니다. iCloud에 로그인되어 있으면 약물 관련 기록은 본인의 비공개 iCloud 데이터베이스에도 동기화됩니다. 동기화를 중단하려면 Dial 설정에서 ‘iCloud와 동기화’를 끄세요."
@@ -924,7 +924,7 @@ zh-hant:
   - q: Dial 支援哪些藥物？
     a: 支援司美格魯肽、替爾泊肽、利拉魯肽和度拉糖肽，依所在地區常用品名收錄，也包括瑞倍適等錠劑。orforglipron 和艾塞那肽也能記錄，不過艾塞那肽在台灣的藥品許可證都已註銷。清單裡沒有的藥可以自己輸入。
   - q: Dial 會計算劑量嗎？
-    a: Dial 不會計算劑量，也不建議下一劑。它保存你記下的內容，並可為支援的注射劑據此繪出估計水平。錠劑沒有水平曲線。可選單位換算器只對你輸入的 mg 和 mg/mL 做算術。
+    a: Dial 不會計算或建議下一劑的劑量。它保存你記下的內容，並可為支援的注射劑據此繪出估計水平。錠劑沒有水平曲線。可選單位換算器只對你輸入的 mg 和 mg/mL 做算術。
   - q: 我的紀錄存在哪裡？
     a: "紀錄儲存在你的裝置上。登入 iCloud 後，用藥相關紀錄也會透過你自己的私人 iCloud 資料庫同步。如果不想同步，在 Dial 的設定中關閉「與 iCloud 同步」即可。"
   - q: 換手機會怎樣？

@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Ring, dosestatus og neste påminnelse i ett blikk (gratis)"
     - "Før en dose fra håndleddet med Digital Crown (Dial Pro)"
-    - "På iPhone kan du med Pro føre med ett trykk fra Kontrollsenter, handlingsknappen, Siri eller en Live Activity på påminnelsesdagen. Uten Pro åpner de samme handlingene føringsskjemaet."
+    - "På iPhone kan du med Pro føre med ett trykk fra Kontrollsenter, handlingsknappen, Siri eller widgeten Dial hurtigregistrering. Uten Pro åpner de samme handlingene føringsskjemaet."
 
 watch_face:
   heading: "Du kan se gratis på urskiven når neste dose er planlagt."

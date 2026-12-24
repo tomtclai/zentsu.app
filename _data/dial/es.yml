@@ -60,7 +60,7 @@ hero:
   headline_accent: ""
   category: "Dial lleva tu registro de Ozempic, Mounjaro y otros GLP-1 en el iPhone."
   quick_answer: "Dial registra inyecciones y tabletas de GLP-1, incluidas Ozempic, Wegovy, Rybelsus, Mounjaro y semaglutida o tirzepatida compuesta con receta. Anota la dosis y la hora. Si es una inyección, indica también dónde te la aplicaste. El peso y los efectos secundarios se registran por separado. El registro en el iPhone es gratis y no pide cuenta. La vista previa de la curva también es gratis para las inyecciones compatibles. Con Dial Pro puedes consultar el nivel estimado en mg por fecha, registrar dosis en Apple Watch y exportar a PDF o CSV."
-  detail: "Los registros de medicación pueden usar tu propio iCloud. El peso y las fotos de progreso se guardan en el dispositivo."
+  detail: "Los registros de medicación pueden usar tu propio iCloud. Las entradas de peso y las fotos de progreso se guardan en el dispositivo."
   free_line: Descárgala gratis, sin cuenta que crear. El registro de dosis no tiene tope.
   secondary_cta: Mira cómo funciona Dial
   qr_caption: Escanea para abrir Dial en el App Store en tu iPhone.
@@ -127,8 +127,8 @@ watch:
     - Anillo de ciclo, estado de la dosis y próximo recordatorio de un vistazo (gratis)
     - Registra una dosis desde la muñeca con la Digital Crown (Dial Pro)
     - En el iPhone, Pro habilita el registro en un toque desde el Centro de Control, el
-      botón de acción, Siri o una Live Activity el día del recordatorio. Las acciones
-      gratuitas abren el formulario de registro.
+      botón de acción, Siri o el widget Registro rápido de Dial. Las acciones gratuitas
+      abren el formulario de registro.
 
 watch_face:
   heading: "Consulta gratis cuándo toca tu próxima dosis en la carátula del reloj."
@@ -184,7 +184,7 @@ privacy:
   specs:
     - term: Cuentas
       detail: No hace falta una cuenta de Dial para empezar a registrar.
-  body: "Los registros de medicamentos, dosis, recordatorios e inventario pueden sincronizarse a través de tu propio iCloud. El peso se guarda en local, con Salud de Apple como opción. Los archivos de las fotos de progreso se quedan en el dispositivo."
+  body: "Los registros de medicamentos, dosis, recordatorios e inventario pueden sincronizarse a través de tu propio iCloud. Las entradas de peso se guardan en un almacenamiento local aparte y, si quieres, se sincronizan con Salud de Apple. Los archivos de las fotos de progreso se quedan en el dispositivo."
   policy_link: Lee la política de privacidad de Dial
   policy_url: /es/dial/privacy/
 

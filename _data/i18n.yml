@@ -110,6 +110,7 @@ es:
   og_locale: es_MX
   skip_link: Ir al contenido principal
   nav:
+    faq: "Preguntas frecuentes"
     home: Zentsu
     apps: Apps
     privacy: Privacidad
@@ -388,6 +389,7 @@ hi:
     privacy: गोपनीयता
     terms: शर्तें
     get_dial: "Dial लें"
+    faq: "सवाल-जवाब"
   plans_ui:
     plan_legend: "Dial Pro योजना चुनें"
   footer:
@@ -404,9 +406,9 @@ hi:
     terms: शर्तें
     indie_line: एक व्यक्ति ने बनाया
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, Apple का लोगो, Mac और macOS, Apple Inc. के ट्रेडमार्क हैं, जो अमेरिका और अन्य
+      देशों और क्षेत्रों में पंजीकृत हैं। App Store और Mac App Store, Apple Inc. के सर्विस
+      मार्क हैं।
 
 tr:
   language_name: Türkçe
@@ -450,9 +452,9 @@ tr:
     terms: Koşullar
     indie_line: Tek kişi tarafından yapıldı
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, Apple logosu, Mac ve macOS, Apple Inc.'in ABD'de ve diğer ülke ve bölgelerde
+      tescilli ticari markalarıdır. App Store ve Mac App Store, Apple Inc.'in hizmet
+      markalarıdır.
 
 ar:
   language_name: العربية
@@ -496,10 +498,7 @@ ar:
     privacy: الخصوصية
     terms: الشروط
     indie_line: صنعها شخص واحد في
-    apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+    apple_trademark: "Apple وشعار Apple وMac وmacOS علامات تجارية لشركة Apple Inc.، مسجّلة في الولايات المتحدة وفي بلدان ومناطق أخرى. App Store وMac App Store علامتا خدمة لشركة Apple Inc."
 
 ca:
   language_name: Català
@@ -525,6 +524,7 @@ ca:
     apps: Aplicacions
     privacy: Privadesa
     terms: Termes
+    faq: "Preguntes freqüents"
     get_dial: "Baixa Dial"
   plans_ui:
     plan_legend: "Tria un pla Dial Pro"
@@ -614,6 +614,7 @@ zh:
     apps: 应用
     privacy: 隐私
     terms: 条款
+    faq: 常见问题
     get_dial: "获取 Dial"
   plans_ui:
     plan_legend: "选择 Dial Pro 方案"
@@ -630,10 +631,7 @@ zh:
     privacy: 隐私
     terms: 条款
     indie_line: 一人制作，地点在
-    apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+    apple_trademark: "Apple、Apple 标志、Mac 和 macOS 是 Apple Inc. 在美国及其他国家和地区注册的商标。App Store 和 Mac App Store 是 Apple Inc. 的服务标记。"
 
 zh-hant:
   language_name: 繁體中文
@@ -677,9 +675,7 @@ zh-hant:
     terms: 條款
     indie_line: 由一人製作於
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple、Apple 標誌、Mac 和 macOS 是 Apple Inc. 在美國及其他國家和地區註冊的商標。App Store 和 Mac App Store 是 Apple Inc. 的服務標章。
 
 id:
   language_name: Bahasa Indonesia
@@ -722,9 +718,9 @@ id:
     terms: Ketentuan
     indie_line: Dibuat oleh satu orang di
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, logo Apple, Mac, dan macOS adalah merek dagang Apple Inc., yang terdaftar
+      di AS serta negara dan wilayah lain. App Store dan Mac App Store adalah merek layanan
+      Apple Inc.
 
 pl:
   language_name: Polski
@@ -767,9 +763,9 @@ pl:
     terms: Warunki
     indie_line: Zrobione przez jedną osobę w
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, logo Apple, Mac i macOS są znakami towarowymi Apple Inc., zarejestrowanymi
+      w Stanach Zjednoczonych oraz w innych krajach i regionach. App Store i Mac App Store
+      są znakami usługowymi Apple Inc.
 
 ms:
   language_name: Bahasa Melayu
@@ -812,9 +808,9 @@ ms:
     terms: Terma
     indie_line: Dibuat oleh seorang di
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, logo Apple, Mac dan macOS ialah tanda dagangan Apple Inc., yang berdaftar
+      di A.S. serta negara dan rantau lain. App Store dan Mac App Store ialah tanda perkhidmatan
+      Apple Inc.
 
 he:
   language_name: עברית
@@ -859,9 +855,9 @@ he:
     terms: תנאים
     indie_line: נעשה על ידי אדם אחד ב
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, הלוגו של Apple, Mac ו-macOS הם סימנים מסחריים של Apple Inc., הרשומים
+      בארה״ב ובמדינות ובאזורים אחרים. App Store ו-Mac App Store הם סימני שירות
+      של Apple Inc.
 
 vi:
   language_name: Tiếng Việt
@@ -888,6 +884,7 @@ vi:
     privacy: Quyền riêng tư
     terms: Điều khoản
     get_dial: "Tải Dial"
+    faq: "Hỏi đáp"
   plans_ui:
     plan_legend: "Chọn gói Dial Pro"
   footer:
@@ -904,9 +901,9 @@ vi:
     terms: Điều khoản
     indie_line: Làm bởi một người tại
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, logo Apple, Mac và macOS là các nhãn hiệu của Apple Inc., được đăng ký
+      tại Hoa Kỳ và các quốc gia và khu vực khác. App Store và Mac App Store là các
+      nhãn hiệu dịch vụ của Apple Inc.
 
 fi:
   language_name: Suomi
@@ -932,6 +929,7 @@ fi:
     apps: Apit
     privacy: Tietosuoja
     terms: Ehdot
+    faq: "Usein kysyttyä"
     get_dial: "Lataa Dial"
   plans_ui:
     plan_legend: "Valitse Dial Pro -paketti"
@@ -949,9 +947,9 @@ fi:
     terms: Ehdot
     indie_line: Yhden ihmisen tekemä,
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, Apple-logo, Mac ja macOS ovat Apple Inc:n tavaramerkkejä, jotka on rekisteröity
+      Yhdysvalloissa sekä muissa maissa ja muilla alueilla. App Store ja Mac App Store ovat
+      Apple Inc:n palvelumerkkejä.
 
 ro:
   language_name: Română
@@ -977,6 +975,7 @@ ro:
     apps: Aplicații
     privacy: Confidențialitate
     terms: Termeni
+    faq: "Întrebări frecvente"
     get_dial: "Obține Dial"
   plans_ui:
     plan_legend: "Alege un plan Dial Pro"
@@ -994,9 +993,9 @@ ro:
     terms: Termeni
     indie_line: Făcut de o singură persoană în
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, logoul Apple, Mac și macOS sunt mărci comerciale ale Apple Inc., înregistrate
+      în SUA și în alte țări și regiuni. App Store și Mac App Store sunt mărci de serviciu
+      ale Apple Inc.
 
 ru:
   language_name: Русский
@@ -1022,6 +1021,7 @@ ru:
     apps: Программы
     privacy: Конфиденциальность
     terms: Условия
+    faq: "Вопросы"
     get_dial: "Скачать Dial"
   plans_ui:
     plan_legend: "Выберите тариф Dial Pro"
@@ -1039,9 +1039,9 @@ ru:
     terms: Условия
     indie_line: Сделано одним человеком в
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, логотип Apple, Mac и macOS являются товарными знаками Apple Inc.,
+      зарегистрированными в США и других странах и регионах. App Store и Mac App Store
+      являются знаками обслуживания Apple Inc.
 
 th:
   language_name: ไทย
@@ -1068,6 +1068,7 @@ th:
     privacy: ความเป็นส่วนตัว
     terms: ข้อกำหนด
     get_dial: "รับ Dial"
+    faq: "คำถามที่พบบ่อย"
   plans_ui:
     plan_legend: "เลือกแผน Dial Pro"
   footer:
@@ -1083,10 +1084,7 @@ th:
     privacy: ความเป็นส่วนตัว
     terms: ข้อกำหนด
     indie_line: ทำโดยคนคนเดียวที่
-    apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+    apple_trademark: "Apple, โลโก้ Apple, Mac และ macOS เป็นเครื่องหมายการค้าของ Apple Inc. ที่จดทะเบียนในสหรัฐอเมริกา รวมถึงประเทศและภูมิภาคอื่น ๆ ส่วน App Store และ Mac App Store เป็นเครื่องหมายบริการของ Apple Inc."
 
 sv:
   language_name: Svenska
@@ -1129,9 +1127,9 @@ sv:
     terms: Villkor
     indie_line: Gjort av en person i
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, Apples logotyp, Mac och macOS är varumärken som tillhör Apple Inc., registrerade
+      i USA och andra länder och regioner. App Store och Mac App Store är servicemärken
+      som tillhör Apple Inc.
 
 da:
   language_name: Dansk
@@ -1203,6 +1201,7 @@ el:
     privacy: Απόρρητο
     terms: Όροι
     get_dial: "Πάρε το Dial"
+    faq: "Συχνές ερωτήσεις"
   plans_ui:
     plan_legend: "Διάλεξε πλάνο Dial Pro"
   footer:
@@ -1219,9 +1218,9 @@ el:
     terms: Όροι
     indie_line: Φτιαγμένο από ένα άτομο στην
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Το Apple, το λογότυπο Apple, το Mac και το macOS είναι εμπορικά σήματα της Apple Inc.,
+      κατατεθέντα στις ΗΠΑ και σε άλλες χώρες και περιοχές. Το App Store και το Mac App Store
+      είναι σήματα υπηρεσιών της Apple Inc.
 
 hu:
   language_name: Magyar
@@ -1247,6 +1246,7 @@ hu:
     apps: Appok
     privacy: Adatvédelem
     terms: Feltételek
+    faq: "GYIK"
     get_dial: "Dial ingyen"
   plans_ui:
     plan_legend: "Válassz Dial Pro csomagot"
@@ -1264,9 +1264,9 @@ hu:
     terms: Feltételek
     indie_line: Egy ember készítette
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Az Apple, az Apple logó, a Mac és a macOS az Apple Inc.-nek az Egyesült Államokban,
+      valamint más országokban és régiókban bejegyzett védjegyei. Az App Store és a Mac
+      App Store az Apple Inc. szolgáltatási védjegyei.
 
 hr:
   language_name: Hrvatski
@@ -1293,6 +1293,7 @@ hr:
     privacy: Privatnost
     terms: Uvjeti
     get_dial: "Preuzmi Dial"
+    faq: "Česta pitanja"
   plans_ui:
     plan_legend: "Odaberi plan Dial Pro"
   footer:
@@ -1309,9 +1310,9 @@ hr:
     terms: Uvjeti
     indie_line: Napravio jedan čovjek u
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, logotip Apple, Mac i macOS žigovi su tvrtke Apple Inc., registrirani
+      u SAD-u i drugim zemljama i regijama. App Store i Mac App Store uslužni su
+      žigovi tvrtke Apple Inc.
 
 uk:
   language_name: Українська
@@ -1338,6 +1339,7 @@ uk:
     privacy: Конфіденційність
     terms: Умови
     get_dial: "Завантажити Dial"
+    faq: "Запитання"
   plans_ui:
     plan_legend: "Оберіть тариф Dial Pro"
   footer:
@@ -1382,6 +1384,7 @@ sk:
     apps: Aplikácie
     privacy: Súkromie
     terms: Podmienky
+    faq: "Časté otázky"
     get_dial: "Stiahni Dial"
   plans_ui:
     plan_legend: "Vyber tarif Dial Pro"
@@ -1399,9 +1402,9 @@ sk:
     terms: Podmienky
     indie_line: Vytvoril jeden človek v
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, logo Apple, Mac a macOS sú ochranné známky spoločnosti Apple Inc. registrované
+      v USA a ďalších krajinách a oblastiach. App Store a Mac App Store sú servisné známky
+      spoločnosti Apple Inc.
 
 "no":
   language_name: Norsk
@@ -1470,6 +1473,7 @@ cs:
     apps: Aplikace
     privacy: Soukromí
     terms: Podmínky
+    faq: "Časté dotazy"
     get_dial: "Stáhni Dial"
   plans_ui:
     plan_legend: "Vyber tarif Dial Pro"
@@ -1516,6 +1520,7 @@ es-es:
   og_locale: es_ES
   skip_link: Ir al contenido principal
   nav:
+    faq: "Preguntas frecuentes"
     home: Zentsu
     apps: Apps
     privacy: Privacidad

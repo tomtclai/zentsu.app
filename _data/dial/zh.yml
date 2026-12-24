@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial 是面向 iPhone 和 Apple Watch 的 GLP-1 用药记录。"
   quick_answer: "Dial 记录 GLP-1 注射和口服药片，包括诺和泰、诺和盈、诺和忻、穆峰达，以及医生处方的复配司美格鲁肽或替尔泊肽。记下剂量和用药时间。如果是打针，也记下打在哪个部位。体重和副作用可以单独记录。手机上的用药日志免费，不用账号。对于支持的注射药物，还可以免费预览药量曲线。使用 Dial Pro，可以按日期查看体内药量估计值（mg），在 Apple Watch 上记录用药，或导出 PDF 或 CSV 文件。"
-  detail: "药物记录可通过你自己的 iCloud 同步。体重和进展照片留在设备上。"
+  detail: "药物记录可通过你自己的 iCloud 同步。体重记录和进展照片留在设备上。"
   free_line: 免费下载，不用注册 Dial 账号。用药记录没有上限。
   secondary_cta: "Dial 怎么用"
   qr_caption: "扫描后，在 iPhone 的 App Store 打开 Dial。"
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "一眼看到周期环、剂量状态和下次提醒（免费）"
     - "用数码表冠从手腕记录剂量（Dial Pro）"
-    - "在 iPhone 上，Pro 可从控制中心、操作按钮、Siri 或提醒日的实时活动一键记录。免费版点进去会打开记录表单。"
+    - "在 iPhone 上，Pro 可从控制中心、操作按钮、Siri 或“Dial 快速记录”小组件一键记录。免费版点进去会打开记录表单。"
 
 watch_face:
   heading: "在表盘上查看下次用药提醒是免费的。"
@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "账户"
       detail: "开始记录不需要 Dial 账号。"
-  body: "药物、剂量、提醒和库存记录可通过你自己的 iCloud 同步。体重留在单独的本地存储，并可选用 Apple 健康。进展照片文件留在设备上。"
+  body: "药物、剂量、提醒和库存记录可通过你自己的 iCloud 同步。体重记录留在单独的本地存储，并可选用 Apple 健康。进展照片文件留在设备上。"
   policy_link: "阅读 Dial 隐私政策"
   policy_url: /zh/dial/privacy/
 

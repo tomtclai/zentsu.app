@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial on GLP-1-lääkeseuranta iPhonelle ja Apple Watchille."
   quick_answer: "Dial kirjaa GLP-1-pistokset ja tabletit, mukaan lukien Ozempic, Wegovy, Rybelsus ja Mounjaro sekä apteekissa valmistettu semaglutidi tai tirtsepatidi. Kirjaa annos ja kellonaika sekä pistoksista myös pistoskohta. Paino ja haittavaikutukset kirjataan erikseen. Annosten kirjaaminen iPhonella on maksutonta eikä vaadi tiliä. Tuettujen pistosten käyrän esikatselu on myös maksuton. Dial Prossa näet valitun päivän arvioidun lääkemäärän milligrammoina (mg). Voit myös kirjata annoksia Apple Watchilla ja viedä tiedot PDF- tai CSV-tiedostoon."
-  detail: "Lääketiedot voivat synkronoitua oman iCloudisi kautta. Paino ja edistymiskuvat jäävät laitteelle."
+  detail: "Lääketiedot voivat synkronoitua oman iCloudisi kautta. Painomerkinnät ja edistymiskuvat jäävät laitteelle."
   free_line: Ilmainen lataus, ilman tiliä. Annoslokissa ei ole kattoa.
   secondary_cta: "Näin Dial toimii"
   qr_caption: "Skannaa, niin Dial avautuu App Storesta iPhonellasi."
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Syklirengas, annoksen tila ja seuraava muistutus yhdellä silmäyksellä (ilmainen)"
     - "Kirjaa annos ranteesta Digital Crownilla (Dial Pro)"
-    - "iPhonessa Prolla kirjaat yhdellä napautuksella Ohjauskeskuksesta, toimintopainikkeesta, Siristä tai muistutuspäivän Live Activity -näkymästä. Ilmaisessa versiossa toiminnot avaavat kirjauslomakkeen."
+    - "iPhonessa Prolla kirjaat yhdellä napautuksella Ohjauskeskuksesta, toimintopainikkeesta, Siristä tai pikakirjauswidgetistä. Ilmaisessa versiossa toiminnot avaavat kirjauslomakkeen."
 
 watch_face:
   heading: "Näet seuraavan annoksen ajankohdan kellotaulussa maksutta."
@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Tilit"
       detail: "Dial-tiliä ei tarvita, jotta voit alkaa kirjata."
-  body: "Lääke-, annos-, muistutus- ja varastotiedot voivat synkronoitua oman iCloudisi kautta. Paino jää erilliseen paikalliseen tallennukseen, ja kytkentä Terveys-appiin on valinnainen. Edistymiskuvatiedostot jäävät laitteelle."
+  body: "Lääke-, annos-, muistutus- ja varastotiedot voivat synkronoitua oman iCloudisi kautta. Painomerkinnät jäävät erilliseen paikalliseen tallennukseen, ja kytkentä Terveys-appiin on valinnainen. Edistymiskuvatiedostot jäävät laitteelle."
   policy_link: "Lue Dialin tietosuojakäytäntö"
   policy_url: /fi/dial/privacy/
 

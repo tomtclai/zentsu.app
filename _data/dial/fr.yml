@@ -124,7 +124,7 @@ watch:
     - Anneau de cycle, état de la dose et prochain rappel d'un coup d'œil (gratuit)
     - Enregistrer une dose depuis le poignet avec la Digital Crown (Dial Pro)
     - Sur iPhone, Pro active l'enregistrement en un geste depuis le Centre de contrôle,
-      le bouton d'action, Siri ou une activité en direct le jour du rappel. Les actions
+      le bouton d'action, Siri ou le widget « Enregistrement rapide Dial ». Les actions
       gratuites ouvrent le formulaire.
 
 watch_face:

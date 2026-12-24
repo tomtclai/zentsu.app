@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial 是 iPhone 和 Apple Watch 上的 GLP-1 用藥紀錄。"
   quick_answer: "Dial 能記錄瘦瘦針，也能記錄瑞倍適（Rybelsus）這類口服藥錠，醫師開的調配型司美格魯肽或替爾泊肽也可以記。記下劑量和用藥時間。打針的話，也記下打在哪個部位。體重和副作用可以另外記錄。手機上的用藥紀錄免費，不必建立帳號。Dial Pro 再增加估計藥量（毫克）、Apple Watch 記錄，以及 PDF 或 CSV 匯出。"
-  detail: "藥物紀錄可透過你自己的 iCloud 同步。體重和進展照片留在裝置上。"
+  detail: "藥物紀錄可透過你自己的 iCloud 同步。體重紀錄和進展照片留在裝置上。"
   free_line: 免費下載，不必建立 Dial 帳號。用藥紀錄沒有上限。
   secondary_cta: "Dial 的用法"
   qr_caption: "掃描後即可在 iPhone 的 App Store 開啟 Dial。"
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "一眼看到週期環、劑量狀態和下次提醒（免費）"
     - "用 Digital Crown 從手腕記錄劑量（Dial Pro）"
-    - "在 iPhone 上，Pro 可從控制中心、動作按鈕、Siri 或提醒日的 Live Activity 一鍵記錄。免費版則會打開記錄表單。"
+    - "在 iPhone 上，Pro 可從控制中心、動作按鈕、Siri 或「Dial 快速記錄」小工具一鍵記錄。免費版則會打開記錄表單。"
 
 watch_face:
   heading: "錶面可免費顯示下次用藥提醒。"
@@ -153,11 +153,11 @@ plans:
 
 privacy:
   kicker: "隱私"
-  heading: "紀錄留在裝置上。"
+  heading: "你的紀錄由你掌控。"
   specs:
     - term: "帳號"
       detail: "開始記錄不需要 Dial 帳號。"
-  body: "藥物、劑量、提醒和庫存紀錄可透過你自己的 iCloud 同步。體重留在單獨的本機儲存，並可選用 Apple 健康。進展照片檔案留在裝置上。"
+  body: "藥物、劑量、提醒和庫存紀錄可透過你自己的 iCloud 同步。體重紀錄留在單獨的本機儲存，並可選用 Apple 健康。進展照片檔案留在裝置上。"
   policy_link: "閱讀 Dial 隱私權政策"
   policy_url: /zh-hant/dial/privacy/
 

@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Kroužek cyklu, stav dávky a příští připomínka na pohled (zdarma)"
     - "Záznam dávky na hodinkách s Digital Crown (Dial Pro)"
-    - "Na iPhonu Dial Pro zapne záznam jedním klepnutím z Ovládacího centra, akčního tlačítka, Siri nebo Live Activity v den připomínky. Ve verzi zdarma se otevře formulář záznamu."
+    - "Na iPhonu Dial Pro zapne záznam jedním klepnutím z Ovládacího centra, akčního tlačítka, Siri nebo widgetu Rychlý záznam Dial. Ve verzi zdarma se otevře formulář záznamu."
 
 watch_face:
   heading: "Na ciferníku zdarma uvidíš, kdy tě čeká další dávka."

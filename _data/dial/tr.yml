@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Döngü halkası, doz durumu ve sonraki anımsatıcı bir bakışta (ücretsiz)"
     - "Digital Crown ile bilekten doz kaydı (Dial Pro)"
-    - "iPhone'da Dial Pro ile Denetim Merkezi, Eylem düğmesi, Siri veya anımsatıcı günündeki Canlı Etkinlik üzerinden tek dokunuşla doz kaydedebilirsiniz. Ücretsiz sürümde bu eylemler kayıt formunu açar."
+    - "iPhone'da Dial Pro ile Denetim Merkezi, Eylem düğmesi, Siri veya Dial Hızlı Kayıt araç takımı üzerinden tek dokunuşla doz kaydedebilirsiniz. Ücretsiz sürümde bu eylemler kayıt formunu açar."
 
 watch_face:
   heading: "Sonraki dozun ne zamana planlandığını kadranda ücretsiz görebilirsiniz."
