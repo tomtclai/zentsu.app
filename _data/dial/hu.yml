@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "A Dial őrzi a nyilvántartást. Az adagot a felíró orvosod állítja be."
-  body: "A Dial nem számol adagot, nem javasol adagmódosítást, és nem mondja meg, mit tegyél egy elmulasztott adag után. A becsült szint egykompartmentes modell becslése az egyes rögzített adagok felszívódásáról és kiürüléséről, nem mérés. A hazavitt injekciós üvegekhez tartozó egységátváltó a megadott mg és mg/ml értékekkel végez számtani műveleteket, és nem javasol mennyiséget. Gyógyszeres döntésekről kérdezd meg a felíró orvosodat vagy a gyógyszerészedet."
+  body: "A hazavitt injekciós üvegekhez tartozó egységátváltó a megadott mg és mg/ml értékekkel végez számtani műveleteket, és nem javasol mennyiséget. Gyógyszeres döntésekről kérdezd meg a felíró orvosodat vagy a gyógyszerészedet."
 
 logging:
   kicker: "Gyors rögzítés"

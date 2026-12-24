@@ -173,6 +173,43 @@ test('the closing ribbon rolls into the finished ring', async ({ page }) => {
   await expect.poll(async () => Math.round(await width())).toBe(200);
 });
 
+test('the closing ring stays round at every step of the scroll', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await new DialPage(page).goto();
+  const steps = await page.evaluate(async () => {
+    const band = document.querySelector('.closer-band');
+    const pearl = document.querySelector('.closer-pearl');
+    const top = document.querySelector('.dial-closer').getBoundingClientRect().top + scrollY;
+    const drawn = new Map();
+    for (let y = top - innerHeight; y < document.documentElement.scrollHeight; y += 12) {
+      window.scrollTo({ top: y, behavior: 'instant' });
+      await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+      const path = band.getAttribute('d');
+      // The ring’s 73 points and the one where the strip joins it.
+      const points = path
+        .match(/-?[\d.]+ -?[\d.]+/g)
+        .slice(-74)
+        .map((pair) => pair.split(' ').map(Number));
+      const gaps = points
+        .slice(1)
+        .map(([x, y], i) => Math.hypot(x - points[i][0], y - points[i][1]));
+      // Eight points around the pearl’s edge, in the ring’s own coordinates.
+      const box = pearl.getBoundingClientRect();
+      const inside = band.getScreenCTM().inverse();
+      const covered = Array.from({ length: 8 }, (_, n) => (n * Math.PI) / 4).some((angle) => {
+        const x = box.x + (box.width / 2) * (1 + Math.cos(angle));
+        const y = box.y + (box.height / 2) * (1 + Math.sin(angle));
+        return band.isPointInStroke(new DOMPoint(x, y).matrixTransform(inside));
+      });
+      drawn.set(path, { gap: Math.max(...gaps), covered });
+    }
+    return [...drawn.values()];
+  });
+  expect(steps.length).toBeGreaterThan(15);
+  expect(Math.max(...steps.map(({ gap }) => gap))).toBeLessThan(12);
+  expect(steps.filter(({ covered }) => covered)).toEqual([]);
+});
+
 test('ring film opens a single landscape player on demand and restores focus on close', async ({
   page,
 }) => {

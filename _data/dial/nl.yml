@@ -81,7 +81,7 @@ level:
 
 boundary:
   heading: Dial houdt het logboek bij. Je voorschrijver stelt de dosis vast.
-  body: "Dial berekent geen doses, beveelt geen dosiswijziging aan en zegt niet wat je na een vergeten dosis moet doen. Het geschatte niveau is een schatting uit een eencompartimentmodel voor opname en uitscheiding van elke vastgelegde dosis, geen meting. De eenhedenomzetter voor door de apotheek bereide flacons rekent alleen met de mg en mg/ml die je invoert en stelt niets voor. Bespreek beslissingen over je medicatie met je voorschrijver of apotheker."
+  body: "De eenhedenomzetter voor door de apotheek bereide flacons rekent alleen met de mg en mg/ml die je invoert en stelt niets voor. Bespreek beslissingen over je medicatie met je voorschrijver of apotheker."
 
 logging:
   kicker: Snel vastleggen

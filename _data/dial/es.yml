@@ -83,7 +83,7 @@ level:
 
 boundary:
   heading: Dial lleva el registro. Tu médico define la dosis.
-  body: "Dial no calcula dosis, no recomienda cambiar la dosis ni te dice qué hacer si se te pasó una. El nivel estimado es una estimación de un modelo monocompartimental de absorción y eliminación de cada dosis que registraste, no una medición. El conversor de unidades para frascos de medicamento compuesto hace aritmética con los mg y mg/mL que ingresas y no sugiere ninguna cantidad. Consulta con tu médico o farmacéutico cualquier decisión sobre tu medicamento."
+  body: "El conversor de unidades para frascos de medicamento compuesto hace aritmética con los mg y mg/mL que ingresas y no sugiere ninguna cantidad. Consulta con tu médico o farmacéutico cualquier decisión sobre tu medicamento."
 
 logging:
   kicker: Registro rápido

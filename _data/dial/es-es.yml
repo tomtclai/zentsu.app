@@ -84,7 +84,7 @@ level:
 
 boundary:
   heading: Dial guarda el registro. La dosis la fija tu médico.
-  body: "Dial no calcula dosis, no recomienda cambios de medicación y no te dice qué hacer tras una dosis olvidada. El nivel estimado es una estimación de un modelo monocompartimental de absorción y eliminación de cada dosis registrada, no una medición. El conversor de unidades para viales de formulación magistral es aritmética con los mg y los mg/mL que introduces y no sugiere ninguna cantidad. Consulta cualquier decisión sobre tu medicación con tu médico o tu farmacéutico."
+  body: "El conversor de unidades para viales de formulación magistral es aritmética con los mg y los mg/mL que introduces y no sugiere ninguna cantidad. Consulta cualquier decisión sobre tu medicación con tu médico o tu farmacéutico."
 
 logging:
   kicker: Registro rápido

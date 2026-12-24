@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial menyimpan catatannya. Dosis ditentukan dokter Anda."
-  body: "Dial tidak menghitung dosis, tidak menyarankan perubahan dosis, dan tidak mengatakan apa yang harus dilakukan setelah dosis terlewat. Tingkat perkiraan adalah estimasi dari model satu kompartemen untuk penyerapan dan eliminasi setiap dosis yang Anda catat, bukan pengukuran. Konverter satuan untuk vial racikan hanya melakukan perhitungan aritmetika atas mg dan mg/mL yang Anda masukkan dan tidak menyarankan jumlah apa pun. Tanyakan keputusan soal obat kepada dokter atau apoteker Anda."
+  body: "Konverter satuan untuk vial racikan hanya melakukan perhitungan aritmetika atas mg dan mg/mL yang Anda masukkan dan tidak menyarankan jumlah apa pun. Tanyakan keputusan soal obat kepada dokter atau apoteker Anda."
 
 logging:
   kicker: "Pencatatan cepat"

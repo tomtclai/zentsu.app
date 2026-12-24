@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial vedie záznam. O dávke rozhoduje tvoj lekár."
-  body: "Dial nepočíta dávky, neodporúča zmenu dávky ani ti neporadí, čo robiť po zmeškanej dávke. Odhadovaná hladina je odhad z jednokompartmentového modelu vstrebávania a eliminácie každej zapísanej dávky, nie meranie. Prevodník jednotiek pre liekovky pripravené v lekárni robí len aritmetiku so zadanými hodnotami mg a mg/ml a nič nenavrhuje. O rozhodnutiach v liečbe sa pýtaj svojho lekára alebo lekárnika."
+  body: "Prevodník jednotiek pre liekovky pripravené v lekárni robí len aritmetiku so zadanými hodnotami mg a mg/ml a nič nenavrhuje. O rozhodnutiach v liečbe sa pýtaj svojho lekára alebo lekárnika."
 
 logging:
   kicker: "Rýchly záznam"

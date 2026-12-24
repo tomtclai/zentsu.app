@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial menyimpan rekod. Dos ditetapkan oleh pemberi preskripsi anda."
-  body: "Dial tidak mengira dos, tidak mencadangkan perubahan dos dan tidak memberitahu apa yang perlu dilakukan selepas dos terlepas. Tahap anggaran ialah anggaran daripada model satu kompartmen untuk penyerapan dan penyingkiran setiap dos yang anda rekod, bukan ukuran. Penukar unit untuk vial yang disebatikan oleh farmasi hanyalah aritmetik atas nilai mg dan mg/mL yang anda masukkan, dan tidak mencadangkan sebarang jumlah. Bincangkan keputusan ubat dengan pemberi preskripsi atau farmasi anda."
+  body: "Penukar unit untuk vial yang disebatikan oleh farmasi hanyalah aritmetik atas nilai mg dan mg/mL yang anda masukkan, dan tidak mencadangkan sebarang jumlah. Bincangkan keputusan ubat dengan pemberi preskripsi atau farmasi anda."
 
 logging:
   kicker: "Rekod pantas"

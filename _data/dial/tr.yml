@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Kaydı Dial tutar, dozu hekimin belirler."
-  body: "Dial doz hesaplamaz, doz değişikliği önermez veya atlanmış bir dozdan sonra ne yapılacağını söylemez. Tahmini düzey, kaydettiğiniz her dozun emilimini ve atılımını tek kompartmanlı bir modelle hesaplayan bir tahmindir, ölçüm değildir. Magistral flakonlar için birim dönüştürücü, girdiğiniz mg ve mg/ml değerleriyle aritmetik yapar, miktar önermez. İlaçla ilgili kararlar için hekiminize veya eczacınıza danışın."
+  body: "Magistral flakonlar için birim dönüştürücü, girdiğiniz mg ve mg/ml değerleriyle aritmetik yapar, miktar önermez. İlaçla ilgili kararlar için hekiminize veya eczacınıza danışın."
 
 logging:
   kicker: "Hızlı kayıt"

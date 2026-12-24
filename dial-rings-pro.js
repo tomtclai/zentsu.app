@@ -2,19 +2,8 @@
 // app’s NatureRing. Mercury, Tide, Prism, Loom and Ember run the app’s own shader, DialRing.metal,
 // as WebGL.
 (() => {
-  const {
-    styles,
-    play,
-    css,
-    hex,
-    smooth: ease,
-    easeInOut,
-    disc,
-    line,
-    stroke,
-    layer,
-  } = window.dialRings;
-  const { PI, sin, cos, min, max, floor, abs, exp, sqrt, hypot } = Math;
+  const { styles, play, css, hex, smooth: ease, disc, line, stroke } = window.dialRings;
+  const { PI, sin, cos, min, max, floor, abs, exp, sqrt } = Math;
   const TAU = PI * 2;
   const TOP = -PI / 2;
   const R = 148;
@@ -46,30 +35,15 @@
     ctx.restore();
   }
 
-  // Every nature ring draws in the same 148-point circle. A reset fades the old cycle out, plays
-  // the moment and fades the new cycle in.
-  const nature = (track, draw, moment) => (ctx, side, state) => {
+  // Every nature ring draws in the same 148-point circle.
+  const nature = (track, draw) => (ctx, side, state) => {
     const compact = state.points < 108;
     const scale = side / (compact ? 345 : 362);
     ctx.scale(scale, scale);
     const [color, width] = track(state.palette);
     disc(ctx, 0, 0, R);
     stroke(ctx, css(color), max(width, 1 / scale));
-    const { reset } = state;
-    const options = { time: state.time, compact, dark: state.palette.dark };
-    if (!(reset >= 0 && reset < 1)) {
-      if (state.fraction > 0) draw(ctx, state.fraction, options);
-      return;
-    }
-    if (reset < 0.32 && state.from > 0)
-      layer(ctx, { alpha: 1 - easeInOut((reset - 0.09) / 0.23) }, (sheet) =>
-        draw(sheet, state.from, options),
-      );
-    if (reset > 0.7 && state.fraction > 0)
-      layer(ctx, { alpha: easeInOut((reset - 0.7) / 0.3) }, (sheet) =>
-        draw(sheet, state.fraction, options),
-      );
-    moment(ctx, state.from, reset, options);
+    draw(ctx, state.fraction, { time: state.time, compact, dark: state.palette.dark });
   };
 
   const leaf = new Path2D('M0 0Q7 -12 28 -4Q15 8 0 0');
@@ -179,38 +153,6 @@
     ctx.translate(0, -R);
     drawFlower(ctx, 17 * ease((grown * R * TAU) / 32), 0.12 * sin(time), 4, options);
   }
-  function scatter(ctx, grown, progress, options) {
-    glow(ctx, 0, 0, 132, float(1, 0.68, 0.74), 0.33 * exp(-(((progress - 0.39) / 0.14) ** 2)));
-    for (let i = 0; i < (options.compact ? 82 : 208); i++) {
-      const seed = random(i + 113);
-      const depth = random(i + 311);
-      const phase = (progress - seed * 0.15) / (0.78 + 0.07 * depth);
-      if (phase <= 0 || phase >= 1) continue;
-      const entry = ease(phase / 0.15);
-      const approach = ease(phase / 0.52);
-      const leave = ease((phase - 0.32) / 0.68);
-      const angle = TAU * grown * random(i + 18) + phase * (1.35 + depth * 1.3);
-      const radius = (R + 24 * (random(i + 82) - 0.5)) * (1 - approach);
-      const spread = (i % 4 ? 53 : 102) * sqrt(random(i + 23)) * approach;
-      const spin = i * 2.4 + phase * 1.9;
-      const drift = (30 + 134 * random(i + 64)) * leave;
-      const x = sin(angle) * radius + cos(spin) * spread + sin(spin + 0.7) * drift + leave * 30;
-      const y = -cos(angle) * radius + sin(spin) * spread - cos(spin + 0.7) * drift + leave * 97;
-      const fade = 1 - ease((phase - 0.56) / 0.44);
-      const opacity = entry * fade * min(1, (208 - hypot(x, y)) / 27);
-      if (opacity <= 0.01) continue;
-      const size = ((9 + depth * 17) * entry * (1 - 0.43 * leave)) / 28;
-      within(ctx, () => {
-        ctx.globalAlpha *= opacity;
-        ctx.translate(x, y);
-        ctx.rotate(i + phase * (3 + seed * 5));
-        ctx.scale(size, size * (0.22 + 0.78 * abs(cos(i + phase * 8))));
-        ctx.translate(-14, 0);
-        drawPetal(ctx, i, options);
-      });
-    }
-  }
-
   const DAY = 17;
   const ice = float(0.63, 0.9, 1);
   const deep = float(0.14, 0.33, 0.49);
@@ -341,82 +283,8 @@
     stroke(ctx, css(WHITE), 2.2);
     flake(ctx, radius * 0.7, time * 0.24, true);
   }
-  function shatter(ctx, grown, phase, { compact }) {
-    disc(ctx, 0, 0, R);
-    stroke(ctx, css(ice, 0.26 * exp(-(((phase - 0.46) / 0.055) ** 2))), 34);
-    const count = compact ? 22 : 42;
-    for (let i = 0; i < count; i++) within(ctx, () => shard(ctx, i, count, phase, compact));
-    ctx.beginPath();
-    for (let i = 0; i < (compact ? 64 : 350); i++) {
-      const u = (phase - 0.38 - 0.18 * random(i)) / 0.44;
-      if (u <= 0 || u >= 1) continue;
-      const radius = R + u * (20 + 54 * random(i + 15));
-      const [x, y] = polar(i * 2.4 + u * 0.08, radius);
-      const size = (0.4 + 1.25 * random(i + 66)) * sin(u * PI) * ease((202 - radius) / 23);
-      ctx.moveTo(x + size, y);
-      ctx.arc(x, y, size, 0, TAU);
-    }
-    ctx.fillStyle = css(WHITE, 0.85);
-    ctx.fill();
-  }
-  function shard(ctx, i, count, phase, compact) {
-    const theta = (TAU * i) / count;
-    const delay = 0.12 * random(i) + 0.05 * (1 + cos(theta * 3));
-    const growth = ease((phase - delay) / 0.16);
-    const t = max(0, (phase - 0.445 - 0.105 * random(i + 8)) / 0.44);
-    if (growth <= 0 || t >= 0.91) return;
-    const fly = t * (2 - t);
-    const radius = 146 + (27 + 53 * random(i + 16)) * fly;
-    const scale = (0.76 + 0.24 * growth) * (1 - 0.66 * t) * ease((211 - radius) / 32);
-    if (scale <= 0) return;
-    const [x, y] = polar(theta, radius);
-    ctx.globalAlpha *= growth * (1 - ease((t - 0.17) / 0.74));
-    ctx.translate(x, y + 16 * t * t);
-    ctx.rotate((random(i + 43) - 0.5) * fly * 3.3);
-    ctx.scale(scale * max(0.06, abs(cos(t * (2 + (i % 5))))), scale);
-    const vertex = (item, level) => {
-      const seed = (item % count) * 3 + level;
-      const angle = (TAU * (item - 0.5 + (random(seed) - 0.5) * 0.76)) / count;
-      const [px, py] = polar(angle, 134 + level * 12 + 3 * random(seed + 23));
-      return [px - 146 * cos(theta), py - 146 * sin(theta)];
-    };
-    const corners = [
-      [i, 0],
-      [i, 1],
-      [i, 2],
-      [i + 1, 2],
-      [i + 1, 1],
-      [i + 1, 0],
-    ].map((corner) => vertex(...corner));
-    const face = () => {
-      line(ctx, corners);
-      ctx.closePath();
-    };
-    face();
-    ctx.fillStyle = linear(ctx, [-12, -16, 12, 16], [WHITE, ice, deep, ice, WHITE]);
-    ctx.fill();
-    const crack = ease((phase - 0.39) / 0.09);
-    stroke(ctx, css(WHITE, 0.21 + 0.79 * crack), 0.36 + 0.57 * crack);
-    for (const n of [0, 2, 4]) {
-      line(ctx, [[0, 0], corners[n], corners[n + 1]]);
-      ctx.fillStyle = css(n === 2 ? deep : WHITE, 0.25);
-      ctx.fill();
-    }
-    face();
-    ctx.fillStyle = css(WHITE, 0.62 * exp(-(((sin(theta + phase * 6) - 0.5) / 0.18) ** 2)));
-    ctx.fill();
-    if (compact) return;
-    ctx.beginPath();
-    for (const [px, py] of corners) {
-      ctx.moveTo(px, py);
-      ctx.lineTo(px * 0.48, py * 0.62);
-      ctx.lineTo(px * 0.25, py * 0.23);
-    }
-    stroke(ctx, css(WHITE, 0.56), 0.32);
-  }
-
   const ROUND = TAU * R;
-  const seeds = Array.from({ length: 2048 }, (_, i) => random(i));
+  const seeds = Array.from({ length: 723 }, (_, i) => random(i));
   const sand = (distance, height = 0) => {
     const angle = distance / R;
     return [sin(angle) * (R + height), -cos(angle) * (R + height)];
@@ -475,60 +343,13 @@
     ctx.fillStyle = css(hex(0xfff8dc));
     ctx.fill();
   }
-  function gust(ctx, grown, phase, { compact }) {
-    const head = grown * ROUND + ROUND * phase * (1.21 - 0.18 * phase);
-    const wind = ease(phase / 0.19) * (1 - ease((phase - 0.62) / 0.38));
-    if (wind <= 0) return;
-    const height = (s, n) => {
-      const swell = sin(s * 0.029 - phase * 6 + n * 0.18) * 6;
-      const ripple = sin(s * 0.053 - phase * 3 + n * 0.21) * 2.5;
-      return exp(-(((head - s - 100) / 155) ** 2)) * wind * (swell + ripple + n * 0.83);
-    };
-    const tones = [
-      0x6f2e0b, 0xbf5714, 0xf8a437, 0xffe4a3, 0xffda87, 0xe99636, 0xb9631f, 0x7b350f,
-    ].map(hex);
-    within(ctx, () => {
-      ctx.globalAlpha *= wind * 0.9;
-      for (let n = -19; n <= 19; n += compact ? 3 : 1) {
-        const i = min(6, floor(((n + 19) * 7) / 38));
-        const points = [sand(head - 495)];
-        for (let s = head - 495; s <= head + 210; s += compact ? 6 : 2)
-          points.push(sand(s, height(s, n)));
-        line(ctx, points);
-        const across = [tones[i], tones[i + 1], tones[i]];
-        stroke(ctx, linear(ctx, [-155, -150, 155, 150], across), compact ? 4.5 : 1.75);
-      }
-    });
-    const grains = Array.from({ length: 18 }, () => new Path2D());
-    const streaks = new Path2D();
-    for (let j = 0; j < (compact ? 240 : 1900); j++) {
-      const u = fraction(seeds[j] + phase * (0.33 + 0.64 * seeds[j + 87]));
-      const s = head - 415 + u * 558;
-      const envelope = sin(PI * u);
-      const lift = j % 3 ? 0 : envelope ** 2 * (4 + 24 * seeds[j + 54]);
-      const y = height(s, 38 * seeds[j + 23] - 19) + lift + 2 * sin(7 * u + j);
-      const intensity = envelope * (0.36 + 0.62 * seeds[j + 123]);
-      const tone = j % 4 === 0 ? 0 : j % 3 === 0 ? 1 : 2;
-      grain(grains[6 * tone + floor(6 * intensity)], sand(s, y), 0.28 + 0.87 * seeds[j + 44]);
-      if (j % 13) continue;
-      streaks.moveTo(...sand(s, y));
-      streaks.lineTo(...sand(s + 3 + 5 * seeds[j], y + 0.5));
-    }
-    const dust = [0xa04312, 0xfff5d1, 0xffe3a2].map(hex);
-    grains.forEach((path, i) => {
-      ctx.fillStyle = css(dust[floor(i / 6)], (wind * ((i % 6) + 0.5)) / 6);
-      ctx.fill(path);
-    });
-    outline(ctx, streaks, css(hex(0xffdc8d), 0.36 * wind), 0.62);
-  }
-
   const FRAGMENT = `#version 300 es
 precision highp float;
 precision highp int;
 #define saturate(x) clamp(x, 0., 1.)
 #define copysign(x, y) ((y) < 0. ? -(x) : (x))
 uniform vec2 size;
-uniform float time, fill, material, mode, seconds, previousFill;
+uniform float time, fill, material, mode;
 out vec4 color;
 const float tau = 6.28318530718;
 const float radius = .4275;
@@ -802,339 +623,9 @@ vec4 dialPressRing(vec2 position, vec4 bounds, float scale, float timeSeconds,
     }
     return vec4(vec3(saturate(track) * mask), float(mask));
 }
-vec3 background() { return vec3(0.); }
-vec3 ring(vec2 p, float t, float progress, float style, float mode, float scale) {
-    vec4 c = vec4(dialPressRing(p + 78., vec4(0.,0.,156.,156.),scale, t + 1.28, 0., progress, style,mode));
-    return c.rgb + background() * (1. - c.a);
-}
-vec3 breaker(vec3 base, float x, float y, float sec) {
-    vec3 cyan = vec3(.008,.89,.96);
-    vec3 foam = vec3(.74,1.,1.);
-    float swell = .96+.04*sin(13.*sec);
-    y /= swell;
-    float chop = sin(.34*x+9.*sec)+.41*sin(.72*x-14.*sec);
-    float top = 1. + 21.*band(x+5.,21.) + 3.*band(x+37.,12.) + chop;
-    float bottom = -5.7 + .63*chop;
-    vec2 q = vec2(x-5.,y-12.4);
-    float theta = atan(q.x,q.y);
-    float rho = length(q);
-    float hollow = 8.5 - rho + .38*sin(5.*theta+12.*sec);
-    float body = max(max(y-top,bottom-y),max(hollow,x-4.+.75*y));
-    float bend = clamp(theta,-1.45,1.81);
-    vec2 curl = vec2(sin(bend),cos(bend))*(9.6-.72*bend);
-    float lip = length(q-curl) - mix(3.85,.86,smoothstep(-1.4,1.81,bend))
-              + .37*sin(9.*bend+sec*11.);
-    float d = min(body,lip);
-    float wake = smoothstep(-77.,-22.,x);
-    vec2 uv = vec2(.097*x-sec*4.,.132*y+.33*sin(.21*x-sec*7.));
-    float caustic = folds(uv,sec*3.);
-    float ray = .5+.5*sin(x*.34-y*.13+.77*sin(x*.36+sec*9.)+sec*8.);
-    vec3 sea = mix(vec3(.005,.17,.44),cyan,exp(-abs(d)*.14));
-    sea += cyan*(.18*ray+.19*band(rho-14.,2.));
-    sea += foam*(.52*exp(-caustic*16.)+.14*band(rho-11.8,.65));
-    vec3 color = mix(base,sea,wake*(1.-smoothstep(-.26,.26,d)));
-    color += wake*(foam*.88*band(d,.63)+cyan*.24*band(d,2.75));
-    for (int i=0;i<41;i++) {
-        float seed = hash(float(i)+27.);
-        float age = fract(sec*(1.4+seed)+hash(float(i)+71.));
-        float arc = age*(1.-age)*4.;
-        vec2 center = i<18
-            ? vec2(6.+age*(12.+19.*seed),22.-16.*age+arc*(4.+8.*hash(float(i)+97.)))
-            : vec2(-7.-68.*age,16.*(1.-age)+arc*(21.*seed-11.));
-        float size = .51+1.37*hash(float(i)+41.);
-        float db = length(vec2(x,y)-center);
-        float fade = smoothstep(.0,.1,age)*(1.-smoothstep(.61,1.,age));
-        color += fade*(foam*.86*band(db-size,.44)+cyan*.48*band(db,size*1.21));
-        color += fade*foam*band(length(vec2(x,y)-center+size*.38),.47);
-    }
-    return color;
-}
-vec3 waterShot(vec2 point, float side, float sec, float mode, float scale) {
-    vec2 p = (point/side-.5)*156.;
-    float r = length(p);
-    if (r < 31. || r > 77.95) return background();
-    if (sec <= 0.) return ring(p,sec,1.,1.,mode,scale);
-    const float duration = 2.16;
-    if (sec >= duration+.29) return ring(p,sec,0.,1.,mode,scale);
-    float progress = min(sec/duration,1.);
-    vec4 arc = vec4(dialPressRing(p+78.,vec4(0.,0.,156.,156.),scale,sec+1.28,progress,1.,1.,mode));
-    vec3 base = arc.rgb + background()*(1.-arc.a);
-    float turn = fract(atan(p.x,-p.y)/tau+1.);
-    float x = (fract(turn-progress+.5)-.5)*tau*66.69;
-    if (x < -80. || x > 42.) return base;
-    float energy = smoothstep(0.,.21,sec)*(1.-smoothstep(duration-.05,duration+.29,sec));
-    float clip = smoothstep(31.,39.,r)*(1.-smoothstep(74.,77.9,r));
-    return saturate(mix(base,breaker(base,x,66.69-r,sec),energy*clip));
-}
-vec3 join(vec3 a, vec3 b, float k) {
-    float h = saturate(.5+.5*(a.z-b.z)/k);
-    vec3 result = mix(a,b,h);
-    result.z -= k*h*(1.-h);
-    return result;
-}
-vec3 drop(vec2 q,float radius,float stretch) {
-    vec2 scale = vec2(1./stretch,1.);
-    vec2 uv = q*scale;
-    return vec3(uv/max(radius,.01),length(uv)-radius);
-}
-vec3 mirror(vec2 p,vec2 xy,float dist,float sec) {
-    float z = sqrt(saturate(1.-dot(xy,xy)));
-    vec2 warp = vec2(.061*sin(.17*p.y+7.*sec),.083*cos(.22*p.x-5.*sec));
-    vec3 n = normalize(vec3(xy+warp*z*z,z));
-    vec3 ray = reflect(vec3(0.,0.,-1.),n);
-    float horizon = ray.y+.19*ray.x+.15*sin(sec*5.+.068*p.x);
-    vec3 silver = vec3(.92,.96,1.);
-    vec3 blue = vec3(.58,.81,1.);
-    vec3 c = mix(vec3(.025,.037,.063),silver*(.51+.41*abs(horizon)),1.-smoothstep(-.2,-.03,horizon));
-    c += silver*(.95*band(horizon+.21,.1)+.72*band(horizon-.77,.25));
-    c += blue*(.49*band(horizon-.5,.063)+.45*band(horizon+.07,.042));
-    float pane = ray.x+.38*ray.z-.21*ray.y+.22*sin(.08*p.y+sec*4.);
-    c *= 1.-.91*band(pane+.45,.19);
-    c += silver*.69*band(pane+.19,.079)+blue*.51*band(pane-.5,.07);
-    c += silver*1.44*band(length(n.xy-vec2(-.38,-.52)),.153);
-    return mix(c,silver,pow(1.-z,2.)) + blue*.32*band(dist,.47);
-}
-vec3 silverShot(vec2 point,float side, float sec, float mode, float scale) {
-    vec2 p = (point/side-.5)*156.;
-    float r = length(p);
-    if (sec <= 0.) return ring(p,sec,1.,0.,mode,scale);
-    vec4 channel = vec4(dialPressRing(p+78.,vec4(0.,0.,156.,156.),scale,sec+1.28,0.,0.,0.,mode));
-    if (channel.a == 0.) return background();
-    vec3 track = channel.rgb + background()*(1.-channel.a);
-    if (sec >= 2.36) return track;
-    float t = saturate(sec/2.08);
-    float progress = t-.58*sin(tau*t)/tau;
-    float turn = fract(atan(p.x,-p.y)/tau+1.);
-    float x = (fract(turn-progress+.5)-.5)*tau*66.69;
-    float y = 66.69-r;
-    vec2 radial = p/r;
-    vec2 tangent = vec2(-radial.y,radial.x);
-    float gather = smoothstep(0.,.25,sec);
-    float collapse = smoothstep(2.06,2.36,sec);
-    float beat = sin(tau*t*3.);
-    float shift = gather*(1.-collapse)*.33*beat;
-    float stretch = 1.+(.85+.46*cos(tau*t*3.))*gather*(1.-collapse);
-    float size = mix(6.63,5.99+.19*beat,gather)*(1.-collapse);
-    vec3 field = drop(vec2(x,y-shift),size,stretch);
-    float remaining = (1.-progress)*tau*66.69;
-    float along = (fract(turn-(progress+1.)*.5+.5)-.5)*tau*66.69+.5*remaining;
-    if (remaining>.01) {
-        float cap = min(6.63,remaining*.5);
-        float neck = band(along-15.,14.)*gather;
-        float width = cap*(1.-neck*(.58+.22*beat));
-        vec2 q = vec2(along-clamp(along,cap,remaining-cap),y-1.23*neck*sin(.19*along+11.*sec));
-        vec3 strand = drop(q,width,1.);
-        field = join(field,strand,2.1);
-    }
-    float loose = smoothstep(.12,.37,sec)*(1.-smoothstep(1.76,2.09,sec));
-    for (int i=0;i<3;i++) {
-        float cycle = .5-.5*cos(tau*(t*(2.+float(i)*.5)+.31*float(i)));
-        float trail = loose*(9.+9.*float(i)+(14.+3.*float(i))*cycle);
-        float height = mix(shift,(1.55+.91*float(i))*sin(11.*t+3.*float(i)),loose);
-        float radius = (3.97-float(i)*1.17)*loose;
-        vec3 bead = drop(vec2(x+trail,y-height),radius,1.02+.58*(1.-cycle));
-        if (loose>0.) field = join(field,bead,2.5*loose);
-    }
-    vec2 normal = tangent*field.x-radial*field.y;
-    vec3 color = mirror(p,normal,field.z,sec);
-    float mask = saturate(.5-3.*field.z)*(1.-smoothstep(2.29,2.36,sec));
-    vec3 col = mix(track,saturate(color)*channel.a+background()*(1.-channel.a),mask);
-    return saturate(mix(ring(p,sec,1.,0.,mode,scale),col,smoothstep(0.,.15,sec)));
-}
-vec3 facetShot(vec2 point, float side, float sec, float mode, float scale) {
-    vec3 bg = vec3(0.);
-    vec4 rect = vec4(0.,0.,side,side);
-    vec2 p = (point - side*.5) / side;
-    vec4 lit = vec4(dialPressRing(point,rect,scale,1.28+min(sec,0.),0.,1.,2.,mode));
-    if (lit.a == 0.) return bg;
-    vec4 dim = vec4(dialPressRing(point,rect,scale,1.28,1.,1.,2.,mode));
-    float turn = fract(atan(p.x,-p.y)/tau + 1.);
-    float index = floor(turn*56.);
-    float arrival = .11 + 1.9*index/55.;
-    float age = sec - arrival;
-    float pulse = smoothstep(-.11,0.,age) * (1.-smoothstep(0.,.16,age));
-    float power = 1. - smoothstep(.035,.31,age);
-    vec3 peak = min(vec3(lit.a),lit.rgb * 1.85 + lit.a*vec3(.61,.66,.77));
-    vec3 face = mix(lit.rgb,peak,pulse);
-    return mix(dim.rgb,face,power) + bg*(1.-lit.a);
-}
-vec3 spindle(vec2 p, float t) {
-    float r = length(p);
-    float turn = fract(atan(p.x,-p.y)/tau + 1.);
-    vec3 amber = vec3(1.,.29,.037);
-    vec3 honey = vec3(1.,.81,.47);
-    vec3 violet = vec3(.46,.28,1.);
-    vec3 light = vec3(0.);
-    for (int i = 0; i < 4; ++i) {
-        float n = float(i);
-        float phase = n * tau * .25;
-        float clock = saturate((t - .17 - .126*n) / 1.98);
-        float front = clock - .49*sin(tau*clock)/tau;
-        float lead = turn - front;
-        if (lead < -.01 || clock >= 1.) continue;
-        float wave = smoothstep(.0,.095,clock) * (1.-smoothstep(.84,1.,clock));
-        float loose = wave * (1. - smoothstep(0.,.235,lead));
-        float twist = tau * (3.*turn + .25*n) - 2. - t*2.8;
-        float sweep = 26.*lead + 4.9*t + phase;
-        float bow = 11.5 + 8.*sin(sweep) + 2.9*cos(sweep*1.7 + phase);
-        float y = 66.69 - (3.8 + loose*2.)*sin(twist) -
-                  1.28*sin(5.*turn*tau - 4. - t*3.1 + phase) - loose*bow;
-        float taper = smoothstep(.0,.048,max(lead,0.));
-        float spread = mix(1.8, 3.35, loose) * mix(1., taper, wave);
-        float inv = inversesqrt(1. + .65*loose*loose);
-        vec3 dye = i == 0 ? violet : (i == 2 ? vec3(.84,.38,.80) : amber);
-        float exposure = .62 + .38*cos(twist);
-        float gate = 1. - smoothstep(.973,1.,front);
-        float cap = max(0.,-lead)*tau*r;
-        float glow = length(vec2((r-y)*inv,cap));
-        if (glow > 12.) continue;
-        light += gate*dye*(.13 + .14*exposure)*band(glow,spread+1.08);
-        for (int j = 0; j < 6; ++j) {
-            float id = float(j);
-            float b = hash(6.*n + id);
-            float z = (id - 2.5) / 2.5;
-            float offset = spread * (z + .22*sin(2.*twist + 3.*z + 4.5*t));
-            float dist = length(vec2((r-y-offset)*inv,cap));
-            vec3 hue = mix(dye,honey,b*b*(i == 0 ? .32 : .9));
-            float glint = pow(saturate(cos(4.*tau*turn - 10.*t + phase + b)),27.);
-            float core = band(dist,.24+.19*b);
-            float shine = .51 + .67*exposure + .42*loose;
-            light += gate*hue*shine*(.24+.81*b+1.22*glint)*(core+.17*band(dist,1.17));
-        }
-        light += gate*wave*honey*band((r-y)*inv,.76)*band(lead,.007);
-    }
-    return 1.-exp(-light);
-}
-vec3 threadShot(vec2 point, float side, float sec, float mode, float scale) {
-    vec2 p = (point / side - .5) * 156.;
-    vec3 bg = vec3(0.);
-    float r = length(p);
-    if (r < 34. || r > 77.95) return bg;
-    vec4 bounds = vec4(0.,0.,156.,156.);
-    vec4 base = vec4(dialPressRing(p + 78., bounds,scale, sec + 1.28, 0., 0., 3.,mode));
-    vec3 track = base.rgb + bg * (1. - base.a);
-    if (sec >= 2.60) return track;
-    vec3 rgb = track;
-    if (sec < .32) {
-        vec4 original = vec4(dialPressRing(p + 78., bounds,scale, sec + 1.28, 0., 1., 3.,mode));
-        rgb = mix(original.rgb + bg * (1. - original.a), track, smoothstep(.03, .32, sec));
-    }
-    if (sec <= 0.) return rgb;
-    float alpha = smoothstep(0.,.24,sec) * smoothstep(34.,40.,r) * (1. - smoothstep(73.,77.9,r));
-    vec3 strands = spindle(p, sec);
-    return saturate(rgb + (1. - rgb) * strands * alpha);
-}
-float noise(vec2 p) {
-    vec2 f = smoothstep(vec2(0.),vec2(1.),fract(p));
-    float key = dot(floor(p),vec2(1.,43.));
-    return mix(mix(hash(key),hash(key+1.),f.x),mix(hash(key+43.),hash(key+44.),f.x),f.y);
-}
-vec3 burn(vec2 point, float side, float sec, float mode, float scale) {
-    vec3 bg = vec3(0.);
-    vec2 p = (point / side - .5) * 156.;
-    float r = length(p);
-    if (r < 31. || r > 77.95) return bg;
-    vec4 rect = vec4(0.,0.,156.,156.);
-    vec4 base = vec4(dialPressRing(p+78.,rect,scale,sec+1.28,0.,0.,4.,mode));
-    vec3 track = base.rgb + bg * (1.-base.a);
-    const float duration = 2.08;
-    if (sec >= duration + .84) return track;
-    vec4 molten = vec4(dialPressRing(p+78.,rect,scale,sec+1.28,0.,1.,4.,mode));
-    vec3 full = molten.rgb + bg * (1.-molten.a);
-    if (sec <= 0.) return full;
-    float turn = fract(atan(p.x,-p.y)/tau+1.);
-    float progress = min(sec/duration,1.);
-    float y = 66.69-r;
-    float ahead = (turn-progress)*tau*66.69;
-    vec3 col = mix(track,full,smoothstep(-3.,2.,ahead)*(1.-smoothstep(.993,1.,progress)));
-    vec3 red = vec3(1.,.056,.004);
-    vec3 gold = vec3(1.,.43,.015);
-    vec3 white = vec3(1.,.96,.68);
-    float envelope = smoothstep(31.,40.,r)*(1.-smoothstep(74.,77.9,r));
-    float x = (fract(progress-turn+.5)-.5)*tau*66.69;
-    vec3 light = vec3(0.);
-    float heat = smoothstep(0.,.09,sec)*(1.-smoothstep(duration,duration+.28,sec));
-    if (heat>0. && x > -65. && x < 134.) {
-        heat *= smoothstep(-65.,-21.,x)*(1.-smoothstep(103.,134.,x));
-        float trail = max(0.,x);
-        float drift = .13*trail + .076*trail*sin(trail*.18-sec*19.);
-        float h = y-drift;
-        vec2 q = vec2(.056*x-7.*sec,.185*h+1.7*sec);
-        float twist = noise(q*.55+3.4)-.5;
-        q.y += twist*1.85;
-        float fire = .56*noise(q)+.29*noise(q*2.15)+.15*noise(q*4.81);
-        float fall = length(vec2(x/(x<0.?10.:72.),h/13.));
-        float fuel = 1. - fall + (fire-.5)*1.65;
-        float flame = smoothstep(.01,.18,fuel);
-        vec3 color = mix(red,gold,smoothstep(.18,.58,fuel));
-        color = mix(color,white,smoothstep(.52,.87,fuel));
-        light += heat*(color*flame + red*.66*band(x,45.)*band(h,14.));
-        light += heat*white*.86*band(x,17.)*band(h,3.9);
-    }
-    for (int layer=0;layer<4;layer++) {
-        float count = 62. + float(layer)*4.;
-        float slot = turn*count;
-        for (int j=-2;j<=2;j++) {
-            float lane = floor(slot)+float(j);
-            float seed = fract(lane/count)*count + 103.*float(layer);
-            float origin = lane+hash(seed+4.);
-            float age = sec-duration*fract(origin/count);
-            float life = age/(.31+.52*hash(seed+86.));
-            if (life<=0. || life>=1.) continue;
-            float speed = hash(seed+21.);
-            float offset = (1.-exp(-age*5.));
-            float dx = (slot-origin)*tau/count*r - (speed-.45)*15.*offset;
-            float dy = y - (hash(seed+38.)-.5)*10. - offset*(3.+28.*hash(seed+72.)) + 9.*age*age;
-            float dist = length(vec2(dx,dy/(1.+3.*exp(-age*8.))));
-            vec3 color = mix(white,gold,smoothstep(.02,.27,life));
-            color = mix(color,red,smoothstep(.28,.77,life));
-            float glint = .86 + .34*sin(seed+36.*age);
-            light += color*glint*(1.-life)*(1.57*band(dist,.34+.51*speed)+.26*band(dist,1.8));
-        }
-    }
-    return saturate(col + light*envelope);
-}
-vec4 dialMaterialRing(vec2 position, vec4 bounds, float displayScale,
-                                       float time, float fill, float material, float mode,
-                                       float seconds, float previousFill) {
-    float side = min(bounds.z,bounds.w);
-    if (side <= 0.) return vec4(0.);
-    vec2 p = (position-bounds.xy-bounds.zw*.5)/side;
-    float r = length(p);
-    if (r > .5 || r < .19) return vec4(0.);
-    vec4 target = vec4(dialPressRing(position,bounds,displayScale,time,0.,fill,material,mode));
-    if (seconds < 0. || seconds >= 2.92 || previousFill == fill) return vec4(target);
-    vec2 point = (p+.5)*156.;
-    float scale = displayScale*side/156.;
-    vec3 color;
-    switch (int(material)) {
-        case 0: color = silverShot(point,156.,seconds,mode,scale); break;
-        case 1: color = waterShot(point,156.,seconds,mode,scale); break;
-        case 2: color = facetShot(point,156.,seconds,mode,scale); break;
-        case 3: color = threadShot(point,156.,seconds,mode,scale); break;
-        default: color = burn(point,156.,seconds,mode,scale); break;
-    }
-    vec4 track = vec4(dialPressRing(position,bounds,displayScale,time,0.,0.,material,mode));
-    float alpha = track.a;
-    if (material == 0. || material == 2.) {
-        color = min(color,alpha);
-    } else {
-        alpha = max(alpha,saturate(1.4*max(color.r,max(color.g,color.b))));
-    }
-    vec4 shot = vec4(color,alpha);
-    if (previousFill < 1.) {
-        float turn = fract(atan(p.x,-p.y)/tau+1.);
-        float extent = (material == 2.) ? saturate(previousFill*56.-floor(turn*56.))
-                                      : smoothstep(-.004,.004,previousFill-turn);
-        shot = mix(track,shot,extent);
-    }
-    vec4 prior = vec4(dialPressRing(position,bounds,displayScale,time,0.,previousFill,material,mode));
-    shot = mix(prior,shot,smoothstep(0.,.12,seconds));
-    return vec4(mix(shot,target,smoothstep(2.64,2.92,seconds)));
-}
 void main() {
   vec2 position = vec2(gl_FragCoord.x, size.y - gl_FragCoord.y);
-  color = dialMaterialRing(position, vec4(0, 0, size), 1., time, fill, material, mode, seconds, previousFill);
+  color = dialPressRing(position, vec4(0, 0, size), 1., time, 0., fill, material, mode);
 }`;
 
   // One hidden WebGL canvas draws all five shader rings. Each result is copied to its own canvas.
@@ -1169,7 +660,7 @@ void main() {
     }
     gl.useProgram(program);
     slots = Object.fromEntries(
-      ['size', 'time', 'fill', 'material', 'mode', 'seconds', 'previousFill'].map((name) => [
+      ['size', 'time', 'fill', 'material', 'mode'].map((name) => [
         name,
         gl.getUniformLocation(program, name),
       ]),
@@ -1189,44 +680,35 @@ void main() {
     gl.uniform1f(slots.fill, state.fraction);
     gl.uniform1f(slots.material, index);
     gl.uniform1f(slots.mode, state.palette.dark ? 0 : 1);
-    gl.uniform1f(slots.seconds, state.reset >= 0 ? state.reset * 2.92 : -1);
-    gl.uniform1f(slots.previousFill, state.from);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     ctx.drawImage(gl.canvas, -size / 2, -size / 2);
   };
 
   const track = (width) => (palette) => [palette.track, width];
   Object.assign(styles, {
-    mercury: { draw: material(0), reset: 2.92, ready },
-    tide: { draw: material(1), reset: 2.92, ready },
-    prism: { draw: material(2), reset: 2.92, ready },
-    loom: { draw: material(3), reset: 2.92, ready },
-    ember: { draw: material(4), reset: 2.92, ready },
+    mercury: { draw: material(0), ready },
+    tide: { draw: material(1), ready },
+    prism: { draw: material(2), ready },
+    loom: { draw: material(3), ready },
+    ember: { draw: material(4), ready },
     frost: {
       draw: nature(
         ({ dark, track: grey }) => (dark ? [grey, 7] : [float(0.82, 0.88, 0.93), DAY]),
         (ctx, grown, options) => (options.dark ? frostNight : frostDay)(ctx, grown, options),
-        shatter,
       ),
-      reset: 1.95,
     },
-    bloom: { draw: nature(track(4), vine, scatter), reset: 1.95 },
-    dunes: { draw: nature(track(17), dunes, gust), reset: 1.95 },
+    bloom: { draw: nature(track(4), vine) },
+    dunes: { draw: nature(track(17), dunes) },
   });
 
-  // The gallery. Each small ring keeps moving, and the chosen one also logs a shot every week.
   const gallery = document.querySelector('.ring-gallery');
   if (!gallery) return;
-  const shared = { tint: 0xd74455, sample: 5 / 7, due: 5 / 7, scale: 0.912, numeral: true };
+  const shared = { tint: 0xd74455, fraction: 5 / 7, scale: 0.912, numeral: true };
   const rings = [...gallery.querySelectorAll('[data-ring]')].map((host) => ({
     host,
     name: host.dataset.ring,
-    ambient: Boolean(host.closest('label')),
-    rest: 2,
+    small: Boolean(host.closest('label')),
     ...shared,
   }));
-  gallery.addEventListener('change', () => {
-    for (const ring of rings) if (!ring.ambient) ring.time = 0;
-  });
   play(rings, gallery.querySelector('.ring-toggle'));
 })();

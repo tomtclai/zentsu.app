@@ -9,7 +9,7 @@ dial-ribbon.js unrolls it, and moves the pearl to where a visitor hovers, taps o
 {%- assign level_label = copy.level.kicker | split: ' · ' | last -%}
 {%- capture past -%}{%- for mg in curve.mg limit: 241 -%}{% if forloop.first %}M{% else %}L{% endif %}{{ forloop.index0 | times: 1000.0 | divided_by: last | round: 1 }} {{ mg | times: -1111.1 | plus: 1000 | round: 1 }}{%- endfor -%}{%- endcapture -%}
 {%- capture future -%}{%- for mg in curve.mg offset: 240 -%}{% if forloop.first %}M{% else %}L{% endif %}{{ forloop.index0 | plus: 240 | times: 1000.0 | divided_by: last | round: 1 }} {{ mg | times: -1111.1 | plus: 1000 | round: 1 }}{%- endfor -%}{%- endcapture -%}
-<figure class="ribbon" id="sample" aria-label="{{ week.sample_initial | default: level_label }}">
+<figure class="ribbon" id="sample" aria-label="{{ week.sample | default: level_label }}">
   <div class="ribbon-phone">
     <div class="phone">
       <div class="rails" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
@@ -57,9 +57,10 @@ dial-ribbon.js unrolls it, and moves the pearl to where a visitor hovers, taps o
   </div>
   <script type="application/json" id="dial-curve">{"start":{{ curve.start | jsonify }},"step":{{ curve.step_hours }},"now":{{ now }},"unit":{{ sample.unit | default: 'mg' | jsonify }},"estimated":{{ level_label | jsonify }},"projected":{{ sample.projected | jsonify }},"mg":{{ curve.mg | jsonify }}}</script>
   <figcaption>
-    <span{% if week %} data-ready="{{ week.sample }}"{% endif %}>{{ week.sample_initial | default: copy.level.kicker }}</span>
     {%- if week %}
     <span class="ribbon-notice">{{ week.notice }}</span>
+    {%- else %}
+    <span>{{ copy.level.kicker }}</span>
     {%- endif %}
   </figcaption>
 </figure>

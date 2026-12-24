@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial för journalen. Din förskrivare sätter dosen."
-  body: "Dial räknar inte ut doser, rekommenderar ingen dosändring och säger inte vad du ska göra efter en missad dos. Den uppskattade nivån är en uppskattning från en enkompartmentmodell för absorption och elimination av varje registrerad dos, inte en mätning. Enhetsomvandlaren för injektionsflaskor utför bara räkneoperationer med det mg- och mg/mL-värde du anger och föreslår ingen mängd. Fråga din förskrivare eller apotekaren i frågor om din medicinering."
+  body: "Enhetsomvandlaren för injektionsflaskor utför bara räkneoperationer med det mg- och mg/mL-värde du anger och föreslår ingen mängd. Fråga din förskrivare eller apotekaren i frågor om din medicinering."
 
 logging:
   kicker: "Snabb registrering"

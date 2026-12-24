@@ -30,9 +30,6 @@ for (const [language, path] of [
       await expect(page.locator('.hero-lede')).toContainText(
         en ? 'supported injections' : '支援的注射藥物',
       );
-      await expect(sample.locator('figcaption')).toContainText(
-        en ? 'Drag to Mar 7' : '拖曳曲線到 3 月 7 日',
-      );
       await expect(sample.locator('.ribbon-notice')).toContainText(
         en ? 'cannot measure blood levels' : '無法測量血中藥物濃度',
       );
@@ -264,7 +261,7 @@ for (const [path, rings] of [
 ]) {
   const frame = (page) =>
     page
-      .locator('[data-ring] canvas:visible')
+      .locator('[data-ring=radialDotMatrix] canvas:visible')
       .first()
       .evaluate((canvas) => canvas.toDataURL());
 
@@ -281,6 +278,36 @@ for (const [path, rings] of [
     const paused = await frame(page);
     await page.waitForTimeout(300);
     expect(await frame(page)).toBe(paused);
+  });
+
+  test(path + ' keeps every ring as full as it started', async ({ page }) => {
+    await page.goto(path);
+    await page.locator('[data-ring]:visible').first().scrollIntoViewIfNeeded();
+    await expect(page.locator('[data-ring] canvas:visible')).toHaveCount(rings);
+    // The wedges show nothing but the days, so one changed pixel means a changed count.
+    const wedges = page.locator('[data-ring=kineticWedges] canvas:visible');
+    const drawn = () => wedges.evaluate((canvas) => canvas.toDataURL());
+    // The rest move, so count the pixels in the ring's own color.
+    const filled = () =>
+      page.locator('[data-ring] canvas:visible').evaluateAll((canvases) =>
+        canvases.map((canvas) => {
+          const { data } = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height);
+          let count = 0;
+          for (let i = 0; i < data.length; i += 4) {
+            const color = data.slice(i, i + 3);
+            if (data[i + 3] > 90 && Math.max(...color) - Math.min(...color) > 60) count++;
+          }
+          return count;
+        }),
+      );
+    const first = await drawn();
+    const start = await filled();
+    for (let n = 0; n < 8; n++) {
+      await page.waitForTimeout(400);
+      expect(await drawn()).toBe(first);
+      for (const [i, count] of (await filled()).entries())
+        expect(Math.abs(count - start[i]), 'ring ' + i).toBeLessThan(start[i] * 0.25 + 8);
+    }
   });
 
   test(path + ' shows still rings with Reduce Motion', async ({ page }) => {

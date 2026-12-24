@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial vodi zapis. Dozu određuje tvoj liječnik."
-  body: "Dial ne izračunava doze, ne preporučuje promjenu doze i ne govori što učiniti nakon propuštene doze. Procijenjena razina je procjena iz jednoodjeljčanog modela apsorpcije i eliminacije za svaku unesenu dozu, a ne mjerenje. Pretvarač jedinica za bočice magistralnih pripravaka samo računa s unesenim mg i mg/mL i ne predlaže količinu. Za odluke o lijekovima pitaj svog liječnika ili ljekarnika."
+  body: "Pretvarač jedinica za bočice magistralnih pripravaka samo računa s unesenim mg i mg/mL i ne predlaže količinu. Za odluke o lijekovima pitaj svog liječnika ili ljekarnika."
 
 logging:
   kicker: "Brzi unos"

@@ -81,7 +81,7 @@ level:
 
 boundary:
   heading: O Dial guarda o registro. Quem prescreve define a dose.
-  body: "O Dial não calcula doses, não recomenda mudança de dose nem diz o que fazer depois de uma dose esquecida. O nível estimado vem de um modelo monocompartimental de absorção e eliminação de cada dose registrada, não de uma medição. O conversor de unidades para frascos manipulados faz uma conta aritmética com os mg e os mg/mL que você informa e não sugere uma quantidade. Converse com quem prescreve ou com o farmacêutico sobre decisões de medicação."
+  body: "O conversor de unidades para frascos manipulados faz uma conta aritmética com os mg e os mg/mL que você informa e não sugere uma quantidade. Converse com quem prescreve ou com o farmacêutico sobre decisões de medicação."
 
 logging:
   kicker: Registro rápido

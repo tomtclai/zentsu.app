@@ -54,7 +54,6 @@
     const reading = stage.querySelector('.ribbon-reading');
     const [date, value, kind] = reading.children;
     const slider = stage.querySelector('#chart-slider');
-    const caption = stage.querySelector('figcaption span');
     const mirrored = document.documentElement.dir === 'rtl';
     const amount = new Intl.NumberFormat(locale, {
       minimumFractionDigits: 2,
@@ -254,11 +253,6 @@
 
     control.hidden = false;
     stage.classList.add('ready');
-    if (caption.dataset.ready) {
-      const date = written(-2, short).replace(/(\d)(?=\p{L})|(\p{L})(?=\d)/gu, '$& ');
-      caption.textContent = caption.dataset.ready.replace('{date}', date);
-      stage.setAttribute('aria-label', caption.textContent);
-    }
     layout();
     new ResizeObserver(layout).observe(svg);
     if (!reduce.matches && scrollY < innerHeight / 2) unroll();
@@ -299,8 +293,9 @@
       const t = reduce.matches ? 1 : clamp((scrollY - enter) / (finish - enter), 0, 1);
       if (t === previous) return;
       previous = t;
-      const gather = smooth(clamp(t / 0.75, 0, 1));
-      const turn = smooth(clamp((t - 0.55) / 0.45, 0, 1));
+      // The ring turns once the whole strip is in. Any earlier, a straight edge joins the two.
+      const gather = smooth(clamp(t / 0.66, 0, 1));
+      const turn = smooth(clamp((t - 0.66) / 0.34, 0, 1));
       const radius = mix(34, 100, gather);
       const thick = smooth(clamp((t - 0.45) / 0.4, 0, 1));
       const right = mix(half, 0, gather);
@@ -313,7 +308,8 @@
       const center = [right, 100 - radius];
       band.setAttribute('d', draw(wind(strip, center, radius, 170 * turn)));
       band.style.strokeWidth = mix(9, 38, thick);
-      const gap = 70.7 * turn;
+      // The pearl leaves the middle late, when the gap has come around to let it out.
+      const gap = 70.7 * turn ** 4;
       pearl.style.translate = center[0] + gap - 70.7 + 'px ' + (center[1] - gap + 70.7) + 'px';
       shade(gradient, [mix(-half, -100, gather), -100], [mix(half, 100, gather), 100]);
     }

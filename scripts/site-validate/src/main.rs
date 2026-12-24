@@ -775,8 +775,8 @@ fn validate_site() -> ExitCode {
             "/dial/",
             &dial_english,
             [
-                "Dial does not calculate doses",
-                "not a measurement",
+                "It does not suggest a dose",
+                "not a stand-in for a measured blood level",
                 "Ask your prescriber or pharmacist",
             ],
         ),
@@ -784,8 +784,8 @@ fn validate_site() -> ExitCode {
             "/es/dial/",
             &dial_spanish,
             [
-                "Dial no calcula dosis",
-                "no una medición",
+                "no sugiere ninguna cantidad",
+                "no un sustituto de un nivel medido en sangre",
                 "Consulta con tu médico o farmacéutico",
             ],
         ),

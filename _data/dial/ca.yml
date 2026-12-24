@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial guarda el registre. La dosi la decideix qui te la prescriu."
-  body: "Dial no calcula dosis, no recomana cap canvi de dosa ni diu què fer després d’una dosi oblidada. El nivell estimat surt d’un model monocompartimental d’absorció i eliminació per a cada dosi registrada, no d’una mesura. El convertidor d’unitats per a vials de fórmula magistral és aritmètica amb els mg i mg/mL que introdueixes, i no suggereix cap quantitat. Consulta qui te la prescriu o el teu farmacèutic per a qualsevol decisió sobre la medicació."
+  body: "El convertidor d’unitats per a vials de fórmula magistral és aritmètica amb els mg i mg/mL que introdueixes, i no suggereix cap quantitat. Consulta qui te la prescriu o el teu farmacèutic per a qualsevol decisió sobre la medicació."
 
 logging:
   kicker: "Registre ràpid"

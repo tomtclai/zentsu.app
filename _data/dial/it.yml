@@ -82,7 +82,7 @@ level:
 
 boundary:
   heading: Dial tiene il registro. La dose la stabilisce chi prescrive.
-  body: "Dial non calcola le dosi, non consiglia un cambiamento di dose e non dice cosa fare dopo una dose dimenticata. Il livello stimato deriva da un modello monocompartimentale di assorbimento ed eliminazione di ogni dose registrata, non da una misurazione. Il convertitore di unità per le fiale galeniche esegue operazioni aritmetiche con i mg e i mg/ml che inserisci e non suggerisce alcuna quantità. Per le decisioni sul farmaco rivolgiti a chi prescrive o al farmacista."
+  body: "Il convertitore di unità per le fiale galeniche esegue operazioni aritmetiche con i mg e i mg/ml che inserisci e non suggerisce alcuna quantità. Per le decisioni sul farmaco rivolgiti a chi prescrive o al farmacista."
 
 logging:
   kicker: Registrazione rapida

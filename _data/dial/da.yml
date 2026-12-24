@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial fører journalen. Din læge beslutter dosis."
-  body: "Dial beregner ikke doser, anbefaler ikke en dosisændring og fortæller ikke, hvad du skal gøre efter en glemt dosis. Det estimerede niveau er et skøn fra en enkompartmentmodel for optagelse og udskillelse af hver registreret dosis, ikke en måling. Enhedsomregneren for hætteglas udfører kun regnestykker med de mg og mg/ml, du indtaster, og foreslår ingen mængde. Spørg din ordinerende læge eller apoteket om beslutninger om din medicin."
+  body: "Enhedsomregneren for hætteglas udfører kun regnestykker med de mg og mg/ml, du indtaster, og foreslår ingen mængde. Spørg din ordinerende læge eller apoteket om beslutninger om din medicin."
 
 logging:
   kicker: "Hurtig registrering"

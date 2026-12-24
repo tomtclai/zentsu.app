@@ -80,7 +80,7 @@ level:
 
 boundary:
   heading: Dial garde le relevé. Ton prescripteur fixe la dose.
-  body: "Dial ne calcule pas les doses, ne recommande pas de changement de dose et ne dit pas quoi faire après une dose oubliée. Le niveau estimé est issu d'un modèle à un compartiment qui décrit l'absorption puis l'élimination de chaque dose enregistrée, pas d'une mesure. Le convertisseur d'unités pour les flacons de préparation magistrale fait de l'arithmétique sur les mg et les mg/mL que tu saisis, et ne suggère aucune quantité. Demande à ton prescripteur ou à ton pharmacien pour toute décision de traitement."
+  body: "Le convertisseur d'unités pour les flacons de préparation magistrale fait de l'arithmétique sur les mg et les mg/mL que tu saisis, et ne suggère aucune quantité. Demande à ton prescripteur ou à ton pharmacien pour toute décision de traitement."
 
 logging:
   kicker: Enregistrement rapide

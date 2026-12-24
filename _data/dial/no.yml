@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial fører journalen. Legen din setter dosen."
-  body: "Dial beregner ikke doser, anbefaler ingen doseendring og sier ikke hva du bør gjøre etter en glemt dose. Estimert nivå er et anslag fra en enkompartmentmodell for opptak og utskillelse av hver dose du har logget, ikke en måling. Enhetsomregneren for hetteglass fra reseptfremstilling regner bare med mg og mg/ml du skriver inn, og foreslår ingen mengde. Spør legen din eller apoteket om medisinske valg."
+  body: "Enhetsomregneren for hetteglass fra reseptfremstilling regner bare med mg og mg/ml du skriver inn, og foreslår ingen mengde. Spør legen din eller apoteket om medisinske valg."
 
 logging:
   kicker: "Rask føring"

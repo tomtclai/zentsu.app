@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial pitää merkinnät. Annoksen päättää määrääjäsi."
-  body: "Dial ei laske annoksia, suosittele annoksen muutosta eikä kerro, mitä tehdä unohdetun annoksen jälkeen. Arvioitu taso on yksitilamallilla laskettu arvio jokaisen kirjaamasi annoksen imeytymisestä ja eliminaatiosta, ei mittaus. Apteekissa valmistettujen pullojen yksikkömuunnin tekee laskutoimituksia syöttämilläsi mg- ja mg/ml-arvoilla eikä ehdota määrää. Lääkevalinnoissa kysy määrääjältäsi tai apteekista."
+  body: "Apteekissa valmistettujen pullojen yksikkömuunnin tekee laskutoimituksia syöttämilläsi mg- ja mg/ml-arvoilla eikä ehdota määrää. Lääkevalinnoissa kysy määrääjältäsi tai apteekista."
 
 logging:
   kicker: "Nopea kirjaus"

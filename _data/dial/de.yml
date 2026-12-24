@@ -81,7 +81,7 @@ level:
 
 boundary:
   heading: Dial führt das Protokoll. Die Dosis legt deine verschreibende Person fest.
-  body: "Dial berechnet keine Dosen, empfiehlt keine Dosisänderung und sagt dir nicht, was du nach einer vergessenen Dosis tun sollst. Der geschätzte Spiegel ist eine Schätzung aus einem Einkompartimentmodell für Aufnahme und Ausscheidung jeder erfassten Dosis, keine Messung. Der Einheitenumrechner für Durchstechflaschen aus der Rezeptur rechnet nur mit den mg und mg/ml, die du eingibst, und schlägt keine Menge vor. Entscheidungen zur Medikation besprichst du mit deiner Praxis oder Apotheke."
+  body: "Der Einheitenumrechner für Durchstechflaschen aus der Rezeptur rechnet nur mit den mg und mg/ml, die du eingibst, und schlägt keine Menge vor. Entscheidungen zur Medikation besprichst du mit deiner Praxis oder Apotheke."
 
 logging:
   kicker: Schnelles Erfassen

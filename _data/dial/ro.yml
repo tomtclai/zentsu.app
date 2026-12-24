@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial ține evidența. Doza o stabilește medicul care ți-a prescris tratamentul."
-  body: "Dial nu calculează doze, nu recomandă o schimbare a dozei și nu îți spune ce să faci după o doză ratată. Nivelul estimat este o estimare dintr-un model monocompartimental de absorbție și eliminare pentru fiecare doză înregistrată, nu o măsurătoare. Convertorul de unități pentru flacoanele preparate la rețetă face doar calcule aritmetice cu mg și mg/ml pe care le introduci și nu sugerează nicio cantitate. Întreabă medicul prescriptor sau farmacistul în privința deciziilor despre medicamente."
+  body: "Convertorul de unități pentru flacoanele preparate la rețetă face doar calcule aritmetice cu mg și mg/ml pe care le introduci și nu sugerează nicio cantitate. Întreabă medicul prescriptor sau farmacistul în privința deciziilor despre medicamente."
 
 logging:
   kicker: "Înregistrare rapidă"

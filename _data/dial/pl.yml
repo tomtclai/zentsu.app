@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial prowadzi zapis. Dawkę ustala lekarz prowadzący."
-  body: "Dial nie oblicza dawek, nie zaleca zmiany dawki i nie mówi, co robić po pominiętej dawce. Szacowany poziom to oszacowanie z modelu jednokompartmentowego wchłaniania i eliminacji każdej zapisanej dawki, a nie pomiar. Przelicznik jednostek dla fiolek leków recepturowych wykonuje działania arytmetyczne na wprowadzonych mg i mg/ml i niczego nie zaleca. O decyzjach dotyczących leków proszę pytać lekarza prowadzącego lub farmaceutę."
+  body: "Przelicznik jednostek dla fiolek leków recepturowych wykonuje działania arytmetyczne na wprowadzonych mg i mg/ml i niczego nie zaleca. O decyzjach dotyczących leków proszę pytać lekarza prowadzącego lub farmaceutę."
 
 logging:
   kicker: "Szybki zapis"

@@ -70,7 +70,7 @@ level:
 
 boundary:
   heading: "Dial giữ bản ghi. Bác sĩ của bạn quyết định liều."
-  body: "Dial không tính liều, không đề xuất thay đổi liều, và không nói bạn cần làm gì sau khi lỡ một liều. Mức ước tính được tính bằng mô hình một ngăn cho sự hấp thu và thải trừ của từng liều bạn đã ghi, không phải phép đo. Bộ đổi đơn vị cho lọ thuốc pha chế chỉ thực hiện phép tính số học từ mg và mg/mL bạn nhập, và không đề xuất lượng dùng. Hãy hỏi bác sĩ hoặc dược sĩ về mọi quyết định liên quan đến thuốc."
+  body: "Bộ đổi đơn vị cho lọ thuốc pha chế chỉ thực hiện phép tính số học từ mg và mg/mL bạn nhập, và không đề xuất lượng dùng. Hãy hỏi bác sĩ hoặc dược sĩ về mọi quyết định liên quan đến thuốc."
 
 logging:
   kicker: "Ghi nhanh"
