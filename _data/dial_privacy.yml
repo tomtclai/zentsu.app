@@ -13,11 +13,11 @@ cs:
   sections:
     - heading: "Jaké informace Aplikace získává a jak se používají?"
       paragraphs:
-        - "Aplikace neodesílá vaše záznamy Dial Poskytovateli služby. Registrace u Zentsu není nutná. Léky, dávky, místa vpichu, plány připomínek, zásoby a historie nežádoucích účinků z kompatibilního souboru, který se rozhodnete importovat, se ukládají na zařízení. Poskytovatel služby je neshromažďuje, nepřijímá a nemá způsob, jak je vidět."
+        - "Aplikace neodesílá vaše záznamy Dial Poskytovateli služby. Registrace u Zentsu není nutná. Léky, dávky, místa vpichu, plány připomínek, zásoby, nežádoucí účinky a hodnocení pohody, které zadáte, i záznamy, které se rozhodnete importovat z kompatibilního souboru, se ukládají na zařízení. Poskytovatel služby je neshromažďuje, nepřijímá a nemá způsob, jak je vidět."
         - "Dial neposílá společnosti Zentsu statistiky používání ani nákupů."
     - heading: "Kde se ukládají hlavní záznamy?"
       paragraphs:
-        - "Záznamy léků, dávek, míst vpichu, připomínek, zásob a importovaných nežádoucích účinků se ukládají na zařízení. Dial má v Nastavení také ovládací prvek „Sync with iCloud“. Když je zapnutý a iCloud je dostupný, tyto záznamy mohou používat službu CloudKit společnosti Apple a soukromou databázi vázanou na váš Apple Account. Zentsu nemá kopii těchto záznamů a nemůže je číst ani obnovit."
+        - "Záznamy léků, dávek, míst vpichu, připomínek, zásob, nežádoucích účinků, hodnocení pohody a přerušení léčby i nastavení aplikace se ukládají na zařízení. Dial má v Nastavení také ovládací prvek „Ukládat do iCloudu“, který je ve výchozím stavu zapnutý. Když je zapnutý a iCloud je dostupný, tyto údaje mohou používat službu CloudKit společnosti Apple a soukromou databázi vázanou na váš Apple Account. Zentsu nemá kopii těchto záznamů a nemůže je číst ani obnovit."
         - "Vypnutí ovládacího prvku v aplikaci nechá tyto záznamy jen na daném zařízení po příštím otevření Dial. Nastavení iCloud na zařízení také ovlivňuje, zda je CloudKit dostupný. Úložiště a přenos iCloud se řídí podmínkami a zásadami ochrany osobních údajů společnosti Apple."
     - heading: "Kde se ukládají údaje o hmotnosti?"
       paragraphs:
@@ -30,7 +30,7 @@ cs:
         - "Pokud udělíte oprávnění, Dial čte tělesnou hmotnost ze Zdraví, aby byl záznam hmotnosti aktuální, a může do Zdraví zapisovat hmotnost, kterou v Dial zaznamenáte. Dial nečte ani nezapisuje žádnou jinou kategorii dat ve Zdraví. Data ze Zdraví se nikdy nepřenášejí ze zařízení Poskytovateli služby ani nikomu dalšímu. Nepoužívají se k reklamě ani marketingu, neprodávají se, nesdílejí se s třetími stranami a nepoužívají se k ničemu jinému než k vlastnímu sledování hmotnosti Aplikace. Toto oprávnění ovládáte kdykoli v nastavení Zdraví na zařízení."
     - heading: "Nahrazuje Dial lékařskou radu?"
       paragraphs:
-        - "Dial je nástroj k záznamu. Není zdravotnický prostředek a neposkytuje lékařskou radu. Neprovádí výpočty dávek a nedává žádná doporučení k dávkování. Každá dávka a každý plán v Dial pochází z údajů, které jste zadali nebo se rozhodli importovat. Cokoli k léčbě, včetně dávek, plánů a nežádoucích účinků, potvrďte s předepisující osobou."
+        - "Dial je nástroj k záznamu. Není zdravotnický prostředek a neposkytuje lékařskou radu. Převodník jednotek pouze přepočítává hodnoty, které zadáte. Dial nedává žádná doporučení k dávkování. Každá dávka a každý plán v Dial pochází z údajů, které jste zadali nebo se rozhodli importovat. Cokoli k léčbě, včetně dávek, plánů a nežádoucích účinků, potvrďte s předepisující osobou."
     - heading: "Posílá Aplikace oznámení?"
       paragraphs:
         - "Aplikace může naplánovat místní připomínky na dávky a další události, které nastavíte, ale jen když připomínky zapnete a udělíte oprávnění k oznámením. Jsou to místní oznámení vytvořená na zařízení z dat, která jste zadali. Neodesílají se ze žádného serveru Poskytovatele služby ani přes něj neprocházejí a obsah oznámení zařízení neopouští."
@@ -42,7 +42,7 @@ cs:
         - "Protože Aplikace neodesílá záznamy Dial Poskytovateli služby, Poskytovatel služby nemá takové záznamy, které by mohl sdílet s třetími stranami. Volitelné nákupy a předplatné Dial Pro zpracovává Apple přes StoreKit. Poskytovatel služby z těchto transakcí nedostává údaje o platební kartě."
     - heading: "Jaká mám práva na odhlášení a jak data smažu?"
       paragraphs:
-        - "Veškeré ukládání informací Aplikací zastavíte jejím smazáním. Můžete použít standardní odinstalaci zařízení nebo obchodu. Smazání záznamu ho odebere z aktivního úložiště Dial. Když je v aplikaci zapnuté iCloud, smazání se může projevit v soukromé databázi CloudKit připojené k vašemu Apple Account. Ovládací prvek můžete v nastavení Dial vypnout. Oprávnění Dial pro Zdraví můžete kdykoli změnit v aplikaci Zdraví nebo v Nastavení. Hmotnosti, které Dial uložil do Zdraví, si v aplikaci Zdraví můžete zobrazit i smazat. Když je synchronizace hmotnosti se Zdravím zapnutá a v Dial smažete hmotnost, kterou jste v něm zadali, Dial smaže i kopii, kterou uložil do Zdraví. Fotky pokroku lze smazat v Dial."
+        - "Veškeré ukládání informací Aplikací zastavíte jejím smazáním. Můžete použít standardní odinstalaci zařízení nebo obchodu. Smazání záznamu ho odebere z aktivního úložiště Dial. Když je v aplikaci zapnutý iCloud, smazání se může projevit v soukromé databázi CloudKit připojené k vašemu Apple Account. Ovládací prvek můžete v nastavení Dial vypnout. Oprávnění Dial pro Zdraví můžete kdykoli změnit v aplikaci Zdraví nebo v Nastavení. Hmotnosti, které Dial uložil do Zdraví, si v aplikaci Zdraví můžete zobrazit i smazat. Když je synchronizace hmotnosti se Zdravím zapnutá a v Dial smažete hmotnost, kterou jste v něm zadali, Dial smaže i kopii, kterou uložil do Zdraví. Fotky pokroku lze smazat v Dial."
     - heading: "Děti"
       paragraphs:
         - "Aplikace se vědomě nepoužívá k získávání dat od dětí mladších 13 let ani k marketingu vůči nim."
@@ -79,17 +79,17 @@ pl:
   overview_url: "/pl/dial/"
   overview_link: "Powrót do przeglądu Dial"
   intro: "Niniejsza polityka dotyczy Dial (dalej „Aplikacja”), którą jako usługę komercyjną wydaje Zentsu LLC (dalej „Dostawca usługi”). Usługa jest przeznaczona do użytku „TAKA, JAKA JEST”."
-  short: "Krótko: Dial przechowuje zapisy na urządzeniu. Sterowanie w aplikacji pozwala użyć prywatnej bazy CloudKit powiązanej z Państwa kontem Apple dla głównych zapisów albo zostawić je tylko na urządzeniu. Wpisy wagi i zdjęcia postępów używają osobnego magazynu lokalnego. Dostawca usługi nie prowadzi serwera, który mógłby czytać to, co Państwo zapiszą w Dial."
+  short: "Krótko: Dial przechowuje zapisy na urządzeniu. Przełącznik w aplikacji, domyślnie włączony, pozwala użyć prywatnej bazy CloudKit powiązanej z Państwa kontem Apple dla głównych zapisów albo zostawić je tylko na urządzeniu. Wpisy wagi i zdjęcia postępów używają osobnego magazynu lokalnego. Dostawca usługi nie prowadzi serwera, który mógłby czytać to, co Państwo zapiszą w Dial."
   copyright: "© 2026 Zentsu LLC. Wszelkie prawa zastrzeżone."
   sections:
     - heading: "Jakie informacje Aplikacja uzyskuje i jak są używane?"
       paragraphs:
-        - "Aplikacja nie wysyła zapisów Dial do Dostawcy usługi. Rejestracja w Zentsu nie jest wymagana. Leki, dawki, miejsca wstrzyknięć, harmonogramy przypomnień, zapasy oraz historia działań niepożądanych ze zgodnego pliku, który Państwo zdecydują się zaimportować, są przechowywane na urządzeniu. Dostawca usługi ich nie zbiera, nie otrzymuje i nie ma sposobu, by je zobaczyć."
+        - "Aplikacja nie wysyła zapisów Dial do Dostawcy usługi. Rejestracja w Zentsu nie jest wymagana. Leki, dawki, miejsca wstrzyknięć, harmonogramy przypomnień, zapasy, działania niepożądane (zapisane w Dial lub zaimportowane), oceny samopoczucia, przerwy w leczeniu i ustawienia aplikacji są przechowywane na urządzeniu. Dostawca usługi ich nie zbiera, nie otrzymuje i nie ma sposobu, by je zobaczyć."
         - "Dial nie wysyła do Zentsu statystyk korzystania z aplikacji ani zakupów."
     - heading: "Gdzie są przechowywane główne zapisy?"
       paragraphs:
-        - "Zapisy leków, dawek, miejsc wstrzyknięć, przypomnień, zapasów i zaimportowanych działań niepożądanych są przechowywane na urządzeniu. Dial ma w Ustawieniach także sterowanie „Sync with iCloud”. Gdy jest włączone i iCloud jest dostępny, te zapisy mogą używać CloudKit Apple i prywatnej bazy powiązanej z Państwa kontem Apple. Zentsu nie ma kopii tych wpisów i nie może ich odczytać ani odzyskać."
-        - "Wyłączenie sterowania w aplikacji zostawia te zapisy tylko na danym urządzeniu po następnym otwarciu Dial. Ustawienia iCloud na urządzeniu też wpływają na to, czy CloudKit jest dostępny. Przechowywanie i przesyłanie iCloud regulują warunki i polityka prywatności Apple."
+        - "Zapisy leków, dawek, miejsc wstrzyknięć, przypomnień, zapasów, działań niepożądanych, ocen samopoczucia, przerw w leczeniu i ustawień aplikacji są przechowywane na urządzeniu. Dial ma w Ustawieniach także przełącznik „Synchronizuj z iCloud”, domyślnie włączony. Gdy jest włączony i iCloud jest dostępny, te zapisy mogą używać CloudKit Apple i prywatnej bazy powiązanej z Państwa kontem Apple. Zentsu nie ma kopii tych wpisów i nie może ich odczytać ani odzyskać."
+        - "Wyłączenie tego przełącznika w aplikacji zostawia te zapisy tylko na danym urządzeniu po następnym otwarciu Dial. Ustawienia iCloud na urządzeniu też wpływają na to, czy CloudKit jest dostępny. Przechowywanie i przesyłanie iCloud regulują warunki i polityka prywatności Apple."
     - heading: "Gdzie są przechowywane dane o wadze?"
       paragraphs:
         - "Dziennik wagi jest w osobnym, wyłącznie lokalnym magazynie na urządzeniu. Nie jest częścią opcjonalnego magazynu CloudKit powyżej i nie opuszcza urządzenia przez Aplikację. Jeśli Państwo używają Dial na więcej niż jednym urządzeniu, wpisy wagi na każdym urządzeniu pozostają niezależne."
@@ -101,7 +101,7 @@ pl:
         - "Jeśli udzielą Państwo zgody, Dial odczytuje masę ciała ze Zdrowia, żeby dziennik wagi był aktualny, i może zapisywać w Zdrowiu wagę, którą Państwo zapiszą w Dial. Dial nie czyta ani nie zapisuje żadnej innej kategorii danych w Zdrowiu. Dane ze Zdrowia nigdy nie są przesyłane z urządzenia do Dostawcy usługi ani do nikogo innego. Nie są używane do reklamy ani marketingu, nie są sprzedawane, nie są udostępniane stronom trzecim i nie są używane do niczego poza własnym śledzeniem wagi Aplikacji. Tę zgodę kontrolują Państwo w każdej chwili w ustawieniach Zdrowia na urządzeniu."
     - heading: "Czy Dial zastępuje poradę medyczną?"
       paragraphs:
-        - "Dial jest narzędziem zapisu. Nie jest wyrobem medycznym i nie udziela porad medycznych. Nie oblicza dawek i nie daje żadnych zaleceń dawkowania. Każda dawka i każdy harmonogram w Dial pochodzą z danych, które Państwo wprowadzili albo zdecydowali się zaimportować. Cokolwiek dotyczy leczenia, w tym dawek, harmonogramów i działań niepożądanych, potwierdzają Państwo z osobą przepisującą."
+        - "Dial jest narzędziem zapisu. Nie jest wyrobem medycznym i nie udziela porad medycznych. Nie daje żadnych zaleceń dawkowania. Przelicznik jednostek wykonuje tylko działania arytmetyczne na wartościach, które Państwo wpiszą. Każda dawka i każdy harmonogram w Dial pochodzą z danych, które Państwo wprowadzili albo zdecydowali się zaimportować. Wszystko, co dotyczy leczenia, w tym dawki, harmonogramy i działania niepożądane, prosimy konsultować z lekarzem prowadzącym."
     - heading: "Czy Aplikacja wysyła powiadomienia?"
       paragraphs:
         - "Aplikacja może zaplanować lokalne przypomnienia o dawkach i innych zdarzeniach, które Państwo ustawią, ale tylko gdy włączą przypomnienia i udzielą zgody na powiadomienia. To lokalne powiadomienia tworzone na urządzeniu z danych, które Państwo wprowadzili. Nie są wysyłane z żadnego serwera Dostawcy usługi ani przez niego nie przechodzą, a treść powiadomienia nie opuszcza urządzenia."
@@ -113,7 +113,7 @@ pl:
         - "Ponieważ Aplikacja nie wysyła zapisów Dial do Dostawcy usługi, Dostawca usługi nie ma takich zapisów, które mógłby udostępnić stronom trzecim. Opcjonalne zakupy i subskrypcje Dial Pro przetwarza Apple przez StoreKit. Dostawca usługi nie otrzymuje z tych transakcji danych karty płatniczej."
     - heading: "Jakie mam prawa rezygnacji i jak usunąć dane?"
       paragraphs:
-        - "Wszelkie przechowywanie informacji przez Aplikację zatrzymują Państwo, usuwając ją. Można użyć standardowego odinstalowania urządzenia lub sklepu. Usunięcie wpisu usuwa go z aktywnego magazynu Dial. Gdy sterowanie iCloud w aplikacji jest włączone, usunięcie może się odzwierciedlić w prywatnej bazie CloudKit powiązanej z Państwa kontem Apple. Sterowanie można wyłączyć w ustawieniach Dial. Uprawnienia Dial w Zdrowiu można w każdej chwili zmienić w aplikacji Zdrowie lub w Ustawieniach. Pomiary wagi zapisane przez Dial w Zdrowiu można przejrzeć i usunąć w aplikacji Zdrowie. Gdy synchronizacja wagi ze Zdrowiem jest włączona, usunięcie w Dial wpisu wagi dodanego w Dial usuwa też kopię, którą Dial zapisał w Zdrowiu. Zdjęcia postępów można usunąć w Dial."
+        - "Wszelkie przechowywanie informacji przez Aplikację zatrzymują Państwo, usuwając ją. Można użyć standardowego odinstalowania urządzenia lub sklepu. Usunięcie wpisu usuwa go z aktywnego magazynu Dial. Gdy przełącznik iCloud w aplikacji jest włączony, usunięcie może się odzwierciedlić w prywatnej bazie CloudKit powiązanej z Państwa kontem Apple. Przełącznik można wyłączyć w ustawieniach Dial. Uprawnienia Dial w Zdrowiu można w każdej chwili zmienić w aplikacji Zdrowie lub w Ustawieniach. Pomiary wagi zapisane przez Dial w Zdrowiu można przejrzeć i usunąć w aplikacji Zdrowie. Gdy synchronizacja wagi ze Zdrowiem jest włączona, usunięcie w Dial wpisu wagi dodanego w Dial usuwa też kopię, którą Dial zapisał w Zdrowiu. Zdjęcia postępów można usunąć w Dial."
     - heading: "Dzieci"
       paragraphs:
         - "Aplikacja nie jest świadomie używana do pozyskiwania danych od dzieci poniżej 13. roku życia ani do marketingu wobec nich."
@@ -155,11 +155,11 @@ da:
   sections:
     - heading: "Hvilke oplysninger indhenter Applikationen, og hvordan bruges de?"
       paragraphs:
-        - "Applikationen sender ikke dine Dial-poster til Tjenesteudbyderen. Registrering hos Zentsu er ikke påkrævet. Lægemidler, doser, injektionssteder, påmindelsesplaner, lagerposter og bivirkningshistorik fra en kompatibel fil, du vælger at importere, gemmes på enheden. Tjenesteudbyderen indsamler ikke, modtager ikke og har ingen måde at se disse poster."
+        - "Applikationen sender ikke dine Dial-poster til Tjenesteudbyderen. Registrering hos Zentsu er ikke påkrævet. Lægemidler, doser, injektionssteder, påmindelsesplaner, lagerposter, bivirkninger og vurderinger af velbefindende, som du registrerer eller importerer fra en kompatibel fil, gemmes på enheden. Tjenesteudbyderen indsamler ikke, modtager ikke og har ingen måde at se disse poster."
         - "Dial sender ikke statistik om brug eller køb til Zentsu."
     - heading: "Hvor gemmes mine kerneposter?"
       paragraphs:
-        - "Dine poster om lægemiddel, dosis, injektionssted, påmindelse, lager og importerede bivirkninger gemmes på enheden. Dial har også en „Sync with iCloud“-kontrol i Indstillinger. Når den er slået til, og iCloud er tilgængelig, kan disse poster bruge Apples CloudKit og den private database knyttet til din Apple-konto. Zentsu har ingen kopi af disse poster og kan hverken læse eller gendanne dem."
+        - "Dine poster om lægemiddel, dosis, injektionssted, påmindelse, lager, bivirkninger, velbefindende og behandlingspauser samt appens indstillinger gemmes på enheden. Dial har også kontrollen „iCloud-synkronisering“ i Indstillinger. Den er slået til som standard. Når den er slået til, og iCloud er tilgængelig, kan disse oplysninger bruge Apples CloudKit og den private database knyttet til din Apple-konto. Zentsu har ingen kopi af disse poster og kan hverken læse eller gendanne dem."
         - "Hvis du slår kontrollen i appen fra, bliver disse poster kun på den enhed, næste gang du åbner Dial. Enhedens iCloud-indstillinger påvirker også, om CloudKit er tilgængelig. Apples vilkår og privatlivspolitik gælder for iCloud-lagring og -overførsel."
     - heading: "Hvor gemmes mine vægtdata?"
       paragraphs:
@@ -172,7 +172,7 @@ da:
         - "Hvis du giver tilladelse, læser Dial din kropsvægt fra Sundhed for at holde vægtjournalen opdateret og kan skrive vægtposter, du registrerer i Dial, tilbage til Sundhed. Dial læser eller skriver ingen anden datakategori i Sundhed. Data fra Sundhed sendes aldrig væk fra enheden til Tjenesteudbyderen eller andre. De bruges aldrig til reklame eller markedsføring, sælges aldrig, deles aldrig med tredjeparter og bruges aldrig til andet end Applikationens egen vægtregistrering. Du styrer tilladelsen når som helst i enhedens indstillinger for Sundhed."
     - heading: "Er Dial en erstatning for lægelig rådgivning?"
       paragraphs:
-        - "Dial er et journalværktøj. Det er ikke et medicinsk udstyr og giver ikke lægelig rådgivning. Det udfører ingen dosisberegninger og giver ingen dosisanbefalinger. Hver dosis og hver plan i Dial kommer fra oplysninger, du har indtastet eller valgt at importere. Bekræft alt om din behandling, herunder doser, planer og bivirkninger, med den ordinerende læge."
+        - "Dial er et journalværktøj. Det er ikke et medicinsk udstyr og giver ikke lægelig rådgivning. Det giver ingen dosisanbefalinger. Enhedsomregneren regner kun med de tal, du selv indtaster. Hver dosis og hver plan i Dial kommer fra oplysninger, du har indtastet eller valgt at importere. Bekræft alt om din behandling, herunder doser, planer og bivirkninger, med den ordinerende læge."
     - heading: "Sender Applikationen meddelelser?"
       paragraphs:
         - "Applikationen kan planlægge lokale påmindelser om doser og andre hændelser, du indstiller, men kun hvis du slår påmindelser til og giver tilladelse til meddelelser. Det er lokale meddelelser på enheden fra de data, du har indtastet. De sendes ikke fra og går ikke via nogen server hos Tjenesteudbyderen, og intet meddelelsesindhold forlader enheden."
@@ -188,7 +188,7 @@ da:
     - heading: "Børn"
       paragraphs:
         - "Applikationen bruges ikke bevidst til at indhente data fra eller markedsføre til børn under 13 år."
-      email_before: "Tjenesteudbyderen indsamler ikke bevidst personligt identificerbare oplysninger fra børn. Tjenesteudbyderen opfordrer alle børn til aldrig at sende sådanne oplysninger via Applikationen eller Tjenesterne. Forældre og værger opfordres til at overvåge børns internetbrug og hjælpe med at håndhæve denne politik ved at instruere dem i aldrig at give personligt identificerbare oplysninger via Applikationen eller Tjenesterne uden tilladelse. Hvis du har grund til at tro, at et barn har givet sådanne oplysninger til Tjenesteudbyderen via Applikationen eller Tjenesterne, så skriv til"
+      email_before: "Tjenesteudbyderen indsamler ikke bevidst personligt identificerbare oplysninger fra børn. Tjenesteudbyderen opfordrer alle børn til aldrig at sende sådanne oplysninger via Applikationen eller Tjenesterne. Forældre og værger opfordres til at overvåge børns internetbrug og hjælpe med at håndhæve denne politik ved at instruere dem i aldrig at give personligt identificerbare oplysninger via Applikationen eller Tjenesterne uden tilladelse. Hvis du har grund til at tro, at et barn har givet sådanne oplysninger til Tjenesteudbyderen via Applikationen eller Tjenesterne, så skriv til "
       email_after: ", så der kan tages de nødvendige skridt. Du skal også være mindst 16 år for at samtykke til behandling af dine personligt identificerbare oplysninger i dit land (i nogle lande kan en forælder eller værge gøre det på dine vegne)."
     - heading: "Sikkerhed"
       paragraphs:
@@ -208,7 +208,7 @@ da:
     - heading: "Kontakt os"
       paragraphs:
         []
-      email_before: "Har du spørgsmål om privatliv, mens du bruger Applikationen, eller om vores praksis, så kontakt Tjenesteudbyderen på"
+      email_before: "Har du spørgsmål om privatliv, mens du bruger Applikationen, eller om vores praksis, så kontakt Tjenesteudbyderen på "
       email_after: "."
 
 "no":
@@ -226,11 +226,11 @@ da:
   sections:
     - heading: "Hvilke opplysninger innhenter Applikasjonen, og hvordan brukes de?"
       paragraphs:
-        - "Applikasjonen sender ikke Dial-postene dine til Tjenesteleverandøren. Registrering hos Zentsu er ikke påkrevd. Legemidler, doser, injeksjonssteder, påminnelsesplaner, lagerposter og bivirkningshistorikk fra en kompatibel fil du velger å importere, lagres på enheten. Tjenesteleverandøren samler ikke inn, mottar ikke og har ingen måte å se disse postene."
+        - "Applikasjonen sender ikke Dial-postene dine til Tjenesteleverandøren. Registrering hos Zentsu er ikke påkrevd. Legemidler, doser, injeksjonssteder, påminnelsesplaner, lagerposter, bivirkninger og vurderinger av velvære som du registrerer eller importerer, lagres på enheten. Tjenesteleverandøren samler ikke inn, mottar ikke og har ingen måte å se disse postene."
         - "Dial sender ikke statistikk om bruk eller kjøp til Zentsu."
     - heading: "Hvor lagres kjernepostene mine?"
       paragraphs:
-        - "Postene dine om legemiddel, dose, injeksjonssted, påminnelse, lager og importerte bivirkninger lagres på enheten. Dial har også en «Sync with iCloud»-kontroll i Innstillinger. Når den er slått på, og iCloud er tilgjengelig, kan disse postene bruke Apples CloudKit og den private databasen knyttet til Apple-kontoen din. Zentsu har ingen kopi av disse oppføringene og kan verken lese eller gjenopprette dem."
+        - "Postene dine om legemiddel, dose, injeksjonssted, påminnelse, lager, bivirkninger, velvære og behandlingspauser, samt appinnstillingene, lagres på enheten. Dial har også kontrollen «iCloud-synkronisering» i Innstillinger. Den er slått på som standard. Når den er på, og iCloud er tilgjengelig, kan disse postene bruke Apples CloudKit og den private databasen knyttet til Apple-kontoen din. Zentsu har ingen kopi av disse oppføringene og kan verken lese eller gjenopprette dem."
         - "Hvis du slår kontrollen i appen av, blir disse postene bare på den enheten neste gang du åpner Dial. Enhetens iCloud-innstillinger påvirker også om CloudKit er tilgjengelig. Apples vilkår og personvernerklæring gjelder for iCloud-lagring og -overføring."
     - heading: "Hvor lagres vektdataene mine?"
       paragraphs:
@@ -243,7 +243,7 @@ da:
         - "Hvis du gir tillatelse, leser Dial kroppsvekten din fra Helse for å holde vektjournalen oppdatert, og kan skrive vektposter du registrerer i Dial tilbake til Helse. Dial leser eller skriver ingen annen datakategori i Helse. Data fra Helse sendes aldri vekk fra enheten til Tjenesteleverandøren eller andre. De brukes aldri til reklame eller markedsføring, selges aldri, deles aldri med tredjeparter og brukes aldri til annet enn Applikasjonens egen vektregistrering. Du styrer tillatelsen når som helst i enhetens innstillinger for Helse."
     - heading: "Er Dial en erstatning for medisinsk råd?"
       paragraphs:
-        - "Dial er et journalverktøy. Det er ikke et medisinsk utstyr og gir ikke medisinsk råd. Det utfører ingen doseberegninger og gir ingen doseanbefalinger. Hver dose og hver plan i Dial kommer fra opplysninger du har skrevet inn eller valgt å importere. Bekreft alt om behandlingen din, herunder doser, planer og bivirkninger, med forskriveren din."
+        - "Dial er et journalverktøy. Det er ikke medisinsk utstyr og gir ikke medisinske råd. Enhetsomregneren regner bare om tallene du skriver inn. Dial gir ingen doseanbefalinger. Hver dose og hver plan i Dial kommer fra opplysninger du har skrevet inn eller valgt å importere. Bekreft alt om behandlingen din, herunder doser, planer og bivirkninger, med forskriveren din."
     - heading: "Sender Applikasjonen varsler?"
       paragraphs:
         - "Applikasjonen kan planlegge lokale påminnelser om doser og andre hendelser du stiller inn, men bare hvis du slår påminnelser på og gir tillatelse til varsler. Det er lokale varsler på enheten fra dataene du har skrevet inn. De sendes ikke fra og går ikke via noen server hos Tjenesteleverandøren, og ikke noe varslingsinnhold forlater enheten."
@@ -259,7 +259,7 @@ da:
     - heading: "Barn"
       paragraphs:
         - "Applikasjonen brukes ikke bevisst til å innhente data fra eller markedsføre mot barn under 13 år."
-      email_before: "Tjenesteleverandøren innhenter ikke bevisst personopplysninger fra barn. Tjenesteleverandøren oppfordrer alle barn til aldri å sende slike opplysninger via Applikasjonen eller Tjenestene. Foreldre og verger oppfordres til å overvåke barns internettbruk og hjelpe til med å håndheve denne erklæringen ved å instruere dem i aldri å gi personopplysninger via Applikasjonen eller Tjenestene uten tillatelse. Hvis du har grunn til å tro at et barn har gitt slike opplysninger til Tjenesteleverandøren via Applikasjonen eller Tjenestene, så skriv til"
+      email_before: "Tjenesteleverandøren innhenter ikke bevisst personopplysninger fra barn. Tjenesteleverandøren oppfordrer alle barn til aldri å sende slike opplysninger via Applikasjonen eller Tjenestene. Foreldre og verger oppfordres til å overvåke barns internettbruk og hjelpe til med å håndheve denne erklæringen ved å instruere dem i aldri å gi personopplysninger via Applikasjonen eller Tjenestene uten tillatelse. Hvis du har grunn til å tro at et barn har gitt slike opplysninger til Tjenesteleverandøren via Applikasjonen eller Tjenestene, så skriv til "
       email_after: ", slik at de nødvendige skrittene kan tas. Du må også være minst 16 år for å samtykke til behandling av dine personopplysninger i landet ditt (i noen land kan en forelder eller verge gjøre det på dine vegne)."
     - heading: "Sikkerhet"
       paragraphs:
@@ -279,7 +279,7 @@ da:
     - heading: "Kontakt oss"
       paragraphs:
         []
-      email_before: "Har du spørsmål om personvern mens du bruker Applikasjonen, eller om vår praksis, så kontakt Tjenesteleverandøren på"
+      email_before: "Har du spørsmål om personvern mens du bruker Applikasjonen, eller om vår praksis, så kontakt Tjenesteleverandøren på "
       email_after: "."
 
 el:
@@ -297,11 +297,11 @@ el:
   sections:
     - heading: "Ποιες πληροφορίες λαμβάνει η Εφαρμογή και πώς χρησιμοποιούνται;"
       paragraphs:
-        - "Η Εφαρμογή δεν στέλνει τις εγγραφές Dial στον Πάροχο υπηρεσίας. Δεν απαιτείται εγγραφή στη Zentsu. Φάρμακα, δόσεις, σημεία ένεσης, προγράμματα υπενθυμίσεων, απόθεμα και ιστορικό ανεπιθύμητων ενεργειών από συμβατό αρχείο που επιλέγετε να εισαγάγετε αποθηκεύονται στη συσκευή. Ο Πάροχος υπηρεσίας δεν τα συλλέγει, δεν τα λαμβάνει και δεν έχει τρόπο να τα δει."
+        - "Η Εφαρμογή δεν στέλνει τις εγγραφές Dial στον Πάροχο υπηρεσίας. Δεν απαιτείται εγγραφή στη Zentsu. Φάρμακα, δόσεις, σημεία ένεσης, προγράμματα υπενθυμίσεων, απόθεμα, ανεπιθύμητες ενέργειες, αξιολογήσεις ευεξίας, παύσεις θεραπείας, ρυθμίσεις και όσες εγγραφές επιλέγετε να εισαγάγετε από συμβατό αρχείο αποθηκεύονται στη συσκευή. Ο Πάροχος υπηρεσίας δεν τα συλλέγει, δεν τα λαμβάνει και δεν έχει τρόπο να τα δει."
         - "Το Dial δεν στέλνει στη Zentsu στατιστικά στοιχεία για τη χρήση της εφαρμογής ή τις αγορές."
     - heading: "Πού αποθηκεύονται οι βασικές εγγραφές;"
       paragraphs:
-        - "Οι εγγραφές φαρμάκου, δόσης, σημείου ένεσης, υπενθύμισης, αποθέματος και εισαγμένων ανεπιθύμητων ενεργειών αποθηκεύονται στη συσκευή. Το Dial έχει επίσης διακόπτη «Sync with iCloud» στις Ρυθμίσεις. Όταν είναι ενεργός και το iCloud διαθέσιμο, αυτές οι εγγραφές μπορούν να χρησιμοποιούν το CloudKit της Apple και την ιδιωτική βάση του λογαριασμού Apple σας. Η Zentsu δεν έχει αντίγραφο αυτών των εγγραφών και δεν μπορεί να τις διαβάσει ή να τις επαναφέρει."
+        - "Οι εγγραφές φαρμάκου, δόσης, σημείου ένεσης, υπενθύμισης, αποθέματος, ανεπιθύμητων ενεργειών και ευεξίας, οι παύσεις θεραπείας και οι ρυθμίσεις αποθηκεύονται στη συσκευή. Το Dial έχει επίσης διακόπτη «Συγχρονισμός με το iCloud» στις Ρυθμίσεις, ο οποίος είναι ενεργοποιημένος από προεπιλογή. Όταν είναι ενεργός και το iCloud διαθέσιμο, αυτές οι εγγραφές μπορούν να χρησιμοποιούν το CloudKit της Apple και την ιδιωτική βάση του λογαριασμού Apple σας. Η Zentsu δεν έχει αντίγραφο αυτών των εγγραφών και δεν μπορεί να τις διαβάσει ή να τις επαναφέρει."
         - "Αν απενεργοποιήσετε τον διακόπτη στην εφαρμογή, αυτές οι εγγραφές μένουν μόνο σε εκείνη τη συσκευή μετά το επόμενο άνοιγμα του Dial. Οι ρυθμίσεις iCloud της συσκευής επηρεάζουν επίσης αν το CloudKit είναι διαθέσιμο. Οι όροι και η πολιτική απορρήτου της Apple διέπουν την αποθήκευση και τη μετάδοση iCloud."
     - heading: "Πού αποθηκεύονται τα δεδομένα βάρους;"
       paragraphs:
@@ -314,7 +314,7 @@ el:
         - "Αν δώσετε άδεια, το Dial διαβάζει το σωματικό βάρος από την Υγεία για να ενημερώνει το ημερολόγιο βάρους και μπορεί να γράφει στην Υγεία βάρος που καταγράφετε στο Dial. Το Dial δεν διαβάζει ούτε γράφει άλλη κατηγορία δεδομένων στην Υγεία. Τα δεδομένα Υγείας δεν φεύγουν ποτέ από τη συσκευή προς τον Πάροχο υπηρεσίας ή άλλον. Δεν χρησιμοποιούνται για διαφήμιση ή μάρκετινγκ, δεν πωλούνται, δεν κοινοποιούνται σε τρίτους και δεν χρησιμοποιούνται για τίποτε άλλο από την καταγραφή βάρους της Εφαρμογής. Ελέγχετε την άδεια οποτεδήποτε στις ρυθμίσεις Υγείας της συσκευής."
     - heading: "Υποκαθιστά το Dial ιατρική συμβουλή;"
       paragraphs:
-        - "Το Dial είναι εργαλείο ημερολογίου. Δεν είναι ιατροτεχνολογικό προϊόν και δεν παρέχει ιατρική συμβουλή. Δεν εκτελεί υπολογισμούς δόσης και δεν κάνει συστάσεις δοσολογίας. Κάθε δόση και κάθε πρόγραμμα στο Dial προέρχεται από στοιχεία που εισαγάγατε ή επιλέξατε να εισαγάγετε. Επιβεβαιώστε οτιδήποτε για τη θεραπεία, συμπεριλαμβανομένων δόσεων, προγραμμάτων και ανεπιθύμητων ενεργειών, με τον συνταγογράφο σας."
+        - "Το Dial είναι εργαλείο ημερολογίου. Δεν είναι ιατροτεχνολογικό προϊόν και δεν παρέχει ιατρική συμβουλή. Δεν κάνει συστάσεις δοσολογίας. Ο μετατροπέας μονάδων κάνει μόνο αριθμητικές πράξεις με τις τιμές που εισάγετε. Κάθε δόση και κάθε πρόγραμμα στο Dial προέρχεται από στοιχεία που εισαγάγατε ή επιλέξατε να εισαγάγετε. Επιβεβαιώστε οτιδήποτε για τη θεραπεία, συμπεριλαμβανομένων δόσεων, προγραμμάτων και ανεπιθύμητων ενεργειών, με τον συνταγογράφο σας."
     - heading: "Στέλνει η Εφαρμογή ειδοποιήσεις;"
       paragraphs:
         - "Η Εφαρμογή μπορεί να προγραμματίσει τοπικές υπενθυμίσεις για δόσεις και άλλα γεγονότα που ορίζετε, αλλά μόνο αν ενεργοποιήσετε υπενθυμίσεις και δώσετε άδεια ειδοποιήσεων. Είναι τοπικές ειδοποιήσεις στη συσκευή από τα δεδομένα που εισαγάγατε. Δεν στέλνονται από ούτε περνούν από διακομιστή του Παρόχου υπηρεσίας, και κανένα περιεχόμενο ειδοποίησης δεν φεύγει από τη συσκευή."
@@ -368,15 +368,15 @@ zh:
   sections:
     - heading: "本应用获取哪些信息，如何使用？"
       paragraphs:
-        - "本应用不会把您的 Dial 记录发送给服务提供方。无需在 Zentsu 注册。药物、剂量、注射部位、提醒计划、库存，以及您选择导入的兼容文件中的副作用历史，都存在设备上。服务提供方不收集、不接收，也没有办法看到这些记录。"
+        - "本应用不会把您的 Dial 记录发送给服务提供方。无需在 Zentsu 注册。药物、剂量、注射部位、提醒计划、库存，您记录的身体状态评分，以及您记录或导入的副作用，都存在设备上。服务提供方不收集、不接收，也没有办法看到这些记录。"
         - "Dial 不会向 Zentsu 发送使用或购买统计数据。"
     - heading: "核心记录存在哪里？"
       paragraphs:
-        - "药物、剂量、注射部位、提醒、库存和导入的副作用记录存在设备上。Dial 设置中还有「Sync with iCloud」控件。打开且 iCloud 可用时，这些记录可使用 Apple 的 CloudKit 以及绑定到您 Apple 账户的私人数据库。Zentsu 不保留这些记录的副本，也无法读取或恢复记录。"
+        - "药物、剂量、注射部位、提醒、库存、副作用记录、身体状态评分、暂停用药记录和应用设置存在设备上。Dial 设置中还有「与 iCloud 同步」控件，默认打开。控件打开且 iCloud 可用时，这些记录可使用 Apple 的 CloudKit 以及绑定到您 Apple 账户的私人数据库。Zentsu 不保留这些记录的副本，也无法读取或恢复记录。"
         - "关闭应用内控件后，下次打开 Dial 时这些记录只留在该设备上。设备的 iCloud 设置也会影响 CloudKit 是否可用。iCloud 存储与传输受 Apple 条款和隐私政策约束。"
     - heading: "体重数据存在哪里？"
       paragraphs:
-        - "体重日志在设备上单独的仅本地存储中。它不属于上面的可选 CloudKit 存储，也不会通过本应用离开设备。若在多台设备上使用 Dial，各设备上的体重条目彼此独立。"
+        - "体重日志在设备上单独的仅本地存储中。它不属于上面的可选 CloudKit 存储，除非您自己导出并分享，否则不会通过本应用离开设备。若在多台设备上使用 Dial，各设备上的体重条目彼此独立。"
     - heading: "进展照片存在哪里？"
       paragraphs:
         - "进展照片及其日期存在本应用在设备上的文稿目录中。它们不是 Dial CloudKit 记录的一部分。若使用库存标签扫描，Dial 处理所选或拍摄的标签图像以填写字段，不会把该图像存为库存记录。"
@@ -385,7 +385,7 @@ zh:
         - "若您授权，Dial 从健康读取体重以保持体重日志更新，并可将您在 Dial 中记录的体重写回健康。Dial 不读取或写入健康中的其他数据类别。健康数据从不离开设备发送给服务提供方或任何其他方。不用于广告或营销，不出售，不与第三方共享，除本应用自身的体重记录外不作他用。您可随时在设备的健康设置中控制该权限。"
     - heading: "Dial 能替代医疗建议吗？"
       paragraphs:
-        - "Dial 是日记工具。它不是医疗器械，不提供医疗建议。它不做剂量计算，也不给出任何用药建议。Dial 中的每一剂和每一计划都来自您输入或选择导入的信息。治疗相关事项，包括剂量、计划和副作用，请与医生确认。"
+        - "Dial 是日记工具。它不是医疗器械，不提供医疗建议。单位换算器只对您输入的数字做算术运算。Dial 不推荐剂量，也不给出任何用药建议。Dial 中的每一剂和每一计划都来自您输入或选择导入的信息。治疗相关事项，包括剂量、计划和副作用，请与医生确认。"
     - heading: "本应用会发送通知吗？"
       paragraphs:
         - "本应用可为您设置的剂量和其他事件安排本地提醒，但仅在您打开提醒并授予通知权限时。这些是设备根据您输入的数据生成的本地通知。它们不从服务提供方的任何服务器发出或经过，通知内容也不会离开设备。"
@@ -439,15 +439,15 @@ zh-hant:
   sections:
     - heading: "本 App 取得哪些資訊，如何使用？"
       paragraphs:
-        - "本 App 不會把你的 Dial 紀錄傳送給服務提供者。無需在 Zentsu 註冊。藥物、劑量、注射部位、提醒計畫、庫存，以及你選擇匯入的相容檔案中的副作用歷史，都存在裝置上。服務提供者不收集、不接收，也沒有辦法看到這些紀錄。"
+        - "本 App 不會把你的 Dial 紀錄傳送給服務提供者。無需在 Zentsu 註冊。藥物、劑量、注射部位、提醒計畫、庫存、你記錄或匯入的副作用、身心狀態、暫停治療的紀錄和 App 設定，都存在裝置上。服務提供者不收集、不接收，也沒有辦法看到這些紀錄。"
         - "Dial 不會將使用或購買統計資料傳送給 Zentsu。"
     - heading: "核心紀錄存在哪裡？"
       paragraphs:
-        - "藥物、劑量、注射部位、提醒、庫存和匯入的副作用紀錄存在裝置上。Dial 設定中還有「Sync with iCloud」控制項。打開且 iCloud 可用時，這些紀錄可使用 Apple 的 CloudKit 以及綁定到你 Apple 帳號的私人資料庫。Zentsu 不保留這些紀錄的副本，也無法讀取或還原紀錄。"
+        - "藥物、劑量、注射部位、提醒、庫存、副作用、身心狀態、暫停治療的紀錄和 App 設定存在裝置上。Dial 設定中還有「與 iCloud 同步」控制項，預設為開啟。開啟且 iCloud 可用時，這些紀錄可使用 Apple 的 CloudKit 以及綁定到你 Apple 帳號的私人資料庫。Zentsu 不保留這些紀錄的副本，也無法讀取或還原紀錄。"
         - "關閉 App 內控制項後，下次打開 Dial 時這些紀錄只留在該裝置上。裝置的 iCloud 設定也會影響 CloudKit 是否可用。iCloud 儲存與傳輸受 Apple 條款和隱私權政策約束。"
     - heading: "體重資料存在哪裡？"
       paragraphs:
-        - "體重日誌在裝置上單獨的僅本機儲存中。它不屬於上面的可選 CloudKit 儲存，也不會透過本 App 離開裝置。若在多台裝置上使用 Dial，各裝置上的體重項目彼此獨立。"
+        - "體重日誌單獨存放在裝置本機。它不屬於上面的可選 CloudKit 儲存。只有在你分享匯出檔案時，體重紀錄才會透過本 App 離開裝置。若在多台裝置上使用 Dial，各裝置上的體重項目彼此獨立。"
     - heading: "進展照片存在哪裡？"
       paragraphs:
         - "進展照片及其日期存在本 App 在裝置上的檔案目錄中。它們不是 Dial CloudKit 紀錄的一部分。若使用庫存標籤掃描，Dial 處理所選或拍攝的標籤影像以填寫欄位，不會把該影像存為庫存紀錄。"
@@ -456,7 +456,7 @@ zh-hant:
         - "若你授權，Dial 從健康讀取體重以保持體重日誌更新，並可將你在 Dial 中記錄的體重寫回健康。Dial 不讀取或寫入健康中的其他資料類別。健康資料從不離開裝置傳送給服務提供者或任何其他方。不用於廣告或行銷，不出售，不與第三方分享，除本 App 自身的體重紀錄外不作他用。你可隨時在裝置的健康設定中控制該權限。"
     - heading: "Dial 能替代醫療建議嗎？"
       paragraphs:
-        - "Dial 是日記工具。它不是醫療器材，不提供醫療建議。它不做劑量計算，也不給出任何給藥建議。Dial 中的每一劑和每一計畫都來自你輸入或選擇匯入的資訊。治療相關事項，包括劑量、計畫和副作用，請與醫生確認。"
+        - "Dial 是日記工具。它不是醫療器材，不提供醫療建議。它不提供任何給藥建議。單位換算器只對你輸入的數字做算術。Dial 中的每一劑和每一計畫都來自你輸入或選擇匯入的資訊。治療相關事項，包括劑量、計畫和副作用，請與醫生確認。"
     - heading: "本 App 會傳送通知嗎？"
       paragraphs:
         - "本 App 可為你設定的劑量和其他事件安排本機提醒，但僅在你打開提醒並授予通知權限時。這些是裝置根據你輸入的資料產生的本機通知。它們不從服務提供者的任何伺服器發出或經過，通知內容也不會離開裝置。"
@@ -510,12 +510,12 @@ ko:
   sections:
     - heading: "본 애플리케이션은 어떤 정보를 얻으며 어떻게 사용합니까?"
       paragraphs:
-        - "본 애플리케이션은 Dial 기록을 서비스 제공자에게 보내지 않습니다. Zentsu 등록은 필요하지 않습니다. 약물, 용량, 주사 부위, 알림 일정, 재고, 그리고 가져오기로 선택한 호환 파일의 부작용 이력은 기기에 저장됩니다. 서비스 제공자는 이를 수집하거나 받지 않으며 볼 방법이 없습니다."
+        - "본 애플리케이션은 Dial 기록을 서비스 제공자에게 보내지 않습니다. Zentsu 등록은 필요하지 않습니다. 약물, 용량, 주사 부위, 알림 일정, 재고, 부작용 기록(직접 입력했거나 가져온 기록), 몸 상태 평가, 일시 중지 기록과 앱 설정은 기기에 저장됩니다. 서비스 제공자는 이를 수집하거나 받지 않으며 볼 방법이 없습니다."
         - "Dial은 앱 사용이나 구매에 관한 통계를 Zentsu에 보내지 않습니다."
     - heading: "핵심 기록은 어디에 저장됩니까?"
       paragraphs:
-        - "약물, 용량, 주사 부위, 알림, 재고, 가져온 부작용 기록은 기기에 저장됩니다. Dial 설정에는 Sync with iCloud 항목도 있습니다. 켜져 있고 iCloud를 쓸 수 있으면 이 기록은 Apple CloudKit과 Apple 계정에 묶인 비공개 데이터베이스를 사용할 수 있습니다. Zentsu는 이 기록의 사본을 보관하지 않으며 기록을 읽거나 복구할 수 없습니다."
-        - "설정에서 Sync with iCloud를 끄면 다음에 Dial을 열 때 이 기록은 그 기기에만 남습니다. 기기의 iCloud 설정도 CloudKit 사용 가능 여부에 영향을 줍니다. iCloud 저장과 전송은 Apple 약관과 개인정보 처리방침이 규율합니다."
+        - "약물, 용량, 주사 부위, 알림, 재고, 부작용 기록, 몸 상태 평가, 일시 중지 기록과 앱 설정은 기기에 저장됩니다. Dial 설정에는 'iCloud와 동기화' 항목도 있으며 기본적으로 켜져 있습니다. 켜져 있고 iCloud를 쓸 수 있으면 이 기록은 Apple CloudKit과 Apple 계정에 묶인 비공개 데이터베이스를 사용할 수 있습니다. Zentsu는 이 기록의 사본을 보관하지 않으며 기록을 읽거나 복구할 수 없습니다."
+        - "설정에서 'iCloud와 동기화'를 끄면 다음에 Dial을 열 때 이 기록은 그 기기에만 남습니다. 기기의 iCloud 설정도 CloudKit 사용 가능 여부에 영향을 줍니다. iCloud 저장과 전송은 Apple 약관과 개인정보 처리방침이 규율합니다."
     - heading: "체중 데이터는 어디에 저장됩니까?"
       paragraphs:
         - "체중 일기는 기기의 별도 로컬 전용 저장에 있습니다. 위의 선택적 CloudKit 저장에 포함되지 않으며 본 애플리케이션을 통해 기기를 떠나지 않습니다. 여러 기기에서 Dial을 쓰면 각 기기의 체중 항목은 독립적입니다."
@@ -576,16 +576,16 @@ hi:
   overview_url: "/hi/dial/"
   overview_link: "Dial अवलोकन पर वापस"
   intro: "यह गोपनीयता नीति Dial (यहाँ «अनुप्रयोग») पर लागू होती है, जिसे Zentsu LLC (यहाँ «सेवा प्रदाता») व्यावसायिक सेवा के रूप में प्रकाशित करती है। सेवा «जैसी है» उपयोग के लिए है।"
-  short: "संक्षेप में: Dial रिकॉर्ड डिवाइस पर रखता है। ऐप में नियंत्रण से मुख्य रिकॉर्ड आपके Apple खाते से जुड़ी निजी CloudKit डेटाबेस में रखे जा सकते हैं, या केवल डिवाइस पर रह सकते हैं। वजन प्रविष्टियाँ और प्रगति फ़ोटो अलग स्थानीय संग्रहण इस्तेमाल करती हैं। सेवा प्रदाता ऐसा सर्वर नहीं चलाती जो Dial में संग्रहीत सामग्री पढ़ सके।"
+  short: "संक्षेप में: Dial रिकॉर्ड डिवाइस पर रखता है। ऐप में नियंत्रण से मुख्य रिकॉर्ड आपके Apple खाते से जुड़े निजी CloudKit डेटाबेस में रखे जा सकते हैं, या केवल डिवाइस पर रह सकते हैं। वजन प्रविष्टियाँ और प्रगति फ़ोटो अलग स्थानीय संग्रहण इस्तेमाल करती हैं। सेवा प्रदाता ऐसा सर्वर नहीं चलाती जो Dial में संग्रहीत सामग्री पढ़ सके।"
   copyright: "© 2026 Zentsu LLC. सर्वाधिकार सुरक्षित।"
   sections:
     - heading: "अनुप्रयोग कौन सी जानकारी प्राप्त करता है और उसका उपयोग कैसे होता है?"
       paragraphs:
-        - "अनुप्रयोग आपके Dial रिकॉर्ड सेवा प्रदाता को नहीं भेजता। Zentsu पर पंजीकरण आवश्यक नहीं है। दवा, खुराक, इंजेक्शन स्थल, अनुस्मारक अनुसूची, भंडार, और आपके चुने संगत फ़ाइल से दुष्प्रभाव इतिहास डिवाइस पर संग्रहीत होते हैं। सेवा प्रदाता इन्हें एकत्र, प्राप्त नहीं करती और देखने का कोई तरीका नहीं है।"
+        - "अनुप्रयोग आपके Dial रिकॉर्ड सेवा प्रदाता को नहीं भेजता। Zentsu पर पंजीकरण आवश्यक नहीं है। दवा, खुराक, इंजेक्शन स्थल, अनुस्मारक अनुसूची, भंडार, सेहत की स्थिति की रेटिंग, उपचार में विराम, ऐप सेटिंग, और Dial में दर्ज या आपकी चुनी हुई संगत फ़ाइल से आयातित दुष्प्रभाव डिवाइस पर संग्रहीत होते हैं। सेवा प्रदाता इन्हें न एकत्र करती है, न प्राप्त करती है, और उसके पास इन्हें देखने का कोई तरीका नहीं है।"
         - "Dial, Zentsu को ऐप के इस्तेमाल या खरीदारी के आँकड़े नहीं भेजता।"
     - heading: "मुख्य रिकॉर्ड कहाँ संग्रहीत होते हैं?"
       paragraphs:
-        - "दवा, खुराक, इंजेक्शन स्थल, अनुस्मारक, भंडार और आयातित दुष्प्रभाव रिकॉर्ड डिवाइस पर हैं। Dial सेटिंग में «Sync with iCloud» नियंत्रण भी है। चालू होने और iCloud उपलब्ध होने पर ये रिकॉर्ड Apple के CloudKit और आपके Apple खाते से बंधी निजी डेटाबेस इस्तेमाल कर सकते हैं। Zentsu के पास इन रिकॉर्ड की कोई कॉपी नहीं होती और वह इन्हें पढ़ या वापस नहीं ला सकती।"
+        - "दवा, खुराक, इंजेक्शन स्थल, दुष्प्रभाव, सेहत की स्थिति की रेटिंग, अनुस्मारक, भंडार, उपचार में विराम और ऐप सेटिंग के रिकॉर्ड डिवाइस पर हैं। Dial सेटिंग में «iCloud के साथ सिंक करें» नियंत्रण भी है, जो डिफ़ॉल्ट रूप से चालू रहता है। इसके चालू होने और iCloud उपलब्ध होने पर ये रिकॉर्ड Apple के CloudKit और आपके Apple खाते से जुड़े निजी डेटाबेस का इस्तेमाल कर सकते हैं। Zentsu के पास इन रिकॉर्ड की कोई कॉपी नहीं होती और वह इन्हें पढ़ या वापस नहीं ला सकती।"
         - "ऐप में नियंत्रण बंद करने पर अगली बार Dial खोलने पर ये रिकॉर्ड केवल उसी डिवाइस पर रहते हैं। डिवाइस की iCloud सेटिंग भी CloudKit उपलब्धता प्रभावित करती है। iCloud संग्रहण और प्रेषण Apple की शर्तों और गोपनीयता नीति से शासित हैं।"
     - heading: "वजन डेटा कहाँ संग्रहीत होता है?"
       paragraphs:
@@ -598,10 +598,10 @@ hi:
         - "अनुमति देने पर Dial वजन लॉग अद्यतन रखने के लिए सेहत से शरीर का वजन पढ़ता है और Dial में दर्ज वजन सेहत में लिख सकता है। Dial सेहत की अन्य डेटा श्रेणियाँ नहीं पढ़ता या लिखता। सेहत का डेटा कभी डिवाइस से सेवा प्रदाता या किसी और को नहीं जाता। विज्ञापन या विपणन के लिए नहीं, बिकता नहीं, तीसरे पक्ष से साझा नहीं, और अनुप्रयोग के अपने वजन रिकॉर्ड के अलावा उपयोग नहीं होता। यह अनुमति आप डिवाइस की सेहत सेटिंग में कभी भी नियंत्रित करते हैं।"
     - heading: "क्या Dial चिकित्सा सलाह का विकल्प है?"
       paragraphs:
-        - "Dial डायरी उपकरण है। यह चिकित्सा उपकरण नहीं है और चिकित्सा सलाह नहीं देता। यह खुराक गणना नहीं करता और कोई खुराक सिफारिश नहीं करता। Dial में हर खुराक और अनुसूची आपके दर्ज या आयातित जानकारी से आती है। उपचार, खुराक, अनुसूची और दुष्प्रभाव निर्धारित करने वाले से पुष्टि करें।"
+        - "Dial डायरी उपकरण है। यह चिकित्सा उपकरण नहीं है और चिकित्सा सलाह नहीं देता। यह कोई खुराक नहीं सुझाता। यूनिट कन्वर्टर केवल आपके दर्ज किए गए mg और mg/mL पर अंकगणित करता है। Dial में हर खुराक और अनुसूची आपकी दर्ज या आयात की गई जानकारी से आती है। उपचार, खुराक, अनुसूची और दुष्प्रभाव से जुड़ी हर बात की पुष्टि अपनी दवा लिखने वाले डॉक्टर से करें।"
     - heading: "क्या अनुप्रयोग सूचनाएँ भेजता है?"
       paragraphs:
-        - "अनुप्रयोग आपके सेट खुराक और अन्य घटनाओं के लिए स्थानीय अनुस्मारक शेड्यूल कर सकता है, केवल जब अनुस्मारक चालू करें और सूचना अनुमति दें। ये आपके दर्ज डेटा से डिवाइस पर बनी स्थानीय सूचनाएँ हैं। सेवा प्रदाता के किसी सर्वर से नहीं जातीं और सूचना सामग्री डिवाइस नहीं छोड़ती।"
+        - "अनुप्रयोग आपकी सेट की गई खुराकों और अन्य घटनाओं के लिए स्थानीय अनुस्मारक शेड्यूल कर सकता है, लेकिन केवल तब जब आप अनुस्मारक चालू करें और सूचना की अनुमति दें। ये आपके दर्ज डेटा से डिवाइस पर बनी स्थानीय सूचनाएँ हैं। सेवा प्रदाता के किसी सर्वर से नहीं जातीं और सूचना सामग्री डिवाइस नहीं छोड़ती।"
     - heading: "क्या अनुप्रयोग डिवाइस की सटीक वास्तविक समय स्थिति एकत्र करता है?"
       paragraphs:
         - "अनुप्रयोग आपके डिवाइस की स्थिति की सटीक जानकारी एकत्र नहीं करता।"
@@ -610,7 +610,7 @@ hi:
         - "चूँकि अनुप्रयोग Dial रिकॉर्ड सेवा प्रदाता को नहीं भेजता, सेवा प्रदाता के पास तीसरे पक्ष से साझा करने के लिए ऐसे रिकॉर्ड नहीं हैं। वैकल्पिक Dial Pro खरीद और सदस्यता Apple StoreKit से संसाधित करती है। सेवा प्रदाता उन लेनदेन से भुगतान कार्ड विवरण नहीं प्राप्त करती।"
     - heading: "मेरे ऑप्ट-आउट अधिकार क्या हैं और डेटा कैसे हटाऊँ?"
       paragraphs:
-        - "अनुप्रयोग हटाकर सारी जानकारी संग्रहण रोक सकते हैं। डिवाइस या स्टोर की मानक अनइंस्टॉल प्रक्रिया इस्तेमाल करें। प्रविष्टि हटाने से वह Dial के सक्रिय संग्रहण से हटती है। ऐप में iCloud नियंत्रण चालू होने पर हटाना आपके Apple खाते की निजी CloudKit डेटाबेस में दिख सकता है। Dial सेटिंग में यह नियंत्रण बंद कर सकते हैं। Dial की सेहत अनुमतियाँ सेहत ऐप या सेटिंग में कभी भी बदल सकते हैं। Dial ने सेहत में जो वज़न सहेजे हैं, उन्हें सेहत ऐप में देख और हटा सकते हैं। सेहत के साथ वज़न सिंक चालू होने पर, Dial में दर्ज किया वज़न Dial में हटाने से Dial की सेहत में सहेजी कॉपी भी हट जाती है। प्रगति फ़ोटो Dial में हटा सकते हैं।"
+        - "अनुप्रयोग हटाकर सारी जानकारी संग्रहण रोक सकते हैं। डिवाइस या स्टोर की मानक अनइंस्टॉल प्रक्रिया इस्तेमाल करें। प्रविष्टि हटाने से वह Dial के सक्रिय संग्रहण से हटती है। ऐप में iCloud नियंत्रण चालू होने पर हटाना आपके Apple खाते के निजी CloudKit डेटाबेस में दिख सकता है। Dial सेटिंग में यह नियंत्रण बंद कर सकते हैं। Dial की सेहत अनुमतियाँ सेहत ऐप या सेटिंग में कभी भी बदल सकते हैं। Dial ने सेहत में जो वज़न सहेजे हैं, उन्हें सेहत ऐप में देख और हटा सकते हैं। सेहत के साथ वज़न सिंक चालू होने पर, Dial में दर्ज किया वज़न Dial में हटाने से Dial की सेहत में सहेजी कॉपी भी हट जाती है। प्रगति फ़ोटो Dial में हटा सकते हैं।"
     - heading: "बच्चे"
       paragraphs:
         - "अनुप्रयोग जानबूझकर 13 वर्ष से कम बच्चों से डेटा नहीं माँगता और न उन पर विपणन करता है।"
@@ -634,7 +634,7 @@ hi:
     - heading: "संपर्क"
       paragraphs:
         []
-      email_before: "अनुप्रयोग इस्तेमाल करते गोपनीयता या हमारी प्रथाओं पर प्रश्न हों तो सेवा प्रदाता को लिखें"
+      email_before: "अनुप्रयोग इस्तेमाल करते समय गोपनीयता या हमारी प्रथाओं पर प्रश्न हों तो सेवा प्रदाता को लिखें"
       email_after: "."
 
 ru:
@@ -647,17 +647,17 @@ ru:
   overview_url: "/ru/dial/"
   overview_link: "Вернуться к обзору Dial"
   intro: "Эта политика конфиденциальности применяется к Dial (далее «Приложение»), которое Zentsu LLC (далее «Поставщик услуги») публикует как коммерческую услугу. Услуга предназначена для использования «КАК ЕСТЬ»."
-  short: "Кратко: Dial хранит записи на устройстве. Переключатель Sync with iCloud в приложении позволяет использовать частную базу CloudKit, привязанную к аккаунту Apple, для основных записей или оставить их только на устройстве. Записи веса и фото прогресса используют отдельное локальное хранилище. У Поставщика услуги нет сервера, который мог бы прочитать то, что вы храните в Dial."
+  short: "Кратко: Dial хранит записи на устройстве. Переключатель «Хранить в iCloud» в приложении, включённый по умолчанию, позволяет использовать частную базу CloudKit, привязанную к аккаунту Apple, для основных записей или оставить их только на устройстве. Записи веса и фото прогресса используют отдельное локальное хранилище. У Поставщика услуги нет сервера, который мог бы прочитать то, что вы храните в Dial."
   copyright: "© 2026 Zentsu LLC. Все права защищены."
   sections:
     - heading: "Какую информацию получает Приложение и как она используется?"
       paragraphs:
-        - "Приложение не отправляет записи Dial Поставщику услуги. Регистрация в Zentsu не требуется. Препараты, дозы, места инъекций, расписания напоминаний, запас и история побочных эффектов из совместимого файла, который вы решили импортировать, хранятся на устройстве. Поставщик услуги их не собирает, не получает и не имеет способа увидеть."
+        - "Приложение не отправляет записи Dial Поставщику услуги. Регистрация в Zentsu не требуется. Препараты, дозы, места инъекций, расписания напоминаний, запас, побочные эффекты (внесённые в Dial или импортированные из совместимого файла) и оценки самочувствия хранятся на устройстве. Поставщик услуги их не собирает, не получает и не имеет способа увидеть."
         - "Dial не отправляет в Zentsu статистику использования приложения или покупок."
     - heading: "Где хранятся основные записи?"
       paragraphs:
-        - "Записи препарата, дозы, места инъекции, напоминания, запаса и импортированных побочных эффектов хранятся на устройстве. В настройках Dial также есть переключатель «Sync with iCloud». Когда он включён и iCloud доступен, эти записи могут использовать CloudKit Apple и частную базу, привязанную к вашему аккаунту Apple. У Zentsu нет копии этих записей. Мы не можем их прочитать или восстановить."
-        - "Если выключить переключатель Sync with iCloud в приложении, эти записи останутся только на том устройстве после следующего открытия Dial. Настройки iCloud устройства также влияют на доступность CloudKit. Хранение и передача iCloud регулируются условиями и политикой конфиденциальности Apple."
+        - "Записи о препаратах, дозах, местах инъекций, напоминаниях, запасах, побочных эффектах, самочувствии и паузах в лечении, а также настройки приложения хранятся на устройстве. В настройках Dial также есть переключатель «Хранить в iCloud», включённый по умолчанию. Когда он включён и iCloud доступен, эти данные могут использовать CloudKit Apple и частную базу, привязанную к вашему аккаунту Apple. У Zentsu нет копии этих записей. Мы не можем их прочитать или восстановить."
+        - "Если выключить переключатель «Хранить в iCloud» в приложении, эти записи останутся только на том устройстве после следующего открытия Dial. Настройки iCloud устройства также влияют на доступность CloudKit. Хранение и передача iCloud регулируются условиями и политикой конфиденциальности Apple."
     - heading: "Где хранятся данные о весе?"
       paragraphs:
         - "Журнал веса находится в отдельном, только локальном хранилище на устройстве. Он не входит в необязательное хранение CloudKit выше и не покидает устройство через Приложение. Если вы используете Dial на нескольких устройствах, записи веса на каждом остаются независимыми."
@@ -669,7 +669,7 @@ ru:
         - "Если вы даёте разрешение, Dial читает массу тела из Здоровья, чтобы вести журнал веса, и может записывать в Здоровье вес, который вы фиксируете в Dial. Dial не читает и не пишет другие категории данных в Здоровье. Данные Здоровья никогда не уходят с устройства к Поставщику услуги или кому-либо ещё. Они не используются для рекламы или маркетинга, не продаются, не передаются третьим лицам и не используются ни для чего, кроме собственного учёта веса Приложения. Вы управляете разрешением в любой момент в настройках Здоровья устройства."
     - heading: "Заменяет ли Dial медицинскую консультацию?"
       paragraphs:
-        - "Dial является инструментом дневника. Это не медицинское изделие и не даёт медицинских советов. Он не выполняет расчёты доз и не даёт рекомендаций по дозировке. Каждая доза и каждый план в Dial исходят из сведений, которые вы ввели или решили импортировать. Всё, что касается лечения, включая дозы, планы и побочные эффекты, подтверждайте с лечащим врачом."
+        - "Dial является инструментом дневника. Это не медицинское изделие и не даёт медицинских советов. Он не даёт рекомендаций по дозировке. Каждая доза и каждый план в Dial исходят из сведений, которые вы ввели или решили импортировать. Всё, что касается лечения, включая дозы, планы и побочные эффекты, подтверждайте с лечащим врачом."
     - heading: "Отправляет ли Приложение уведомления?"
       paragraphs:
         - "Приложение может планировать локальные напоминания о дозах и других событиях, которые вы задаёте, но только если вы включаете напоминания и даёте разрешение на уведомления. Это локальные уведомления на устройстве из введённых вами данных. Они не отправляются с сервера Поставщика услуги и не проходят через него, содержимое уведомлений устройство не покидает."
@@ -681,7 +681,7 @@ ru:
         - "Поскольку Приложение не передаёт записи Dial Поставщику услуги, у Поставщика услуги нет таких записей, которыми можно поделиться с третьими лицами. Необязательные покупки и подписки Dial Pro обрабатывает Apple через StoreKit. Поставщик услуги не получает данные платёжной карты из этих транзакций."
     - heading: "Как отказаться от хранения и удалить данные?"
       paragraphs:
-        - "Вы можете остановить любое хранение информации Приложением, удалив его. Используйте стандартное удаление устройства или магазина. Удаление записи убирает её из активного хранилища Dial. Когда переключатель Sync with iCloud в приложении включён, удаление может отразиться в частной базе CloudKit, привязанной к аккаунту Apple. Переключатель можно выключить в настройках Dial. Разрешения Dial для Здоровья можно в любой момент изменить в приложении «Здоровье» или в Настройках. Вес, который Dial сохранил в Здоровье, можно посмотреть и удалить в приложении «Здоровье». Если синхронизация веса со Здоровьем включена, удаление в Dial веса, внесённого в Dial, удаляет и копию, которую Dial сохранил в Здоровье. Фото прогресса можно удалить в Dial."
+        - "Вы можете остановить любое хранение информации Приложением, удалив его. Используйте стандартное удаление устройства или магазина. Удаление записи убирает её из активного хранилища Dial. Когда переключатель «Хранить в iCloud» в приложении включён, удаление может отразиться в частной базе CloudKit, привязанной к аккаунту Apple. Переключатель можно выключить в настройках Dial. Разрешения Dial для Здоровья можно в любой момент изменить в приложении «Здоровье» или в Настройках. Вес, который Dial сохранил в Здоровье, можно посмотреть и удалить в приложении «Здоровье». Если синхронизация веса со Здоровьем включена, удаление в Dial веса, внесённого в Dial, удаляет и копию, которую Dial сохранил в Здоровье. Фото прогресса можно удалить в Dial."
     - heading: "Дети"
       paragraphs:
         - "Приложение сознательно не собирает данные у детей младше 13 лет и не используется для маркетинга им."
@@ -723,11 +723,11 @@ vi:
   sections:
     - heading: "Ứng dụng thu thập thông tin gì và dùng thế nào?"
       paragraphs:
-        - "Ứng dụng không gửi bản ghi Dial cho Nhà cung cấp dịch vụ. Không cần đăng ký với Zentsu. Thuốc, liều, vị trí tiêm, lịch lời nhắc, tồn kho, và lịch sử tác dụng phụ từ tệp tương thích bạn chọn nhập được lưu trên thiết bị. Nhà cung cấp dịch vụ không thu thập các bản ghi này và không có cách xem chúng."
+        - "Ứng dụng không gửi bản ghi Dial cho Nhà cung cấp dịch vụ. Không cần đăng ký với Zentsu. Thuốc, liều, vị trí tiêm, lịch lời nhắc, tồn kho, tác dụng phụ bạn ghi hoặc nhập từ tệp tương thích, và đánh giá cảm giác hàng ngày được lưu trên thiết bị. Nhà cung cấp dịch vụ không thu thập các bản ghi này và không có cách xem chúng."
         - "Dial không gửi số liệu thống kê về việc sử dụng ứng dụng hoặc mua hàng cho Zentsu."
     - heading: "Bản ghi chính lưu ở đâu?"
       paragraphs:
-        - "Bản ghi thuốc, liều, vị trí tiêm, lời nhắc, tồn kho và tác dụng phụ nhập vào được lưu trên thiết bị. Dial còn có điều khiển «Sync with iCloud» trong Cài đặt. Khi bật và iCloud khả dụng, các bản ghi này có thể dùng CloudKit của Apple và cơ sở dữ liệu riêng gắn với Tài khoản Apple. Zentsu không giữ bản sao của các bản ghi này và không thể đọc hay khôi phục chúng."
+        - "Bản ghi thuốc, liều, vị trí tiêm, lời nhắc, tồn kho, tác dụng phụ, đánh giá cảm giác hàng ngày, thời gian tạm dừng điều trị và cài đặt ứng dụng được lưu trên thiết bị. Dial còn có điều khiển «Đồng bộ với iCloud» trong Cài đặt, được bật theo mặc định. Khi bật và iCloud khả dụng, các bản ghi này có thể dùng CloudKit của Apple và cơ sở dữ liệu riêng gắn với Tài khoản Apple. Zentsu không giữ bản sao của các bản ghi này và không thể đọc hay khôi phục chúng."
         - "Tắt điều khiển trong ứng dụng thì các bản ghi này chỉ ở trên thiết bị đó sau lần mở Dial tiếp theo. Cài đặt iCloud của thiết bị cũng ảnh hưởng CloudKit có sẵn hay không. Lưu trữ và truyền iCloud chịu điều khoản và chính sách quyền riêng tư của Apple."
     - heading: "Dữ liệu cân nặng lưu ở đâu?"
       paragraphs:
@@ -740,7 +740,7 @@ vi:
         - "Nếu bạn cho phép, Dial đọc cân nặng cơ thể từ Sức khỏe để nhật ký cân nặng cập nhật, và có thể ghi cân nặng bạn ghi trong Dial vào Sức khỏe. Dial không đọc hay ghi danh mục dữ liệu Sức khỏe khác. Dữ liệu Sức khỏe không bao giờ rời thiết bị đến Nhà cung cấp dịch vụ hay bên khác. Dữ liệu Sức khỏe không dùng cho quảng cáo. Dial không bán dữ liệu này và không chia sẻ với bên thứ ba. Việc dùng chỉ để theo dõi cân nặng trong Ứng dụng. Bạn kiểm soát quyền này bất cứ lúc nào trong cài đặt Sức khỏe của thiết bị."
     - heading: "Dial có thay thế tư vấn y tế không?"
       paragraphs:
-        - "Dial là công cụ nhật ký, không phải thiết bị y tế. Ứng dụng không đưa tư vấn y tế và không tính liều. Mọi liều và lịch trong Dial đến từ thông tin bạn nhập hoặc chọn nhập. Mọi điều về điều trị, gồm liều, lịch và tác dụng phụ, hãy xác nhận với bác sĩ kê đơn."
+        - "Dial là công cụ nhật ký, không phải thiết bị y tế. Ứng dụng không đưa ra tư vấn y tế và không đề xuất liều dùng. Mọi liều và lịch trong Dial đến từ thông tin bạn nhập hoặc chọn nhập. Mọi điều về điều trị, gồm liều, lịch và tác dụng phụ, hãy xác nhận với bác sĩ kê đơn."
     - heading: "Ứng dụng có gửi thông báo không?"
       paragraphs:
         - "Ứng dụng có thể lên lịch lời nhắc cục bộ cho liều và sự kiện khác bạn đặt, nhưng chỉ khi bạn bật lời nhắc và cấp quyền thông báo. Đây là thông báo cục bộ trên thiết bị từ dữ liệu bạn nhập. Chúng không gửi từ hay đi qua máy chủ nào của Nhà cung cấp dịch vụ, và nội dung thông báo không rời thiết bị."
@@ -756,7 +756,7 @@ vi:
     - heading: "Trẻ em"
       paragraphs:
         - "Ứng dụng không cố ý dùng để lấy dữ liệu từ trẻ dưới 13 tuổi hay tiếp thị tới chúng."
-      email_before: "Nhà cung cấp dịch vụ không cố ý thu thập thông tin nhận dạng cá nhân từ trẻ em. Khuyến khích mọi trẻ không gửi thông tin đó qua Ứng dụng hoặc Dịch vụ. Cha mẹ và người giám hộ được khuyến khích theo dõi việc dùng internet của trẻ và giúp thực thi chính sách này bằng cách bảo trẻ không cung cấp thông tin nhận dạng cá nhân qua Ứng dụng hoặc Dịch vụ khi chưa phép. Nếu có lý do tin rằng trẻ đã cung cấp thông tin đó cho Nhà cung cấp dịch vụ qua Ứng dụng hoặc Dịch vụ, hãy viết tới"
+      email_before: "Nhà cung cấp dịch vụ không cố ý thu thập thông tin nhận dạng cá nhân từ trẻ em. Khuyến khích mọi trẻ không gửi thông tin đó qua Ứng dụng hoặc Dịch vụ. Cha mẹ và người giám hộ được khuyến khích theo dõi việc dùng internet của trẻ và giúp thực thi chính sách này bằng cách bảo trẻ không cung cấp thông tin nhận dạng cá nhân qua Ứng dụng hoặc Dịch vụ khi chưa được phép. Nếu có lý do tin rằng trẻ đã cung cấp thông tin đó cho Nhà cung cấp dịch vụ qua Ứng dụng hoặc Dịch vụ, hãy viết tới"
       email_after: " để có thể thực hiện bước cần thiết. Bạn cũng phải ít nhất 16 tuổi để đồng ý xử lý thông tin nhận dạng cá nhân tại quốc gia bạn (ở một số nước cha mẹ hoặc người giám hộ có thể làm thay)."
     - heading: "Bảo mật"
       paragraphs:
@@ -794,11 +794,11 @@ hr:
   sections:
     - heading: "Koje informacije Aplikacija pribavlja i kako se koriste?"
       paragraphs:
-        - "Aplikacija ne šalje Dial zapise Pružatelju usluge. Registracija kod Zentsua nije potrebna. Lijekovi, doze, mjesta injekcije, rasporedi podsjetnika, zaliha i povijest nuspojava iz kompatibilne datoteke koju odlučite uvesti spremaju se na uređaj. Pružatelj usluge ih ne prikuplja, ne prima i nema način da ih vidi."
+        - "Aplikacija ne šalje Dial zapise Pružatelju usluge. Registracija kod Zentsua nije potrebna. Lijekovi, doze, mjesta injekcije, rasporedi podsjetnika, zaliha, nuspojave, ocjene općeg stanja, pauze u liječenju i postavke aplikacije spremaju se na uređaj, uključujući podatke iz kompatibilne datoteke koju odlučite uvesti. Pružatelj usluge ih ne prikuplja, ne prima i nema način da ih vidi."
         - "Dial ne šalje tvrtki Zentsu statističke podatke o upotrebi aplikacije ili kupnjama."
     - heading: "Gdje se spremaju glavni zapisi?"
       paragraphs:
-        - "Zapisi lijeka, doze, mjesta injekcije, podsjetnika, zalihe i uvezenih nuspojava spremaju se na uređaj. Dial u Postavkama ima i kontrolu „Sync with iCloud“. Kad je uključena i iCloud dostupan, ti zapisi mogu koristiti Appleov CloudKit i privatnu bazu vezanu uz vaš Apple račun. Zentsu nema kopiju tih zapisa i ne može ih čitati ni vratiti."
+        - "Zapisi lijeka, doze, mjesta injekcije, podsjetnika, zalihe, nuspojava, ocjena općeg stanja i pauza u liječenju te postavke aplikacije spremaju se na uređaj. Dial u Postavkama ima i kontrolu „Sinkroniziraj s iCloudom“, koja je prema zadanim postavkama uključena. Kad je uključena i iCloud dostupan, ti zapisi mogu koristiti Appleov CloudKit i privatnu bazu vezanu uz vaš Apple račun. Zentsu nema kopiju tih zapisa i ne može ih čitati ni vratiti."
         - "Isključivanje kontrole u aplikaciji ostavlja te zapise samo na tom uređaju nakon sljedećeg otvaranja Diala. Postavke iClouda na uređaju također utječu na dostupnost CloudKita. Appleovi uvjeti i pravila privatnosti uređuju pohranu i prijenos iClouda."
     - heading: "Gdje se spremaju podaci o težini?"
       paragraphs:
@@ -808,10 +808,10 @@ hr:
         - "Fotografije napretka i njihovi datumi spremaju se u mapu dokumenata Aplikacije na uređaju. Nisu dio CloudKit zapisa Diala. Ako koristite skener naljepnice zalihe, Dial obradi odabranu ili snimljenu sliku naljepnice da popuni polja i ne sprema tu sliku kao zapis zalihe."
     - heading: "Kako Aplikacija koristi Zdravlje?"
       paragraphs:
-        - "Ako date dopuštenje, Dial čita tjelesnu težinu iz Zdravlja da dnevnik težine bude ažuran i može u Zdravlje zapisati težinu koju unesete u Dial. Dial ne čita niti piše druge kategorije podataka u Zdravlju. Podaci Zdravlja nikad ne napuštaju uređaj prema Pružatelju usluge ili drugome. Ne koriste se za oglašavanje ili marketing, ne prodaju se, ne dijele s trećima i ne koriste ni za što osim vlastitog praćenja težine Aplikacije. Dopuštenje kontrolirate u bilo koj trenutku u postavkama Zdravlja na uređaju."
+        - "Ako date dopuštenje, Dial čita tjelesnu težinu iz Zdravlja da dnevnik težine bude ažuran i može u Zdravlje zapisati težinu koju unesete u Dial. Dial ne čita niti piše druge kategorije podataka u Zdravlju. Podaci Zdravlja nikad ne napuštaju uređaj prema Pružatelju usluge ili drugome. Ne koriste se za oglašavanje ili marketing, ne prodaju se, ne dijele s trećima i ne koriste ni za što osim vlastitog praćenja težine Aplikacije. Dopuštenje kontrolirate u bilo kojem trenutku u postavkama Zdravlja na uređaju."
     - heading: "Zamjenjuje li Dial liječnički savjet?"
       paragraphs:
-        - "Dial je alat dnevnika. Nije medicinski proizvod i ne daje liječnički savjet. Ne izračunava doze i ne daje preporuke doziranja. Svaka doza i svaki raspored u Dialu dolaze iz podataka koje ste unijeli ili odlučili uvesti. Sve o liječenju, uključujući doze, rasporede i nuspojave, potvrdite s propisivačem."
+        - "Dial je alat dnevnika. Nije medicinski proizvod i ne daje liječnički savjet. Ne daje preporuke doziranja. Pretvarač jedinica samo računa s vrijednostima koje unesete. Svaka doza i svaki raspored u Dialu dolaze iz podataka koje ste unijeli ili odlučili uvesti. Sve o liječenju, uključujući doze, rasporede i nuspojave, potvrdite s propisivačem."
     - heading: "Šalje li Aplikacija obavijesti?"
       paragraphs:
         - "Aplikacija može zakazati lokalne podsjetnike za doze i druge događaje koje postavite, ali samo ako uključite podsjetnike i date dopuštenje za obavijesti. To su lokalne obavijesti na uređaju iz podataka koje ste unijeli. Ne šalju se s poslužitelja Pružatelja usluge niti kroz njega, a sadržaj obavijesti ne napušta uređaj."
@@ -840,7 +840,7 @@ hr:
       terms_after: " Zentsu LLC."
     - heading: "Izmjene"
       paragraphs:
-        - "Ova se pravila privatnosti mogu s vremena na vrijeme ažurirati iz bilo koj razloga. Pružatelj usluge obavještava vas ažuriranjem ove stranice. Redovito ih čitajte jer se nastavak korištenja smatra odobrenjem svih izmjena."
+        - "Ova se pravila privatnosti mogu s vremena na vrijeme ažurirati iz bilo kojeg razloga. Pružatelj usluge obavještava vas ažuriranjem ove stranice. Redovito ih čitajte jer se nastavak korištenja smatra odobrenjem svih izmjena."
     - heading: "Vaša suglasnost"
       paragraphs:
         - "Korištenjem Aplikacije pristajete na obradu informacija kako je opisano u ovim pravilima privatnosti sada i kako ih izmijeni Pružatelj usluge."
@@ -859,18 +859,18 @@ id:
   notice_after: "adalah teks resmi kebijakan ini. Halaman ini disediakan untuk kemudahan."
   overview_url: "/id/dial/"
   overview_link: "Kembali ke ikhtisar Dial"
-  intro: "Kebijakan privasi ini berlaku untuk Dial (selanjutnya „Aplikasi“), yang diterbitkan Zentsu LLC (selanjutnya „Penyedia layanan“) sebagai layanan komersial. Layanan dimaksudkan untuk digunakan „SEBAGAIMANA ADANYA“."
-  short: "Ringkasnya: Dial menyimpan catatan di perangkat. Kontrol dalam aplikasi memungkinkan basis CloudKit pribadi yang terhubung ke Akun Apple untuk catatan inti, atau tetap hanya di perangkat. Entri berat dan foto perkembangan memakai penyimpanan lokal terpisah. Penyedia layanan tidak mengoperasikan server yang dapat membaca apa yang Anda simpan di Dial."
+  intro: "Kebijakan privasi ini berlaku untuk Dial (selanjutnya “Aplikasi”), yang diterbitkan Zentsu LLC (selanjutnya “Penyedia layanan”) sebagai layanan komersial. Layanan dimaksudkan untuk digunakan “SEBAGAIMANA ADANYA”."
+  short: "Ringkasnya: Dial menyimpan catatan di perangkat. Kontrol dalam aplikasi memungkinkan Anda memakai basis data CloudKit pribadi yang terhubung ke Akun Apple untuk catatan inti, atau menyimpan catatan itu hanya di perangkat. Entri berat dan foto perkembangan memakai penyimpanan lokal terpisah. Penyedia layanan tidak mengoperasikan server yang dapat membaca apa yang Anda simpan di Dial."
   copyright: "© 2026 Zentsu LLC. Hak cipta dilindungi."
   sections:
     - heading: "Informasi apa yang diperoleh Aplikasi dan bagaimana digunakan?"
       paragraphs:
-        - "Aplikasi tidak mengirim catatan Dial ke Penyedia layanan. Pendaftaran di Zentsu tidak diperlukan. Obat, dosis, lokasi suntikan, jadwal pengingat, persediaan, dan riwayat efek samping dari berkas kompatibel yang Anda pilih untuk diimpor disimpan di perangkat. Penyedia layanan tidak mengumpulkan, tidak menerima, dan tidak punya cara melihatnya."
+        - "Aplikasi tidak mengirim catatan Dial ke Penyedia layanan. Pendaftaran di Zentsu tidak diperlukan. Obat, dosis, lokasi suntikan, jadwal pengingat, persediaan, efek samping (termasuk riwayat yang Anda impor), penilaian kondisi diri, dan jeda pengobatan disimpan di perangkat. Penyedia layanan tidak mengumpulkan, tidak menerima, dan tidak punya cara melihatnya."
         - "Dial tidak mengirim statistik penggunaan atau pembelian ke Zentsu."
     - heading: "Di mana catatan inti disimpan?"
       paragraphs:
-        - "Catatan obat, dosis, lokasi suntikan, pengingat, persediaan, dan efek samping yang diimpor disimpan di perangkat. Dial juga punya kontrol „Sync with iCloud“ di Pengaturan. Saat menyala dan iCloud tersedia, catatan ini dapat memakai CloudKit Apple dan basis pribadi yang terikat pada Akun Apple Anda. Zentsu tidak menyimpan salinan catatan ini dan tidak dapat membaca atau memulihkannya."
-        - "Mematikan kontrol dalam aplikasi membuat catatan ini hanya di perangkat itu setelah Anda berikutnya membuka Dial. Pengaturan iCloud perangkat juga memengaruhi ketersediaan CloudKit. Ketentuan dan kebijakan privasi Apple mengatur penyimpanan dan transmisi iCloud."
+        - "Catatan obat, dosis, lokasi suntikan, pengingat, persediaan, efek samping, penilaian kondisi diri, dan jeda pengobatan, serta pengaturan aplikasi, disimpan di perangkat. Dial juga punya kontrol “Sinkronisasi iCloud” di Pengaturan, yang menyala secara default. Saat menyala dan iCloud tersedia, data ini dapat memakai CloudKit Apple dan basis data pribadi yang terikat pada Akun Apple Anda. Zentsu tidak menyimpan salinan catatan ini dan tidak dapat membaca atau memulihkannya."
+        - "Jika Anda mematikan kontrol dalam aplikasi, catatan ini hanya disimpan di perangkat itu mulai saat Anda membuka Dial lagi. Pengaturan iCloud perangkat juga memengaruhi ketersediaan CloudKit. Ketentuan dan kebijakan privasi Apple mengatur penyimpanan dan transmisi iCloud."
     - heading: "Di mana data berat disimpan?"
       paragraphs:
         - "Jurnal berat ada di penyimpanan terpisah, hanya lokal, di perangkat. Bukan bagian penyimpanan CloudKit opsional di atas dan tidak meninggalkan perangkat melalui Aplikasi. Jika Anda memakai Dial di lebih dari satu perangkat, entri berat di setiap perangkat tetap independen."
@@ -882,7 +882,7 @@ id:
         - "Jika Anda memberi izin, Dial membaca berat tubuh dari Kesehatan agar jurnal berat tetap mutakhir, dan dapat menulis ke Kesehatan berat yang Anda catat di Dial. Dial tidak membaca atau menulis kategori data Kesehatan lain. Data Kesehatan tidak pernah dikirim dari perangkat ke Penyedia layanan atau pihak lain. Tidak dipakai untuk iklan atau pemasaran, tidak dijual, tidak dibagikan ke pihak ketiga, dan tidak dipakai untuk apa pun selain pencatatan berat Aplikasi sendiri. Anda mengontrol izin ini kapan saja di pengaturan Kesehatan perangkat."
     - heading: "Apakah Dial menggantikan nasihat medis?"
       paragraphs:
-        - "Dial adalah alat buku harian. Bukan alat kesehatan dan tidak memberi nasihat medis. Tidak melakukan perhitungan dosis dan tidak membuat rekomendasi dosis. Setiap dosis dan jadwal di Dial berasal dari informasi yang Anda masukkan atau pilih untuk diimpor. Apa pun tentang pengobatan, termasuk dosis, jadwal, dan efek samping, konfirmasikan dengan pemberi resep."
+        - "Dial adalah alat buku harian. Bukan alat kesehatan dan tidak memberi nasihat medis. Dial tidak memberi rekomendasi dosis. Konverter unitnya hanya menghitung dari nilai yang Anda masukkan. Setiap dosis dan jadwal di Dial berasal dari informasi yang Anda masukkan atau pilih untuk diimpor. Apa pun tentang pengobatan, termasuk dosis, jadwal, dan efek samping, konfirmasikan dengan pemberi resep."
     - heading: "Apakah Aplikasi mengirim notifikasi?"
       paragraphs:
         - "Aplikasi dapat menjadwalkan pengingat lokal untuk dosis dan peristiwa lain yang Anda atur, tetapi hanya jika Anda menyalakan pengingat dan memberi izin notifikasi. Itu notifikasi lokal di perangkat dari data yang Anda masukkan. Tidak dikirim dari atau melalui server Penyedia layanan, dan isi notifikasi tidak meninggalkan perangkat."
@@ -894,11 +894,11 @@ id:
         - "Karena Aplikasi tidak mengirim catatan Dial ke Penyedia layanan, Penyedia layanan tidak punya catatan semacam itu untuk dibagikan ke pihak ketiga. Pembelian dan langganan Dial Pro opsional diproses Apple melalui StoreKit. Penyedia layanan tidak menerima rincian kartu pembayaran dari transaksi itu."
     - heading: "Apa hak opt-out saya dan bagaimana menghapus data?"
       paragraphs:
-        - "Anda menghentikan semua penyimpanan informasi oleh Aplikasi dengan menghapusnya. Gunakan proses uninstal standar perangkat atau toko. Menghapus entri mengeluarkannya dari penyimpanan aktif Dial. Saat kontrol iCloud dalam aplikasi menyala, penghapusan dapat tercermin di basis CloudKit pribadi yang terhubung ke Akun Apple. Anda dapat mematikan kontrol di pengaturan Dial. Izin Kesehatan untuk Dial dapat diubah kapan saja di app Kesehatan atau di Pengaturan. Berat badan yang disimpan Dial ke Kesehatan dapat dilihat dan dihapus di app Kesehatan. Saat sinkronisasi berat badan dengan Kesehatan menyala, menghapus di Dial berat badan yang Anda catat di Dial juga menghapus salinan yang disimpan Dial ke Kesehatan. Foto perkembangan dapat dihapus di Dial."
+        - "Anda menghentikan semua penyimpanan informasi oleh Aplikasi dengan menghapusnya. Gunakan proses uninstal standar perangkat atau toko. Menghapus entri mengeluarkannya dari penyimpanan aktif Dial. Saat kontrol iCloud dalam aplikasi menyala, penghapusan dapat tercermin di basis data CloudKit pribadi yang terhubung ke Akun Apple. Anda dapat mematikan kontrol di pengaturan Dial. Izin Kesehatan untuk Dial dapat diubah kapan saja di app Kesehatan atau di Pengaturan. Berat badan yang disimpan Dial ke Kesehatan dapat dilihat dan dihapus di app Kesehatan. Saat sinkronisasi berat badan dengan Kesehatan menyala, menghapus di Dial berat badan yang Anda catat di Dial juga menghapus salinan yang disimpan Dial ke Kesehatan. Foto perkembangan dapat dihapus di Dial."
     - heading: "Anak-anak"
       paragraphs:
         - "Aplikasi tidak dipakai secara sadar untuk meminta data dari anak di bawah 13 tahun atau memasarkan kepada mereka."
-      email_before: "Penyedia layanan tidak secara sadar mengumpulkan informasi yang dapat mengidentifikasi pribadi dari anak-anak. Mendorong semua anak untuk tidak mengirim informasi itu melalui Aplikasi atau Layanan. Orang tua dan wali didorong memantau penggunaan internet anak dan membantu menegakkan kebijakan ini dengan meminta mereka tidak memberikan informasi yang dapat mengidentifikasi pribadi melalui Aplikasi atau Layanan tanpa izin. Jika Anda punya alasan percaya seorang anak telah memberi informasi itu kepada Penyedia layanan melalui Aplikasi atau Layanan, tulis ke"
+      email_before: "Penyedia layanan tidak secara sadar mengumpulkan informasi yang dapat mengidentifikasi pribadi dari anak-anak. Penyedia layanan mendorong semua anak untuk tidak mengirim informasi itu melalui Aplikasi atau Layanan. Orang tua dan wali didorong memantau penggunaan internet anak dan membantu menegakkan kebijakan ini dengan meminta mereka tidak memberikan informasi yang dapat mengidentifikasi pribadi melalui Aplikasi atau Layanan tanpa izin. Jika Anda punya alasan percaya seorang anak telah memberi informasi itu kepada Penyedia layanan melalui Aplikasi atau Layanan, tulis ke "
       email_after: " agar langkah yang diperlukan dapat diambil. Anda juga harus berusia setidaknya 16 tahun untuk menyetujui pemrosesan informasi yang dapat mengidentifikasi pribadi di negara Anda (di beberapa negara orang tua atau wali dapat melakukannya atas nama Anda)."
     - heading: "Keamanan"
       paragraphs:
@@ -918,7 +918,7 @@ id:
     - heading: "Hubungi kami"
       paragraphs:
         []
-      email_before: "Jika ada pertanyaan privasi saat memakai Aplikasi, atau tentang praktik kami, hubungi Penyedia layanan di"
+      email_before: "Jika ada pertanyaan privasi saat memakai Aplikasi, atau tentang praktik kami, hubungi Penyedia layanan di "
       email_after: "."
 
 hu:
@@ -936,11 +936,11 @@ hu:
   sections:
     - heading: "Milyen információt szerez az Alkalmazás, és hogyan használják?"
       paragraphs:
-        - "Az Alkalmazás nem küldi a Dial-bejegyzéseket a Szolgáltatónak. Zentsu-regisztráció nem szükséges. A gyógyszerek, adagok, injekcióhelyek, emlékeztető-ütemezések, készlet és a kompatibilis fájlból importált mellékhatás-előzmény a készüléken tárolódik. A Szolgáltató nem gyűjti, nem kapja, és nincs módja látni ezeket."
+        - "Az Alkalmazás nem küldi a Dial-bejegyzéseket a Szolgáltatónak. Zentsu-regisztráció nem szükséges. A gyógyszerek, adagok, injekcióhelyek, emlékeztető-ütemezések, a készlet, a Dialban rögzített és a kompatibilis fájlból importált mellékhatások, a közérzeti értékelések, a kezelési szünetek és a beállítások a készüléken tárolódnak. A Szolgáltató nem gyűjti, nem kapja, és nincs módja látni ezeket."
         - "A Dial nem küld használati vagy vásárlási statisztikákat a Zentsunak."
     - heading: "Hol tárolódnak a fő bejegyzések?"
       paragraphs:
-        - "A gyógyszer, adag, injekcióhely, emlékeztető, készlet és importált mellékhatás-bejegyzések a készüléken vannak. A Dial Beállításaiban van „Sync with iCloud” vezérlő is. Ha be van kapcsolva és az iCloud elérhető, ezek a bejegyzések használhatják az Apple CloudKitet és az Apple-fiókjához kötött privát adatbázist. A Zentsu nem tárol másolatot ezekről a bejegyzésekről, nem tudja elolvasni vagy visszaállítani őket."
+        - "A gyógyszer-, adag-, injekcióhely-, emlékeztető- és készletbejegyzések, a Dialban rögzített és az importált mellékhatások, a közérzeti értékelések, a kezelési szünetek és az alkalmazás beállításai a készüléken vannak. A Dial Beállításaiban van egy „Szinkronizálás az iClouddal” kapcsoló is, amely alapértelmezés szerint be van kapcsolva. Ha be van kapcsolva és az iCloud elérhető, ezek a bejegyzések használhatják az Apple CloudKitet és az Apple-fiókjához kötött privát adatbázist. A Zentsu nem tárol másolatot ezekről a bejegyzésekről, nem tudja elolvasni vagy visszaállítani őket."
         - "Az alkalmazásbeli vezérlő kikapcsolása után a bejegyzések csak azon a készüléken maradnak, amikor legközelebb megnyitja a Dialt. A készülék iCloud-beállításai is befolyásolják, elérhető-e a CloudKit. Az iCloud tárolását és továbbítását az Apple feltételei és adatvédelmi szabályzata szabályozza."
     - heading: "Hol tárolódnak a testsúlyadatok?"
       paragraphs:
@@ -953,7 +953,7 @@ hu:
         - "Ha engedélyt ad, a Dial a testsúlyt olvassa az Egészségből, hogy a testsúlynapló naprakész legyen, és a Dialban rögzített testsúlyt visszaírhatja az Egészségbe. A Dial nem olvas és nem ír más adatkategóriát az Egészségben. Az Egészség adatai soha nem hagyják el a készüléket a Szolgáltató vagy bárki más felé. Nem használják hirdetésre vagy marketingre, nem adják el, nem osztják meg harmadik felekkel, és az Alkalmazás saját testsúlykövetésén kívül semmire sem használják. Az engedélyt bármikor a készülék Egészség beállításaiban szabályozza."
     - heading: "A Dial helyettesíti az orvosi tanácsot?"
       paragraphs:
-        - "A Dial naplóeszköz. Nem orvostechnikai eszköz, és nem ad orvosi tanácsot. Nem végez adagszámítást, és nem ad adagolási javaslatot. Minden adag és ütemezés a Dialban az Ön által megadott vagy importált adatokból jön. A kezeléssel kapcsolatos mindent, beleértve az adagokat, ütemezéseket és mellékhatásokat, a felíróval erősítse meg."
+        - "A Dial naplóeszköz. Nem orvostechnikai eszköz, és nem ad orvosi tanácsot. Nem ad adagolási javaslatot. Az egységátváltó csak a megadott számokkal végez számtani műveletet. Minden adag és ütemezés a Dialban az Ön által megadott vagy importált adatokból jön. A kezeléssel kapcsolatos mindent, beleértve az adagokat, ütemezéseket és mellékhatásokat, a felíróval erősítse meg."
     - heading: "Küld az Alkalmazás értesítéseket?"
       paragraphs:
         - "Az Alkalmazás helyi emlékeztetőket ütemezhet a beállított adagokra és más eseményekre, de csak ha bekapcsolja az emlékeztetőket és értesítési engedélyt ad. Ezek a megadott adatokból a készüléken készült helyi értesítések. Nem a Szolgáltató szerveréről mennek, és nem haladnak át rajta, az értesítés tartalma nem hagyja el a készüléket."
@@ -1007,11 +1007,11 @@ sk:
   sections:
     - heading: "Aké informácie Aplikácia získava a ako sa používajú?"
       paragraphs:
-        - "Aplikácia neodosiela vaše záznamy Dial Poskytovateľovi služby. Registrácia u Zentsu nie je nutná. Lieky, dávky, miesta vpichu, plány pripomienok, zásoby a história nežiaducich účinkov z kompatibilného súboru, ktorý sa rozhodnete importovať, sa ukladajú na zariadení. Poskytovateľ služby ich nezhromažďuje, neprijíma a nemá spôsob, ako ich vidieť."
+        - "Aplikácia neodosiela vaše záznamy Dial Poskytovateľovi služby. Registrácia u Zentsu nie je nutná. Lieky, dávky, miesta vpichu, plány pripomienok, zásoby, nežiaduce účinky, hodnotenia pohody, prerušenia liečby a nastavenia sa ukladajú na zariadení. Platí to aj pre záznamy z kompatibilného súboru, ktorý sa rozhodnete importovať. Poskytovateľ služby ich nezhromažďuje, neprijíma a nemá spôsob, ako ich vidieť."
         - "Dial neposiela spoločnosti Zentsu štatistiky používania ani nákupov."
     - heading: "Kde sa ukladajú hlavné záznamy?"
       paragraphs:
-        - "Záznamy liekov, dávok, miest vpichu, pripomienok, zásob a importovaných nežiaducich účinkov sa ukladajú na zariadení. Dial má v Nastaveniach aj ovládací prvok „Sync with iCloud“. Keď je zapnutý a iCloud je dostupný, tieto záznamy môžu používať službu CloudKit spoločnosti Apple a súkromnú databázu viazanú na váš Apple Account. Zentsu nemá kópiu týchto záznamov a nemôže ich čítať ani obnoviť."
+        - "Záznamy liekov, dávok, miest vpichu, pripomienok, zásob, nežiaducich účinkov, hodnotení pohody a prerušení liečby aj nastavenia aplikácie sa ukladajú na zariadení. Dial má v Nastaveniach aj ovládací prvok „Ukladať do iCloudu“, ktorý je predvolene zapnutý. Keď je zapnutý a iCloud je dostupný, tieto záznamy môžu používať službu CloudKit spoločnosti Apple a súkromnú databázu viazanú na váš Apple Account. Zentsu nemá kópiu týchto záznamov a nemôže ich čítať ani obnoviť."
         - "Vypnutie ovládacieho prvku v aplikácii nechá tieto záznamy len na danom zariadení po ďalšom otvorení Dial. Nastavenia iCloud na zariadení tiež ovplyvňujú, či je CloudKit dostupný. Úložisko a prenos iCloud sa riadia podmienkami a zásadami ochrany osobných údajov spoločnosti Apple."
     - heading: "Kde sa ukladajú údaje o hmotnosti?"
       paragraphs:
@@ -1024,19 +1024,19 @@ sk:
         - "Ak udelíte oprávnenie, Dial číta telesnú hmotnosť zo Zdravia, aby bol záznam hmotnosti aktuálny, a môže do Zdravia zapisovať hmotnosť, ktorú v Dial zaznamenáte. Dial nečíta ani nezapisuje žiadnu inú kategóriu dát v Zdraví. Dáta zo Zdravia sa nikdy neprenášajú zo zariadenia Poskytovateľovi služby ani nikomu ďalšiemu. Nepoužívajú sa na reklamu ani marketing, nepredávajú sa, nezdieľajú sa s tretími stranami a nepoužívajú sa na nič iné ako na vlastné sledovanie hmotnosti Aplikácie. Toto oprávnenie ovládate kedykoľvek v nastaveniach Zdravia na zariadení."
     - heading: "Nahrádza Dial lekársku radu?"
       paragraphs:
-        - "Dial je nástroj denníka. Nie je zdravotnícka pomôcka a neposkytuje lekársku radu. Nevykonáva výpočty dávok a nedáva žiadne odporúčania k dávkovaniu. Každá dávka a každý plán v Dial pochádza z údajov, ktoré ste zadali alebo sa rozhodli importovať. Čokoľvek k liečbe, vrátane dávok, plánov a nežiaducich účinkov, potvrďte s predpisujúcou osobou."
+        - "Dial je nástroj denníka. Nie je zdravotnícka pomôcka a neposkytuje lekársku radu. Prevodník jednotiek iba prepočítava hodnoty, ktoré zadáte. Dial nedáva žiadne odporúčania k dávkovaniu. Každá dávka a každý plán v Dial pochádza z údajov, ktoré ste zadali alebo sa rozhodli importovať. Čokoľvek k liečbe, vrátane dávok, plánov a nežiaducich účinkov, potvrďte s predpisujúcou osobou."
     - heading: "Posiela Aplikácia oznámenia?"
       paragraphs:
         - "Aplikácia môže naplánovať miestne pripomienky na dávky a ďalšie udalosti, ktoré nastavíte, ale len keď pripomienky zapnete a udelíte oprávnenie k oznámeniam. Sú to miestne oznámenia vytvorené na zariadení z dát, ktoré ste zadali. Neodosielajú sa zo žiadneho servera Poskytovateľa služby ani cez neho neprechádzajú a obsah oznámenia zariadenie neopúšťa."
     - heading: "Zhromažďuje Aplikácia presné informácie o polohe zariadenia v reálnom čase?"
       paragraphs:
         - "Aplikácia nezhromažďuje presné informácie o polohe vášho zariadenia."
-    - heading: "Vidí tretie strany informácie získané Aplikáciou, alebo k nim majú prístup?"
+    - heading: "Vidia tretie strany informácie získané Aplikáciou, alebo k nim majú prístup?"
       paragraphs:
         - "Pretože Aplikácia neodosiela záznamy Dial Poskytovateľovi služby, Poskytovateľ služby nemá také záznamy, ktoré by mohol zdieľať s tretími stranami. Voliteľné nákupy a predplatné Dial Pro spracúva Apple cez StoreKit. Poskytovateľ služby z týchto transakcií nedostáva údaje o platobnej karte."
     - heading: "Aké mám práva na odhlásenie a ako dáta zmažem?"
       paragraphs:
-        - "Všetko ukladanie informácií Aplikáciou zastavíte jej zmazaním. Môžete použiť štandardnú odinštaláciu zariadenia alebo obchodu. Zmazanie záznamu ho odoberie z aktívneho úložiska Dial. Keď je v aplikácii zapnuté iCloud, zmazanie sa môže prejaviť v súkromnej databáze CloudKit pripojenej k vášmu Apple Account. Ovládací prvok môžete v nastaveniach Dial vypnúť. Oprávnenia Dial pre Zdravie môžete kedykoľvek zmeniť v aplikácii Zdravie alebo v Nastaveniach. Hmotnosti, ktoré Dial uložil do Zdravia, si v aplikácii Zdravie môžete pozrieť aj zmazať. Keď je synchronizácia hmotnosti so Zdravím zapnutá a v Dial zmažete hmotnosť, ktorú ste v ňom zadali, Dial zmaže aj kópiu, ktorú uložil do Zdravia. Fotky pokroku možno zmazať v Dial."
+        - "Všetko ukladanie informácií Aplikáciou zastavíte jej zmazaním. Môžete použiť štandardnú odinštaláciu zariadenia alebo obchodu. Zmazanie záznamu ho odoberie z aktívneho úložiska Dial. Keď je v aplikácii zapnutý iCloud, zmazanie sa môže prejaviť v súkromnej databáze CloudKit pripojenej k vášmu Apple Account. Ovládací prvok môžete v nastaveniach Dial vypnúť. Oprávnenia Dial pre Zdravie môžete kedykoľvek zmeniť v aplikácii Zdravie alebo v Nastaveniach. Hmotnosti, ktoré Dial uložil do Zdravia, si v aplikácii Zdravie môžete pozrieť aj zmazať. Keď je synchronizácia hmotnosti so Zdravím zapnutá a v Dial zmažete hmotnosť, ktorú ste v ňom zadali, Dial zmaže aj kópiu, ktorú uložil do Zdravia. Fotky pokroku možno zmazať v Dial."
     - heading: "Deti"
       paragraphs:
         - "Aplikácia sa vedome nepoužíva na získavanie dát od detí mladších ako 13 rokov ani na marketing voči nim."
@@ -1072,18 +1072,18 @@ ms:
   notice_after: "ialah teks rasmi dasar ini. Halaman ini disediakan untuk kemudahan."
   overview_url: "/ms/dial/"
   overview_link: "Kembali ke gambaran Dial"
-  intro: "Dasar privasi ini terpakai kepada Dial (selepas ini „Aplikasi“), yang diterbitkan Zentsu LLC (selepas ini „Penyedia perkhidmatan“) sebagai perkhidmatan komersial. Perkhidmatan dimaksudkan untuk digunakan „SEBAGAIMANA ADANYA“."
-  short: "Ringkasnya: Dial menyimpan rekod pada peranti. Kawalan dalam aplikasi membolehkan pangkalan CloudKit peribadi yang terikat pada Akaun Apple untuk rekod teras, atau kekal hanya pada peranti. Entri berat dan foto perkembangan menggunakan storan setempat berasingan. Penyedia perkhidmatan tidak mengendalikan pelayan yang dapat membaca apa yang anda simpan dalam Dial."
+  intro: "Dasar privasi ini terpakai kepada Dial (selepas ini “Aplikasi”), yang diterbitkan Zentsu LLC (selepas ini “Penyedia perkhidmatan”) sebagai perkhidmatan komersial. Perkhidmatan dimaksudkan untuk digunakan “SEBAGAIMANA ADANYA”."
+  short: "Ringkasnya: Dial menyimpan rekod pada peranti. Kawalan dalam aplikasi membolehkan anda menggunakan pangkalan data CloudKit peribadi yang terikat pada Akaun Apple untuk rekod teras, atau menyimpan rekod itu hanya pada peranti. Entri berat dan foto perkembangan menggunakan storan setempat berasingan. Penyedia perkhidmatan tidak mengendalikan pelayan yang dapat membaca apa yang anda simpan dalam Dial."
   copyright: "© 2026 Zentsu LLC. Hak cipta terpelihara."
   sections:
     - heading: "Maklumat apa yang Aplikasi peroleh dan bagaimana digunakan?"
       paragraphs:
-        - "Aplikasi tidak menghantar rekod Dial kepada Penyedia perkhidmatan. Pendaftaran dengan Zentsu tidak diperlukan. Ubat, dos, tapak suntikan, jadual peringatan, bekalan, dan sejarah kesan sampingan daripada fail serasi yang anda pilih untuk diimport disimpan pada peranti. Penyedia perkhidmatan tidak mengumpul, tidak menerima, dan tiada cara melihatnya."
+        - "Aplikasi tidak menghantar rekod Dial kepada Penyedia perkhidmatan. Pendaftaran dengan Zentsu tidak diperlukan. Ubat, dos, tapak suntikan, jadual peringatan, bekalan, kesan sampingan (termasuk sejarah yang anda import), penilaian kesejahteraan dan jeda rawatan disimpan pada peranti. Penyedia perkhidmatan tidak mengumpul, tidak menerima, dan tiada cara melihatnya."
         - "Dial tidak menghantar statistik penggunaan atau pembelian kepada Zentsu."
     - heading: "Di manakah rekod teras disimpan?"
       paragraphs:
-        - "Rekod ubat, dos, tapak suntikan, peringatan, bekalan dan kesan sampingan yang diimport disimpan pada peranti. Dial juga mempunyai kawalan „Sync with iCloud“ dalam Tetapan. Apabila dihidupkan dan iCloud tersedia, rekod ini boleh menggunakan CloudKit Apple dan pangkalan peribadi yang terikat pada Akaun Apple anda. Zentsu tidak menyimpan salinan rekod ini dan tidak boleh membaca atau memulihkannya."
-        - "Mematikan kawalan dalam aplikasi menjadikan rekod ini hanya pada peranti itu selepas anda seterusnya membuka Dial. Tetapan iCloud peranti juga mempengaruhi sama ada CloudKit tersedia. Terma dan dasar privasi Apple mengawal storan dan penghantaran iCloud."
+        - "Rekod ubat, dos, tapak suntikan, peringatan, bekalan, kesan sampingan, penilaian kesejahteraan dan jeda rawatan, serta tetapan aplikasi, disimpan pada peranti. Dial juga mempunyai kawalan “Segerakkan dengan iCloud” dalam Tetapan, yang dihidupkan secara lalai. Apabila dihidupkan dan iCloud tersedia, data ini boleh menggunakan CloudKit Apple dan pangkalan data peribadi yang terikat pada Akaun Apple anda. Zentsu tidak menyimpan salinan rekod ini dan tidak boleh membaca atau memulihkannya."
+        - "Jika anda mematikan kawalan dalam aplikasi, rekod ini disimpan pada peranti itu sahaja mulai kali seterusnya anda membuka Dial. Tetapan iCloud peranti juga mempengaruhi sama ada CloudKit tersedia. Terma dan dasar privasi Apple mengawal storan dan penghantaran iCloud."
     - heading: "Di manakah data berat disimpan?"
       paragraphs:
         - "Rekod berat berada dalam storan berasingan, hanya setempat, pada peranti. Ia bukan sebahagian storan CloudKit pilihan di atas dan tidak meninggalkan peranti melalui Aplikasi. Jika anda menggunakan Dial pada lebih daripada satu peranti, entri berat pada setiap peranti kekal bebas."
@@ -1095,7 +1095,7 @@ ms:
         - "Jika anda memberi kebenaran, Dial membaca berat badan daripada Kesihatan supaya rekod berat kekal semasa, dan boleh menulis ke Kesihatan berat yang anda rekod dalam Dial. Dial tidak membaca atau menulis kategori data Kesihatan lain. Data Kesihatan tidak pernah dihantar dari peranti kepada Penyedia perkhidmatan atau mana-mana pihak lain. Ia tidak digunakan untuk pengiklanan atau pemasaran, tidak dijual, tidak dikongsi dengan pihak ketiga, dan tidak digunakan untuk apa-apa selain penjejakan berat Aplikasi sendiri. Anda mengawal kebenaran ini pada bila-bila masa dalam tetapan Kesihatan peranti."
     - heading: "Adakah Dial menggantikan nasihat perubatan?"
       paragraphs:
-        - "Dial ialah alat diari. Ia bukan peranti perubatan dan tidak memberi nasihat perubatan. Ia tidak melakukan pengiraan dos dan tidak membuat cadangan dos. Setiap dos dan jadual dalam Dial datang daripada maklumat yang anda masukkan atau pilih untuk diimport. Apa-apa tentang rawatan, termasuk dos, jadual dan kesan sampingan, sahkan dengan pemberi preskripsi."
+        - "Dial ialah alat diari. Ia bukan peranti perubatan dan tidak memberi nasihat perubatan. Ia tidak membuat cadangan dos. Penukar unitnya hanya mengira daripada nilai yang anda masukkan. Setiap dos dan jadual dalam Dial datang daripada maklumat yang anda masukkan atau pilih untuk diimport. Apa-apa tentang rawatan, termasuk dos, jadual dan kesan sampingan, sahkan dengan pemberi preskripsi."
     - heading: "Adakah Aplikasi menghantar pemberitahuan?"
       paragraphs:
         - "Aplikasi boleh menjadualkan peringatan setempat untuk dos dan peristiwa lain yang anda tetapkan, tetapi hanya jika anda menghidupkan peringatan dan memberi kebenaran pemberitahuan. Itu pemberitahuan setempat pada peranti daripada data yang anda masukkan. Ia tidak dihantar dari atau melalui mana-mana pelayan Penyedia perkhidmatan, dan kandungan pemberitahuan tidak meninggalkan peranti."
@@ -1107,11 +1107,11 @@ ms:
         - "Oleh kerana Aplikasi tidak menghantar rekod Dial kepada Penyedia perkhidmatan, Penyedia perkhidmatan tiada rekod sedemikian untuk dikongsi dengan pihak ketiga. Pembelian dan langganan Dial Pro pilihan diproses Apple melalui StoreKit. Penyedia perkhidmatan tidak menerima butiran kad pembayaran daripada transaksi itu."
     - heading: "Apakah hak opt-out saya dan bagaimana saya padamkan data?"
       paragraphs:
-        - "Anda menghentikan semua storan maklumat oleh Aplikasi dengan memadamkannya. Gunakan proses nyahpasang piawai peranti atau kedai. Memadam entri mengeluarkannya daripada storan aktif Dial. Apabila kawalan iCloud dalam aplikasi dihidupkan, pemadaman boleh tercermin dalam pangkalan CloudKit peribadi yang terikat pada Akaun Apple. Anda boleh mematikan kawalan dalam tetapan Dial. Kebenaran Kesihatan untuk Dial boleh diubah pada bila-bila masa dalam app Kesihatan atau dalam Seting. Berat badan yang disimpan Dial ke Kesihatan boleh dilihat dan dipadam dalam app Kesihatan. Apabila penyegerakan berat badan dengan Kesihatan dihidupkan, memadam dalam Dial berat badan yang anda rekod dalam Dial turut memadam salinan yang disimpan Dial ke Kesihatan. Foto perkembangan boleh dipadam dalam Dial."
+        - "Anda menghentikan semua storan maklumat oleh Aplikasi dengan memadamkannya. Gunakan proses nyahpasang piawai peranti atau kedai. Memadam entri mengeluarkannya daripada storan aktif Dial. Apabila kawalan iCloud dalam aplikasi dihidupkan, pemadaman boleh tercermin dalam pangkalan data CloudKit peribadi yang terikat pada Akaun Apple. Anda boleh mematikan kawalan dalam tetapan Dial. Kebenaran Kesihatan untuk Dial boleh diubah pada bila-bila masa dalam app Kesihatan atau dalam Seting. Berat badan yang disimpan Dial ke Kesihatan boleh dilihat dan dipadam dalam app Kesihatan. Apabila penyegerakan berat badan dengan Kesihatan dihidupkan, memadam dalam Dial berat badan yang anda rekod dalam Dial turut memadam salinan yang disimpan Dial ke Kesihatan. Foto perkembangan boleh dipadam dalam Dial."
     - heading: "Kanak-kanak"
       paragraphs:
         - "Aplikasi tidak digunakan secara sedar untuk meminta data daripada kanak-kanak bawah 13 tahun atau memasarkan kepada mereka."
-      email_before: "Penyedia perkhidmatan tidak secara sedar mengumpul maklumat yang boleh mengenal pasti peribadi daripada kanak-kanak. Menggalakkan semua kanak-kanak supaya tidak menghantar maklumat itu melalui Aplikasi atau Perkhidmatan. Ibu bapa dan penjaga digalakkan memantau penggunaan internet kanak-kanak dan membantu menguatkuasakan dasar ini dengan meminta mereka tidak memberikan maklumat yang boleh mengenal pasti peribadi melalui Aplikasi atau Perkhidmatan tanpa kebenaran. Jika anda ada sebab percaya seorang kanak-kanak telah memberikan maklumat itu kepada Penyedia perkhidmatan melalui Aplikasi atau Perkhidmatan, tulis kepada"
+      email_before: "Penyedia perkhidmatan tidak secara sedar mengumpul maklumat yang boleh mengenal pasti peribadi daripada kanak-kanak. Penyedia perkhidmatan menggalakkan semua kanak-kanak supaya tidak menghantar maklumat itu melalui Aplikasi atau Perkhidmatan. Ibu bapa dan penjaga digalakkan memantau penggunaan internet kanak-kanak dan membantu menguatkuasakan dasar ini dengan meminta mereka tidak memberikan maklumat yang boleh mengenal pasti peribadi melalui Aplikasi atau Perkhidmatan tanpa kebenaran. Jika anda ada sebab percaya seorang kanak-kanak telah memberikan maklumat itu kepada Penyedia perkhidmatan melalui Aplikasi atau Perkhidmatan, tulis kepada "
       email_after: " supaya langkah yang perlu dapat diambil. Anda juga mesti berumur sekurang-kurangnya 16 tahun untuk bersetuju dengan pemprosesan maklumat yang boleh mengenal pasti peribadi di negara anda (di sesetengah negara ibu bapa atau penjaga boleh berbuat demikian bagi pihak anda)."
     - heading: "Keselamatan"
       paragraphs:
@@ -1131,7 +1131,7 @@ ms:
     - heading: "Hubungi kami"
       paragraphs:
         []
-      email_before: "Jika anda ada soalan privasi semasa menggunakan Aplikasi, atau tentang amalan kami, hubungi Penyedia perkhidmatan di"
+      email_before: "Jika anda ada soalan privasi semasa menggunakan Aplikasi, atau tentang amalan kami, hubungi Penyedia perkhidmatan di "
       email_after: "."
 
 ro:
@@ -1149,11 +1149,11 @@ ro:
   sections:
     - heading: "Ce informații obține Aplicația și cum sunt folosite?"
       paragraphs:
-        - "Aplicația nu trimite înregistrările Dial Furnizorului de servicii. Nu este necesară înregistrarea la Zentsu. Medicamentele, dozele, locurile de injecție, programele de reamintire, stocul și istoricul efectelor secundare dintr-un fișier compatibil pe care alegeți să-l importați se stochează pe dispozitiv. Furnizorul de servicii nu le colectează, nu le primește și nu are cum să le vadă."
+        - "Aplicația nu trimite înregistrările Dial Furnizorului de servicii. Nu este necesară înregistrarea la Zentsu. Medicamentele, dozele, locurile de injecție, programele de reamintire, stocul, efectele secundare înregistrate în Dial sau importate dintr-un fișier compatibil, evaluările stării de bine și pauzele de tratament se stochează pe dispozitiv. Furnizorul de servicii nu le colectează, nu le primește și nu are cum să le vadă."
         - "Dial nu trimite către Zentsu statistici despre utilizarea aplicației sau despre achiziții."
     - heading: "Unde se stochează înregistrările de bază?"
       paragraphs:
-        - "Înregistrările de medicament, doză, loc de injecție, reamintire, stoc și efecte secundare importate se stochează pe dispozitiv. Dial are și un control „Sync with iCloud” în Configurări. Când este pornit și iCloud este disponibil, aceste înregistrări pot folosi CloudKit de la Apple și baza privată legată de contul Apple. Zentsu nu păstrează o copie a acestor înregistrări și nu le poate citi sau recupera."
+        - "Înregistrările de medicament, doză, loc de injecție, reamintire, stoc, efecte secundare, stare de bine și pauze de tratament, precum și setările aplicației, se stochează pe dispozitiv. Dial are și un control „Sincronizare iCloud” în Configurări, pornit implicit. Când este pornit și iCloud este disponibil, aceste date folosesc CloudKit de la Apple și baza privată legată de contul Apple. Zentsu nu păstrează o copie a acestor înregistrări și nu le poate citi sau recupera."
         - "Dezactivarea controlului din aplicație lasă aceste înregistrări doar pe acel dispozitiv după următoarea deschidere a Dial. Setările iCloud ale dispozitivului influențează și ele dacă CloudKit este disponibil. Stocarea și transmisia iCloud sunt guvernate de termenii și politica de confidențialitate Apple."
     - heading: "Unde se stochează datele de greutate?"
       paragraphs:
@@ -1166,7 +1166,7 @@ ro:
         - "Dacă acordați permisiunea, Dial citește greutatea corporală din Sănătate ca jurnalul de greutate să rămână actual și poate scrie în Sănătate greutatea pe care o înregistrați în Dial. Dial nu citește și nu scrie alte categorii de date din Sănătate. Datele din Sănătate nu părăsesc niciodată dispozitivul către Furnizorul de servicii sau altcineva. Nu sunt folosite pentru publicitate sau marketing, nu se vând, nu se partajează cu terți și nu se folosesc pentru altceva decât urmărirea greutății în Aplicație. Controlați această permisiune oricând în setările Sănătate ale dispozitivului."
     - heading: "Înlocuiește Dial sfatul medical?"
       paragraphs:
-        - "Dial este un instrument de jurnal. Nu este un dispozitiv medical și nu oferă sfat medical. Nu face calcule de doză și nu dă recomandări de dozare. Fiecare doză și fiecare program din Dial vin din informațiile pe care le-ați introdus sau ați ales să le importați. Confirmați orice aspect al tratamentului, inclusiv dozele, programele și efectele secundare, cu medicul care prescrie."
+        - "Dial este un instrument de jurnal. Nu este un dispozitiv medical și nu oferă sfat medical. Nu dă recomandări de dozare. Convertorul de unități face doar calcule aritmetice cu valorile pe care le introduceți. Fiecare doză și fiecare program din Dial vin din informațiile pe care le-ați introdus sau ați ales să le importați. Confirmați orice aspect al tratamentului, inclusiv dozele, programele și efectele secundare, cu medicul care prescrie."
     - heading: "Trimite Aplicația notificări?"
       paragraphs:
         - "Aplicația poate programa reamintiri locale pentru doze și alte evenimente pe care le configurați, dar numai dacă porniți reamintirile și acordați permisiunea de notificări. Sunt notificări locale pe dispozitiv din datele introduse. Nu sunt trimise de pe serverul Furnizorului de servicii și nu trec prin el, iar conținutul notificării nu părăsește dispozitivul."
@@ -1220,11 +1220,11 @@ tr:
   sections:
     - heading: "Uygulama hangi bilgileri alır ve nasıl kullanılır?"
       paragraphs:
-        - "Uygulama Dial kayıtlarını Hizmet sağlayıcıya göndermez. Zentsu kaydı gerekmez. İlaçlar, dozlar, enjeksiyon yerleri, anımsatıcı programları, stok ve içe aktarmayı seçtiğiniz uyumlu dosyadaki yan etki geçmişi aygıtta saklanır. Hizmet sağlayıcı bunları toplamaz, almaz ve görme yolu yoktur."
+        - "Uygulama Dial kayıtlarını Hizmet sağlayıcıya göndermez. Zentsu kaydı gerekmez. İlaçlar, dozlar, enjeksiyon yerleri, anımsatıcı programları, stok, kaydettiğiniz veya içe aktardığınız yan etkiler, iyi oluş değerlendirmeleri, tedavi araları ve uygulama ayarları aygıtta saklanır. Hizmet sağlayıcı bunları toplamaz, almaz ve görme yolu yoktur."
         - "Dial, Zentsu’ya kullanım veya satın alma istatistikleri göndermez."
     - heading: "Temel kayıtlar nerede saklanır?"
       paragraphs:
-        - "İlaç, doz, enjeksiyon yeri, anımsatıcı, stok ve içe aktarılan yan etki kayıtları aygıtta saklanır. Dial Ayarlarında ayrıca „Sync with iCloud“ denetimi vardır. Açıkken ve iCloud kullanılabilirken bu kayıtlar Apple CloudKit ve Apple hesabınıza bağlı özel veritabanını kullanabilir. Zentsu bu kayıtların kopyasını tutmaz, kayıtları okuyamaz veya geri yükleyemez."
+        - "İlaç, doz, enjeksiyon yeri, anımsatıcı ve stok kayıtları, kaydettiğiniz veya içe aktardığınız yan etkiler, iyi oluş değerlendirmeleri, tedavi araları ve uygulama ayarları aygıtta saklanır. Dial Ayarlarında ayrıca “iCloud ile eşitle” denetimi vardır ve bu denetim varsayılan olarak açıktır. Açıkken ve iCloud kullanılabilirken bu kayıtlar Apple CloudKit ve Apple hesabınıza bağlı özel veritabanını kullanabilir. Zentsu bu kayıtların kopyasını tutmaz, kayıtları okuyamaz veya geri yükleyemez."
         - "Uygulama içi denetimi kapatmak, Dial'i bir sonraki açışınızda bu kayıtları yalnızca o aygıtta tutar. Aygıtın iCloud ayarları da CloudKit'in kullanılabilirliğini etkiler. iCloud depolama ve iletimi Apple'ın koşulları ve gizlilik politikasına tabidir."
     - heading: "Kilo verileri nerede saklanır?"
       paragraphs:
@@ -1237,7 +1237,7 @@ tr:
         - "İzin verirseniz Dial, kilo günlüğünü güncel tutmak için Sağlık'tan vücut ağırlığını okur ve Dial'de kaydettiğiniz kiloyu Sağlık'a yazabilir. Dial Sağlık'taki başka veri kategorilerini okumaz veya yazmaz. Sağlık verileri aygıttan Hizmet sağlayıcıya veya başka bir tarafa asla iletilmez. Reklam veya pazarlama için kullanılmaz, satılmaz, üçüncü taraflarla paylaşılmaz ve Uygulamanın kendi kilo takibinden başka bir şey için kullanılmaz. Bu izni aygıtın Sağlık ayarlarında istediğiniz zaman kontrol edersiniz."
     - heading: "Dial tıbbi tavsiyenin yerini alır mı?"
       paragraphs:
-        - "Dial bir günlük aracıdır. Tıbbi cihaz değildir ve tıbbi tavsiye vermez. Doz hesaplaması yapmaz ve doz önerisi vermez. Dial'deki her doz ve program, girdiğiniz veya içe aktarmayı seçtiğiniz bilgilerden gelir. Dozlar, programlar ve yan etkiler dahil tedavinizle ilgili her şeyi hekiminizle doğrulayın."
+        - "Dial bir günlük aracıdır. Tıbbi cihaz değildir ve tıbbi tavsiye vermez. Doz önerisi vermez. Birim dönüştürücü yalnızca girdiğiniz değerlerle aritmetik yapar. Dial'deki her doz ve program, girdiğiniz veya içe aktarmayı seçtiğiniz bilgilerden gelir. Dozlar, programlar ve yan etkiler dahil tedavinizle ilgili her şeyi hekiminizle doğrulayın."
     - heading: "Uygulama bildirim gönderir mi?"
       paragraphs:
         - "Uygulama, ayarladığınız dozlar ve diğer olaylar için yerel anımsatıcılar zamanlayabilir, ancak yalnızca anımsatıcıları açar ve bildirim izni verirseniz. Bunlar girdiğiniz verilerden aygıtta oluşturulan yerel bildirimlerdir. Hizmet sağlayıcının herhangi bir sunucusundan gönderilmez veya oradan geçmez ve bildirim içeriği aygıttan çıkmaz."
@@ -1291,24 +1291,24 @@ th:
   sections:
     - heading: "แอปพลิเคชันได้ข้อมูลใด และใช้อย่างไร?"
       paragraphs:
-        - "แอปพลิเคชันไม่ส่งบันทึก Dial ไปยังผู้ให้บริการ ไม่ต้องลงทะเบียนกับ Zentsu ยา ขนาดยา จุดฉีด ตารางการเตือน สต็อก และประวัติผลข้างเคียงจากไฟล์ที่เข้ากันได้ซึ่งคุณเลือกนำเข้า ถูกเก็บบนอุปกรณ์ ผู้ให้บริการไม่เก็บ ไม่รับ และไม่มีทางเห็นข้อมูลนั้น"
+        - "แอปพลิเคชันไม่ส่งบันทึก Dial ไปยังผู้ให้บริการ ไม่ต้องลงทะเบียนกับ Zentsu ยา ขนาดยา จุดฉีด ตารางการเตือน สต็อก ผลข้างเคียงที่คุณบันทึกหรือนำเข้า คะแนนความเป็นอยู่ การหยุดยาชั่วคราว และการตั้งค่าแอป ถูกเก็บบนอุปกรณ์ ผู้ให้บริการไม่เก็บ ไม่รับ และไม่มีทางเห็นข้อมูลนั้น"
         - "Dial ไม่ส่งสถิติการใช้งานหรือการซื้อให้ Zentsu"
     - heading: "บันทึกหลักเก็บไว้ที่ไหน?"
       paragraphs:
-        - "บันทึกยา ขนาดยา จุดฉีด การเตือน สต็อก และผลข้างเคียงที่นำเข้า ถูกเก็บบนอุปกรณ์ Dial มีตัวควบคุม «Sync with iCloud» ในการตั้งค่าด้วย เมื่อเปิดอยู่และ iCloud พร้อมใช้ บันทึกเหล่านี้ใช้ CloudKit ของ Apple และฐานส่วนตัวที่ผูกกับบัญชี Apple ของคุณได้ Zentsu ไม่เก็บสำเนาบันทึกเหล่านี้และไม่สามารถอ่านหรือกู้คืนได้"
+        - "บันทึกยา ขนาดยา จุดฉีด การเตือน สต็อก ผลข้างเคียงที่คุณบันทึกหรือนำเข้า คะแนนความเป็นอยู่ การหยุดยาชั่วคราว และการตั้งค่าแอป ถูกเก็บบนอุปกรณ์ Dial มีตัวควบคุม «ซิงค์กับ iCloud» ในการตั้งค่าด้วย ซึ่งเปิดไว้เป็นค่าเริ่มต้น เมื่อเปิดอยู่และ iCloud พร้อมใช้ บันทึกเหล่านี้ใช้ CloudKit ของ Apple และฐานส่วนตัวที่ผูกกับบัญชี Apple ของคุณได้ Zentsu ไม่เก็บสำเนาบันทึกเหล่านี้และไม่สามารถอ่านหรือกู้คืนได้"
         - "การปิดตัวควบคุมในแอปทำให้บันทึกเหล่านี้อยู่บนอุปกรณ์นั้นเท่านั้นเมื่อคุณเปิด Dial ครั้งถัดไป การตั้งค่า iCloud ของอุปกรณ์ก็มีผลว่า CloudKit พร้อมใช้หรือไม่ การเก็บและส่งผ่าน iCloud อยู่ภายใต้ข้อกำหนดและนโยบายความเป็นส่วนตัวของ Apple"
     - heading: "ข้อมูลน้ำหนักเก็บไว้ที่ไหน?"
       paragraphs:
-        - "บันทึกน้ำหนักอยู่ในที่เก็บแยก เฉพาะในเครื่อง บนอุปกรณ์ ไม่ใช่ส่วนของการเก็บ CloudKit ที่เลือกได้ด้านบน และไม่ได้ออกจากอุปกรณ์ผ่านแอปพลิเคชัน หากใช้ Dial บนหลายอุปกรณ์ รายการน้ำหนักบนแต่ละเครื่องเป็นอิสระต่อกัน"
+        - "บันทึกน้ำหนักอยู่ในที่เก็บแยก เฉพาะในเครื่อง บนอุปกรณ์ ไม่ใช่ส่วนของการเก็บ CloudKit ที่เลือกได้ด้านบน และไม่ได้ออกจากอุปกรณ์ผ่านแอปพลิเคชัน เว้นแต่คุณเลือกส่งออกและแชร์ไฟล์เอง หากใช้ Dial บนหลายอุปกรณ์ รายการน้ำหนักบนแต่ละเครื่องเป็นอิสระต่อกัน"
     - heading: "รูปความคืบหน้าเก็บไว้ที่ไหน?"
       paragraphs:
         - "รูปความคืบหน้าและวันที่เก็บในโฟลเดอร์เอกสารของแอปพลิเคชันบนอุปกรณ์ ไม่ใช่ส่วนของบันทึก CloudKit ของ Dial หากใช้สแกนป้ายสต็อก Dial ประมวลผลภาพป้ายที่เลือกหรือถ่ายเพื่อกรอกช่อง และไม่เก็บภาพนั้นเป็นบันทึกสต็อก"
-    - heading: "แอปพลิเคชันใช้สุขภาพอย่างไร?"
+    - heading: "แอปพลิเคชันทำงานร่วมกับแอปสุขภาพอย่างไร?"
       paragraphs:
         - "หากคุณให้สิทธิ์ Dial อ่านน้ำหนักตัวจากสุขภาพเพื่อให้บันทึกน้ำหนักทันสมัย และเขียนน้ำหนักที่คุณบันทึกใน Dial กลับไปยังสุขภาพได้ Dial ไม่อ่านหรือเขียนหมวดข้อมูลอื่นในสุขภาพ ข้อมูลสุขภาพไม่ออกจากอุปกรณ์ไปยังผู้ให้บริการหรือฝ่ายอื่น ไม่ใช้โฆษณาหรือการตลาด ไม่ขาย ไม่แชร์กับบุคคลที่สาม และไม่ใช้เพื่ออย่างอื่นนอกจากการติดตามน้ำหนักของแอปพลิเคชันเอง คุณควบคุมสิทธิ์นี้ได้ทุกเมื่อที่ตั้งค่า &gt; สุขภาพ"
     - heading: "Dial แทนคำแนะนำทางการแพทย์หรือไม่?"
       paragraphs:
-        - "Dial เป็นเครื่องมือบันทึกประจำวัน ไม่ใช่อุปกรณ์การแพทย์ และไม่ให้คำแนะนำทางการแพทย์ ไม่คำนวณขนาดยา และไม่แนะนำขนาดยา ทุกขนาดยาและตารางใน Dial มาจากข้อมูลที่คุณกรอกหรือเลือกนำเข้า เรื่องการรักษา รวมถึงขนาดยา ตาราง และผลข้างเคียง ให้ยืนยันกับผู้สั่งยา"
+        - "Dial เป็นเครื่องมือบันทึกประจำวัน ไม่ใช่อุปกรณ์การแพทย์ และไม่ให้คำแนะนำทางการแพทย์ ตัวแปลงหน่วยคำนวณจากตัวเลขที่คุณกรอกเท่านั้น และ Dial ไม่แนะนำขนาดยา ทุกขนาดยาและตารางใน Dial มาจากข้อมูลที่คุณกรอกหรือเลือกนำเข้า เรื่องการรักษา รวมถึงขนาดยา ตาราง และผลข้างเคียง ให้ยืนยันกับผู้สั่งยา"
     - heading: "แอปพลิเคชันส่งการแจ้งเตือนหรือไม่?"
       paragraphs:
         - "แอปพลิเคชันสามารถตั้งการเตือนในเครื่องสำหรับขนาดยาและเหตุการณ์อื่นที่คุณตั้ง แต่เฉพาะเมื่อเปิดการเตือนและให้สิทธิ์การแจ้งเตือน เป็นการแจ้งเตือนในเครื่องจากข้อมูลที่คุณกรอก ไม่ส่งจากหรือผ่านเซิร์ฟเวอร์ของผู้ให้บริการ และเนื้อหาการแจ้งเตือนไม่ออกจากอุปกรณ์"
@@ -1362,11 +1362,11 @@ uk:
   sections:
     - heading: "Яку інформацію отримує Застосунок і як її використовують?"
       paragraphs:
-        - "Застосунок не надсилає записи Dial Постачальнику послуги. Реєстрація в Zentsu не потрібна. Ліки, дози, місця ін’єкцій, розклади нагадувань, запаси та історія побічних ефектів із сумісного файлу, який ви вирішите імпортувати, зберігаються на пристрої. Постачальник послуги їх не збирає, не отримує і не має способу їх побачити."
+        - "Застосунок не надсилає записи Dial Постачальнику послуги. Реєстрація в Zentsu не потрібна. Ліки, дози, місця ін’єкцій, розклади нагадувань, запаси, оцінки самопочуття та побічні ефекти, які ви записуєте або імпортуєте із сумісного файлу, зберігаються на пристрої. Постачальник послуги їх не збирає, не отримує і не має способу їх побачити."
         - "Dial не надсилає компанії Zentsu статистику використання програми або покупок."
     - heading: "Де зберігаються основні записи?"
       paragraphs:
-        - "Записи ліків, доз, місць ін’єкцій, нагадувань, запасів та імпортованих побічних ефектів зберігаються на пристрої. У налаштуваннях Dial також є елемент «Sync with iCloud». Коли він увімкнений і iCloud доступний, ці записи можуть використовувати CloudKit Apple і приватну базу, прив’язану до вашого облікового запису Apple. Zentsu не має копії цих записів і не може їх прочитати або відновити."
+        - "Записи ліків, доз, місць ін’єкцій, нагадувань, запасів, побічних ефектів, самопочуття й пауз у лікуванні, а також параметри застосунку зберігаються на пристрої. У Параметрах Dial також є елемент «Зберігати в iCloud», увімкнений за замовчуванням. Коли він увімкнений і iCloud доступний, ці дані можуть використовувати CloudKit Apple і приватну базу, прив’язану до вашого облікового запису Apple. Zentsu не має копії цих записів і не може їх прочитати або відновити."
         - "Вимкнення елемента в застосунку залишає ці записи лише на тому пристрої після наступного відкриття Dial. Налаштування iCloud на пристрої також впливають на доступність CloudKit. Зберігання та передавання iCloud регулюються умовами та політикою конфіденційності Apple."
     - heading: "Де зберігаються дані про вагу?"
       paragraphs:
@@ -1379,7 +1379,7 @@ uk:
         - "Якщо ви надасте дозвіл, Dial читає масу тіла зі Здоров’я, щоб журнал ваги лишався актуальним, і може записувати у Здоров’я вагу, яку ви фіксуєте в Dial. Dial не читає і не записує інші категорії даних у Здоров’ї. Дані Здоров’я ніколи не надходять з пристрою до Постачальника послуги чи будь-кого іншого. Їх не використовують для реклами чи маркетингу, не продають, не передають третім сторонам і не використовують ні для чого, крім власного обліку ваги Застосунку. Цим дозволом ви керуєте будь-коли в налаштуваннях Здоров’я на пристрої."
     - heading: "Чи замінює Dial медичну пораду?"
       paragraphs:
-        - "Dial є інструментом щоденника. Це не медичний виріб і він не надає медичних порад. Він не виконує розрахунків дози і не дає рекомендацій щодо дозування. Кожна доза і кожен розклад у Dial походять з інформації, яку ви ввели або вирішили імпортувати. Усе щодо лікування, включно з дозами, розкладами та побічними ефектами, підтверджуйте з особою, яка призначає."
+        - "Dial є інструментом щоденника. Це не медичний виріб і він не надає медичних порад. Він не дає рекомендацій щодо дозування, а конвертер одиниць лише арифметично перераховує введені вами значення. Кожна доза і кожен розклад у Dial походять з інформації, яку ви ввели або вирішили імпортувати. Усе щодо лікування, включно з дозами, розкладами та побічними ефектами, уточнюйте у свого лікаря."
     - heading: "Чи надсилає Застосунок сповіщення?"
       paragraphs:
         - "Застосунок може планувати локальні нагадування для доз та інших подій, які ви налаштуєте, але лише якщо ви ввімкнете нагадування і надасте дозвіл на сповіщення. Це локальні сповіщення на пристрої з даних, які ви ввели. Їх не надсилають із сервера Постачальника послуги і вони не проходять через нього, а вміст сповіщення не залишає пристрій."
@@ -1434,11 +1434,11 @@ sv:
   sections:
     - heading: "Vilka uppgifter samlar Applikationen in och hur används de?"
       paragraphs:
-        - "Applikationen skickar inte dina Dial-poster till Tjänsteleverantören. Registrering hos Zentsu krävs inte. Läkemedel, doser, injektionsställen, påminnelsescheman, lagerposter och biverkningshistorik från en kompatibel fil du väljer att importera lagras på enheten. Tjänsteleverantören samlar inte in, tar inte emot och har inget sätt att se de här posterna."
+        - "Applikationen skickar inte dina Dial-poster till Tjänsteleverantören. Registrering hos Zentsu krävs inte. Läkemedel, doser, injektionsställen, påminnelsescheman, lagerposter, biverkningar, skattningar av välbefinnande, behandlingspauser och appens inställningar lagras på enheten. Det gäller även poster som du väljer att importera från en kompatibel fil. Tjänsteleverantören samlar inte in, tar inte emot och har inget sätt att se de här posterna."
         - "Dial skickar ingen statistik om användning eller köp till Zentsu."
     - heading: "Var lagras mina kärnposter?"
       paragraphs:
-        - "Dina poster om läkemedel, dos, injektionsställe, påminnelse, lager och importerade biverkningar lagras på enheten. Dial har också ett \"Sync with iCloud\"-reglage i Inställningar. När det är påslaget och iCloud är tillgängligt kan de här posterna använda Apples CloudKit och den privata databasen kopplad till ditt Apple-konto. Zentsu har ingen kopia av dessa poster och kan varken läsa eller återställa dem."
+        - "Dina poster om läkemedel, doser, injektionsställen, påminnelser, lager, biverkningar, välbefinnande och behandlingspauser lagras på enheten, liksom appinställningar som viktenhet, längd och målvikt. Dial har också ett reglage, ”Synka med iCloud”, i Inställningar. Det är påslaget från början. När det är påslaget och iCloud är tillgängligt kan de här uppgifterna använda Apples CloudKit och den privata databasen kopplad till ditt Apple-konto. Zentsu har ingen kopia av dessa poster och kan varken läsa eller återställa dem."
         - "Om du slår av reglaget i appen stannar de här posterna bara på den enheten nästa gång du öppnar Dial. Enhetens iCloud-inställningar påverkar också om CloudKit är tillgängligt. Apples villkor och integritetspolicy gäller för iCloud-lagring och överföring."
     - heading: "Var lagras mina viktuppgifter?"
       paragraphs:
@@ -1451,7 +1451,7 @@ sv:
         - "Om du ger tillstånd läser Dial din kroppsvikt från Hälsa för att hålla viktjournalen uppdaterad, och kan skriva viktposter du registrerar i Dial tillbaka till Hälsa. Dial läser eller skriver inga andra datakategorier i Hälsa. Data från Hälsa skickas aldrig från enheten till Tjänsteleverantören eller någon annan. De används aldrig för reklam eller marknadsföring, säljs aldrig, delas aldrig med tredje part och används aldrig till något annat än Applikationens egen viktregistrering. Du styr tillståndet när som helst i enhetens inställningar för Hälsa."
     - heading: "Ersätter Dial medicinsk rådgivning?"
       paragraphs:
-        - "Dial är ett journalverktyg. Det är inte en medicinteknisk produkt och ger inte medicinsk rådgivning. Det gör inga dosberäkningar och ger inga dosrekommendationer. Varje dos och varje schema i Dial kommer från uppgifter du har angett eller valt att importera. Bekräfta allt om din behandling, inklusive doser, scheman och biverkningar, med förskrivaren."
+        - "Dial är ett journalverktyg. Det är inte en medicinteknisk produkt och ger inte medicinsk rådgivning. Enhetsomvandlaren räknar bara om de värden du anger, och Dial ger inga dosrekommendationer. Varje dos och varje schema i Dial kommer från uppgifter du har angett eller valt att importera. Bekräfta allt om din behandling, inklusive doser, scheman och biverkningar, med förskrivaren."
     - heading: "Skickar Applikationen notiser?"
       paragraphs:
         - "Applikationen kan schemalägga lokala påminnelser om doser och andra händelser du ställer in, men bara om du slår på påminnelser och ger tillstånd till notiser. Det är lokala notiser på enheten från de data du har angett. De skickas inte från och går inte via någon server hos Tjänsteleverantören, och inget notisinnehåll lämnar enheten."
@@ -1499,21 +1499,21 @@ fi:
   notice_after: "on tämän käytännön virallinen teksti. Tämä sivu on tarjolla avuksi."
   overview_url: "/fi/dial/"
   overview_link: "Takaisin Dial-yleiskatsaukseen"
-  intro: "Tämä tietosuojakäytäntö koskee Dalia (jäljempänä „Sovellus”), jonka Zentsu LLC (jäljempänä „Palveluntarjoaja”) julkaisee kaupallisena palveluna. Palvelu on tarkoitettu käytettäväksi „SELLAISENAAN”."
+  intro: "Tämä tietosuojakäytäntö koskee Dialia (jäljempänä ”Sovellus”), jonka Zentsu LLC (jäljempänä ”Palveluntarjoaja”) julkaisee kaupallisena palveluna. Palvelu on tarkoitettu käytettäväksi ”SELLAISENAAN”."
   short: "Lyhyesti: Dial tallentaa merkinnät laitteelle. Sovelluksen asetus antaa käyttää Apple-tiliisi sidottua yksityistä CloudKit-tietokantaa ydintiedoille tai pitää ne vain laitteella. Painomerkinnät ja edistymiskuvat käyttävät erillistä paikallista tallennusta. Palveluntarjoaja ei ylläpidä palvelinta, joka voisi lukea sen, mitä tallennat Dialiin."
   copyright: "© 2026 Zentsu LLC. Kaikki oikeudet pidätetään."
   sections:
     - heading: "Mitä tietoja Sovellus saa ja miten niitä käytetään?"
       paragraphs:
-        - "Sovellus ei lähetä Dial-merkintöjäsi Palveluntarjoajalle. Rekisteröitymistä Zentsuun ei tarvita. Lääkkeet, annokset, pistoskohdat, muistutusaikataulut, varasto ja haittavaikutushistoria yhteensopivasta tiedostosta, jonka päätät tuoda, tallennetaan laitteelle. Palveluntarjoaja ei kerää, vastaanota eikä voi nähdä näitä merkintöjä."
+        - "Sovellus ei lähetä Dial-merkintöjäsi Palveluntarjoajalle. Rekisteröitymistä Zentsuun ei tarvita. Lääkkeet, annokset, pistoskohdat, muistutusaikataulut, varasto, haittavaikutukset, vointimerkinnät, hoitotauot ja sovelluksen asetukset sekä yhteensopivasta tiedostosta tuomasi merkinnät tallennetaan laitteelle. Palveluntarjoaja ei kerää, vastaanota eikä voi nähdä näitä merkintöjä."
         - "Dial ei lähetä käyttö- tai ostotilastoja Zentsulle."
     - heading: "Mihin ydintiedot tallennetaan?"
       paragraphs:
-        - "Lääke-, annos-, pistoskohta-, muistutus-, varasto- ja tuodut haittavaikutusmerkinnät tallennetaan laitteelle. Dialissa on Asetuksissa myös „Sync with iCloud” -ohjain. Kun se on päällä ja iCloud on käytettävissä, nämä merkinnät voivat käyttää Applen CloudKitia ja Apple-tiliisi sidottua yksityistä tietokantaa. Zentsulla ei ole näistä merkinnöistä kopiota, eikä se voi lukea tai palauttaa niitä."
+        - "Lääke-, annos-, pistoskohta-, muistutus-, varasto-, haittavaikutus- ja vointimerkinnät sekä hoitotauot ja sovelluksen asetukset tallennetaan laitteelle. Dialissa on Asetuksissa myös ”iCloud-synkronointi”-ohjain, joka on oletuksena päällä. Kun se on päällä ja iCloud on käytettävissä, nämä tiedot voivat käyttää Applen CloudKitia ja Apple-tiliisi sidottua yksityistä tietokantaa. Zentsulla ei ole näistä merkinnöistä kopiota, eikä se voi lukea tai palauttaa niitä."
         - "Sovelluksen ohjaimen katkaiseminen jättää nämä merkinnät vain kyseiselle laitteelle, kun seuraavan kerran avaat Dialin. Laitteen iCloud-asetukset vaikuttavat myös siihen, onko CloudKit käytettävissä. iCloud-tallennusta ja -siirtoa koskevat Applen ehdot ja tietosuojakäytäntö."
     - heading: "Mihin painotiedot tallennetaan?"
       paragraphs:
-        - "Painokirjaus on erillisessä, vain paikallisessa tallennuksessa laitteella. Se ei kuulu yllä kuvattuun valinnaiseen CloudKit-tallennukseen eikä poistu laitteelta Sovelluksen kautta. Jos käytät Dalia usealla laitteella, painomerkinnät pysyvät kussakin laitteessa erillisinä."
+        - "Painokirjaus on erillisessä, vain paikallisessa tallennuksessa laitteella. Se ei kuulu yllä kuvattuun valinnaiseen CloudKit-tallennukseen eikä poistu laitteelta Sovelluksen kautta. Jos käytät Dialia usealla laitteella, painomerkinnät pysyvät kussakin laitteessa erillisinä."
     - heading: "Mihin edistymiskuvat tallennetaan?"
       paragraphs:
         - "Edistymiskuvat ja niiden päivämäärät tallennetaan Sovelluksen asiakirjahakemistoon laitteella. Ne eivät kuulu Dialin CloudKit-merkintöihin. Jos käytät varastoetiketin skanneria, Dial käsittelee valitun tai otetun etikettikuvan kenttien täyttämiseksi eikä tallenna kuvaa varastomerkinnäksi."
@@ -1522,7 +1522,7 @@ fi:
         - "Jos annat luvan, Dial lukee kehonpainon Terveydestä pitääkseen painokirjauksen ajan tasalla ja voi kirjoittaa Dialiin kirjaamasi painon takaisin Terveyteen. Dial ei lue eikä kirjoita muita Terveys-tietoluokkia. Terveys-tiedot eivät koskaan poistu laitteelta Palveluntarjoajalle tai muille. Niitä ei käytetä mainontaan eikä markkinointiin, niitä ei myydä, niitä ei jaeta kolmansille osapuolille eikä niitä käytetä muuhun kuin Sovelluksen omaan painon seurantaan. Hallitset tätä lupaa milloin tahansa laitteen Terveys-asetuksissa."
     - heading: "Korvaako Dial lääketieteellisen neuvonnan?"
       paragraphs:
-        - "Dial on kirjausväline. Se ei ole lääkinnällinen laite eikä anna lääketieteellistä neuvontaa. Se ei tee annoslaskentaa eikä anna annossuosituksia. Jokainen annos ja aikataulu Dialissa tulee tiedoista, jotka olet syöttänyt tai päättänyt tuoda. Vahvista kaikki hoitoon liittyvä, mukaan lukien annokset, aikataulut ja haittavaikutukset, määrääjän kanssa."
+        - "Dial on kirjausväline. Se ei ole lääkinnällinen laite eikä anna lääketieteellistä neuvontaa. Se ei anna annossuosituksia. Yksikkömuunnin tekee vain laskutoimituksia syöttämilläsi arvoilla. Jokainen annos ja aikataulu Dialissa tulee tiedoista, jotka olet syöttänyt tai päättänyt tuoda. Vahvista kaikki hoitoon liittyvä, mukaan lukien annokset, aikataulut ja haittavaikutukset, määrääjän kanssa."
     - heading: "Lähettääkö Sovellus ilmoituksia?"
       paragraphs:
         - "Sovellus voi ajoittaa paikallisia muistutuksia annoksista ja muista tapahtumista, jotka asetat, mutta vain jos otat muistutukset käyttöön ja annat ilmoitusluvan. Ne ovat paikallisia ilmoituksia laitteella syöttämistäsi tiedoista. Niitä ei lähetetä Palveluntarjoajan palvelimelta eikä niiden kautta, eikä ilmoituksen sisältö poistu laitteelta."
@@ -1574,11 +1574,11 @@ ca:
   sections:
     - heading: "Quina informació obté l'Aplicació i com s'usa?"
       paragraphs:
-        - "L'Aplicació no envia els seus registres de Dial al Proveïdor del servei. No cal registrar-se a Zentsu. Medicaments, dosis, llocs d'injecció, horaris de recordatori, existències i l'historial d'efectes secundaris d'un fitxer compatible que triï d'importar es desen al dispositiu. El Proveïdor del servei no els recull, no els rep i no té manera de veure'ls."
+        - "L'Aplicació no envia els seus registres de Dial al Proveïdor del servei. No cal registrar-se a Zentsu. Medicaments, dosis, llocs d'injecció, horaris de recordatori, existències, efectes secundaris registrats o importats, valoracions de benestar i pauses del tractament es desen al dispositiu. El Proveïdor del servei no els recull, no els rep i no té manera de veure'ls."
         - "El Dial no envia estadístiques d’ús ni de compres a Zentsu."
     - heading: "On es desen els registres principals?"
       paragraphs:
-        - "Els registres de medicament, dosi, lloc d'injecció, recordatori, existències i efectes secundaris importats es desen al dispositiu. Dial també té a Configuració el control «Sync with iCloud». Quan està activat i iCloud està disponible, aquests registres poden fer servir CloudKit d'Apple i la base privada vinculada al seu compte d'Apple. Zentsu no conserva cap còpia d’aquests registres ni els pot llegir o recuperar."
+        - "Els registres de medicaments, dosis, llocs d'injecció, recordatoris, existències, efectes secundaris, benestar i pauses del tractament, i també la configuració de l'app, es desen al dispositiu. Dial també té a Configuració el control «Sincronitza amb l'iCloud», activat per defecte. Quan està activat i iCloud està disponible, aquests registres poden fer servir CloudKit d'Apple i la base privada vinculada al seu compte d'Apple. Zentsu no conserva cap còpia d’aquests registres ni els pot llegir o recuperar."
         - "Desactivar el control de l'app deixa aquests registres només en aquell dispositiu després de la pròxima obertura de Dial. La configuració d'iCloud del dispositiu també afecta si CloudKit està disponible. L'emmagatzematge i la transmissió d'iCloud es regeixen pels termes i la política de privadesa d'Apple."
     - heading: "On es desen les dades de pes?"
       paragraphs:
@@ -1591,7 +1591,7 @@ ca:
         - "Si en concedeix el permís, Dial llegeix el pes corporal de Salut perquè el registre de pes resti al dia, i pot escriure a Salut el pes que registri a Dial. Dial no llegeix ni escriu cap altra categoria de dades de Salut. Les dades de Salut no es transmeten mai fora del dispositiu al Proveïdor del servei ni a ningú més. No s'usen per a publicitat ni màrqueting, no es venen, no es comparteixen amb tercers i no s'usen per a res que no sigui el seguiment de pes de l'Aplicació. Controli aquest permís en qualsevol moment a la configuració de Salut del dispositiu."
     - heading: "Dial substitueix el consell mèdic?"
       paragraphs:
-        - "Dial és una eina de registre. No és un producte sanitari i no ofereix consell mèdic. No fa càlculs de dosi i no fa cap recomanació de dosificació. Cada dosi i cada horari a Dial provenen de la informació que ha introduït o ha triat d'importar. Confirmi qualsevol qüestió del tractament, incloses dosis, horaris i efectes secundaris, amb qui prescriu."
+        - "Dial és una eina de registre. No és un producte sanitari i no ofereix consell mèdic. El convertidor d'unitats només fa aritmètica amb els valors que introdueix, i Dial no fa cap recomanació de dosificació. Cada dosi i cada horari a Dial provenen de la informació que ha introduït o ha triat d'importar. Confirmi qualsevol qüestió del tractament, incloses dosis, horaris i efectes secundaris, amb qui prescriu."
     - heading: "L'Aplicació envia notificacions?"
       paragraphs:
         - "L'Aplicació pot programar recordatoris locals per a dosis i altres esdeveniments que configuri, però només si activa els recordatoris i concedeix el permís de notificacions. Són notificacions locals generades al dispositiu a partir de les dades introduïdes. No s'envien des de cap servidor del Proveïdor del servei ni hi passen, i el contingut de la notificació no surt del dispositiu."
@@ -1643,11 +1643,11 @@ he:
   sections:
     - heading: "איזה מידע היישום מקבל וכיצד משתמשים בו?"
       paragraphs:
-        - "היישום אינו שולח את רישומי Dial שלכם לספק השירות. אין צורך ברישום אצל Zentsu. תרופות, מנות, אתרי הזרקה, לוחות זמנים של תזכורות, רשומות מלאי והיסטוריית תופעות לוואי מקובץ תואם שאתם בוחרים לייבא נשמרים במכשיר. ספק השירות אינו אוסף אותם, אינו מקבל אותם ואין לו דרך לראות אותם."
+        - "היישום אינו שולח את רישומי Dial שלכם לספק השירות. אין צורך ברישום אצל Zentsu. תרופות, מנות, אתרי הזרקה, לוחות זמנים של תזכורות, רשומות מלאי, תופעות לוואי ודירוגי הרגשה שאתם רושמים או מייבאים מקובץ תואם נשמרים במכשיר. ספק השירות אינו אוסף אותם, אינו מקבל אותם ואין לו דרך לראות אותם."
         - "אפליקציית Dial אינה שולחת ל‑Zentsu נתונים סטטיסטיים על שימוש או רכישות."
     - heading: "היכן נשמרים הרישומים העיקריים שלי?"
       paragraphs:
-        - "רישומי התרופה, המנה, אתר ההזרקה, התזכורת, המלאי ותופעות הלוואי המיובאות נשמרים במכשיר. ב-Dial יש בהגדרות גם פקד Sync with iCloud. כשהפקד פועל ו-iCloud זמין, הרישומים האלה יכולים להשתמש בשירות CloudKit של Apple ובמסד הנתונים הפרטי הקשור לחשבון Apple שלכם. ל-Zentsu אין עותק של הרשומות האלה ואין לה אפשרות לקרוא או לשחזר אותן."
+        - "רישומי התרופה, המנה, אתר ההזרקה, התזכורת, המלאי ותופעות הלוואי, וכן דירוגי ההרגשה, השהיות הטיפול והגדרות היישום, נשמרים במכשיר. ב-Dial יש בהגדרות גם פקד ״סנכרון iCloud״, הפועל כברירת מחדל. כשהפקד פועל ו-iCloud זמין, הרישומים האלה יכולים להשתמש בשירות CloudKit של Apple ובמסד הנתונים הפרטי הקשור לחשבון Apple שלכם. ל-Zentsu אין עותק של הרשומות האלה ואין לה אפשרות לקרוא או לשחזר אותן."
         - "כיבוי הפקד ביישום משאיר את הרישומים האלה במכשיר הזה בלבד אחרי הפתיחה הבאה של Dial. הגדרות iCloud במכשיר משפיעות גם הן על זמינות CloudKit. האחסון וההעברה ב-iCloud כפופים לתנאים ולמדיניות הפרטיות של Apple."
     - heading: "היכן נשמרים נתוני המשקל שלי?"
       paragraphs:
@@ -1660,7 +1660,7 @@ he:
         - "אם אתם מעניקים הרשאה, Dial קורא את משקל הגוף מבריאות כדי לעדכן את יומן המשקל, ויכול לכתוב לבריאות משקל שרשמתם ב-Dial. Dial אינו קורא ואינו כותב אף קטגוריית נתונים אחרת בבריאות. נתוני בריאות לעולם אינם מועברים מהמכשיר לספק השירות או לכל צד אחר. הם אינם משמשים לפרסום או לשיווק, אינם נמכרים, אינם משותפים עם צדדים שלישיים ואינם משמשים לשום דבר מלבד מעקב המשקל של היישום עצמו. אתם שולטים בהרשאה בכל עת בהגדרות בריאות במכשיר."
     - heading: "האם Dial מחליף ייעוץ רפואי?"
       paragraphs:
-        - "Dial הוא כלי רישום. הוא אינו מכשיר רפואי ואינו נותן ייעוץ רפואי. הוא אינו מחשב מנות ואינו נותן המלצות מינון מכל סוג. כל מנה וכל לוח זמנים ב-Dial מגיעים ממידע שהזנתם או שבחרתם לייבא. אשרו כל דבר שקשור לטיפול, כולל מנות, לוחות זמנים ותופעות לוואי, עם מי שרושם לכם."
+        - "Dial הוא כלי רישום. הוא אינו מכשיר רפואי ואינו נותן ייעוץ רפואי. ממיר היחידות מבצע רק חישוב אריתמטי על הערכים שהזנתם, ו-Dial אינו נותן המלצות מינון מכל סוג. כל מנה וכל לוח זמנים ב-Dial מגיעים ממידע שהזנתם או שבחרתם לייבא. אשרו כל דבר שקשור לטיפול, כולל מנות, לוחות זמנים ותופעות לוואי, עם מי שרושם לכם."
     - heading: "האם היישום שולח התראות?"
       paragraphs:
         - "היישום יכול לקבוע תזכורות מקומיות למנות ולאירועים אחרים שהגדרתם, אבל רק אם הפעלתם תזכורות ואישרתם הרשאת התראות. אלו התראות מקומיות שנוצרות במכשיר מהנתונים שהזנתם. הן אינן נשלחות משרת של ספק השירות ואינן עוברות דרכו, ותוכן ההתראה אינו יוצא מהמכשיר."
@@ -1705,22 +1705,22 @@ ar:
   notice_link: "النسخة الإنجليزية"
   notice_after: "هي النص الملزم لهذه السياسة. هذه الصفحة مقدّمة للتيسير."
   overview_url: "/ar/dial/"
-  overview_link: "العودة إلى نظرة Dial"
+  overview_link: "العودة إلى النظرة العامة على Dial"
   intro: "تنطبق هذه السياسة على Dial (ويُشار إليه هنا بـ «التطبيق»)، الذي تصدره Zentsu LLC (ويُشار إليها هنا بـ «مزوّد الخدمة») كخدمة تجارية. الخدمة معدّة للاستخدام «كما هي»."
   short: "باختصار: يحفظ Dial السجلات على الجهاز. يتيح عنصر تحكم في التطبيق استخدام قاعدة CloudKit الخاصة المرتبطة بحساب Apple لديكم للسجلات الأساسية، أو إبقاؤها على الجهاز فقط. إدخالات الوزن وصور التقدّم تستخدم تخزيناً محلياً منفصلاً. لا يشغّل مزوّد الخدمة أي خادم يستطيع قراءة ما تحفظونه في Dial."
   copyright: "© 2026 Zentsu LLC. جميع الحقوق محفوظة."
   sections:
     - heading: "ما المعلومات التي يحصل عليها التطبيق وكيف تُستخدم؟"
       paragraphs:
-        - "لا يرسل التطبيق سجلات Dial لديكم إلى مزوّد الخدمة. التسجيل لدى Zentsu غير مطلوب. تُحفظ الأدوية والجرعات ومواضع الحقن وجداول التذكير وسجلات المخزون وتاريخ الآثار الجانبية من ملف متوافق تختارون استيراده على الجهاز. لا يجمع مزوّد الخدمة هذه السجلات ولا يستلمها وليس لديه طريقة لرؤيتها."
+        - "لا يرسل التطبيق سجلات Dial لديكم إلى مزوّد الخدمة. التسجيل لدى Zentsu غير مطلوب. تُحفظ على الجهاز الأدوية والجرعات ومواضع الحقن وجداول التذكير وسجلات المخزون والآثار الجانبية المسجّلة في Dial أو المستوردة وتقييمات العافية وفترات إيقاف العلاج مؤقتاً وإعدادات التطبيق. لا يجمع مزوّد الخدمة هذه السجلات ولا يستلمها وليس لديه طريقة لرؤيتها."
         - "لا يرسل Dial إلى Zentsu إحصاءات عن استخدام التطبيق أو عمليات الشراء."
     - heading: "أين تُحفظ السجلات الأساسية؟"
       paragraphs:
-        - "تُحفظ سجلات الدواء والجرعة وموضع الحقن والتذكير والمخزون والآثار الجانبية المستوردة على الجهاز. يتضمن Dial أيضاً عنصر التحكم «Sync with iCloud» في الإعدادات. عندما يكون هذا التحكم مشغّلاً وiCloud متاحاً، يمكن لهذه السجلات استخدام خدمة CloudKit من Apple وقاعدة البيانات الخاصة المرتبطة بحساب Apple لديكم. لا تحتفظ Zentsu بنسخة من هذه السجلات ولا يمكنها قراءتها أو استعادتها."
+        - "تُحفظ على الجهاز سجلات الدواء والجرعة وموضع الحقن والتذكير والمخزون والآثار الجانبية المسجّلة في Dial أو المستوردة وتقييمات العافية وفترات إيقاف العلاج مؤقتاً وإعدادات التطبيق. يتضمن Dial أيضاً عنصر التحكم «المزامنة مع iCloud» في الإعدادات، وهو مشغّل افتراضياً. عندما يكون هذا التحكم مشغّلاً وiCloud متاحاً، يمكن لهذه السجلات استخدام خدمة CloudKit من Apple وقاعدة البيانات الخاصة المرتبطة بحساب Apple لديكم. لا تحتفظ Zentsu بنسخة من هذه السجلات ولا يمكنها قراءتها أو استعادتها."
         - "إيقاف عنصر التحكم في التطبيق يُبقي هذه السجلات على ذلك الجهاز فقط بعد أن تفتحوا Dial في المرة التالية. إعدادات iCloud على الجهاز تؤثر أيضاً في توفّر CloudKit. تخزين iCloud ونقله يخضعان لشروط Apple وسياسة خصوصيتها."
     - heading: "أين تُحفظ بيانات الوزن؟"
       paragraphs:
-        - "يُحفظ سجل الوزن في مخزن محلي منفصل على الجهاز. ليس جزءاً من تخزين CloudKit الاختياري المذكور أعلاه، ولا يغادر الجهاز عبر التطبيق. إذا استخدمتم Dial على أكثر من جهاز، تبقى إدخالات الوزن على كل جهاز مستقلة."
+        - "يُحفظ سجل الوزن في مخزن محلي منفصل على الجهاز. ليس جزءاً من تخزين CloudKit الاختياري المذكور أعلاه، ولا يغادر الجهاز عبر التطبيق إلا إذا اخترتم مشاركة ملف CSV أو تقرير PDF يتضمنه. إذا استخدمتم Dial على أكثر من جهاز، تبقى إدخالات الوزن على كل جهاز مستقلة."
     - heading: "أين تُحفظ صور التقدّم؟"
       paragraphs:
         - "تُحفظ صور التقدّم وتواريخها في مجلد مستندات التطبيق على الجهاز. ليست جزءاً من سجلات CloudKit في Dial. إذا استخدمتم ماسح ملصق المخزون، يعالج Dial صورة الملصق المختارة أو الملتقطة لملء الحقول ولا يحفظ صورة الملصق كسجل مخزون."

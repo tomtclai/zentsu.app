@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial är en GLP-1-läkemedelsöversikt för iPhone och Apple Watch."
   quick_answer: "Dial loggar GLP-1-injektioner och tabletter, bland annat Ozempic, Wegovy, Rybelsus, Mounjaro samt semaglutid eller tirzepatid från injektionsflaska på recept. Ange dos och tidpunkt. Vid injektioner anger du också var du tog sprutan. Vikt och biverkningar registreras separat. Loggen i telefonen är gratis och kräver inget konto. För injektioner som stöds är det också gratis att förhandsvisa kurvan. Med Dial Pro kan du se den uppskattade nivån i mg för valt datum, registrera doser på Apple Watch och exportera som PDF eller CSV."
-  detail: "Läkemedelsposter kan synkas via din egen iCloud. Vikten och foton på framsteg stannar på enheten."
+  detail: "Läkemedelsposter kan synkas via din egen iCloud. Viktposter och foton på framsteg stannar på enheten."
   free_line: Gratis att hämta, utan konto. Dosloggen har inget tak.
   secondary_cta: "Så fungerar Dial"
   qr_caption: "Skanna för att öppna Dial i App Store på din iPhone."
@@ -116,7 +116,7 @@ supporting:
     - title: "Lager"
       body: "Håll reda på pennor eller injektionsflaskor med koncentration, apotek, utgångsdatum och satsnummer."
     - title: "Dina påminnelser"
-      body: "Skapa notiser varje dag, varje vecka eller med valfritt antal dagar, efter schemat du sätter. På dosdagen kan du registrera från notisen, och en Live Activity stannar på låsskärmen tills du registrerar, i högst 12 timmar."
+      body: "Skapa notiser varje dag, varje vecka eller med valfritt antal dagars mellanrum, efter schemat du sätter. På dosdagen kan du registrera från notisen, och en Live Activity stannar på låsskärmen tills du registrerar, i högst 12 timmar."
     - title: "Importera befintliga poster"
       body: "Öppna en kompatibel export från en läkemedelsjournal med Dial för att importera befintliga poster."
 
@@ -125,7 +125,7 @@ plans:
   heading: "Använd kärnöversikten gratis."
   body: "Dial Pro lägger till den uppskattade nivån i mg för valt datum, diagrammet över doshistoriken, export och snabb registrering på Apple Watch och iPhone. Varje Dial Pro-plan innehåller samma funktioner."
   free_name: "Gratis"
-  free_summary: "Gratis för ett aktivt läkemedel, utan tak på dosloggen."
+  free_summary: "Gratis, utan tak på dosloggen. Dial följer ett läkemedel i taget, även med Dial Pro."
   free_features:
     - "Registrera doser, injektionsställen, vikt, biverkningar och foton på framsteg"
     - "Ett aktivt läkemedel och en påminnelse"
@@ -141,7 +141,7 @@ plans:
     - "PDF-rapport, CSV-export och flera påminnelser"
     - "Uppskattad nivå på urtavlan, snabb registrering på Apple Watch och registrering med ett tryck på iPhone"
   options_label: "Dial Pro-planval"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Engångsköp"
   lifetime_terms: "en gång"
   annual_name: "Årsvis"
   annual_terms: "per år"
@@ -151,11 +151,11 @@ plans:
 
 privacy:
   kicker: "Integritet"
-  heading: "Posterna stannar på din enhet."
+  heading: "Du har kontroll över dina poster."
   specs:
     - term: "Konton"
       detail: "Du behöver inget Dial-konto för att börja registrera."
-  body: "Poster för läkemedel, dos, påminnelse och lager kan synkas via din egen iCloud. Vikten stannar i en separat lokal lagring, med valfri koppling till appen Hälsa. Foton på framsteg stannar på enheten."
+  body: "Poster för läkemedel, dos, påminnelse och lager kan synkas via din egen iCloud. Viktposterna stannar i en separat lokal lagring, med valfri koppling till appen Hälsa. Foton på framsteg stannar på enheten."
   policy_link: "Läs Dial-integritetspolicyn"
   policy_url: /sv/dial/privacy/
 

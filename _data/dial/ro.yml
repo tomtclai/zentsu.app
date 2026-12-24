@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial este o evidență de medicamente GLP-1 pentru iPhone și Apple Watch."
   quick_answer: "Dial înregistrează injecții și comprimate GLP-1, inclusiv Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda și semaglutidă sau tirzepatidă preparată la rețetă. Notează doza și ora, iar pentru injecții și locul injectării. Greutatea și efectele secundare se înregistrează separat. Jurnalul de pe telefon este gratuit, fără cont. Pentru injecțiile acceptate, previzualizarea curbei este și ea gratuită. Cu Dial Pro poți vedea nivelul estimat în mg pentru data aleasă, poți înregistra doze pe Apple Watch și exporta datele în PDF sau CSV."
-  detail: "Înregistrările de medicamente se pot sincroniza prin propriul tău iCloud. Greutatea și fotografiile de progres rămân pe dispozitiv."
+  detail: "Înregistrările de medicamente se pot sincroniza prin propriul tău iCloud. Înregistrările de greutate și fotografiile de progres rămân pe dispozitiv."
   free_line: Descărcare gratuită, fără un cont de creat. Evidența dozelor nu are limită.
   secondary_cta: "Vezi cum funcționează Dial"
   qr_caption: "Scanează ca să deschizi Dial în App Store pe iPhone."
@@ -66,7 +66,7 @@ level:
   heading: "Vezi un nivel estimat între doze, după timpul de înjumătățire."
   body: "Dial construiește un nivel estimat din dozele înregistrate și din timpul de înjumătățire afișat în aplicație, pentru injectabile acceptate precum Ozempic, Wegovy și Mounjaro. Comprimatele precum Rybelsus nu au grafic de nivel: absorbția orală variază prea mult între oameni. Revizuiește o săptămână, o lună sau șase luni de injecții."
   boundary_lead: "Este o estimare. O spunem deschis."
-  boundary_body: "Graficul modelează absorbția și eliminarea fiecărei doze de semaglutidă sau tirzepatidă pe care ai înregistrat-o, cu timpul de înjumătățire din prospect. Arată propriile tipare dintre doze. Este o estimare, nu un nivel măsurat în sânge. Aplicația explică metoda în detaliu."
+  boundary_body: "Graficul modelează absorbția și eliminarea fiecărei doze de semaglutidă sau tirzepatidă pe care ai înregistrat-o, cu timpul de înjumătățire din informațiile oficiale despre medicament. Arată propriile tipare dintre doze. Este o estimare, nu un nivel măsurat în sânge. Aplicația explică metoda în detaliu."
 
 boundary:
   heading: "Dial ține evidența. Doza o stabilește medicul care ți-a prescris tratamentul."
@@ -114,7 +114,7 @@ supporting:
   heading: "Istoric, raport, stoc, reamintiri și importuri, în același loc."
   features:
     - title: "Stoc"
-      body: "Urmărește pixurile injectoare sau flacoanele, cu concentrație, farmacie, data expirării și numărul lotului."
+      body: "Urmărește stilourile injectoare sau flacoanele, cu concentrație, farmacie, data expirării și numărul lotului."
     - title: "Reamintirile tale"
       body: "Creează notificări zilnice, săptămânale sau la fiecare N zile în jurul programului pe care îl setezi. În ziua dozei, o acțiune de înregistrare apare pe notificare, iar o Live Activity rămâne pe ecranul de blocare până înregistrezi, cel mult 12 ore."
     - title: "Importă istoricul"
@@ -125,10 +125,10 @@ plans:
   heading: "Folosește evidența de bază gratuit."
   body: "Dial Pro adaugă nivelul estimat în mg pentru data aleasă, graficul istoricului dozelor, exporturile și înregistrarea rapidă pe Apple Watch și iPhone. Fiecare plan Dial Pro include aceleași funcții."
   free_name: "Gratuit"
-  free_summary: "Gratuit pentru un medicament activ, fără limită la evidența dozelor."
+  free_summary: "Gratuit, fără limită la evidența dozelor. Dial urmărește un singur medicament activ, indiferent de plan."
   free_features:
     - "Înregistrează doze, locuri de injecție, greutate, efecte secundare și fotografii de progres"
-    - "Un medicament activ și o reamintire"
+    - "O reamintire"
     - "Previzualizarea curbei pentru injecțiile acceptate"
     - "Liste de doză, graficul greutății, stoc, importuri și rezumatul de pe Apple Watch"
     - "Widgeturi de numărătoare inversă și reamintiri care deschid formularul"
@@ -141,7 +141,7 @@ plans:
     - "Raport PDF, export CSV și mai multe reamintiri"
     - "Nivel estimat pe cadran, înregistrare rapidă pe Apple Watch și înregistrare cu o atingere pe iPhone"
   options_label: "Opțiuni ale planului Dial Pro"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Pe viață"
   lifetime_terms: "o dată"
   annual_name: "Anual"
   annual_terms: "pe an"
@@ -151,11 +151,11 @@ plans:
 
 privacy:
   kicker: "Confidențialitate"
-  heading: "Înregistrările rămân pe dispozitiv."
+  heading: "Înregistrările rămân sub controlul tău."
   specs:
     - term: "Conturi"
       detail: "Nu e nevoie de un cont Dial ca să începi să notezi."
-  body: "Înregistrările de medicament, doză, memento și stoc se pot sincroniza prin propriul tău iCloud. Greutatea rămâne într-un depozit local separat, cu integrare opțională cu aplicația Sănătate. Fișierele fotografiilor de progres rămân pe dispozitiv."
+  body: "Înregistrările de medicament, doză, memento și stoc se pot sincroniza prin propriul tău iCloud. Înregistrările de greutate rămân într-un depozit local separat, cu integrare opțională cu aplicația Sănătate. Fișierele fotografiilor de progres rămân pe dispozitiv."
   policy_link: "Citește politica de confidențialitate Dial"
   policy_url: /ro/dial/privacy/
 

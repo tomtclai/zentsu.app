@@ -432,6 +432,7 @@ tr:
     apps: Uygulamalar
     privacy: Gizlilik
     terms: Koşullar
+    faq: "Sık sorulan sorular"
     get_dial: "Dial'i al"
   plans_ui:
     plan_legend: "Bir Dial Pro planı seç"
@@ -478,6 +479,7 @@ ar:
     apps: تطبيقات
     privacy: الخصوصية
     terms: الشروط
+    faq: "الأسئلة الشائعة"
     get_dial: "حمّل Dial"
   plans_ui:
     plan_legend: "اختر خطة Dial Pro"
@@ -540,9 +542,9 @@ ca:
     terms: Termes
     indie_line: Fet per una sola persona a
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, el logotip d'Apple, Mac i macOS són marques comercials d'Apple Inc., registrades als
+      Estats Units i en altres països i regions. App Store i Mac App Store són marques de servei
+      d'Apple Inc.
 
 ko:
   language_name: 한국어
@@ -839,7 +841,8 @@ he:
     apps: יישומים
     privacy: פרטיות
     terms: תנאים
-    get_dial: "הורידו Dial"
+    faq: "שאלות נפוצות"
+    get_dial: "הורידו את Dial"
   plans_ui:
     plan_legend: "בחרו תוכנית Dial Pro"
   footer:
@@ -1199,7 +1202,7 @@ el:
     apps: Εφαρμογές
     privacy: Απόρρητο
     terms: Όροι
-    get_dial: "Πάρε Dial"
+    get_dial: "Πάρε το Dial"
   plans_ui:
     plan_legend: "Διάλεξε πλάνο Dial Pro"
   footer:
@@ -1331,22 +1334,22 @@ uk:
   skip_link: Перейти до основного вмісту
   nav:
     home: Zentsu
-    apps: Apps
+    apps: Застосунки
     privacy: Конфіденційність
     terms: Умови
-    get_dial: "Скачати Dial"
+    get_dial: "Завантажити Dial"
   plans_ui:
     plan_legend: "Оберіть тариф Dial Pro"
   footer:
     home: Zentsu
-    apps: Apps
+    apps: Застосунки
     learn: "Читати"
     dial: Dial
     dial_url: /uk/dial/
     press_support: Підтримка Press
     dial_support: Підтримка Dial
     dial_support_url: /uk/dial/support/
-    blog: Blog
+    blog: Блог
     privacy: Конфіденційність
     terms: Умови
     indie_line: Зроблено однією людиною в
@@ -1441,9 +1444,8 @@ sk:
     terms: Vilkår
     indie_line: Laget av én person i
     apple_trademark:
-      Apple, the Apple logo, Mac, and macOS are trademarks of Apple Inc., registered
-      in the U.S. and other countries and regions. App Store and Mac App Store are service
-      marks of Apple Inc.
+      Apple, Apple-logoen, Mac og macOS er varemerker som tilhører Apple Inc., registrert i USA og
+      andre land og regioner. App Store og Mac App Store er tjenestemerker som tilhører Apple Inc.
 cs:
   language_name: Čeština
   language_switcher_label: Jazyk

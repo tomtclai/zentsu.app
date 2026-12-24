@@ -39,6 +39,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- Dial's product, privacy and support pages correct claims that did not match the shipping app. One active medication applies to Free and Pro, so it is no longer listed as a Free limit. The privacy policies name the side effects, wellbeing ratings, treatment pauses and settings that Dial stores, say that iCloud sync starts on, and say what the unit converter does. Switch and plan names match the localized app.
+- Dial guides no longer say that you must turn iCloud sync on. Japanese, Korean, Taiwanese and U.S. guides cite newer label revisions, with working PMDA links and corrected section numbers.
+- Dial prices in Russia and Malaysia use local number formats, and prices come from the current App Store.
+- The Arabic and Hebrew social images read in the right order, and the Vietnamese page has its own image.
 - The Dial homepage says in all 34 languages that medication records sync through your own iCloud while you are signed in, and how to turn that off. It said records stayed on the device until you turned iCloud on.
 - Dial keeps approved referrals on linked blog posts and notes, and on internal links when session storage is unavailable. Notes use their own market campaigns. Support and privacy links use the Dial site campaign.
 

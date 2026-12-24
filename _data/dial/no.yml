@@ -125,10 +125,10 @@ plans:
   heading: "Bruk kjerneoverblikket gratis."
   body: "Dial Pro legger til anslått nivå i mg for valgt dato, diagrammet over dosehistorikken, eksport og rask føring på Apple Watch og iPhone. Alle Dial Pro-planene har de samme funksjonene."
   free_name: "Gratis"
-  free_summary: "Gratis for ett aktivt legemiddel, uten tak på doseloggen."
+  free_summary: "Gratis, uten tak på doseloggen. Dial følger ett legemiddel om gangen, også med Pro."
   free_features:
     - "Før doser, injeksjonssteder, vekt, bivirkninger og fremgangsbilder"
-    - "Ett aktivt legemiddel og én påminnelse"
+    - "Én påminnelse"
     - "Forhåndsvisning av kurven for injeksjoner som støttes"
     - "Doselister, vektdiagrammet, lager, import og Apple Watch-oversikten"
     - "Nedtellingswidgeter og påminnelser som åpner føringsskjemaet"
@@ -141,7 +141,7 @@ plans:
     - "PDF-rapport, CSV-eksport og flere påminnelser"
     - "Anslått nivå på urskiven, hurtigregistrering på Apple Watch og registrering med ett trykk på iPhone"
   options_label: "Dial Pro-varianter"
-  lifetime_name: Lifetime
+  lifetime_name: Livstid
   lifetime_terms: "én gang"
   annual_name: "Årlig"
   annual_terms: "per år"
@@ -151,7 +151,7 @@ plans:
 
 privacy:
   kicker: "Personvern"
-  heading: "Føringene blir på enheten."
+  heading: "Du har kontroll over føringene dine."
   specs:
     - term: "Kontoer"
       detail: "Du trenger ingen Dial-konto for å begynne å føre."

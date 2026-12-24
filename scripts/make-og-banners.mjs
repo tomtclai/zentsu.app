@@ -84,6 +84,7 @@ async function zentsuBanner() {
 const DIAL_BANNERS = [
   { file: 'dial-og.png', tagline: 'Private GLP-1 medication tracker', taglineSize: 42 },
   { file: 'dial-og-es.png', tagline: 'Registro privado de medicamentos GLP-1', taglineSize: 33 },
+  { file: 'dial-og-vi.png', tagline: 'Nhật ký thuốc GLP-1 riêng tư', taglineSize: 42 },
   // Hiragino: Inter Tight has no CJK glyphs.
   {
     file: 'dial-og-ja.png',
@@ -96,16 +97,26 @@ const DIAL_BANNERS = [
     tagline: 'יומן תרופות GLP-1 פרטי',
     taglineSize: 36,
     taglineFont: 'Arial Hebrew, Arial',
+    rtl: true,
   },
   {
     file: 'dial-og-ar.png',
     tagline: 'سجل أدوية GLP-1 خاص',
     taglineSize: 36,
     taglineFont: 'Geeza Pro, Arial',
+    rtl: true,
   },
 ];
 
-async function dialBanner({ file, tagline, taglineSize, taglineFont = 'Inter Tight' }) {
+async function dialBanner({
+  file,
+  tagline,
+  taglineSize,
+  taglineFont = 'Inter Tight',
+  rtl = false,
+}) {
+  // With rtl, text-anchor "end" is the left edge, so the tagline stays under the name.
+  const direction = rtl ? ' direction="rtl" text-anchor="end"' : '';
   const s = 300;
   const x = 800;
   const y = 165;
@@ -124,7 +135,7 @@ async function dialBanner({ file, tagline, taglineSize, taglineFont = 'Inter Tig
   <circle cx="970" cy="315" r="230" fill="none" stroke="#ef705f" stroke-width="18" opacity="0.12"/>
   <rect x="${x}" y="${y + 20}" width="${s}" height="${s}" rx="${r}" fill="#4c211c" opacity="0.28" filter="url(#dial-shadow)"/>
   <text x="90" y="300" font-family="Inter Tight" font-weight="800" font-size="150" letter-spacing="-6" fill="#14110f">Dial</text>
-  <text x="96" y="375" font-family="${taglineFont}" font-weight="600" font-size="${taglineSize}" fill="#2a2622">${tagline}</text>
+  <text x="96" y="375"${direction} font-family="${taglineFont}" font-weight="600" font-size="${taglineSize}" fill="#2a2622">${tagline}</text>
   <text x="98" y="448" font-family="JetBrains Mono" font-weight="500" font-size="23" letter-spacing="1.5" fill="#b9463b">iPhone · Apple Watch</text>
   <rect x="0" y="${H - 8}" width="${W}" height="8" fill="#ef705f"/>
 </svg>`;

@@ -26,7 +26,7 @@ images:
     base: dial-web-side-effects-ms
     width: 1290
     height: 2100
-    alt: "Skrin tren kesan sampingan Dial Pro dengan kekerapan mingguan dan keterukan daripada rekod sedia ada"
+    alt: "Skrin arah aliran kesan sampingan Dial Pro dengan kekerapan mingguan dan keterukan daripada rekod sedia ada"
   report:
     base: dial-web-report-ms
     width: 1836
@@ -66,7 +66,7 @@ level:
   heading: "Lihat tahap anggaran antara dos, berdasarkan separuh hayat."
   body: "Dial memaparkan tahap anggaran daripada dos yang direkod dan separuh hayat dalam apl, untuk ubat suntikan yang disokong seperti Ozempic, Wegovy dan Mounjaro. Tablet seperti Rybelsus tiada carta tahap: penyerapan oral terlalu berbeza antara orang. Semak sejarah suntikan seminggu, sebulan atau enam bulan."
   boundary_lead: "Ini anggaran. Kami nyatakan dengan jelas."
-  boundary_body: "Carta memodelkan penyerapan dan penyingkiran setiap dos yang anda rekod, menggunakan separuh hayat daripada label ubat. Yang kelihatan ialah corak anda sendiri antara dos. Ini anggaran, bukan tahap darah yang diukur. Aplikasi menjelaskan kaedahnya sepenuhnya."
+  boundary_body: "Carta memodelkan penyerapan dan penyingkiran setiap dos semaglutide atau tirzepatide yang anda rekod, menggunakan separuh hayat daripada label ubat. Yang kelihatan ialah corak anda sendiri antara dos. Ini anggaran, bukan tahap darah yang diukur. Aplikasi menjelaskan kaedahnya sepenuhnya."
 
 boundary:
   heading: "Dial menyimpan rekod. Dos ditetapkan oleh pemberi preskripsi anda."
@@ -82,19 +82,19 @@ logging:
     - "Simpan entri berat di sisi garis masa dos"
 
 history:
-  kicker: "Dial Pro · Sejarah dan tren"
-  heading: "Carta sejarah dos dan tren kesan sampingan daripada entri anda."
-  body: "Senarai dos dan kesan sampingan serta carta berat kekal percuma. Dial Pro menambah carta sejarah dos dan tren kesan sampingan."
+  kicker: "Dial Pro · Sejarah dan arah aliran"
+  heading: "Carta sejarah dos dan arah aliran kesan sampingan daripada entri anda."
+  body: "Senarai dos dan kesan sampingan serta carta berat kekal percuma. Dial Pro menambah carta sejarah dos dan arah aliran kesan sampingan."
   history_card_title: "Sejarah dos dan berat"
   history_card_note: "Tinjau perubahan dalam julat yang anda pilih."
-  side_effects_card_title: "Tren kesan sampingan"
+  side_effects_card_title: "Arah aliran kesan sampingan"
   side_effects_card_note: "Tinjau kekerapan dan keterukan daripada sejarah sedia ada atau diimport."
 
 report:
   kicker: "Dial Pro · Laporan PDF"
   heading: "PDF entri anda untuk lawatan klinik."
   card_title: "Laporan PDF untuk lawatan klinik"
-  body: "Hasilkan PDF dengan sejarah dos, perubahan jumlah yang direkod, tapak suntikan, tren berat dan corak kesan sampingan. Dial hasilkannya pada peranti. Anda kongsikan hanya jika anda mahu, melalui AirDrop, e-mel atau cetakan. Sejarah yang sama dieksport sebagai CSV."
+  body: "Hasilkan PDF dengan sejarah dos, perubahan jumlah yang direkod, tapak suntikan, trend berat dan corak kesan sampingan. Dial hasilkannya pada peranti. Anda kongsikan hanya jika anda mahu, melalui AirDrop, e-mel atau cetakan. Sejarah yang sama dieksport sebagai CSV."
   closing: "Selebihnya kekal peribadi. Berguna apabila rekod perlu dibawa keluar dari telefon."
   smallprint: "Laporan merumuskan entri anda. Ia bukan rekod perubatan atau rancangan rawatan."
 
@@ -125,23 +125,23 @@ plans:
   heading: "Guna penjejak teras secara percuma."
   body: "Dial Pro menambah anggaran tahap ubat dalam mg mengikut tarikh, carta sejarah dos, eksport dan rekod pantas pada Apple Watch dan iPhone. Setiap pelan Dial Pro merangkumi ciri yang sama."
   free_name: "Percuma"
-  free_summary: "Percuma untuk satu ubat aktif, log dos tiada had."
+  free_summary: "Percuma, dengan log dos tanpa had."
   free_features:
     - "Rekod dos, tapak suntikan, berat, kesan sampingan dan foto perkembangan"
-    - "Satu ubat aktif dan satu peringatan"
+    - "Satu peringatan dan satu ubat aktif (had satu ubat juga terpakai untuk Dial Pro)"
     - "Pratonton lengkung untuk suntikan yang disokong"
-    - "Senarai dos, carta berat, inventori, import dan tinjauan Apple Watch"
+    - "Senarai dos, carta berat, inventori, import dan kiraan undur dos seterusnya pada Apple Watch"
     - "Widget kira undur dan peringatan yang membuka borang"
   pro_name: Dial Pro
   pro_summary: "Lihat tahap antara dos, carta sejarah penuh, dan rekod dari pergelangan."
   cta_caption: "Muat turun percuma, kemudian pilih pelan dalam aplikasi."
   pro_features:
     - "Anggaran tahap ubat dalam mg pada tarikh yang dipilih dan widget anggaran tahap ubat pada Skrin Utama"
-    - "Carta sejarah dos, tren kesan sampingan dan perbandingan foto"
+    - "Carta sejarah dos, arah aliran kesan sampingan dan perbandingan foto"
     - "Laporan PDF, eksport CSV dan pelbagai peringatan"
     - "Anggaran tahap ubat pada muka jam, rekod pantas pada Apple Watch dan rekod dengan satu ketikan pada iPhone"
   options_label: "Pilihan pelan Dial Pro"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Seumur Hidup"
   lifetime_terms: "sekali"
   annual_name: "Tahunan"
   annual_terms: "setahun"
@@ -151,7 +151,7 @@ plans:
 
 privacy:
   kicker: "Privasi"
-  heading: "Rekod kekal pada peranti anda."
+  heading: "Rekod kekal di bawah kawalan anda."
   specs:
     - term: "Akaun"
       detail: "Akaun Dial tidak diperlukan untuk mula merekod."

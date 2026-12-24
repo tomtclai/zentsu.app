@@ -48,8 +48,8 @@ hero:
   headline_lead: "Her dozun özel kaydı."
   headline_accent: ""
   category: "Dial, iPhone ve Apple Watch için bir GLP-1 ilaç kaydıdır."
-  quick_answer: "Dial, GLP-1 enjeksiyonlarını ve tabletlerini kaydeder: Ozempic, Wegovy, Rybelsus, Mounjaro ve reçeteyle aldığınız magistral semaglutid veya tirzepatid dahil. Dozu ve saati kaydedin. Enjeksiyonlarda uygulama yerini de belirtin. Kilonuzu ve yan etkileri ayrı ayrı kaydedebilirsiniz. Telefon kaydı ücretsizdir, hesap gerekmez. Desteklenen enjeksiyonlarda eğrinin önizlemesi de ücretsizdir. Dial Pro ile seçtiğiniz tarihteki tahmini ilaç düzeyini mg cinsinden görebilir, Apple Watch’tan doz kaydedebilir ve verileri PDF veya CSV olarak dışa aktarabilirsiniz."
-  detail: "İlaç kayıtları kendi iCloud'unuz üzerinden senkronize olabilir. Kilo ve ilerleme fotoğrafları cihazda kalır."
+  quick_answer: "Dial, GLP-1 enjeksiyonlarını ve tabletlerini kaydeder: Ozempic, Wegovy, Rybelsus, Mounjaro ve reçeteyle aldığınız majistral semaglutid veya tirzepatid dahil. Dozu ve saati kaydedin. Enjeksiyonlarda uygulama yerini de belirtin. Kilonuzu ve yan etkileri ayrı ayrı kaydedebilirsiniz. iPhone'da kayıt tutmak ücretsizdir, hesap gerekmez. Desteklenen enjeksiyonlarda eğrinin önizlemesi de ücretsizdir. Dial Pro ile seçtiğiniz tarihteki tahmini ilaç düzeyini mg cinsinden görebilir, Apple Watch’tan doz kaydedebilir ve verileri PDF veya CSV olarak dışa aktarabilirsiniz."
+  detail: "İlaç kayıtları kendi iCloud'unuz üzerinden senkronize olabilir. Kilo kayıtları ve ilerleme fotoğrafları cihazda kalır."
   free_line: Ücretsiz indir, hesap açmana gerek yok. Doz kaydının sınırı yok.
   secondary_cta: "Dial nasıl çalışır"
   qr_caption: "iPhone'unda App Store'da Dial'i açmak için tara."
@@ -70,12 +70,12 @@ level:
 
 boundary:
   heading: "Kaydı Dial tutar, dozu hekimin belirler."
-  body: "Magistral flakonlar için birim dönüştürücü, girdiğiniz mg ve mg/ml değerleriyle aritmetik yapar, miktar önermez. İlaçla ilgili kararlar için hekiminize veya eczacınıza danışın."
+  body: "Majistral flakonlar için birim dönüştürücü, girdiğiniz mg ve mg/ml değerleriyle aritmetik yapar, miktar önermez. İlaçla ilgili kararlar için hekiminize veya eczacınıza danışın."
 
 logging:
   kicker: "Hızlı kayıt"
   heading: "Dozu ve enjeksiyon yerini tek formda kaydet."
-  body: "Miktar, tarih, saat ve notları yazın. Ozempic, Wegovy ve Mounjaro gibi enjeksiyonlara enjeksiyon yeri eklenir. Rybelsus gibi tabletler yer olmadan kaydedilir. Dial semaglutid, tirzepatid, liraglutid, dulaglutid ve eksenatidi ülkenizdeki kutu adlarıyla listeler. Orforglipron ile reçeteyle aldığınız magistral semaglutid veya tirzepatid flakonu da kaydedilir. İlacınız yoksa özel bir ilaç ekleyin."
+  body: "Miktar, tarih, saat ve notları yazın. Ozempic, Wegovy ve Mounjaro gibi enjeksiyonlara enjeksiyon yeri eklenir. Rybelsus gibi tabletler yer olmadan kaydedilir. Dial semaglutid, tirzepatid, liraglutid, dulaglutid ve eksenatidi ülkenizdeki kutu adlarıyla listeler. Orforglipron ile reçeteyle aldığınız majistral semaglutid veya tirzepatid flakonu da kaydedilir. İlacınız yoksa özel bir ilaç ekleyin."
   checklist:
     - "Bir şey değişince kaydı düzenleyin"
     - "Her dozun enjeksiyon yerini kaydedin"
@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Döngü halkası, doz durumu ve sonraki anımsatıcı bir bakışta (ücretsiz)"
     - "Digital Crown ile bilekten doz kaydı (Dial Pro)"
-    - "iPhone'da Dial Pro; Denetim Merkezi, eylem düğmesi, Siri veya anımsatıcı günü Live Activity'den tek dokunuşla kaydı açar. Ücretsiz eylemler formu açar."
+    - "iPhone'da Dial Pro ile Denetim Merkezi, Eylem düğmesi, Siri veya anımsatıcı günündeki Canlı Etkinlik üzerinden tek dokunuşla doz kaydedebilirsiniz. Ücretsiz sürümde bu eylemler kayıt formunu açar."
 
 watch_face:
   heading: "Sonraki dozun ne zamana planlandığını kadranda ücretsiz görebilirsiniz."
@@ -116,7 +116,7 @@ supporting:
     - title: "Stok"
       body: "Kalem veya flakonları konsantrasyon, eczane, son kullanma tarihi ve parti numarasıyla izleyin."
     - title: "Anımsatıcılarınız"
-      body: "Koyduğunuz programa göre günlük, haftalık veya her N günde bir bildirimler oluşturun. Doz günü bildiriminde kaydetme eylemi vardır ve Live Activity siz kaydedene dek, en fazla 12 saat Kilit Ekranı'nda kalır."
+      body: "Koyduğunuz programa göre günlük, haftalık veya her N günde bir bildirimler oluşturun. Doz günü bildiriminde kaydetme eylemi vardır ve Canlı Etkinlik siz kaydedene dek, en fazla 12 saat Kilit Ekranı'nda kalır."
     - title: "Mevcut kayıtları içe aktarın"
       body: "Mevcut kayıtları aktarmak için Dial ile uyumlu bir ilaç günlüğü dışa aktarımını açın."
 
@@ -125,15 +125,15 @@ plans:
   heading: "Temel kaydı ücretsiz kullan."
   body: "Dial Pro, seçilen tarihteki tahmini ilaç düzeyini mg cinsinden ve doz geçmişini grafik olarak gösterir. Ayrıca verileri dışa aktarmayı ve Apple Watch ile iPhone’da hızlı kayıt yapmayı sağlar. Tüm Dial Pro planları aynı özellikleri içerir."
   free_name: "Ücretsiz"
-  free_summary: "Tek aktif ilaç için ücretsiz, doz kaydında sınır yok."
+  free_summary: "iPhone'da doz kaydı ücretsizdir, sınırı yoktur."
   free_features:
     - "Doz, enjeksiyon yeri, kilo, yan etki ve ilerleme fotoğraflarını kaydedin"
-    - "Bir aktif ilaç ve bir anımsatıcı"
+    - "Bir anımsatıcı"
     - "Desteklenen enjeksiyonlar için eğri önizlemesi"
-    - "Doz listeleri, kilo grafiği, stok, içe aktarma ve Apple Watch bakışı"
+    - "Doz listeleri, kilo grafiği, stok, içe aktarma ve Apple Watch'ta sonraki doz"
     - "Geri sayım widget'ları ve formu açan anımsatıcılar"
   pro_name: Dial Pro
-  pro_summary: "Dozlar arasındaki düzeyini gör, tüm geçmişini grafikleştir, bilekten kaydet."
+  pro_summary: "Dozlar arasındaki tahmini düzeyini gör, tüm geçmişini grafikleştir, bilekten kaydet."
   cta_caption: "Ücretsiz indir, sonra uygulamadan plan seç."
   pro_features:
     - "Seçilen tarihteki tahmini ilaç düzeyi (mg) ve Ana Ekran’da tahmini düzeyi gösteren araç takımı"
@@ -141,7 +141,7 @@ plans:
     - "PDF raporu, CSV dışa aktarma ve birden fazla anımsatıcı"
     - "Kadranda tahmini ilaç düzeyi, Apple Watch’ta hızlı kayıt ve iPhone’da tek dokunuşla kayıt"
   options_label: "Dial Pro plan seçenekleri"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Ömür Boyu"
   lifetime_terms: "bir kez"
   annual_name: "Yıllık"
   annual_terms: "yılda"
@@ -151,11 +151,11 @@ plans:
 
 privacy:
   kicker: "Gizlilik"
-  heading: "Kayıtlar cihazda kalır."
+  heading: "Kayıtlarınız sizin kontrolünüzde kalır."
   specs:
     - term: "Hesaplar"
       detail: "Kayda başlamak için Dial hesabı gerekmez."
-  body: "İlaç, doz, anımsatıcı ve stok kayıtları kendi iCloud'unuz üzerinden senkronize olabilir. Kilo ayrı yerel depoda kalır; isteğe bağlı Sağlık uygulaması bağlantısı vardır. İlerleme fotoğrafı dosyaları cihazda kalır."
+  body: "İlaç, doz, anımsatıcı ve stok kayıtları kendi iCloud'unuz üzerinden senkronize olabilir. Kilo kayıtları ayrı yerel depoda kalır; isteğe bağlı Sağlık uygulaması bağlantısı vardır. İlerleme fotoğrafı dosyaları cihazda kalır."
   policy_link: "Dial gizlilik politikasını okuyun"
   policy_url: /tr/dial/privacy/
 

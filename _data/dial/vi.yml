@@ -58,7 +58,7 @@ hero:
     - iPhone
     - Apple Watch
     - "Siri, Trung tâm điều khiển và màn hình khóa"
-    - "Lưu trữ iCloud riêng, bật khi cần"
+    - "Lưu trữ iCloud riêng, có thể tắt"
   legal: "Dial là bản ghi cá nhân, không phải lời khuyên y khoa."
 
 level:
@@ -125,10 +125,10 @@ plans:
   heading: "Dùng bộ theo dõi cơ bản miễn phí."
   body: "Dial Pro thêm mức thuốc ước tính theo mg vào ngày đã chọn, biểu đồ lịch sử liều, xuất file, và ghi nhanh trên Apple Watch và iPhone. Mọi gói Dial Pro đều có cùng tính năng."
   free_name: "Miễn phí"
-  free_summary: "Miễn phí cho một thuốc đang dùng, nhật ký liều không giới hạn."
+  free_summary: "Nhật ký liều trên iPhone miễn phí, không giới hạn số mục."
   free_features:
     - "Ghi liều, vị trí tiêm, cân nặng, tác dụng phụ và ảnh tiến triển"
-    - "Một thuốc đang dùng và một lời nhắc"
+    - "Một lời nhắc"
     - "Xem trước đường cong cho các thuốc tiêm được hỗ trợ"
     - "Danh sách liều, biểu đồ cân nặng, tồn kho, nhập và tổng quan Apple Watch"
     - "Widget đếm ngược và lời nhắc dẫn tới biểu mẫu"
@@ -141,7 +141,7 @@ plans:
     - "Báo cáo PDF, xuất CSV và nhiều lời nhắc"
     - "Mức thuốc ước tính trên mặt đồng hồ, ghi nhanh trên Apple Watch và ghi bằng một lần chạm trên iPhone"
   options_label: "Lựa chọn gói Dial Pro"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Trọn đời"
   lifetime_terms: "một lần"
   annual_name: "Hàng năm"
   annual_terms: "mỗi năm"
@@ -151,7 +151,7 @@ plans:
 
 privacy:
   kicker: "Quyền riêng tư"
-  heading: "Bản ghi ở lại trên máy."
+  heading: "Bạn kiểm soát bản ghi của mình."
   specs:
     - term: "Tài khoản"
       detail: "Không cần tài khoản Dial để bắt đầu ghi."

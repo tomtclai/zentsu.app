@@ -81,7 +81,7 @@ products:
         section: （第 8.1 節「臨床重要副作用/不良反應」表 3 與「特定不良反應之說明」）
   - name: 胰妥讚注射劑 Ozempic（衛部菌疫輸字第001107號）
     source_url: https://mcp.fda.gov.tw/im_detail_1/%E8%A1%9B%E9%83%A8%E8%8F%8C%E7%96%AB%E8%BC%B8%E5%AD%97%E7%AC%AC001107%E8%99%9F
-    source_revised: 第12版，2026年1月28日更新，2026年11月24日查閱
+    source_revised: 第13版，2026年11月3日更新，2026年12月24日查閱
     rules:
       missed_dose:
         text: 錯過一劑時，在 5 天內盡快注射。超過 5 天就跳過，依原訂時程注射下一劑，之後回到每週一次的時程。

@@ -387,10 +387,10 @@ RWA:
   currency: USD
   monthly: "4.99"
   annual: "29.99"
-  lifetime: "49.99"
+  lifetime: "59.99"
   monthly_display: "$4.99"
   annual_display: "$29.99"
-  lifetime_display: "$49.99"
+  lifetime_display: "$59.99"
 
 STP:
   territory: STP
@@ -537,10 +537,10 @@ EGY:
   currency: EGP
   monthly: "249.99"
   annual: "1499.99"
-  lifetime: "2499.99"
+  lifetime: "2999.99"
   monthly_display: "EGP 249.99"
   annual_display: "EGP 1,499.99"
-  lifetime_display: "EGP 2,499.99"
+  lifetime_display: "EGP 2,999.99"
 
 AFG:
   territory: AFG
@@ -628,9 +628,9 @@ MYS:
   monthly: "22.90"
   annual: "129.90"
   lifetime: "229.90"
-  monthly_display: "RM22,90"
-  annual_display: "RM129,90"
-  lifetime_display: "RM229,90"
+  monthly_display: "RM22.90"
+  annual_display: "RM129.90"
+  lifetime_display: "RM229.90"
 
 MDV:
   territory: MDV
@@ -1297,10 +1297,10 @@ TUR:
   currency: TRY
   monthly: "249.99"
   annual: "1499.99"
-  lifetime: "2499.99"
+  lifetime: "2999.99"
   monthly_display: "₺249,99"
   annual_display: "₺1.499,99"
-  lifetime_display: "₺2.499,99"
+  lifetime_display: "₺2.999,99"
 
 TKM:
   territory: TKM
@@ -1348,9 +1348,9 @@ RUS:
   monthly: "449"
   annual: "2490"
   lifetime: "4490"
-  monthly_display: "₽449"
-  annual_display: "₽2.490"
-  lifetime_display: "₽4.490"
+  monthly_display: "449 ₽"
+  annual_display: "2 490 ₽"
+  lifetime_display: "4 490 ₽"
 
 UKR:
   territory: UKR
@@ -1487,10 +1487,10 @@ COL:
   currency: COP
   monthly: "24900"
   annual: "129900"
-  lifetime: "229900"
+  lifetime: "199900"
   monthly_display: "COP 24.900"
   annual_display: "COP 129.900"
-  lifetime_display: "COP 229.900"
+  lifetime_display: "COP 199.900"
 
 CRI:
   territory: CRI

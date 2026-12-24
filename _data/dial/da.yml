@@ -49,8 +49,8 @@ hero:
   headline_accent: ""
   category: "Dial er et GLP-1-medicinoverblik til iPhone og Apple Watch."
   quick_answer: "Dial registrerer GLP-1-injektioner og tabletter, blandt andet Ozempic, Wegovy, Rybelsus og Mounjaro samt ordineret, magistrelt fremstillet semaglutid eller tirzepatid fra hætteglas. Notér dosis og tidspunkt. Ved injektioner angiver du også, hvor du stak. Vægt og bivirkninger registreres separat. Loggen på telefonen er gratis og kræver ingen konto. For understøttede injektioner kan du også se en gratis forhåndsvisning af kurven. Med Dial Pro ser du det estimerede niveau i mg for den valgte dato, registrerer doser på Apple Watch og eksporterer som PDF eller CSV."
-  detail: "Medicinposter kan synkroniseres via din egen iCloud. Vægt og fremgangsfotos bliver på enheden."
-  free_line: Gratis at hente, uden konto. Dosislogget har intet loft.
+  detail: "Medicinposter kan synkroniseres via din egen iCloud. Vægtmålinger og fremgangsfotos bliver på enheden."
+  free_line: Gratis at hente, uden konto. Dosisloggen har ingen grænse.
   secondary_cta: "Sådan virker Dial"
   qr_caption: "Scan for at åbne Dial i App Store på din iPhone."
   platforms_label: "Dial-platforme og lagring"
@@ -66,7 +66,7 @@ level:
   heading: "Se et estimeret niveau mellem doserne, ud fra halveringstiden."
   body: "Dial tegner et estimeret niveau ud fra dine registrerede doser og den halveringstid, appen viser, for understøttede injektionspræparater som Ozempic, Wegovy og Mounjaro. Tabletter som Rybelsus har ingen niveaugraf: oral optagelse varierer for meget mellem mennesker. Se en uge, en måned eller seks måneder af injektionshistorikken."
   boundary_lead: "Vi kalder det et skøn."
-  boundary_body: "Grafen modellerer optagelse og udskillelse af hver dosis, du har registreret, med halveringstiden fra produktresuméet. Den viser dine egne mønstre mellem doser. Det er et skøn, ikke en målt blodkoncentration. Appen forklarer metoden fuldt ud."
+  boundary_body: "Grafen modellerer optagelse og udskillelse af hver understøttet injektion, du har registreret, med den halveringstid, appen viser. Den viser dine egne mønstre mellem doser. Det er et skøn, ikke en målt blodkoncentration. Appen forklarer metoden fuldt ud."
 
 boundary:
   heading: "Dial fører journalen. Din læge beslutter dosis."
@@ -125,10 +125,10 @@ plans:
   heading: "Brug kerneoverblikket gratis."
   body: "Dial Pro tilføjer det estimerede niveau i mg for den valgte dato, diagrammet over dosishistorik, eksport og hurtig registrering på Apple Watch og iPhone. Hver Dial Pro-plan har de samme funktioner."
   free_name: "Gratis"
-  free_summary: "Gratis til ét aktivt lægemiddel, uden loft over dosislogget."
+  free_summary: "Dosisloggen på iPhone er gratis og har ingen grænse."
   free_features:
     - "Registrer doser, injektionssteder, vægt, bivirkninger og fremgangsfotos"
-    - "Ét aktivt lægemiddel og én påmindelse"
+    - "Én påmindelse (ét aktivt lægemiddel ad gangen, også med Dial Pro)"
     - "Forhåndsvisning af kurven for understøttede injektioner"
     - "Dosislister, vægtdiagrammet, lager, import og Apple Watch-overblikket"
     - "Nedtællingswidgets og påmindelser, der åbner registreringsformularen"
@@ -141,7 +141,7 @@ plans:
     - "PDF-rapport, CSV-eksport og flere påmindelser"
     - "Estimeret niveau på urskiven, hurtig registrering på Apple Watch og registrering med ét tryk på iPhone"
   options_label: "Dial Pro-planvalg"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Engangskøb"
   lifetime_terms: "én gang"
   annual_name: "Årlig"
   annual_terms: "pr. år"
@@ -151,11 +151,11 @@ plans:
 
 privacy:
   kicker: "Privatliv"
-  heading: "Posterne bliver på din enhed."
+  heading: "Du bestemmer over dine poster."
   specs:
     - term: "Konti"
       detail: "Du behøver ingen Dial-konto for at begynde at registrere."
-  body: "Poster for lægemiddel, dose, påmindelse og lager kan synkroniseres via din egen iCloud. Vægt bliver i et separat lokalt lager, med valgfri integration med appen Sundhed. Fremgangsfotos bliver på enheden."
+  body: "Poster for lægemiddel, dosis, påmindelse og lager kan synkroniseres via din egen iCloud. Vægtmålinger bliver i et separat lokalt lager, med valgfri integration med appen Sundhed. Fremgangsfotos bliver på enheden."
   policy_link: "Læs Dial-privatlivspolitikken"
   policy_url: /da/dial/privacy/
 

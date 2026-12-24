@@ -75,7 +75,7 @@ boundary:
 logging:
   kicker: "Nopea kirjaus"
   heading: "Kirjaa annos ja pistoskohta yhdessä lomakkeessa."
-  body: "Kirjaa määrä, päivä, aika ja muistiinpanot. Pistoksissa, kuten Ozempicissa, Wegovyssä, Mounjarossa ja Saxendassa, mukana on pistoskohta. Tabletit, kuten Rybelsus, kirjataan ilman kohtaa. Dial listaa semaglutidin, tirtsepatidin, liraglutidin ja dulaglutidin Suomessa käytetyillä kauppanimillä. Voit kirjata myös eksenatidin sekä apteekissa valmistetun semaglutidin tai tirtsepatidin injektiopullosta. Lisää oma lääke, jos puuttuu."
+  body: "Kirjaa määrä, päivä, aika ja muistiinpanot. Pistoksissa, kuten Ozempicissa, Wegovyssä, Mounjarossa ja Saxendassa, mukana on pistoskohta. Tabletit, kuten Rybelsus, kirjataan ilman kohtaa. Dial listaa semaglutidin, tirtsepatidin, liraglutidin ja dulaglutidin Suomessa käytetyillä kauppanimillä. Voit kirjata myös eksenatidin sekä apteekissa valmistetun semaglutidin tai tirtsepatidin injektiopullosta. Lisää oma lääke, jos lääkkeesi puuttuu listalta."
   checklist:
     - "Muokkaa merkintää, kun jokin muuttuu"
     - "Pistoskohta tallentuu jokaiseen annokseen"
@@ -125,10 +125,10 @@ plans:
   heading: "Käytä perusseurantaa ilmaiseksi."
   body: "Dial Pro lisää päiväkohtaiset arviot lääkemäärästä (mg), annoshistorian kaavion, viennit ja nopean kirjauksen Apple Watchissa ja iPhonessa. Jokainen Dial Pro -paketti sisältää samat ominaisuudet."
   free_name: "Ilmainen"
-  free_summary: "Ilmainen yhdelle aktiiviselle lääkkeelle, ilman kattoa annoslokissa."
+  free_summary: "Annosten kirjaaminen iPhonella on ilmaista, eikä kirjausten määrää ole rajoitettu."
   free_features:
     - "Kirjaa annokset, pistoskohdat, paino, haittavaikutukset ja edistymiskuvat"
-    - "Yksi aktiivinen lääke ja yksi muistutus"
+    - "Yksi muistutus"
     - "Tuettujen pistosten käyrän esikatselu"
     - "Annosluettelot, painokaavio, varasto, tuonti ja yleisnäkymä Apple Watchissa"
     - "Lähtölaskentawidgetit ja muistutukset, jotka avaavat kirjauslomakkeen"
@@ -141,7 +141,7 @@ plans:
     - "PDF-raportti, CSV-vienti ja useita muistutuksia"
     - "Arvioitu lääkemäärä kellotaulussa, pikakirjaus Apple Watchissa ja kirjaus yhdellä napautuksella iPhonessa"
   options_label: "Dial Pro -vaihtoehdot"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Kertaosto"
   lifetime_terms: "kerran"
   annual_name: "Vuosittain"
   annual_terms: "vuodessa"
@@ -151,7 +151,7 @@ plans:
 
 privacy:
   kicker: "Tietosuoja"
-  heading: "Merkinnät jäävät laitteelle."
+  heading: "Merkinnät pysyvät hallinnassasi."
   specs:
     - term: "Tilit"
       detail: "Dial-tiliä ei tarvita, jotta voit alkaa kirjata."

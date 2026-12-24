@@ -59,20 +59,20 @@ COP:
   currency: COP
   monthly: "24900"
   annual: "129900"
-  lifetime: "229900"
+  lifetime: "199900"
   monthly_display: "COP 24.900"
   annual_display: "COP 129.900"
-  lifetime_display: "COP 229.900"
+  lifetime_display: "COP 199.900"
 
 EGP:
   territory: EGY
   currency: EGP
   monthly: "249.99"
   annual: "1499.99"
-  lifetime: "2499.99"
+  lifetime: "2999.99"
   monthly_display: "EGP 249.99"
   annual_display: "EGP 1,499.99"
-  lifetime_display: "EGP 2,499.99"
+  lifetime_display: "EGP 2,999.99"
 
 GBP:
   territory: GBR

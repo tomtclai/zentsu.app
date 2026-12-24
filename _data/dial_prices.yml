@@ -98,9 +98,9 @@ ru:
   monthly: "449"
   annual: "2490"
   lifetime: "4490"
-  monthly_display: "₽449"
-  annual_display: "₽2.490"
-  lifetime_display: "₽4.490"
+  monthly_display: "449 ₽"
+  annual_display: "2 490 ₽"
+  lifetime_display: "4 490 ₽"
 
 zh:
   territory: CHN
@@ -147,10 +147,10 @@ tr:
   currency: TRY
   monthly: "249.99"
   annual: "1499.99"
-  lifetime: "2499.99"
+  lifetime: "2999.99"
   monthly_display: "₺249,99"
   annual_display: "₺1.499,99"
-  lifetime_display: "₺2.499,99"
+  lifetime_display: "₺2.999,99"
 
 hi:
   territory: IND
@@ -198,9 +198,9 @@ ms:
   monthly: "22.90"
   annual: "129.90"
   lifetime: "229.90"
-  monthly_display: "RM22,90"
-  annual_display: "RM129,90"
-  lifetime_display: "RM229,90"
+  monthly_display: "RM22.90"
+  annual_display: "RM129.90"
+  lifetime_display: "RM229.90"
 
 uk:
   territory: UKR

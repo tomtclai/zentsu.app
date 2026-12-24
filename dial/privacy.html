@@ -49,20 +49,22 @@ favicon: /assets/dial-icon.png
         <p>
           The Application does not send your Dial records to the Service Provider. Registration with
           Zentsu is not required. Medications, doses, injection sites, reminder schedules, supply
-          records, and side-effect history from a compatible file you choose to import are stored on
-          your device. The Service Provider does not collect, receive, or have a way to see these
-          records.
+          records, side effects, wellbeing ratings, treatment pauses, and app settings, including
+          records you choose to import from a compatible file, are stored on your device. The
+          Service Provider does not collect, receive, or have a way to see these records.
         </p>
 
         <p id="usage">Dial does not send usage or purchase statistics to Zentsu.</p>
 
         <h2>Where are my core records stored?</h2>
         <p>
-          Your medication, dose, injection-site, reminder, supply, and imported side-effect records
-          are stored on your device. Dial also includes a "Sync with iCloud" control in Settings.
-          When that control is on and iCloud is available, these records can use Apple's CloudKit
-          service and the private database tied to your Apple Account. Zentsu has no copy of these
-          records and cannot read or recover them.
+          Your medication, dose, injection-site, reminder, supply, side-effect, wellbeing, and
+          treatment-pause records and your app settings, which include height, goal weight, and
+          maintenance range, are stored on your device. Dial also includes a "Sync with iCloud"
+          control in Settings, which is on by default. When that control is on and iCloud is
+          available, these records and settings can use Apple's CloudKit service and the private
+          database tied to your Apple Account. Zentsu has no copy of these records and cannot read
+          or recover them.
         </p>
         <p>
           Turning the in-app control off keeps these records on that device only after you next open
@@ -73,9 +75,9 @@ favicon: /assets/dial-icon.png
         <h2>Where is my weight data stored?</h2>
         <p>
           Your weight log is kept in a separate, local-only store on your device. It is not part of
-          the optional CloudKit storage described above and does not leave your device through the
-          Application. If you use Dial on more than one device, weight entries on each device stay
-          independent.
+          the optional CloudKit storage described above and leaves your device through the
+          Application only if you share an export in CSV or PDF format. If you use Dial on more than
+          one device, weight entries on each device stay independent.
         </p>
 
         <h2>Where are progress photos stored?</h2>
@@ -100,10 +102,11 @@ favicon: /assets/dial-icon.png
         <h2>Is Dial a substitute for medical advice?</h2>
         <p>
           Dial is a tracking tool. It is not a medical device and does not provide medical advice.
-          It performs no dose calculations and makes no dosing recommendations of any kind. Every
-          dose and schedule in Dial comes from information you entered or chose to import. Confirm
-          anything about your treatment, including doses, schedules, and side effects, with your
-          prescriber.
+          It does not recommend a dose. The optional unit converter only does arithmetic on the
+          numbers you enter, and any missed-dose rule it shows is based on the medication's official
+          label. Every dose and schedule in Dial comes from information you entered or chose to
+          import. Confirm anything about your treatment, including doses, schedules, and side
+          effects, with your prescriber.
         </p>
 
         <h2>Does the Application send notifications?</h2>
@@ -130,10 +133,11 @@ favicon: /assets/dial-icon.png
 
         <h2>What are my opt-out rights and how do I delete my data?</h2>
         <p>
-          You can stop all storage of information by the Application by deleting it. You may use the
-          standard uninstall processes available as part of your device or application marketplace.
-          Deleting an entry removes it from Dial's active store. When the in-app iCloud control is
-          on, deletion can be reflected through the private CloudKit database attached to your Apple
+          Deleting the Application removes the records stored on that device. Records already synced
+          through iCloud can remain in your private CloudKit database. You may use the standard
+          uninstall processes available as part of your device or application marketplace. Deleting
+          an entry removes it from Dial's active store. When the in-app iCloud control is on,
+          deletion can be reflected through the private CloudKit database attached to your Apple
           Account. You can turn that control off in Dial Settings. You can change Dial's Health
           permissions at any time in the Health app or in Settings. Weights that Dial saved to
           Health can be viewed and deleted in the Health app. Deleting a weight you logged in Dial

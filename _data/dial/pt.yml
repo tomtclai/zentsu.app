@@ -124,9 +124,8 @@ watch:
   checklist:
     - Anel de ciclo, estado da dose e próximo lembrete de relance (grátis)
     - Registre uma dose pelo pulso com a Digital Crown (Dial Pro)
-    - No iPhone, o Pro habilita o registro em um toque pela Central de Controle, o
-      Botão de Ação, a Siri ou uma Atividade ao Vivo no dia do lembrete. As ações grátis
-      abrem o formulário.
+    - No iPhone, o Pro habilita o registro em um toque pela Central de Controle, pelo Botão de Ação
+      ou pela Siri. As ações grátis abrem o formulário.
 
 watch_face:
   heading: "Veja de graça no mostrador quando está prevista a próxima dose."
@@ -152,10 +151,10 @@ plans:
   heading: Use o registro básico de graça.
   body: "O Dial Pro adiciona o nível estimado em mg por data, o gráfico do histórico de doses, as exportações e o registro rápido no Apple Watch e no iPhone. Todos os planos do Dial Pro incluem as mesmas funções."
   free_name: Grátis
-  free_summary: Grátis para um medicamento ativo, sem limite no registro de doses.
+  free_summary: Registro de doses grátis e sem limite no iPhone. Um medicamento ativo por vez, inclusive no Pro.
   free_features:
     - Registre doses, locais de injeção, peso, efeitos colaterais e fotos de progresso
-    - Um medicamento ativo e um lembrete
+    - Um lembrete
     - "Prévia da curva para as injeções compatíveis"
     - Listas de doses, o gráfico de peso, estoque, importações e o resumo no Apple Watch
     - Widgets de contagem regressiva e lembretes que abrem o formulário
@@ -168,7 +167,7 @@ plans:
     - Relatório em PDF, exportação CSV e vários lembretes
     - "Nível estimado no mostrador, registro rápido no Apple Watch e registro com um toque no iPhone"
   options_label: Opções do plano Dial Pro
-  lifetime_name: Lifetime
+  lifetime_name: Vitalício
   lifetime_terms: uma vez
   annual_name: Anual
   annual_terms: por ano

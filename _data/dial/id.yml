@@ -125,12 +125,12 @@ plans:
   heading: "Pakai pelacak inti secara gratis."
   body: "Dial Pro menambah perkiraan kadar obat dalam mg menurut tanggal, grafik riwayat dosis, ekspor, dan pencatatan cepat di Apple Watch dan iPhone. Setiap paket Dial Pro mencakup fitur yang sama."
   free_name: "Gratis"
-  free_summary: "Gratis untuk satu obat aktif, catatan dosis tidak dibatasi."
+  free_summary: "Gratis, jumlah catatan dosis tidak dibatasi."
   free_features:
     - "Catat dosis, lokasi suntikan, berat, efek samping, dan foto perkembangan"
-    - "Satu obat aktif dan satu pengingat"
+    - "Satu pengingat dan satu obat aktif (batas satu obat juga berlaku di Dial Pro)"
     - "Pratinjau kurva untuk suntikan yang didukung"
-    - "Daftar dosis, grafik berat, persediaan, impor, dan tinjauan Apple Watch"
+    - "Daftar dosis, grafik berat, persediaan, impor, dan hitung mundur dosis berikutnya di Apple Watch"
     - "Widget hitung mundur dan pengingat yang membuka formulir"
   pro_name: Dial Pro
   pro_summary: "Lihat tingkat antar dosis, lihat riwayat lengkap dalam grafik, dan catat dari pergelangan."
@@ -141,7 +141,7 @@ plans:
     - "Laporan PDF, ekspor CSV, dan beberapa pengingat"
     - "Perkiraan kadar obat di tampilan jam, pencatatan cepat di Apple Watch, dan pencatatan dengan satu ketukan di iPhone"
   options_label: "Pilihan paket Dial Pro"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Seumur Hidup"
   lifetime_terms: "sekali"
   annual_name: "Tahunan"
   annual_terms: "per tahun"
@@ -151,7 +151,7 @@ plans:
 
 privacy:
   kicker: "Privasi"
-  heading: "Catatan tetap di perangkat Anda."
+  heading: "Catatan tetap dalam kendali Anda."
   specs:
     - term: "Akun"
       detail: "Tidak perlu akun Dial untuk mulai mencatat."

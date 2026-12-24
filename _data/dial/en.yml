@@ -58,7 +58,7 @@ hero:
   headline_accent: "last shot?"
   category: GLP-1 dose tracker
   quick_answer: "Dial logs GLP-1 injections and pills, including Ozempic, Wegovy, Rybelsus, Mounjaro, Zepbound, Glemway and prescribed compounded semaglutide or tirzepatide. Log the dose and time. For injections, add the injection site. Record weight and side effects separately. The phone log is free with no account. Dial Pro adds estimates in mg by date, Apple Watch logging and a PDF or CSV export."
-  detail: "Medication records can sync through your own iCloud. Weight and progress photos stay local."
+  detail: "Medication records can sync through your own iCloud. Weight entries and progress photos stay local."
   free_line: Check the date, amount and injection site of your last logged dose. Free on iPhone, with no account required.
   secondary_cta: Watch the iPhone demo
   qr_caption: Scan to open Dial in the App Store on your iPhone.
@@ -123,8 +123,8 @@ watch:
   checklist:
     - Cycle ring, dose status, and next dose at a glance (free)
     - Log a dose from the wrist with the Digital Crown (Dial Pro)
-    - On iPhone, Pro enables one-tap logging from Control Center, the Action Button,
-      Siri, or a reminder-day Live Activity. Free actions open the log form.
+    - On iPhone, Pro enables one-tap logging from Control Center, the Action Button, Siri, or the
+      Quick Log widget. Free actions open the log form.
 
 watch_face:
   heading: "The next-dose countdown is free on your watch face."
@@ -148,10 +148,10 @@ plans:
   heading: Which features are free?
   body: Keep your full log for free. All Dial Pro plans include the same features.
   free_name: Free
-  free_summary: Free for one active medication, with no cap on phone log entries.
+  free_summary: No cap on phone log entries. Free and Pro both track one active medication at a time.
   free_features:
     - Log doses, injection sites, weight, side effects, and progress photos
-    - One active medication and one reminder
+    - One reminder
     - Curve preview for supported injections
     - Dose lists, the weight chart, inventory, imports, and the Apple Watch glance
     - Countdown widgets and reminders that open the log form
@@ -178,7 +178,7 @@ privacy:
   specs:
     - term: Accounts
       detail: No Dial account is required to start logging.
-  body: "Medication, dose, reminder, and supply records can sync through your own iCloud. Weight stays in a separate local store, with optional Apple Health integration. Progress photo files stay on your device."
+  body: "Medication, dose, reminder, and supply records can sync through your own iCloud. Weight entries stay in a separate local store, with optional Apple Health integration. Progress photo files stay on your device."
   policy_link: Read the Dial privacy policy
   policy_url: /dial/privacy/
 

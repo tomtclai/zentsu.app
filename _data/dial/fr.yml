@@ -56,7 +56,7 @@ hero:
   headline_accent: ""
   category: "Dial garde l'historique de tes doses et sites d'injection sur iPhone."
   quick_answer: "Dial note les injections et les comprimés GLP-1, notamment Ozempic, Wegovy, Rybelsus, Mounjaro, Saxenda et le sémaglutide ou le tirzépatide prescrit en préparation magistrale. Note la dose et l’heure. Pour les injections, indique aussi le site d’injection. Le poids et les effets indésirables se notent à part. Le carnet sur iPhone est gratuit et sans compte. Pour les injections prises en charge, l’aperçu de la courbe est aussi gratuit. Avec Dial Pro, tu peux voir le niveau estimé en mg à la date choisie, noter une prise sur Apple Watch et exporter tes données en PDF ou CSV."
-  detail: "Les relevés de médicaments peuvent se synchroniser via ton propre iCloud. Le poids et les photos restent en local."
+  detail: "Les relevés de médicaments peuvent se synchroniser via ton propre iCloud. Les entrées de poids et les photos restent en local."
   free_line: Téléchargement gratuit, sans compte à créer. Le relevé de doses n'a pas de limite.
   secondary_cta: Voir comment Dial fonctionne
   qr_caption: Scanne pour ouvrir Dial dans l'App Store sur ton iPhone.
@@ -74,7 +74,7 @@ level:
   body: "Dial trace le niveau estimé à partir de tes doses enregistrées et de la demi-vie indiquée dans l'app, pour les injectables pris en charge comme Ozempic, Wegovy, Mounjaro et Saxenda. Les comprimés comme Rybelsus n'ont pas de courbe : leur absorption varie trop entre personnes. Consulte une semaine, un mois ou six mois d'injections."
   boundary_lead: C'est une estimation, et nous le disons clairement.
   boundary_body:
-    Le graphique modélise l'absorption puis l'élimination de chaque dose de sémaglutide ou de tirzépatide que tu as enregistrée, avec la demi-vie de la notice. Il sert à repérer tes
+    Le graphique modélise l'absorption puis l'élimination de chaque dose de sémaglutide ou de tirzépatide que tu as enregistrée, avec la demi-vie du résumé des caractéristiques du produit (RCP). Il sert à repérer tes
     propres habitudes entre les doses, pas à remplacer un taux sanguin mesuré. C'est
     une estimation, et l'app explique toute la méthode.
 
@@ -124,7 +124,7 @@ watch:
     - Anneau de cycle, état de la dose et prochain rappel d'un coup d'œil (gratuit)
     - Enregistrer une dose depuis le poignet avec la Digital Crown (Dial Pro)
     - Sur iPhone, Pro active l'enregistrement en un geste depuis le Centre de contrôle,
-      le bouton d'action, Siri ou une Live Activity le jour du rappel. Les actions
+      le bouton d'action, Siri ou une activité en direct le jour du rappel. Les actions
       gratuites ouvrent le formulaire.
 
 watch_face:
@@ -140,8 +140,7 @@ supporting:
       body:
         Crée des notifications quotidiennes, hebdomadaires ou tous les N jours selon
         le calendrier que tu définis. Le jour de la dose, la notification propose
-        une action Enregistrer une dose, et une Live Activity reste sur
-        l'écran de verrouillage jusqu'à l'enregistrement, 12 heures au plus.
+        une action Enregistrer une dose, et une activité en direct reste sur l'écran de verrouillage jusqu'à l'enregistrement, 12 heures au plus.
     - title: Importer des saisies existantes
       body: Ouvre dans Dial l'export d'un suivi de médicaments compatible pour importer les entrées existantes.
 
@@ -150,10 +149,10 @@ plans:
   heading: Utilise le suivi de base gratuitement.
   body: "Dial Pro ajoute le niveau estimé en mg à la date choisie, le graphique de l'historique des doses, les exports et l'enregistrement rapide sur Apple Watch et iPhone. Chaque formule Dial Pro inclut les mêmes fonctions."
   free_name: Gratuit
-  free_summary: Gratuit pour un médicament actif, sans limite sur le relevé de doses.
+  free_summary: Gratuit, sans limite sur le relevé de doses.
   free_features:
     - Enregistrer les doses, les sites d'injection, le poids, les effets indésirables et les photos d'évolution
-    - Un médicament actif et un rappel
+    - Un rappel
     - "Aperçu de la courbe pour les injections prises en charge"
     - Listes de doses, graphique du poids, inventaire, importations et aperçu Apple Watch
     - Widgets de compte à rebours et rappels qui ouvrent le formulaire
@@ -176,11 +175,11 @@ plans:
 
 privacy:
   kicker: Confidentialité
-  heading: Les dossiers restent sur l'appareil.
+  heading: Tes relevés restent sous ton contrôle.
   specs:
     - term: Comptes
       detail: Aucun compte Dial n'est requis pour commencer à noter.
-  body: "Les médicaments, doses, rappels et stocks peuvent se synchroniser via ton propre iCloud. Le poids reste dans un stockage local séparé, avec Santé d'Apple en option. Les fichiers des photos de progression restent sur ton appareil."
+  body: "Les médicaments, doses, rappels et stocks peuvent se synchroniser via ton propre iCloud. Les entrées de poids restent dans un stockage local séparé, avec Santé d'Apple en option. Les fichiers des photos de progression restent sur ton appareil."
   policy_link: Lire la politique de confidentialité de Dial
   policy_url: /fr/dial/privacy/
 

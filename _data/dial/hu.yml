@@ -104,7 +104,7 @@ watch:
   checklist:
     - "Ciklusgyűrű, adagállapot és következő emlékeztető egy pillantásra (ingyenes)"
     - "Adag rögzítése a csuklóról Digital Crownnal (Dial Pro)"
-    - "iPhone-on a Pro egy koppintásos rögzítést ad a Vezérlőközpontból, a műveletgombból, a Siriből vagy az emlékeztető napján megjelenő Live Activityből. Az ingyenes műveletek megnyitják az űrlapot."
+    - "iPhone-on a Pro egy koppintásos rögzítést ad a Vezérlőközpontból, a műveletgombból, a Siriből vagy az emlékeztető napján megjelenő élő tevékenységből. Az ingyenes műveletek megnyitják az űrlapot."
 
 watch_face:
   heading: "A számlapon ingyen láthatod, mikor esedékes a következő adag."
@@ -116,7 +116,7 @@ supporting:
     - title: "Készlet"
       body: "Tartsd nyilván a peneket vagy injekciós üvegeket koncentrációval, gyógyszertárral, lejárattal és tételszámmal."
     - title: "Az emlékeztetőid"
-      body: "Hozz létre napi, heti vagy N naponkénti értesítéseket a beállított ütemezés szerint. Adag napján rögzítési művelet jelenik meg az értesítésen, és egy Live Activity a zárolási képernyőn marad, amíg nem rögzítesz, legfeljebb 12 óráig."
+      body: "Hozz létre napi, heti vagy N naponkénti értesítéseket a beállított ütemezés szerint. Adag napján rögzítési művelet jelenik meg az értesítésen, és egy élő tevékenység a zárolási képernyőn marad, amíg nem rögzítesz, legfeljebb 12 óráig."
     - title: "Meglévő bejegyzések importálása"
       body: "Nyiss meg egy kompatibilis gyógyszernapló-exportot a Diallal a meglévő bejegyzések importálásához."
 
@@ -125,15 +125,15 @@ plans:
   heading: "Használd az alapnyilvántartást ingyen."
   body: "A Dial Pro megmutatja a kiválasztott napra becsült gyógyszerszintet mg-ban és az adagok előzményeit grafikonon. Az adatokat exportálhatod, az adagokat pedig gyorsan rögzítheted Apple Watchon és iPhone-on. Minden Dial Pro csomag ugyanazokat a funkciókat tartalmazza."
   free_name: "Ingyenes"
-  free_summary: "Ingyenes egy aktív gyógyszerhez, az adagnaplónak nincs felső határa."
+  free_summary: "Az iPhone-os adagnapló ingyenes, és nincs felső határa."
   free_features:
     - "Adagok, injekcióhelyek, testsúly, mellékhatások és haladási fotók rögzítése"
-    - "Egy aktív gyógyszer és egy emlékeztető"
+    - "Egy emlékeztető"
     - "A görbe előnézete a támogatott injekcióknál"
     - "Adaglisták, testsúlygrafikon, készlet, import és az Apple Watch áttekintés"
     - "Visszaszámláló widgetek és emlékeztetők, amelyek megnyitják az űrlapot"
   pro_name: Dial Pro
-  pro_summary: "Nézd a szintedet az adagok között, ábrázold az adagelőzményt, és rögzíts a csuklódról."
+  pro_summary: "Nézd a becsült szintedet az adagok között, ábrázold az adagelőzményt, és rögzíts a csuklódról."
   cta_caption: "Töltsd le ingyen, aztán válassz csomagot az appban."
   pro_features:
     - "Becsült gyógyszerszint mg-ban a kiválasztott napon, valamint a becslést mutató widget a Főképernyőn"
@@ -141,7 +141,7 @@ plans:
     - "PDF-jelentés, CSV-export és több emlékeztető"
     - "Becsült gyógyszerszint a számlapon, gyors rögzítés Apple Watchon és rögzítés egy koppintással iPhone-on"
   options_label: "Dial Pro csomagválaszték"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Örökös"
   lifetime_terms: "egyszer"
   annual_name: "Éves"
   annual_terms: "évente"
@@ -151,7 +151,7 @@ plans:
 
 privacy:
   kicker: "Adatvédelem"
-  heading: "A bejegyzések a készüléken maradnak."
+  heading: "A bejegyzéseid felett te rendelkezel."
   specs:
     - term: "Fiókok"
       detail: "Nem kell Dial-fiók ahhoz, hogy rögzíteni kezdj."

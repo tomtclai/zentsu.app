@@ -54,7 +54,7 @@ images:
 
 hero:
   availability: Nu beschikbaar in de App Store
-  headline_lead: "Privérecord van elke dosis."
+  headline_lead: "Privélogboek van elke dosis."
   headline_accent: ""
   category: Dial is een GLP-1-medicijntracker voor iPhone en Apple Watch.
   quick_answer: "Dial legt GLP-1-injecties en tabletten vast, waaronder Ozempic, Wegovy, Rybelsus, Mounjaro en voorgeschreven, door de apotheek bereide semaglutide of tirzepatide. Noteer de dosis en het tijdstip. Bij injecties noteer je ook de prikplek. Gewicht en bijwerkingen houd je apart bij. Het logboek op de telefoon is gratis, zonder account. Voor ondersteunde injecties is ook de voorvertoning van de curve gratis. Met Dial Pro zie je het geschatte niveau in mg op de gekozen datum, leg je doses vast op de Apple Watch en exporteer je de gegevens als PDF of CSV."
@@ -76,7 +76,7 @@ level:
   body: "Dial tekent een geschatte spiegel op basis van de doses die je vastlegde en de halfwaardetijd in de app, voor injecteerbare medicijnen zoals Ozempic, Wegovy en Mounjaro. Tabletten zoals Rybelsus krijgen geen spiegelgrafiek: orale opname verschilt te sterk tussen mensen. Bekijk een week, een maand of zes maanden injectiegeschiedenis."
   boundary_lead: Het blijft een schatting.
   boundary_body:
-    De grafiek modelleert opname en uitscheiding van elke semaglutide- of tirzepatide-dosis die je vastlegde, met de halfwaardetijd uit de bijsluiter. Je ziet je eigen patronen tussen doses. Het is een schatting, geen
+    De grafiek modelleert opname en uitscheiding van elke semaglutide- of tirzepatide-dosis die je vastlegde, met de halfwaardetijd uit de officiële productinformatie. Je ziet je eigen patronen tussen doses. Het is een schatting, geen
     vervanging van een gemeten bloedspiegel. De app legt de methode volledig uit.
 
 boundary:
@@ -125,9 +125,8 @@ watch:
   checklist:
     - Cyclusring, dosisstatus en volgende herinnering in één oogopslag (gratis)
     - Een dosis vanaf de pols vastleggen met de Digital Crown (Dial Pro)
-    - Op iPhone maakt Pro vastleggen met één tik mogelijk vanuit Bedieningspaneel,
-      de Actieknop, Siri of een Live Activity op herinneringsdag. Gratis acties openen
-      het formulier.
+    - Op iPhone maakt Pro vastleggen met één tik mogelijk vanuit Bedieningspaneel, de Actieknop,
+      Siri of een widget. Gratis acties openen het formulier.
 
 watch_face:
   heading: "Op de wijzerplaat zie je gratis wanneer je volgende dosis gepland staat."
@@ -151,15 +150,15 @@ plans:
   heading: Gebruik de basis gratis.
   body: "Dial Pro voegt het geschatte niveau in mg op de gekozen datum, de grafiek van de dosisgeschiedenis, export en snel vastleggen op Apple Watch en iPhone toe. Elk Dial Pro-plan heeft dezelfde functies."
   free_name: Gratis
-  free_summary: Gratis voor één actief medicijn, zonder limiet op het dosislog.
+  free_summary: Het dosislog is gratis en heeft geen limiet. Dial houdt één medicijn tegelijk bij, ook met Pro.
   free_features:
     - Doses, injectieplaatsen, gewicht, bijwerkingen en voortgangsfoto's vastleggen
-    - Eén actief medicijn en één herinnering
+    - Eén herinnering
     - "Voorvertoning van de curve voor ondersteunde injecties"
     - Dosislijsten, de gewichtsgrafiek, voorraad, import en het overzicht op Apple Watch
     - Aftelwidgets en herinneringen die het formulier openen
   pro_name: Dial Pro
-  pro_summary: Zie je spiegel tussen doses, zet je hele historie in grafieken en leg vast vanaf je pols.
+  pro_summary: Bekijk je geschatte spiegel tussen doses, zet je hele historie in grafieken en leg vast vanaf je pols.
   cta_caption: Download gratis, kies daarna een plan in de app.
   pro_features:
     - "Geschat niveau in mg op de gekozen datum en een widget met het niveau op het beginscherm"
@@ -177,7 +176,7 @@ plans:
 
 privacy:
   kicker: Privacy
-  heading: Je logboek blijft op je apparaat.
+  heading: Je houdt zelf de controle over je logboek.
   specs:
     - term: Accounts
       detail: Je hebt geen Dial-account nodig om te beginnen.

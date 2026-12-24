@@ -86,3 +86,15 @@ html:has(.dial-landing) {
     font-size: 0.9rem;
   }
 }
+@media (max-width: 340px) {
+  .landing-nav {
+    padding-inline: 1rem;
+  }
+  .landing-nav > ul {
+    gap: 0.5rem;
+  }
+  .landing-nav > ul > li > .nav-cta {
+    padding-inline: 0.75rem;
+    font-size: 0.875rem;
+  }
+}

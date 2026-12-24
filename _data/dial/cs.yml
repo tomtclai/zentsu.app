@@ -49,7 +49,7 @@ hero:
   headline_accent: ""
   category: "Dial je záznam léků GLP-1 pro iPhone a Apple Watch."
   quick_answer: "Dial zaznamenává dávky GLP-1 v injekcích i tabletách: Ozempic, Wegovy, Rybelsus, Mounjaro a předepsaný semaglutid nebo tirzepatid připravený v lékárně. Zadej dávku a čas, u injekcí také místo vpichu. Hmotnost a nežádoucí účinky se zaznamenávají zvlášť. Záznam na telefonu je zdarma a bez účtu. U podporovaných injekcí je zdarma i náhled křivky. S Dial Pro si zobrazíš odhadovanou hladinu v mg k vybranému datu, zaznamenáš dávku na Apple Watch a vyexportuješ údaje do PDF nebo CSV."
-  detail: "Záznamy léků se můžou synchronizovat přes tvé iCloud. Hmotnost a fotky pokroku zůstávají v zařízení."
+  detail: "Záznamy léků se můžou synchronizovat přes tvůj iCloud. Záznamy hmotnosti a fotky pokroku zůstávají v zařízení."
   free_line: Ke stažení zdarma, účet zakládat nemusíš. Záznam dávek můžeš vést bez limitu.
   secondary_cta: "Jak Dial funguje"
   qr_caption: "Naskenuj a otevři Dial v App Store na iPhonu."
@@ -57,7 +57,7 @@ hero:
   platforms:
     - iPhone
     - Apple Watch
-    - "Siri, Ovládací centrum a zámek obrazovky"
+    - "Siri, Ovládací centrum a zamčená obrazovka"
     - "Volitelné soukromé úložiště iCloud"
   legal: "Dial je osobní záznam, ne lékařská rada."
 
@@ -66,7 +66,7 @@ level:
   heading: "Odhadovaná hladina mezi dávkami podle poločasu."
   body: "Dial vykreslí odhadovanou hladinu ze zaznamenaných dávek a poločasu v aplikaci, u podporovaných injekčních léků jako Ozempic, Wegovy a Mounjaro. Tablety jako Rybelsus nemají graf hladiny: vstřebávání ústy se mezi lidmi příliš liší. Prohlédni týden, měsíc nebo šest měsíců historie injekcí."
   boundary_lead: "Je to odhad. Tak ho i označujeme."
-  boundary_body: "Graf modeluje vstřebávání a eliminaci každé zaznamenané dávky semaglutidu nebo tirzepatidu s poločasem z příbalové informace. Ukazuje, jak u tebe dávky v čase probíhají. Je to odhad, nikoli náhrada za naměřenou hladinu v krvi. Aplikace metodu vysvětluje celou."
+  boundary_body: "Graf modeluje vstřebávání a eliminaci každé zaznamenané dávky semaglutidu nebo tirzepatidu s poločasem ze souhrnu údajů o přípravku. Ukazuje, jak u tebe dávky v čase probíhají. Je to odhad, nikoli náhrada za naměřenou hladinu v krvi. Aplikace metodu vysvětluje celou."
 
 boundary:
   heading: "Dial vede záznam. Dávku stanovuje tvůj lékař."
@@ -75,7 +75,7 @@ boundary:
 logging:
   kicker: "Rychlý záznam"
   heading: "Zapiš dávku a místo vpichu v jednom formuláři."
-  body: "Zapiš množství, datum, čas a poznámky. U injekcí jako Ozempic, Wegovy a Mounjaro patří i místo vpichu. Tablety jako Rybelsus se zapisují bez místa. Dial uvádí semaglutid, tirzepatid, liraglutid a dulaglutid pod názvy používanými v Česku. Zapíšeš i exenatid a předepsaný, v lékárně připravený semaglutid nebo tirzepatid z lahvičky. Chybí-li tvůj lék, přidej vlastní."
+  body: "Zapiš množství, datum, čas a poznámky. U injekcí jako Ozempic, Wegovy a Mounjaro patří k záznamu i místo vpichu. Tablety jako Rybelsus se zapisují bez místa. Dial uvádí semaglutid, tirzepatid, liraglutid a dulaglutid pod názvy používanými v Česku. Zapíšeš i exenatid a předepsaný, v lékárně připravený semaglutid nebo tirzepatid z lahvičky. Chybí-li tvůj lék, přidej vlastní."
   checklist:
     - "Upravit záznam, když se něco změní"
     - "Místo vpichu u každé dávky"
@@ -116,7 +116,7 @@ supporting:
     - title: "Zásoby"
       body: "Sleduj pera nebo lahvičky s koncentrací, lékárnou, datem expirace a číslem šarže."
     - title: "Tvoje připomínky"
-      body: "Vytvoř denní, týdenní nebo každých N dní oznámení podle plánu, který nastavíš. V den dávky z oznámení dávku rovnou zaznamenáš a Live Activity zůstane na zamčené obrazovce, dokud nezaznamenáš, nejdéle 12 hodin."
+      body: "Nastav si oznámení denně, týdně nebo každých N dní podle svého plánu. V den dávky je v oznámení akce „Zaznamenat dávku“ a Live Activity zůstane na zamčené obrazovce, dokud dávku nezaznamenáš, nejdéle 12 hodin."
     - title: "Importuj existující záznamy"
       body: "Otevři v Dial kompatibilní export z jiného deníku léků a naimportuj existující záznamy."
 
@@ -125,10 +125,10 @@ plans:
   heading: "Základní záznam používej zdarma."
   body: "Dial Pro přidává odhadovanou hladinu v mg k vybranému datu, graf historie dávek, exporty a rychlý záznam na Apple Watch a iPhonu. Každý tarif Dial Pro má stejné funkce."
   free_name: "Zdarma"
-  free_summary: "Zdarma pro jeden aktivní lék, bez limitu v záznamu dávek."
+  free_summary: "Záznam dávek bez limitu. Jeden aktivní lék ve verzi zdarma i v Dial Pro."
   free_features:
     - "Záznam dávek, míst vpichu, hmotnosti, nežádoucích účinků a fotek pokroku"
-    - "Jeden aktivní lék a jedna připomínka"
+    - "Jeden aktivní lék (stejně jako v Dial Pro) a jedna připomínka"
     - "Náhled křivky pro podporované injekce"
     - "Seznamy dávek, graf hmotnosti, zásoby, importy a přehled na Apple Watch"
     - "Widgety odpočtu a připomínky, které otevřou formulář záznamu"
@@ -141,7 +141,7 @@ plans:
     - "PDF zpráva, export CSV a více připomínek"
     - "Odhadovaná hladina na ciferníku, rychlý záznam na Apple Watch a záznam jedním klepnutím na iPhonu"
   options_label: "Volby tarifu Dial Pro"
-  lifetime_name: "Lifetime"
+  lifetime_name: "Doživotní"
   lifetime_terms: "jednou"
   annual_name: "Roční"
   annual_terms: "za rok"
@@ -151,11 +151,11 @@ plans:
 
 privacy:
   kicker: "Soukromí"
-  heading: "Záznamy zůstanou v zařízení."
+  heading: "Své záznamy máš pod kontrolou."
   specs:
     - term: "Účty"
       detail: "Účet Dial k zahájení záznamu nepotřebuješ."
-  body: "Záznamy léků, dávek, připomínek a zásob se můžou synchronizovat přes tvé iCloud. Hmotnost zůstává v odděleném místním úložišti, s volitelnou vazbou na aplikaci Zdraví. Soubory fotek pokroku zůstávají v zařízení."
+  body: "Záznamy léků, dávek, připomínek a zásob se můžou synchronizovat přes tvůj iCloud. Záznamy hmotnosti zůstávají v odděleném místním úložišti, s volitelnou vazbou na aplikaci Zdraví. Soubory fotek pokroku zůstávají v zařízení."
   policy_link: "Přečíst zásady ochrany osobních údajů Dial"
   policy_url: /cs/dial/privacy/
 

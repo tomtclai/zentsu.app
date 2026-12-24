@@ -61,7 +61,7 @@ hero:
   category: "Dial es tu diario de Ozempic, Wegovy y otros GLP-1 en el iPhone."
   quick_answer: "Dial registra inyecciones y comprimidos de GLP-1, como Ozempic, Wegovy, Rybelsus, Mounjaro y semaglutida o tirzepatida de formulación magistral con receta. Anota la dosis y la hora. Si es una inyección, indica también la zona. El peso y los efectos secundarios se registran aparte. El registro en el iPhone es gratis y sin cuenta. La vista previa de la curva también es gratuita para las inyecciones compatibles. Con Dial Pro puedes consultar el nivel estimado en mg por fecha, registrar dosis desde el Apple Watch y exportar a PDF o CSV."
   detail: "La medicación puede sincronizarse con tu iCloud. El peso y las fotos se quedan en el dispositivo."
-  free_line: "Descarga gratis, sin cuenta. Un medicamento y un recordatorio, con dosis ilimitadas."
+  free_line: "Descarga gratis, sin cuenta. Incluye un recordatorio y registro de dosis sin límite."
   secondary_cta: Consulta cómo funciona Dial
   qr_caption: Escanea para abrir Dial en el App Store en tu iPhone.
   platforms_label: Plataformas y almacenamiento de Dial
@@ -147,10 +147,10 @@ plans:
   heading: Usa el registro básico gratis.
   body: "El registro en el iPhone es gratuito e incluye la gráfica de peso. Dial Pro añade registro desde el reloj, la gráfica del historial de dosis, PDF y CSV. Todas las opciones de compra de Dial Pro incluyen las mismas funciones."
   free_name: Gratis
-  free_summary: Gratis para un medicamento activo, sin tope en el registro de dosis.
+  free_summary: Gratis y sin tope en el registro de dosis. Dial lleva un medicamento activo a la vez, también con Dial Pro.
   free_features:
     - Registra dosis, zonas de inyección, peso, efectos secundarios y fotos de progreso
-    - Un medicamento activo y un recordatorio
+    - Un recordatorio
     - "Vista previa de la curva para las inyecciones compatibles"
     - Listas de dosis, la gráfica de peso, inventario, importaciones y el vistazo en Apple Watch
     - Widgets de cuenta regresiva y recordatorios que abren el formulario de registro
@@ -173,7 +173,7 @@ plans:
 
 privacy:
   kicker: Privacidad
-  heading: Los registros se quedan en el dispositivo.
+  heading: Tus registros siguen bajo tu control.
   specs:
     - term: Cuentas
       detail: No hace falta una cuenta de Dial para empezar a registrar.

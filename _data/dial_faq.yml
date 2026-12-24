@@ -300,10 +300,10 @@ da:
     a: Dial er et GLP-1-medicinoverblik til iPhone og Apple Watch. Den er gratis at
       hente. Dial Pro tilføjer diagrammet over dosishistorik, eksport og hurtig registrering.
   - q: Hvilke lægemidler understøtter Dial?
-    a: "Dial understøtter semaglutid, tirzepatid, liraglutid og dulaglutid under de navne, der bruges i dit land, herunder tabletter som Rybelsus. Orforglipron og exenatid kan du også registrere, selv om Byetta og Bydureon ikke længere er godkendt i EU siden 1. januar 2026. Mangler dit, tilføjer du en egen post."
+    a: "Dial understøtter semaglutid, tirzepatid, liraglutid og dulaglutid under de navne, der bruges i dit land, herunder tabletter som Rybelsus. Orforglipron og exenatid kan du også registrere, selv om Byetta og Bydureon ikke har været godkendt i EU siden 1. januar 2026. Mangler dit, tilføjer du en egen post."
   - q: Beregner Dial doser?
     a: Dial beregner ikke doser og foreslår heller ikke den næste. Den gemmer det, du
-      registrerer, og kan tegne et estimeret niveau ud fra de poster for understøttede
+      registrerer, og kan tegne et estimeret niveau ud fra dine poster for understøttede
       injektionspræparater. Tabletterne har ingen niveaukurve. Den valgfrie enhedsomregner laver
       kun regnestykker med de mg- og mg/ml-værdier, du indtaster.
   - q: Hvor gemmes mine poster?
@@ -420,7 +420,7 @@ cs:
   - q: Kde se moje záznamy ukládají?
     a: "Záznamy se ukládají v zařízení. Pokud je zařízení přihlášené k iCloudu, záznamy léků se synchronizují i přes tvoji soukromou databázi na iCloudu. Synchronizaci zastavíš, když v Nastavení aplikace Dial vypneš „Ukládat do iCloudu“."
   - q: Co se stane, když vyměním telefon?
-    a: Pokud na obou telefonech používáte stejný účet Apple, Dial může přes iCloud
+    a: Pokud na obou telefonech používáš stejný účet Apple, Dial může přes iCloud
       synchronizovat léky, dávky, nežádoucí účinky, připomínky a zásoby. Záznamy o
       hmotnosti a fotky pokroku zůstávají na původním telefonu. Dial Pro umožňuje
       exportovat záznamy o hmotnosti do souboru CSV. Fotky nejsou součástí zprávy v PDF ani
@@ -477,17 +477,17 @@ hu:
   - q: Hol tárolódnak a bejegyzéseim?
     a: "A bejegyzéseket a készüléked tárolja. Ha be vagy jelentkezve az iCloudba, a gyógyszerbejegyzések emellett szinkronizálódnak is a saját privát iCloud-adatbázisodon keresztül. Ha le szeretnéd állítani a szinkronizálást, kapcsold ki a „Szinkronizálás az iClouddal” lehetőséget a Dial beállításai között."
   - q: Mi történik, ha telefont váltok?
-    a: Ha mindkét telefonon ugyanazt az Apple-fiókot használja, a Dial az iCloudon
+    a: Ha mindkét telefonon ugyanazt az Apple-fiókot használod, a Dial az iCloudon
       keresztül szinkronizálhatja a gyógyszereket, az adagokat, a mellékhatásokat, az
       emlékeztetőket és a készletet. A testsúlyadatok és a változást követő fotók a régi
-      telefonon maradnak. A Dial Pro segítségével a testsúlyadatokat CSV-fájlba
-      exportálhatja. Sem a PDF-jelentés, sem a CSV-fájlok nem tartalmaznak fotókat.
+      telefonon maradnak. A Dial Pro segítségével a testsúlyadatokat CSV-fájlba exportálhatod. Sem a PDF-jelentés, sem a CSV-fájlok nem tartalmaznak fotókat.
   - q: Mennyibe kerül a Dial Pro?
     type: pricing
     a: ''
   - q: Működik a Dial Apple Watchen?
-    a: Az óraalkalmazás ciklusgyűrűt és a következő emlékeztetőt mutatja ingyen. A
-      Dial Pro a csuklóról rögzítést adja hozzá, a számlapra pedig szint- és gyorsrögzítés-complications.
+    a: Az óraalkalmazás ciklusgyűrűt és a következő emlékeztetőt mutatja ingyen. A Dial Pro a
+      csuklóról való rögzítést is lehetővé teszi, a számlapra pedig szint- és
+      gyorsrögzítés-komplikációkat ad.
   - q: Exportálhatom az adataimat?
     a: A Dial Pro PDF-jelentést és CSV-exportot tartalmaz. AirDroppal, e-maillel vagy
       nyomtatással osztod meg, amikor akarod.
@@ -506,17 +506,17 @@ ro:
   - q: Unde sunt stocate înregistrările?
     a: "Înregistrările sunt stocate pe dispozitiv. Dacă te-ai conectat la iCloud, înregistrările de medicamente se sincronizează, de asemenea, prin propria ta bază de date iCloud privată. Ca să oprești sincronizarea, dezactivează „Sincronizare iCloud” din Configurări, în aplicația Dial."
   - q: Ce se întâmplă dacă schimbi telefonul?
-    a: Dacă folosiți același cont Apple pe ambele telefoane, Dial poate sincroniza prin
-      iCloud medicamentele, dozele, reacțiile adverse, mementourile și stocurile.
-      Înregistrările greutății și fotografiile de progres rămân pe telefonul vechi. Cu Dial
-      Pro puteți exporta istoricul greutății în format CSV. Fotografiile nu apar în
+    a: Dacă folosești același cont Apple pe ambele telefoane, Dial poate sincroniza prin iCloud
+      medicamentele, dozele, reacțiile adverse, mementourile și stocurile. Înregistrările greutății
+      și fotografiile de progres rămân pe telefonul vechi. Cu Dial Pro poți exporta istoricul
+      greutății în format CSV. Fotografiile nu apar în
       raportul PDF sau în fișierele CSV.
   - q: Cât costă Dial Pro?
     type: pricing
     a: ''
   - q: Dial funcționează pe Apple Watch?
     a: Aplicația de pe ceas arată un inel de ciclu și următoarea reamintire, gratuit.
-      Dial Pro adaugă înregistrarea de la încheietură, plus Complications de nivel
+      Dial Pro adaugă înregistrarea de la încheietură, plus complicații pe cadran, pentru nivel și pentru înregistrare rapidă
       și de înregistrare rapidă.
   - q: Pot exporta datele?
     a: Dial Pro include un raport PDF și un export CSV. Le trimiți prin AirDrop, e-mail
@@ -577,14 +577,14 @@ tr:
     a: ''
   - q: Dial Apple Watch'ta çalışır mı?
     a: Saat uygulaması döngü halkasını ve sonraki anımsatıcıyı ücretsiz gösterir.
-      Dial Pro bilekten kaydı ekler, düzey ve hızlı kayıt complications ile.
+      Dial Pro, bilekten doz kaydı ile düzey ve hızlı kayıt komplikasyonlarını ekler.
   - q: Verilerimi dışa aktarabilir miyim?
     a: Dial Pro bir PDF raporu ve CSV dışa aktarma içerir. İstediğin zaman AirDrop,
       e-posta veya yazıcıyla paylaşırsın.
 el:
   items:
   - q: Τι είναι το Dial;
-    a: Το Dial είναι καταγραφή φαρμάκων GLP-1 για iPhone και Apple Watch. Η λήψη είναι
+    a: Το Dial είναι εφαρμογή καταγραφής φαρμάκων GLP-1 για iPhone και Apple Watch. Η λήψη είναι
       δωρεάν. Το Dial Pro προσθέτει το γράφημα ιστορικού δόσεων, εξαγωγές και γρήγορη καταγραφή.
   - q: Ποια φάρμακα υποστηρίζει το Dial;
     a: "Το Dial υποστηρίζει σεμαγλουτίδη, τιρζεπατίδη, λιραγλουτίδη και ντουλαγλουτίδη με τις ονομασίες που ισχύουν στη χώρα σου, συμπεριλαμβανομένων δισκίων όπως το Rybelsus. Μπορείς επίσης να καταγράφεις ορφοργλιπρόνη και εξενατίδη, αν και τα Byetta και Bydureon δεν έχουν πλέον άδεια κυκλοφορίας στην ΕΕ από την 1η Ιανουαρίου 2026. Αν το δικό σου δεν είναι στη λίστα, πρόσθεσε προσαρμοσμένη εγγραφή."
@@ -599,15 +599,15 @@ el:
     a: Με τον ίδιο λογαριασμό Apple και στα δύο τηλέφωνα, το Dial μπορεί να συγχρονίσει
       μέσω iCloud τα φάρμακα, τις δόσεις, τις παρενέργειες, τις υπενθυμίσεις και τα
       αποθέματα. Οι καταγραφές βάρους και οι φωτογραφίες προόδου μένουν στο παλιό τηλέφωνο.
-      Με το Dial Pro μπορείτε να εξαγάγετε τις καταγραφές βάρους σε αρχείο CSV. Οι
+      Με το Dial Pro μπορείς να εξαγάγεις τις καταγραφές βάρους σε αρχείο CSV. Οι
       φωτογραφίες δεν περιλαμβάνονται ούτε στην αναφορά PDF ούτε στα αρχεία CSV.
   - q: Πόσο κοστίζει το Dial Pro;
     type: pricing
     a: ''
   - q: Λειτουργεί το Dial σε Apple Watch;
     a: Η εφαρμογή στο ρολόι δείχνει δακτύλιο αντίστροφης μέτρησης και την επόμενη
-      υπενθύμιση, δωρεάν. Το Dial Pro προσθέτει καταγραφή από τον καρπό, και complications
-      επιπέδου και γρήγορης καταγραφής.
+      υπενθύμιση, δωρεάν. Το Dial Pro προσθέτει καταγραφή από τον καρπό, και γραφικά στοιχεία
+      επιπέδου και γρήγορης καταγραφής στο καντράν.
   - q: Μπορώ να εξαγάγω τα δεδομένα μου;
     a: Το Dial Pro περιλαμβάνει αναφορά PDF και εξαγωγή CSV. Μοιράζεσαι όποιο θες
       με AirDrop, email ή εκτύπωση, όταν το επιλέξεις.
@@ -617,7 +617,7 @@ ru:
     a: 'Dial: дневник препаратов GLP-1 для iPhone и Apple Watch. Скачивается бесплатно.
       Dial Pro добавляет график истории доз, экспорт и быструю запись.'
   - q: Какие препараты поддерживает Dial?
-    a: "Dial знает семаглутид, лираглутид и дулаглутид под теми названиями, которые приняты в вашей стране, включая таблетки вроде Ребелсаса. Тирзепатид, орфорглипрон и эксенатид тоже можно записывать, хотя действующей регистрации у эксенатида в России сейчас нет. Если вашего препарата нет в списке, добавьте свой."
+    a: "Dial знает семаглутид, лираглутид и дулаглутид, в том числе Ozempic, Saxenda, Trulicity и таблетки Ребелсас (Rybelsus). Тирзепатид, орфорглипрон и эксенатид тоже можно записывать. Наличие препарата в списке не означает, что он зарегистрирован в России. Если вашего препарата нет в списке, добавьте свой."
   - q: Dial рассчитывает дозы?
     a: Dial не рассчитывает дозы и не предлагает следующую. Сохраняет то, что вы записали, и
       может построить оценочный уровень по этим записям для поддерживаемых инъекционных
@@ -636,8 +636,8 @@ ru:
     a: ''
   - q: Dial работает на Apple Watch?
     a: Приложение на часах бесплатно показывает кольцо цикла и следующее напоминание.
-      Dial Pro добавляет запись с запястья, а также Complications уровня и быстрой
-      записи.
+      Dial Pro добавляет запись с запястья, а также расширения циферблата с оценочным уровнем и
+      быстрой записью.
   - q: Можно ли выгрузить данные?
     a: Dial Pro включает PDF-отчёт и экспорт CSV. Отправьте любой из них через AirDrop,
       почту или на печать, когда решите.
@@ -647,7 +647,7 @@ uk:
     a: 'Dial: щоденник препаратів GLP-1 для iPhone і Apple Watch. Завантажується безплатно.
       Dial Pro додає графік історії доз, експорт і швидкий запис.'
   - q: Які препарати підтримує Dial?
-    a: "Dial знає семаглутид і ліраглутид під тими назвами, які прийняті у вашій країні. Також можна записувати тирзепатид, дулаглутид, орфоргліпрон, таблетки семаглутиду й ексенатид, хоча ексенатид в Україні не зареєстрований. Якщо вашого препарату немає в списку, додайте власний."
+    a: "Dial знає семаглутид і ліраглутид під тими назвами, які прийняті у вашій країні. Також можна записувати тирзепатид, дулаглутид, орфоргліпрон, таблетки семаглутиду й ексенатид. Наявність у Dial не означає, що препарат зареєстрований в Україні. Якщо вашого препарату немає в списку, додайте власний."
   - q: Чи розраховує Dial дози?
     a: Dial не розраховує дози і не пропонує наступну. Зберігає те, що ви записали, і може
       побудувати оцінений рівень із цих записів для підтримуваних ін'єкційних препаратів. У
@@ -666,7 +666,7 @@ uk:
     a: ''
   - q: Чи працює Dial на Apple Watch?
     a: Застосунок на годиннику безплатно показує кільце циклу і наступне нагадування.
-      Dial Pro додає запис із зап’ястя, а також Complications рівня і швидкого запису.
+      Dial Pro додає запис із зап’ястя, а також розширення циферблата для рівня і швидкого запису.
   - q: Чи можна вивантажити дані?
     a: Dial Pro включає PDF-звіт і експорт CSV. Надішліть будь-який з них через AirDrop,
       пошту або на друк, коли вирішите.
@@ -691,8 +691,8 @@ ar:
     type: pricing
     a: ''
   - q: هل يعمل Dial على Apple Watch؟
-    a: يعرض تطبيق الساعة حلقة الدورة والتذكير التالي مجاناً. يضيف Dial Pro التسجيل
-      من المعصم، إضافة إلى complications للمستوى والتسجيل السريع.
+    a: يعرض تطبيق الساعة حلقة دورة الجرعة والتذكير التالي مجاناً. يضيف Dial Pro التسجيل من المعصم،
+      وإضافات على واجهة الساعة للمستوى التقديري والتسجيل السريع.
   - q: هل يمكنني تصدير بياناتي؟
     a: يتضمن Dial Pro تقرير PDF وتصدير CSV. شارك أيّاً منهما عبر AirDrop أو البريد
       أو الطباعة عندما تختار.
@@ -700,7 +700,7 @@ he:
   items:
   - q: מהו Dial?
     a: Dial הוא מעקב אחר תרופות GLP-1 ל-iPhone ול-Apple Watch. ההורדה בחינם. Dial Pro מוסיף את תרשים היסטוריית המנות, ייצוא ורישום מהיר.
-  - q: אילו תרופות Dial תומך?
+  - q: באילו תרופות Dial תומך?
     a: "Dial תומך ב-semaglutide, tirzepatide, liraglutide ו-dulaglutide בשמות הנהוגים במדינה שלכם, כולל טבליות כמו Rybelsus. אפשר לתעד גם orforglipron ו-exenatide, אף שרישומי התכשירים של exenatide בישראל בוטלו כולם. אם התרופה שלכם לא ברשימה, הוסיפו רישום מותאם."
   - q: האם Dial מחשב מנות?
     a: Dial לא מחשב מנות ולא מציע את הבאה. הוא רושם מה שאתם מתעדים ויכול לשרטט רמה משוערת
@@ -718,7 +718,7 @@ he:
     a: ''
   - q: האם Dial עובד ב-Apple Watch?
     a: אפליקציית השעון מציגה טבעת ספירה לאחור ואת התזכורת הבאה בחינם. Dial Pro מוסיף
-      רישום מפרק כף היד, וגם complications של רמה ורישום מהיר.
+      רישום מפרק כף היד, וגם תצוגות של רמה ורישום מהיר על פני השעון.
   - q: אפשר לייצא את הנתונים?
     a: Dial Pro כולל דוח PDF וייצוא CSV. משתפים באחד מהם ב-AirDrop, בדוא״ל או בהדפסה,
       כשאתם בוחרים.
@@ -748,12 +748,12 @@ hi:
     a: वॉच ऐप चक्र रिंग और अगला अनुस्मारक मुफ्त दिखाता है। Dial Pro कलाई से दर्ज करना
       जोड़ता है, साथ में स्तर और तेज़-दर्ज कॉम्प्लिकेशन।
   - q: क्या डेटा निर्यात हो सकता है?
-    a: Dial Pro में PDF रिपोर्ट और CSV निर्यात है। AirDrop, ईमेल या प्रिंट जब आप तय
-      करें।
+    a: Dial Pro में PDF रिपोर्ट और CSV निर्यात है। आप जब चाहें, इन्हें AirDrop, ईमेल या प्रिंट के
+      ज़रिए साझा कर सकते हैं।
 th:
   items:
   - q: Dial คืออะไร?
-    a: Dial เป็นแอปติดตามยา GLP-1 สำหรับ iPhone และ Apple Watch ดาวน์โหลดฟรี Dial Pro เพิ่มกราฟประวัติขนาดยา การส่งออก และการบันทึกเร็ว
+    a: Dial เป็นแอปติดตามยา GLP-1 สำหรับ iPhone และ Apple Watch ดาวน์โหลดได้ฟรี ส่วน Dial Pro เพิ่มกราฟประวัติขนาดยา การส่งออก และการบันทึกเร็ว
   - q: Dial รองรับยาอะไรบ้าง?
     a: "Dial รองรับ semaglutide, tirzepatide, liraglutide และ dulaglutide ตามชื่อที่ใช้ในประเทศของคุณ รวมยาเม็ดอย่าง Rybelsus บันทึก orforglipron และ exenatide ได้ด้วย แม้ทะเบียนยา exenatide ในไทยจะถูกยกเลิกทั้งหมดแล้ว ถ้ายาคุณไม่อยู่ในรายการ มีช่องให้ใส่ชื่อเอง"
   - q: Dial คำนวณขนาดยาหรือไม่?
@@ -768,8 +768,7 @@ th:
     type: pricing
     a: ''
   - q: Dial ใช้กับ Apple Watch ได้ไหม?
-    a: แอปนาฬิกาแสดงวงจรและการเตือนครั้งถัดไป ฟรี Dial Pro เพิ่มการบันทึกจากข้อมือ
-      รวมถึงคอมพลิเคชั่นระดับและการบันทึกเร็ว
+    a: แอปนาฬิกาแสดงวงแหวนนับถอยหลังและการเตือนครั้งถัดไปได้ฟรี ส่วน Dial Pro เพิ่มการบันทึกจากข้อมือ รวมถึงคอมพลิเคชั่นระดับและการบันทึกเร็ว
   - q: ส่งออกข้อมูลได้ไหม?
     a: Dial Pro มีรายงาน PDF และการส่งออก CSV แชร์ทาง AirDrop อีเมล หรือพิมพ์ เมื่อคุณเลือกเอง
 vi:
@@ -882,7 +881,7 @@ ja:
 ko:
   items:
   - q: Dial이란 무엇인가요?
-    a: Dial은 iPhone과 Apple Watch용 GLP-1 약물 기록입니다. 다운로드는 무료입니다. Dial Pro는 용량 기록 차트, 내보내기, 빠른 기록을 더합니다.
+    a: Dial은 iPhone과 Apple Watch용 GLP-1 약물 기록입니다. 다운로드는 무료입니다. Dial Pro는 투여 기록 차트, 내보내기, 빠른 기록을 더합니다.
   - q: Dial은 어떤 약을 지원하나요?
     a: "세마글루티드, 터제파타이드, 리라글루타이드, 둘라글루타이드를 국내에서 쓰는 제품명으로 기록합니다. 리벨서스 같은 알약도 포함됩니다. orforglipron(오르포글리프론)과 엑세나타이드도 기록할 수 있습니다. 국내에 허가된 엑세나타이드 주사제는 없습니다. 목록에 없으면 직접 넣을 수 있습니다."
   - q: Dial은 용량을 계산하나요?
@@ -896,7 +895,7 @@ ko:
     type: pricing
     a: ''
   - q: Dial은 Apple Watch에서 사용할 수 있나요?
-    a: 워치 앱은 주기 링과 다음 알림을 무료로 보여 줍니다. Dial Pro는 손목에서 기록하기와 수준·빠른 기록 컴플리케이션을 더합니다。
+    a: 워치 앱은 주기 링과 다음 알림을 무료로 보여 줍니다. Dial Pro는 손목에서 기록하기와 수준·빠른 기록 컴플리케이션을 더합니다.
   - q: 데이터를 내보낼 수 있나요?
     a: Dial Pro에는 PDF 보고서와 CSV 내보내기가 있습니다. AirDrop, 이메일, 인쇄로 원할 때 공유합니다.
 zh:

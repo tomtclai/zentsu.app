@@ -1,3 +1,4 @@
+{%- assign strings = site.data.i18n[page.lang] | default: site.data.i18n.en -%}
 {%- assign resource_lang = page.resource_lang | default: page.lang -%}
 {%- assign faq = site.data.dial_faq[page.lang] | default: site.data.dial_faq[resource_lang] | default: site.data.dial_faq.en -%}
 {%- assign faq_items = faq.items | default: site.data.dial_faq.en.items -%}
@@ -23,7 +24,7 @@
 </script>
 <section class="dial-faq" aria-labelledby="faq-title">
   <div class="dial-wrap dial-split">
-    <h2 id="faq-title">FAQ</h2>
+    <h2 id="faq-title">{{ strings.nav.faq | default: "FAQ" }}</h2>
     <div>
     {%- for item in faq_items -%}
       {%- if item.type == "pricing" -%}

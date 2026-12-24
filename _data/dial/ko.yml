@@ -6,7 +6,7 @@ images:
     base: dial-web-today-ko
     width: 1290
     height: 2160
-    alt: '다음 용량과 마지막 용량, 추정 약물 수준, 용량 기록 버튼이 있는 Dial 오늘 화면'
+    alt: '다음 투여와 마지막 투여, 추정 약물 수준, 용량 기록 버튼이 있는 Dial 오늘 화면'
   level:
     base: dial-web-level-ko
     width: 1290
@@ -36,7 +36,7 @@ images:
     base: dial-web-watch-glance-ko
     width: 792
     height: 968
-    alt: '다음 용량까지 남은 날을 세는 링과 기록 버튼이 있는 Apple Watch의 Dial'
+    alt: '다음 투여까지 남은 날을 세는 링과 기록 버튼이 있는 Apple Watch의 Dial'
   watch_logged:
     base: dial-web-watch-logged-ko
     width: 792
@@ -63,10 +63,10 @@ hero:
 
 level:
   kicker: "Dial Pro · 추정 수준"
-  heading: "반감기를 기준으로, 용량과 용량 사이 추정 수준을 봅니다."
+  heading: "반감기를 기준으로, 투여와 투여 사이 추정 수준을 봅니다."
   body: "기록한 용량과 앱에 표시된 반감기로 오젬픽, 위고비, 마운자로 같은 지원 주사제의 추정 수준을 그립니다. 리벨서스 같은 알약은 수준 차트가 없습니다. 먹는 약이 혈중에 도달하는 비율은 개인차가 너무 크기 때문입니다. 주사 기록은 일주일, 한 달, 6개월 범위로 볼 수 있습니다."
   boundary_lead: "추정치입니다. 추정이라고 표시합니다."
-  boundary_body: "그래프는 기록한 세마글루티드나 터제파타이드 용량마다 제품 설명서의 반감기로 흡수와 제거를 계산합니다. 용량과 용량 사이 내 패턴을 보여 줍니다. 추정치이며, 실측 혈중 농도가 아닙니다. 앱이 방법을 전부 설명합니다."
+  boundary_body: "그래프는 기록한 세마글루티드나 터제파타이드 용량마다 제품 설명서의 반감기로 흡수와 제거를 계산합니다. 투여와 투여 사이 내 패턴을 보여 줍니다. 추정치이며, 실측 혈중 농도가 아닙니다. 앱이 방법을 전부 설명합니다."
 
 boundary:
   heading: "기록은 Dial이, 용량은 처방의가."
@@ -83,8 +83,8 @@ logging:
 
 history:
   kicker: "Dial Pro · 이력과 추세"
-  heading: "용량 기록 차트와 부작용 추세를 살펴보세요."
-  body: "용량과 부작용 목록, 체중 차트는 무료입니다. Dial Pro가 용량 기록 차트와 부작용 추세를 더합니다."
+  heading: "투여 기록 차트와 부작용 추세를 살펴보세요."
+  body: "용량과 부작용 목록, 체중 차트는 무료입니다. Dial Pro가 투여 기록 차트와 부작용 추세를 더합니다."
   history_card_title: "용량·체중 이력"
   history_card_note: "선택한 범위의 변화를 살펴보세요."
   side_effects_card_title: "부작용 추세"
@@ -100,7 +100,7 @@ report:
 
 watch:
   heading: "손목에서 용량을 기록하세요."
-  body: "Apple Watch 앱은 다음 용량까지 세는 주기 링과 다음 알림 시각을 보여 줍니다. Dial Pro는 그 화면에서 기록합니다. Digital Crown으로 용량을 맞추고, 주사 부위를 고르고, 확인하세요. 항목은 iPhone과 동기화됩니다."
+  body: "Apple Watch 앱은 다음 투여까지 남은 날을 세는 주기 링과 다음 알림 시각을 보여 줍니다. Dial Pro는 그 화면에서 기록합니다. Digital Crown으로 용량을 맞추고, 주사 부위를 고르고, 확인하세요. 항목은 iPhone과 동기화됩니다."
   checklist:
     - "주기 링, 용량 상태, 다음 알림을 한눈에 (무료)"
     - "Digital Crown으로 손목에서 용량 기록 (Dial Pro)"
@@ -116,7 +116,7 @@ supporting:
     - title: "재고"
       body: "펜, 바이알, 알약 병을 유효기간과 함께 관리합니다. 포장 라벨을 스캔해 정보를 채운 뒤 저장 전에 확인하세요."
     - title: "알림"
-      body: "설정한 일정 주변에 매일, 매주, 또는 N일마다 알림을 만드세요. 용량일에는 알림에 기록 동작이 있고, Live Activity는 기록할 때까지 최대 12시간 잠금 화면에 남습니다."
+      body: "설정한 일정 주변에 매일, 매주, 또는 N일마다 알림을 만드세요. 투여일에는 알림에 기록 동작이 있고, Live Activity는 기록할 때까지 최대 12시간 잠금 화면에 남습니다."
     - title: "기존 기록 가져오기"
       body: "다른 약물 일기에서 내보낸 파일을 Dial에서 여세요."
       link_url: /ko/dial/import-dose-history/
@@ -127,29 +127,29 @@ plans:
   heading: "핵심 기록은 무료로 씁니다."
   body: "Dial Pro에서는 날짜별 추정 약물량을 mg 단위로 확인하고 투여 이력을 차트로 볼 수 있습니다. 내보내기와 Apple Watch 및 iPhone에서의 빠른 기록도 지원합니다. 모든 Dial Pro 요금제의 기능은 같습니다."
   free_name: "무료"
-  free_summary: "사용 중인 약 하나. 투여 기록에는 한도가 없습니다."
+  free_summary: "투여 기록에는 한도가 없습니다."
   free_features:
     - "용량, 주사 부위, 체중, 부작용, 경과 사진 기록"
-    - "활성 약물 하나와 알림 하나"
+    - "알림 하나"
     - "지원되는 주사제의 약물량 곡선 미리보기"
     - "용량 목록, 체중 차트, 재고, 가져오기, Apple Watch 한눈에 보기"
     - "카운트다운 위젯과 기록 양식을 여는 알림"
   pro_name: Dial Pro
-  pro_summary: "용량 사이 수준, 용량 기록 차트, 손목에서 기록."
+  pro_summary: "투여 사이 추정 수준, 투여 기록 차트, 손목에서 기록."
   cta_caption: "무료로 받은 뒤, 앱 안에서 요금제를 고릅니다."
   pro_features:
     - "날짜별 추정 약물량(mg)과 홈 화면의 추정 약물량 위젯"
-    - "용량 기록 차트, 부작용 추세, 사진 비교"
+    - "투여 기록 차트, 부작용 추세, 사진 비교"
     - "PDF 보고서, CSV 내보내기, 여러 알림"
     - "시계 페이스에 추정 약물량 표시, Apple Watch에서 빠른 기록, iPhone에서 한 번의 탭으로 기록"
   options_label: "Dial Pro 요금제 선택"
-  lifetime_name: "Lifetime"
-  lifetime_terms: "한 번"
+  lifetime_name: "평생"
+  lifetime_terms: "한 번 결제"
   annual_name: "연간"
-  annual_terms: "연"
+  annual_terms: "매년 결제"
   annual_trial: "1개월 무료, 이후 연 {price}"
   monthly_name: "월간"
-  monthly_terms: "월"
+  monthly_terms: "매월 결제"
 
 privacy:
   kicker: "개인정보"

@@ -1,7 +1,7 @@
 products:
   - name: オゼンピック皮下注2mg（セマグルチド）
-    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620023_2499418G4027_1_07
-    source_revised: 2026年5月改訂（第6版）
+    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620023_2499418G4027_1_08
+    source_revised: 2026年12月改訂（第7版）
     rules:
       missed_dose:
         text: 次回投与までの期間が2日間（48時間）以上であれば、気づいた時点で直ちに投与し、その後はあらかじめ定めた曜日に投与する。2日間（48時間）未満であれば投与せず、次のあらかじめ定めた曜日に投与する。
@@ -19,8 +19,8 @@ products:
         text: 「全身障害及び投与部位状態」の行の「頻度不明」の列に「注射部位反応」。
         section: （11.2）
   - name: ウゴービ皮下注SD（セマグルチド）
-    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620023_2499418G5023_1_07
-    source_revised: 2026年6月改訂（第7版）
+    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620023_2499418G5023_1_08
+    source_revised: 2026年12月改訂（第8版）
     rules:
       missed_dose:
         text: 次回投与までの期間が2日間（48時間）以上であれば、気づいた時点で直ちに投与し、その後はあらかじめ定めた曜日に投与する。2日間（48時間）未満であれば投与せず、次のあらかじめ定めた曜日に投与する。
@@ -38,8 +38,8 @@ products:
         text: 「全身障害及び投与部位状態」の行の「1～5%未満」の列に「注射部位反応」。同じ列に疲労、無力症、早期満腹。
         section: （11.2）
   - name: ウゴービ皮下注ペンMD（セマグルチド）
-    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620023_2499418P1028_1_05
-    source_revised: 2026年6月改訂（第5版）
+    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620023_2499418P1028_1_06
+    source_revised: 2026年12月改訂（第6版）
     rules:
       missed_dose:
         text: 次回投与までの期間が2日間（48時間）以上であれば、気づいた時点で直ちに投与し、その後はあらかじめ定めた曜日に投与する。2日間（48時間）未満であれば投与せず、次のあらかじめ定めた曜日に投与する。
@@ -57,8 +57,8 @@ products:
         text: 「全身障害及び投与部位状態」の行の「1～5%未満」の列に「注射部位反応」。同じ列に疲労、無力症、早期満腹。
         section: （11.2）
   - name: マンジャロ皮下注アテオス（チルゼパチド）
-    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530471_2499422G1024_1_11
-    source_revised: 2026年9月改訂（第11版）
+    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530471_2499422G1024_1_12
+    source_revised: 2026年12月改訂（第12版）
     rules:
       missed_dose:
         text: 次回投与までの期間が3日間（72時間）以上であれば、気づいた時点で直ちに投与し、その後はあらかじめ定めた曜日に投与する。3日間（72時間）未満であれば投与せず、次のあらかじめ定めた曜日に投与する。
@@ -76,8 +76,8 @@ products:
         text: 「注射部位」の行の「1～5%未満」の列に「注射部位反応(紅斑、そう痒感、疼痛、腫脹等)」。
         section: （11.2）
   - name: ゼップバウンド皮下注アテオス（チルゼパチド）
-    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530471_2499422G7022_1_06
-    source_revised: 2026年9月改訂（第6版）
+    source_url: https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530471_2499422G7022_1_07
+    source_revised: 2026年12月改訂（第7版）
     rules:
       missed_dose:
         text: 次回投与までの期間が3日間（72時間）以上であれば、気づいた時点で直ちに投与し、その後はあらかじめ定めた曜日に投与する。3日間（72時間）未満であれば投与せず、次のあらかじめ定めた曜日に投与する。

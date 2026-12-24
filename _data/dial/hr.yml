@@ -116,7 +116,7 @@ supporting:
     - title: "Zalihe"
       body: "Prati olovke ili bočice s koncentracijom, ljekarnom, datumom isteka i brojem serije."
     - title: "Tvoji podsjetnici"
-      body: "Stvori dnevne, tjedne ili svakih N dana obavijesti prema rasporedu koji postaviš. Na dan doze obavijest nudi radnju unosa, a Live Activity ostaje na zaključanom zaslonu dok ne uneseš, najdulje 12 sati."
+      body: "Stvori obavijesti koje stižu svaki dan, svaki tjedan ili svakih N dana, prema rasporedu koji postaviš. Na dan doze obavijest nudi radnju unosa, a Live Activity ostaje na zaključanom zaslonu dok ne uneseš, najdulje 12 sati."
     - title: "Uvezi postojeće unose"
       body: "Otvori kompatibilan izvoz dnevnika lijekova u Dialu da uvezeš postojeće unose."
 
@@ -125,10 +125,10 @@ plans:
   heading: "Osnovni zapis koristi besplatno."
   body: "Dial Pro dodaje prikaz procijenjene razine u mg po datumu, grafikon povijesti doza, izvoz i brzi unos na Apple Watchu i iPhoneu. Svaki Dial Pro plan uključuje iste značajke."
   free_name: "Besplatno"
-  free_summary: "Besplatno za jedan aktivni lijek, bez ograničenja zapisa doza."
+  free_summary: "Besplatno, bez ograničenja zapisa doza."
   free_features:
     - "Unos doza, mjesta injekcije, težine, nuspojava i fotografija napretka"
-    - "Jedan aktivni lijek i jedan podsjetnik"
+    - "Jedan podsjetnik"
     - "Pretpregled krivulje za podržane injekcije"
     - "Popisi doza, grafikon težine, zaliha, uvoz i pregled na Apple Watchu"
     - "Widgeti odbrojavanja i podsjetnici koji otvaraju obrazac"
@@ -151,7 +151,7 @@ plans:
 
 privacy:
   kicker: "Privatnost"
-  heading: "Zapisi ostaju na uređaju."
+  heading: "Zapisi ostaju pod tvojom kontrolom."
   specs:
     - term: "Računi"
       detail: "Dial račun nije potreban da počneš unositi."

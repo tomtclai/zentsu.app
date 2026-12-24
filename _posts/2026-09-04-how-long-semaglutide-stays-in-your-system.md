@@ -23,7 +23,7 @@ For subcutaneous semaglutide, the [Ozempic prescribing information](https://dail
 
 For tirzepatide, the [Mounjaro label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0){: rel="noopener"} reports an elimination half-life of approximately five days. The [Zepbound label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b){: rel="noopener"} states approximately five to six days in patients with overweight or obesity. These are label facts, not instructions for when to inject. If you need clinical guidance, ask your prescriber and read the label section on missed or delayed doses.
 
-Dial stores published half-life defaults for common medications and lets you override the value per medication in Advanced level estimates. The override tunes the curve on your device. It does not change your dose history.
+Dial stores published half-life defaults for common medications and lets you change the value per medication under Half-life override. The override tunes the curve on your device. It does not change your dose history.
 
 ## A decay curve in plain terms
 
@@ -53,13 +53,13 @@ Do not treat the y-axis as a lab result. Dial has no access to blood work, liver
 
 Do not use the estimate to decide whether to inject early, late, or at a different amount. Those decisions belong to you and your prescriber, using the prescribing information for your product. Dial will not suggest a dose or validate one against a target.
 
-If your prescriber adjusts your half-life assumption or wants a different modeling approach, use the override in Advanced level estimates, or rely on the raw dose list and export. The log remains the source of truth either way.
+If your prescriber adjusts your half-life assumption or wants a different modeling approach, use the Half-life override setting, or rely on the raw dose list and export. The log remains the source of truth either way.
 
 ## Keeping the record accurate
 
 The curve is only as good as the timestamps and amounts you enter. Log the dose when you take it, edit the entry if you correct the time later, and mark skipped doses when you intentionally did not inject (Dial keeps skipped entries out of the estimated level). Reminders, widgets, and Apple Watch glances help you confirm the last taken dose before you interpret the chart.
 
-Your entries stay on your device by default. If you turn on iCloud in Dial, core records can sync through the private CloudKit database on your Apple Account. Details are in the [Dial privacy policy](/dial/privacy/).
+Your entries are stored on your device. When you are signed in to iCloud, core records can also sync through the private CloudKit database on your Apple Account unless you turn off Sync with iCloud in Dial. Details are in the [Dial privacy policy](/dial/privacy/).
 
 For a private GLP-1 log with an estimated level drawn from your own doses, see the [Dial product page](/dial/) or [Dial on the App Store]({% include dial-store-url.html base='https://apps.apple.com/us/app/id6789408903' campaign=site.data.dial_campaign.campaigns.blog %}). We plot the curve so you can see your pattern between shots. We leave dosing to you and your prescriber.
 

@@ -22,7 +22,7 @@ GLP-1 products differ in how long they remain in circulation after a shot. Label
 
 The questions that usually follow a miss are concrete. When was the last dose you took, not the last reminder? What amount was it? How many days late is today's scheduled shot? Have you missed before on this medication? A log that answers those without guesswork saves back-and-forth on the call.
 
-If you need the official missed-dose instructions, read the label for your specific product or ask your prescriber. Dial does not encode those rules and will not tell you what to do next.
+If you need the official missed-dose instructions, read the label for your specific product or ask your prescriber. For some injections, Dial summarizes the label's missed-dose instructions and links to the label. Those instructions come from the label and are not advice from Dial.
 
 ## Find the last taken dose in Dial
 
@@ -32,11 +32,11 @@ For the full timeline, open History. The dose list shows each entry with date, t
 
 On Apple Watch, the glance shows the countdown ring, your next dose, and dose status without opening the phone. Widgets on iPhone and Watch faces can surface days since the last dose or the next dose, depending on which widgets you added.
 
-Before you call, note three fields from the app: date and time of the last taken dose, the amount on that entry, and today's date relative to your usual injection day. If you use multiple medications in Dial Pro, confirm you are looking at the correct medication's history.
+Before you call, note three fields from the app: date and time of the last taken dose, the amount on that entry, and today's date relative to your usual injection day. If you have switched medications in Dial, confirm you are looking at the correct medication's history.
 
 ## Reduce misses before they happen
 
-Dial lets you set daily, weekly, or every-N-days reminders tied to a medication. Dose-day notifications include a Log dose action. On supported devices, a reminder-day Live Activity stays on the Lock Screen until you log, for up to 12 hours, with a button that opens the dose form.
+Dial lets you set daily, weekly, or every-N-days reminders tied to a medication. Dose-day notifications include a Log dose action. On supported devices, a reminder-day Live Activity stays on the Lock Screen until you log, for up to 12 hours. Tap it to open the dose form.
 
 When you log before a reminder fires, Dial drops the remaining notification for that cycle so you are not nudged again after you already injected. If you undo or delete a dose, reminders rebase onto your most recent taken entry so the schedule follows what you actually did, not a stale calendar assumption.
 
@@ -60,7 +60,7 @@ If you realize you forgot to log a dose you actually took, edit History and add 
 
 ## Privacy while the record sits on your phone
 
-Medication and dose records stay on your device unless you turn on iCloud in Dial. With iCloud enabled, core records can sync through the private CloudKit database tied to your Apple Account. See the [Dial privacy policy](/dial/privacy/).
+Medication and dose records are stored on your device. When you are signed in to iCloud, core records can also sync through the private CloudKit database tied to your Apple Account unless you turn off Sync with iCloud in Dial. See the [Dial privacy policy](/dial/privacy/).
 
 A clean log turns an anxious miss into a factual update: last dose, amount, days late, and any symptoms you already tracked. The [Dial product page](/dial/) explains the log; [Dial on the App Store]({% include dial-store-url.html base='https://apps.apple.com/us/app/id6789408903' campaign=site.data.dial_campaign.campaigns.blog %}) is the download. What to do about the missed injection is between you, your prescriber, and the label.
 

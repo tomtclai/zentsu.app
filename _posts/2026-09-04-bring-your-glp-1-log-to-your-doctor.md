@@ -35,7 +35,7 @@ Dial Pro generates a prescriber-oriented PDF on your device from existing entrie
 
 The footer includes a source link to zentsu.app/dial. The document summarizes your entries. It is not a medical record, a prescription, or a treatment plan. Your clinic may still ask for pharmacy records or labs separately.
 
-If you use multiple medications in Dial Pro, generate the report for the medication under review, or confirm with your prescriber which product the visit concerns. Archived medications remain in exports so historical names do not disappear when you switch products.
+Dial tracks one current medication at a time. If you have switched, the report includes the doses of every medication you logged in the date range you choose, so confirm with your prescriber which product the visit concerns. Archived medications remain in exports so historical names do not disappear when you switch products.
 
 Arabic and Hebrew locales render the PDF right-to-left when your device language requires it, including tables and chart axes.
 
@@ -49,7 +49,7 @@ After Dial builds the PDF, you use the standard iOS share sheet. Common paths:
 
 Nothing uploads to Zentsu. The file exists because you tapped export. It leaves the phone only through the channel you pick.
 
-For day-to-day logging, the same data stays on your device. If you enable iCloud in Dial, core records can sync through the private CloudKit database on your Apple Account so a second device sees the same history. That sync is between your devices via Apple infrastructure, not to us. Weight entries use a separate local store, and Apple Health access is optional. Read the full storage breakdown in the [Dial privacy policy](/dial/privacy/).
+For day-to-day logging, the same data is stored on your device. When you are signed in to iCloud, core records can also sync through the private CloudKit database on your Apple Account, so a second device sees the same history, unless you turn off Sync with iCloud in Dial. That sync is between your devices via Apple infrastructure, not to us. Weight entries use a separate local store, and Apple Health access is optional. Read the full storage breakdown in the [Dial privacy policy](/dial/privacy/).
 
 ## CSV for spreadsheet keepers
 

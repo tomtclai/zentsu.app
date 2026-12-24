@@ -58,7 +58,7 @@ hero:
   headline_accent: ""
   category: Dial è un registro di farmaci GLP-1 per iPhone e Apple Watch.
   quick_answer: "Dial registra iniezioni e compresse GLP-1, tra cui Ozempic, Wegovy, Rybelsus, Mounjaro e semaglutide o tirzepatide galeniche prescritte in fiale. Indica la dose e l’ora e, per le iniezioni, anche il punto di iniezione. Il peso e gli effetti collaterali si registrano a parte. Il registro sul telefono è gratis e senza account. Per le iniezioni supportate è gratuita anche l’anteprima della curva. Con Dial Pro puoi vedere il livello stimato in mg per la data scelta, registrare le dosi su Apple Watch ed esportare i dati in PDF o CSV."
-  detail: "I registri dei farmaci possono sincronizzarsi tramite il tuo iCloud. Il peso e le foto dei progressi restano sul dispositivo."
+  detail: "I registri dei farmaci possono sincronizzarsi tramite il tuo iCloud. Le registrazioni del peso e le foto dei progressi restano sul dispositivo."
   free_line: Download gratuito, senza un account da creare. Il registro delle dosi non ha limite.
   secondary_cta: Scopri come funziona Dial
   qr_caption: Scansiona per aprire Dial sull'App Store dal tuo iPhone.
@@ -152,10 +152,10 @@ plans:
   heading: Usa il registro di base gratis.
   body: "Dial Pro aggiunge il livello stimato in mg per la data scelta, il grafico della cronologia delle dosi, le esportazioni e la registrazione rapida su Apple Watch e iPhone. Ogni piano Dial Pro include le stesse funzioni."
   free_name: Gratis
-  free_summary: Gratis per un farmaco attivo, senza limite sul registro delle dosi.
+  free_summary: Gratis, senza limite sul registro delle dosi.
   free_features:
     - Registra dosi, siti di iniezione, peso, effetti collaterali e foto dei progressi
-    - Un farmaco attivo e un promemoria
+    - Un promemoria
     - "Anteprima della curva per le iniezioni supportate"
     - Elenchi di dosi, grafico del peso, inventario, importazioni e il colpo d'occhio su Apple Watch
     - Widget conto alla rovescia e promemoria che aprono il modulo
@@ -178,11 +178,11 @@ plans:
 
 privacy:
   kicker: Privacy
-  heading: Il diario resta sul dispositivo.
+  heading: Il diario resta sotto il tuo controllo.
   specs:
     - term: Account
       detail: Non serve un account Dial per iniziare a registrare.
-  body: "Farmaci, dosi, promemoria e scorte possono sincronizzarsi tramite il tuo iCloud. Il peso resta in un archivio locale separato, con integrazione opzionale con l'app Salute. I file delle foto dei progressi restano sul dispositivo."
+  body: "Farmaci, dosi, promemoria e scorte possono sincronizzarsi tramite il tuo iCloud. Le registrazioni del peso restano in un archivio locale separato, con integrazione opzionale con l'app Salute. I file delle foto dei progressi restano sul dispositivo."
   policy_link: Leggi l'informativa sulla privacy di Dial
   policy_url: /it/dial/privacy/
 

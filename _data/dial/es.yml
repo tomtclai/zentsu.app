@@ -154,10 +154,10 @@ plans:
   heading: Usa el registro básico gratis.
   body: "Dial Pro agrega el nivel estimado en mg por fecha, el gráfico del historial de dosis, las exportaciones y el registro rápido en Apple Watch e iPhone. Todos los planes de Dial Pro incluyen las mismas funciones."
   free_name: Gratis
-  free_summary: Gratis para un medicamento activo, sin tope en el registro de dosis.
+  free_summary: Gratis y sin tope en el registro de dosis. Dial lleva un medicamento activo a la vez, también con Dial Pro.
   free_features:
     - Registra dosis, sitios de inyección, peso, efectos secundarios y fotos de progreso
-    - Un medicamento activo y un recordatorio
+    - Un recordatorio
     - "Vista previa de la curva para las inyecciones compatibles"
     - Listas de dosis, el gráfico de peso, inventario, importaciones y el vistazo en Apple Watch
     - Widgets de cuenta regresiva y recordatorios que abren el formulario de registro
@@ -180,7 +180,7 @@ plans:
 
 privacy:
   kicker: Privacidad
-  heading: Los registros se quedan en el dispositivo.
+  heading: Tus registros siguen bajo tu control.
   specs:
     - term: Cuentas
       detail: No hace falta una cuenta de Dial para empezar a registrar.

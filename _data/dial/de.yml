@@ -94,16 +94,16 @@ logging:
 
 history:
   kicker: Dial Pro · Verlauf und Trends
-  heading: Dosisverlaufsdiagramm und Nebenwirkungstrends aus Ihren Einträgen.
+  heading: Dosisverlaufsdiagramm und Nebenwirkungstrends aus deinen Einträgen.
   body: Dosis- und Nebenwirkungslisten und das Gewichtsdiagramm bleiben kostenlos. Dial Pro ergänzt das Dosisverlaufsdiagramm und die Nebenwirkungstrends.
   history_card_title: Dosis- und Gewichtsverlauf
-  history_card_note: Änderungen in dem Zeitraum ansehen, den Sie wählen.
+  history_card_note: Änderungen in dem Zeitraum ansehen, den du wählst.
   side_effects_card_title: Nebenwirkungstrends
   side_effects_card_note: Häufigkeit und Schwere aus vorhandenem oder importiertem Verlauf ansehen.
 
 report:
   kicker: Dial Pro · PDF-Bericht
-  heading: Ein PDF Ihrer Einträge für den Arztbesuch.
+  heading: Ein PDF deiner Einträge für den Arztbesuch.
   card_title: PDF-Bericht für den Praxisbesuch
   body: >-
     Erzeuge ein PDF mit Dosisverlauf, Änderungen der erfassten Menge, Injektionsstellen,
@@ -111,22 +111,22 @@ report:
     es nur, wenn du das willst: per AirDrop, per E-Mail oder als Ausdruck. Denselben Verlauf
     exportierst du als CSV.
   closing:
-    Sonst bleibt es privat. Nützlich wird es in dem Moment, in dem Ihr Protokoll das
+    Sonst bleibt es privat. Nützlich wird es in dem Moment, in dem dein Protokoll das
     Telefon verlassen muss.
-  smallprint: Der Bericht fasst Ihre Einträge zusammen. Er ist kein Krankenblatt und kein Behandlungsplan.
+  smallprint: Der Bericht fasst deine Einträge zusammen. Er ist kein Krankenblatt und kein Behandlungsplan.
 
 watch:
   heading: Die Dosis vom Handgelenk erfassen.
   body: >-
     Die Watch-App zeigt einen Zyklusring, der die Tage bis zur nächsten Dosis zählt, und wann die
-    nächste Erinnerung fällig ist. Mit Dial Pro erfassen Sie die Dosis auf diesem Bildschirm. Die Menge
-    stellen Sie mit der Digital Crown ein, wählen die Injektionsstelle und bestätigen.
+    nächste Erinnerung fällig ist. Mit Dial Pro erfasst du die Dosis auf diesem Bildschirm. Du
+    stellst die Menge mit der Digital Crown ein, wählst die Injektionsstelle und bestätigst.
     Der Eintrag wird mit dem iPhone synchronisiert.
   checklist:
     - Zyklusring, Dosisstatus und nächste Erinnerung auf einen Blick (kostenlos)
     - Eine Dosis vom Handgelenk mit der Digital Crown erfassen (Dial Pro)
-    - Auf dem iPhone ermöglicht Pro das Erfassen mit einem Tipp aus Kontrollzentrum,
-      Aktionstaste, Siri oder einer Live Activity am Erinnerungstag. Kostenlose Aktionen
+    - Auf dem iPhone ermöglicht Pro das Erfassen mit einem Tipp aus Kontrollzentrum, Aktionstaste,
+      Siri oder einer Live-Aktivität am Erinnerungstag. Kostenlose Aktionen
       öffnen das Erfassungsformular.
 
 watch_face:
@@ -138,23 +138,23 @@ supporting:
   features:
     - title: Bestandsführung
       body: "Behalte Pens, Durchstechflaschen und Tablettenbehälter mit Ablaufdatum im Blick. Scanne das Packungsetikett und prüfe die Angaben vor dem Speichern."
-    - title: Ihre Erinnerungen
-      body:
-        Legen Sie tägliche, wöchentliche oder alle N Tage Mitteilungen nach dem Plan an, den Sie festlegen.
-        Am Dosistag hat die Mitteilung eine Aktion zum Erfassen, und eine Live Activity
-        bleibt auf dem Sperrbildschirm, bis Sie erfassen, höchstens 12 Stunden lang.
+    - title: Deine Erinnerungen
+      body: >-
+        Lege Mitteilungen nach deinem eigenen Plan an: täglich, wöchentlich oder alle N Tage. Am
+        Dosistag hat die Mitteilung eine Aktion zum Erfassen, und eine Live-Aktivität bleibt auf dem
+        Sperrbildschirm, bis du die Dosis erfasst, höchstens 12 Stunden lang.
     - title: Bestehende Einträge importieren
-      body: Öffnen Sie einen kompatiblen Export eines Medikamententagebuchs mit Dial, um vorhandene Einträge zu importieren.
+      body: Öffne einen kompatiblen Export eines Medikamententagebuchs mit Dial, um vorhandene Einträge zu importieren.
 
 plans:
   kicker: Kostenlos und Dial Pro
   heading: Die Basis kostenlos nutzen.
   body: "Dial Pro ergänzt Schätzwerte in mg nach Datum, das Dosisverlaufsdiagramm, Exporte und das schnelle Erfassen auf Apple Watch und iPhone. Jeder Dial-Pro-Plan enthält dieselben Funktionen."
   free_name: Kostenlos
-  free_summary: Kostenlos für ein aktives Medikament, ohne Limit beim Dosiprotokoll.
+  free_summary: Das Dosisprotokoll auf dem iPhone ist kostenlos und ohne Limit.
   free_features:
     - Dosen, Injektionsstellen, Gewicht, Nebenwirkungen und Fortschrittsfotos erfassen
-    - Ein aktives Medikament und eine Erinnerung
+    - Ein aktives Medikament (auch mit Dial Pro) und eine Erinnerung
     - "Kurvenvorschau für unterstützte Injektionen"
     - Dosislisten, das Gewichtsdiagramm, Bestand, Importe und der Blick auf der Apple Watch
     - Countdown-Widgets und Erinnerungen, die das Erfassungsformular öffnen
@@ -167,7 +167,7 @@ plans:
     - PDF-Bericht, CSV-Export und mehrere Erinnerungen
     - "Schätzwert auf dem Zifferblatt, Schnellerfassung auf der Apple Watch und Erfassung per Tipp auf dem iPhone"
   options_label: Dial-Pro-Planoptionen
-  lifetime_name: Lebenszeit
+  lifetime_name: Einmalkauf
   lifetime_terms: einmal
   annual_name: Jährlich
   annual_terms: pro Jahr
@@ -177,7 +177,7 @@ plans:
 
 privacy:
   kicker: Datenschutz
-  heading: Einträge bleiben auf dem Gerät.
+  heading: Deine Einträge bleiben unter deiner Kontrolle.
   specs:
     - term: Konten
       detail: Zum Erfassen brauchst du kein Dial-Konto.
