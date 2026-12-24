@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Fiókok"
       detail: "Nem kell Dial-fiók ahhoz, hogy rögzíteni kezdj."
-  body: "A gyógyszer-, adag-, emlékeztető- és készletbejegyzések a saját iCloudodon keresztül szinkronizálhatók, ha bekapcsolod. A testsúly külön helyi tárolóban marad, opcionális kapcsolattal az Egészség apphoz. A haladási fotófájlok a készüléken maradnak."
+  body: "A gyógyszer-, adag-, emlékeztető- és készletbejegyzések a saját iCloudodon keresztül szinkronizálhatók. A testsúly külön helyi tárolóban marad, opcionális kapcsolattal az Egészség apphoz. A haladási fotófájlok a készüléken maradnak."
   policy_link: "Olvasd el a Dial adatvédelmi szabályzatát"
   policy_url: /hu/dial/privacy/
 

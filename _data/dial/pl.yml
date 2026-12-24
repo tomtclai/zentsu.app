@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Konta"
       detail: "Żeby zacząć zapis, konto Dial nie jest potrzebne."
-  body: "Zapisy leków, dawek, przypomnień i zapasów mogą synchronizować się przez Twoje iCloud po włączeniu. Waga zostaje w osobnym lokalnym magazynie, z opcjonalnym połączeniem z aplikacją Zdrowie. Pliki zdjęć postępów zostają na urządzeniu."
+  body: "Zapisy leków, dawek, przypomnień i zapasów mogą synchronizować się przez Twoje iCloud. Waga zostaje w osobnym lokalnym magazynie, z opcjonalnym połączeniem z aplikacją Zdrowie. Pliki zdjęć postępów zostają na urządzeniu."
   policy_link: "Polityka prywatności Dial"
   policy_url: /pl/dial/privacy/
 

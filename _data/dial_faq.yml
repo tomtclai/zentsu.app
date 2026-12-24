@@ -15,13 +15,9 @@ en:
       have no level curve. The optional unit converter only does arithmetic on the
       mg and mg/mL values you enter.
   - q: Where are my records stored?
-    a: Records stay on your device. iCloud is optional and uses your own private CloudKit
-      database when you turn it on.
+    a: "Records are stored on your device. When you’re signed in to iCloud, medication records also sync through your own private iCloud database. To stop syncing, turn off Sync with iCloud in Dial Settings."
   - q: What happens if I switch phones?
-    a: If both iPhones use the same Apple Account, turn on iCloud sync in Dial to transfer
-      medications, doses, side effects, reminders and supplies. Weight entries and progress
-      photos stay on the original iPhone. Dial Pro can export your weight log as CSV.
-      Neither the PDF report nor the CSV files include photos.
+    a: "If both iPhones use the same Apple Account, keep Sync with iCloud on in Dial to transfer medications, doses, side effects, reminders and supplies. Weight entries and progress photos stay on the original iPhone. Dial Pro can export your weight log as CSV. Neither the PDF report nor the CSV files include photos."
   - q: What does Dial Pro cost?
     type: pricing
     a: ''
@@ -44,8 +40,7 @@ de:
       Tabletten haben keine Spiegelkurve. Der optionale Umrechner rechnet nur mit den mg- und
       mg/ml-Werten, die du eingibst.
   - q: Wo werden meine Einträge gespeichert?
-    a: Die Einträge bleiben auf deinem Gerät. iCloud ist optional und nutzt deine
-      private CloudKit-Datenbank, wenn du sie einschaltest.
+    a: "Deine Einträge werden auf deinem Gerät gespeichert. Wenn du bei iCloud angemeldet bist, werden Medikamenteneinträge außerdem über deine eigene private iCloud-Datenbank synchronisiert. Um die Synchronisierung zu beenden, schalte „Mit iCloud abgleichen“ in den Einstellungen von Dial aus."
   - q: Was passiert, wenn ich das Telefon wechsle?
     a: Mit demselben Apple Account auf beiden iPhones kann Dial Medikamente, Dosen,
       Nebenwirkungen, Erinnerungen und Vorräte über iCloud synchronisieren.
@@ -75,8 +70,7 @@ fr:
       Les comprimés n'ont pas de courbe de niveau. Le convertisseur d'unités facultatif ne fait
       que de l'arithmétique sur les valeurs en mg et mg/mL que tu saisis.
   - q: Où sont stockés mes relevés ?
-    a: Les relevés restent sur ton appareil. iCloud est facultatif et utilise ta propre
-      base CloudKit privée quand tu l'actives.
+    a: "Tes relevés sont stockés sur ton appareil. Dès que l'appareil est connecté à ton compte iCloud, les relevés de médicaments sont aussi synchronisés via ta propre base de données iCloud privée. Pour arrêter la synchronisation, désactive « Synchroniser avec iCloud » dans les Réglages de Dial."
   - q: Que se passe-t-il si je change de téléphone ?
     a: Avec le même compte Apple sur les deux iPhone, Dial peut synchroniser les
       médicaments, les doses, les effets indésirables, les rappels et les stocks via
@@ -106,8 +100,7 @@ es:
       no tienen curva de nivel. El conversor de unidades opcional solo hace aritmética con los
       valores de mg y mg/mL que introduces.
   - q: "¿Dónde se guardan mis registros?"
-    a: Los registros se quedan en tu dispositivo. iCloud es opcional y usa tu propia
-      base de datos privada de CloudKit cuando lo activas.
+    a: "Los registros se guardan en tu dispositivo. Si tienes la sesión iniciada en iCloud, los registros de medicamentos también se sincronizan a través de tu propia base de datos privada de iCloud. Para detener la sincronización, desactiva “Sincronizar con iCloud” en los Ajustes de Dial."
   - q: "¿Qué pasa si cambio de teléfono?"
     a: Si usas la misma cuenta de Apple en los dos iPhone, Dial puede sincronizar por
       iCloud los registros de medicamentos, dosis, efectos secundarios, recordatorios y
@@ -137,8 +130,7 @@ es-es:
       comprimidos no tienen curva de nivel. El conversor de unidades opcional solo hace
       cuentas con los valores de mg y mg/ml que introduces.
   - q: "¿Dónde se guardan mis registros?"
-    a: Los registros se quedan en tu dispositivo. iCloud es opcional y, si lo activas, usa
-      tu propia base de datos privada de CloudKit.
+    a: "Los registros se guardan en tu dispositivo. Si has iniciado sesión en iCloud, los de medicación también se sincronizan mediante tu propia base de datos privada de iCloud. Para que dejen de sincronizarse, desactiva «Sincronizar con iCloud» en los Ajustes de Dial."
   - q: "¿Qué pasa si cambio de móvil?"
     a: Con la misma cuenta de Apple en ambos iPhone, Dial puede sincronizar los
       medicamentos, las dosis, los efectos secundarios, los recordatorios y las existencias
@@ -168,8 +160,7 @@ ca:
       tenen corba de nivell. El convertidor d'unitats opcional només fa aritmètica amb els
       valors de mg i mg/mL que introdueixes.
   - q: On es desen els meus registres?
-    a: Els registres queden al dispositiu. iCloud és opcional i fa servir la teva
-      base CloudKit privada quan l’actives.
+    a: "Els registres es desen al dispositiu. Si tens la sessió iniciada a l'iCloud, els registres de medicació també se sincronitzen a través de la teva pròpia base de dades privada de l'iCloud. Per aturar la sincronització, desactiva «Sincronitza amb l'iCloud» a la Configuració de Dial."
   - q: Què passa si canvio de telèfon?
     a: Amb el mateix compte d’Apple als dos iPhone, Dial pot sincronitzar els medicaments,
       les dosis, els efectes secundaris, els recordatoris i les existències a través de
@@ -199,8 +190,7 @@ it:
       non hanno una curva di livello. Il convertitore di unità opzionale fa solo aritmetica sui
       valori in mg e mg/mL che inserisci.
   - q: Dove viene salvato il mio diario?
-    a: Il diario resta sul dispositivo. Se attivi iCloud, i dati principali possono
-      sincronizzarsi tramite il tuo database CloudKit privato.
+    a: "Il diario viene salvato sul dispositivo. Se hai effettuato l'accesso a iCloud, i registri dei farmaci vengono anche sincronizzati tramite il tuo database iCloud privato. Per interrompere la sincronizzazione, disattiva “Sincronizza con iCloud” nelle Impostazioni di Dial."
   - q: Che succede se cambio telefono?
     a: Con lo stesso Apple Account su entrambi gli iPhone, Dial può sincronizzare farmaci,
       dosi, effetti collaterali, promemoria e scorte tramite iCloud. Le registrazioni del
@@ -230,8 +220,7 @@ pt:
       têm curva de nível. O conversor de unidades opcional só faz aritmética com os valores de
       mg e mg/mL que você informa.
   - q: Onde ficam os meus registros?
-    a: Os registros ficam no aparelho. O iCloud é opcional e usa o seu próprio banco
-      de dados privado do CloudKit quando você o ativa.
+    a: "Os registros ficam salvos no aparelho. Se você iniciou sessão no iCloud, os registros de medicamentos também são sincronizados pelo seu próprio banco de dados privado do iCloud. Para parar a sincronização, desative “Sincronizar com o iCloud” nos Ajustes do Dial."
   - q: O que acontece se eu trocar de celular?
     a: Se você usa a mesma Conta Apple nos dois iPhones, o Dial pode sincronizar
       medicamentos, doses, efeitos colaterais, lembretes e estoque pelo iCloud. Os
@@ -261,8 +250,7 @@ nl:
       spiegelcurve. De optionele eenhedenomzetter doet alleen rekenwerk met de mg- en
       mg/ml-waarden die jij invoert.
   - q: Waar wordt mijn logboek opgeslagen?
-    a: Je logboek blijft op je apparaat. Als je iCloud aanzet, kunnen de belangrijkste gegevens
-      via je eigen privédatabase in CloudKit synchroniseren.
+    a: "Je logboek wordt op je apparaat opgeslagen. Als je bij iCloud bent ingelogd, worden je medicatiegegevens ook gesynchroniseerd via je eigen privédatabase in iCloud. Wil je stoppen met synchroniseren, zet dan ‘Synchroniseer met iCloud’ uit in de instellingen van Dial."
   - q: Wat gebeurt er als ik van telefoon wissel?
     a: Met hetzelfde Apple Account op beide iPhones kan Dial medicijnen, doses,
       bijwerkingen, herinneringen en voorraad via iCloud synchroniseren. Gewichtsmetingen
@@ -291,8 +279,7 @@ sv:
       ingen nivåkurva. Den valfria enhetsomvandlaren gör bara räknearbete med de mg- och
       mg/ml-värden du anger.
   - q: Var sparas mina poster?
-    a: Posterna stannar på din enhet. iCloud är valfritt och använder din egen privata
-      CloudKit-databas när du slår på det.
+    a: "Posterna sparas på din enhet. När du är inloggad på iCloud synkas läkemedelsposterna också via din egen privata iCloud-databas. Vill du sluta synka stänger du av ”Synka med iCloud” i Dials inställningar."
   - q: Vad händer om jag byter telefon?
     a: Med samma Apple-konto på båda iPhone-enheterna kan Dial synka läkemedel, doser,
       biverkningar, påminnelser och lager via iCloud. Viktlogg och bilder som visar dina
@@ -320,8 +307,7 @@ da:
       injektionspræparater. Tabletterne har ingen niveaukurve. Den valgfrie enhedsomregner laver
       kun regnestykker med de mg- og mg/ml-værdier, du indtaster.
   - q: Hvor gemmes mine poster?
-    a: Posterne bliver på din enhed. iCloud er valgfri og bruger din egen private
-      CloudKit-database, når du slår den til.
+    a: "Posterne gemmes på din enhed. Når du er logget ind på iCloud, synkroniseres medicinposterne også via din egen private iCloud-database. Vil du stoppe synkroniseringen, skal du slå ”iCloud-synkronisering” fra i Dials indstillinger."
   - q: Hvad sker der, hvis jeg skifter telefon?
     a: Med samme Apple-konto på begge telefoner kan Dial synkronisere medicin, doser,
       bivirkninger, påmindelser og beholdning via iCloud. Vægtmålinger og billeder af dine
@@ -348,8 +334,7 @@ da:
       har ingen nivåkurve. Den valgfrie enhetsomregneren gjør bare regnestykker med mg- og
       mg/ml-verdiene du skriver inn.
   - q: Hvor lagres postene mine?
-    a: Postene blir på enheten. iCloud er valgfritt og bruker din egen private CloudKit-database
-      når du slår det på.
+    a: "Postene lagres på enheten. Når du er logget på iCloud, synkroniseres legemiddelpostene også via din egen private iCloud-database. Vil du stoppe synkroniseringen, slår du av «iCloud-synkronisering» i innstillingene i Dial."
   - q: Hva skjer hvis jeg bytter telefon?
     a: Med samme Apple-konto på begge telefonene kan Dial synkronisere medisiner, doser,
       bivirkninger, påminnelser og beholdning via iCloud. Vektmålinger og bilder av
@@ -377,8 +362,7 @@ fi:
       tasokäyrää. Valinnainen yksikkömuunnin tekee vain laskutoimituksia syöttämilläsi mg- ja
       mg/ml-arvoilla.
   - q: Missä tietueeni säilytetään?
-    a: Merkinnät jäävät laitteelle. iCloud on valinnainen ja käyttää omaa yksityistä
-      CloudKit-tietokantaasi, kun otat sen käyttöön.
+    a: "Merkinnät tallennetaan laitteellesi. Kun olet kirjautunut iCloudiin, lääketiedot synkronoidaan myös oman yksityisen iCloud-tietokantasi kautta. Jos haluat lopettaa synkronoinnin, ota ”iCloud-synkronointi” pois käytöstä Dialin asetuksissa."
   - q: Mitä tapahtuu, jos vaihdan puhelinta?
     a: Kun käytät molemmissa puhelimissa samaa Apple-tiliä, Dial voi synkronoida lääkkeet,
       annokset, haittavaikutukset, muistutukset ja lääkevaraston iCloudin kautta.
@@ -407,8 +391,7 @@ pl:
       nie mają krzywej poziomu. Opcjonalny przelicznik jednostek wykonuje tylko działania
       arytmetyczne na podanych wartościach mg i mg/ml.
   - q: Gdzie są przechowywane moje zapisy?
-    a: 'Zapisy zostają na urządzeniu. iCloud jest opcjonalny: po włączeniu korzysta
-      z twojej prywatnej bazy CloudKit.'
+    a: "Zapisy są przechowywane na urządzeniu. Gdy urządzenie jest zalogowane do iCloud, zapisy leków synchronizują się też przez twoją prywatną bazę iCloud. Aby zatrzymać synchronizację, wyłącz „Synchronizuj z iCloud” w Ustawieniach aplikacji Dial."
   - q: Co się stanie, gdy zmienię telefon?
     a: Jeśli oba telefony korzystają z tego samego konta Apple, Dial może synchronizować
       leki, dawki, działania niepożądane, przypomnienia i zapasy przez iCloud. Pomiary masy
@@ -435,8 +418,7 @@ cs:
       vykreslit odhadovanou hladinu pro podporovaná injekční léčiva. Tablety nemají křivku
       hladiny. Volitelný převodník jednotek jen počítá s hodnotami mg a mg/ml, které zadáš.
   - q: Kde se moje záznamy ukládají?
-    a: 'Záznamy zůstanou v zařízení. iCloud je volitelný: po zapnutí používá tvoji
-      soukromou databázi CloudKit.'
+    a: "Záznamy se ukládají v zařízení. Pokud je zařízení přihlášené k iCloudu, záznamy léků se synchronizují i přes tvoji soukromou databázi na iCloudu. Synchronizaci zastavíš, když v Nastavení aplikace Dial vypneš „Ukládat do iCloudu“."
   - q: Co se stane, když vyměním telefon?
     a: Pokud na obou telefonech používáte stejný účet Apple, Dial může přes iCloud
       synchronizovat léky, dávky, nežádoucí účinky, připomínky a zásoby. Záznamy o
@@ -464,8 +446,7 @@ sk:
       vykresliť odhadovanú hladinu pre podporované injekčné lieky. Tablety nemajú krivku
       hladiny. Voliteľný prevodník jednotiek len počíta s hodnotami mg a mg/ml, ktoré zadáš.
   - q: Kde sa moje záznamy ukladajú?
-    a: 'Záznamy ostanú v zariadení. iCloud je voliteľný: po zapnutí používa tvoju
-      súkromnú databázu CloudKit.'
+    a: "Záznamy sa ukladajú v zariadení. Ak je zariadenie prihlásené do iCloudu, záznamy liekov sa synchronizujú aj cez tvoju súkromnú databázu v iCloude. Synchronizáciu zastavíš, keď v Nastaveniach aplikácie Dial vypneš „Ukladať do iCloudu“."
   - q: Čo sa stane, keď vymením telefón?
     a: Ak na oboch telefónoch používate rovnaký Apple účet, Dial môže cez iCloud
       synchronizovať lieky, dávky, vedľajšie účinky, pripomienky a zásoby. Záznamy o
@@ -494,8 +475,7 @@ hu:
       készítményekhez. A tablettáknak nincs szintgörbéjük. A választható egységváltó csak a
       megadott mg- és mg/ml-értékekkel számol.
   - q: Hol tárolódnak a bejegyzéseim?
-    a: A bejegyzések a készüléken maradnak. Az iCloud választható, és a saját privát
-      CloudKit-adatbázisodat használja, ha bekapcsolod.
+    a: "A bejegyzéseket a készüléked tárolja. Ha be vagy jelentkezve az iCloudba, a gyógyszerbejegyzések emellett szinkronizálódnak is a saját privát iCloud-adatbázisodon keresztül. Ha le szeretnéd állítani a szinkronizálást, kapcsold ki a „Szinkronizálás az iClouddal” lehetőséget a Dial beállításai között."
   - q: Mi történik, ha telefont váltok?
     a: Ha mindkét telefonon ugyanazt az Apple-fiókot használja, a Dial az iCloudon
       keresztül szinkronizálhatja a gyógyszereket, az adagokat, a mellékhatásokat, az
@@ -524,8 +504,7 @@ ro:
       Comprimatele nu au curbă de nivel. Convertorul opțional de unități face doar aritmetică pe
       valorile de mg și mg/mL pe care le introduci.
   - q: Unde sunt stocate înregistrările?
-    a: Înregistrările rămân pe dispozitiv. iCloud e opțional și folosește baza ta
-      CloudKit privată când o activezi.
+    a: "Înregistrările sunt stocate pe dispozitiv. Dacă te-ai conectat la iCloud, înregistrările de medicamente se sincronizează, de asemenea, prin propria ta bază de date iCloud privată. Ca să oprești sincronizarea, dezactivează „Sincronizare iCloud” din Configurări, în aplicația Dial."
   - q: Ce se întâmplă dacă schimbi telefonul?
     a: Dacă folosiți același cont Apple pe ambele telefoane, Dial poate sincroniza prin
       iCloud medicamentele, dozele, reacțiile adverse, mementourile și stocurile.
@@ -555,8 +534,7 @@ hr:
       krivulju razine. Neobavezni pretvarač jedinica samo računa s mg i mg/ml vrijednostima koje
       uneseš.
   - q: Gdje se pohranjuju moji zapisi?
-    a: 'Zapisi ostaju na uređaju. iCloud je neobavezan: kad ga uključiš, koristi tvoju
-      privatnu CloudKit bazu.'
+    a: "Zapisi se pohranjuju na uređaju. Kad je uređaj prijavljen na iCloud, zapisi lijekova sinkroniziraju se i preko tvoje privatne iCloud baze. Ako želiš zaustaviti sinkronizaciju, isključi „Sinkroniziraj s iCloudom” u Postavkama aplikacije Dial."
   - q: Što se dogodi ako zamijenim telefon?
     a: Ako na oba telefona koristite isti Apple račun, Dial može putem iClouda
       sinkronizirati lijekove, doze, nuspojave, podsjetnike i zalihe. Zapisi o težini i
@@ -587,8 +565,7 @@ tr:
       eğrisi yoktur. İsteğe bağlı birim dönüştürücü yalnızca girdiğin mg ve mg/ml değerleriyle
       aritmetik yapar.
   - q: Kayıtlarım nerede saklanır?
-    a: Kayıtlar cihazda kalır. iCloud isteğe bağlıdır ve açtığında kendi özel CloudKit
-      veritabanını kullanır.
+    a: "Kayıtlarınız cihazınızda saklanır. iCloud’a giriş yaptıysanız ilaç kayıtlarınız ayrıca kendi özel iCloud veritabanınız üzerinden eşitlenir. Eşitlemeyi durdurmak için Dial’ın Ayarlar bölümünde “iCloud ile eşitle” seçeneğini kapatın."
   - q: Telefon değiştirirsem ne olur?
     a: İki telefonda da aynı Apple Hesabı’nı kullanıyorsanız Dial ilaçları, dozları, yan
       etkileri, anımsatıcıları ve stok bilgilerini iCloud üzerinden eşzamanlayabilir. Kilo
@@ -617,8 +594,7 @@ el:
       ενέσιμα. Τα δισκία δεν έχουν καμπύλη επιπέδου. Ο προαιρετικός μετατροπέας μονάδων κάνει
       μόνο αριθμητική με τις τιμές mg και mg/mL που εισάγεις.
   - q: Πού αποθηκεύονται τα αρχεία μου;
-    a: Οι εγγραφές μένουν στη συσκευή σου. Το iCloud είναι προαιρετικό και χρησιμοποιεί
-      τη δική σου ιδιωτική βάση CloudKit όταν το ενεργοποιείς.
+    a: "Οι εγγραφές αποθηκεύονται στη συσκευή σου. Όταν έχεις συνδεθεί στο iCloud, οι εγγραφές φαρμάκων συγχρονίζονται επίσης μέσω της δικής σου ιδιωτικής βάσης δεδομένων iCloud. Για να σταματήσεις τον συγχρονισμό, απενεργοποίησε την επιλογή «Συγχρονισμός με το iCloud» στις Ρυθμίσεις του Dial."
   - q: Τι γίνεται αν αλλάξω τηλέφωνο;
     a: Με τον ίδιο λογαριασμό Apple και στα δύο τηλέφωνα, το Dial μπορεί να συγχρονίσει
       μέσω iCloud τα φάρμακα, τις δόσεις, τις παρενέργειες, τις υπενθυμίσεις και τα
@@ -648,8 +624,7 @@ ru:
       препаратов. У таблеток нет кривой уровня. Дополнительный пересчёт единиц только считает по
       введённым значениям mg и mg/mL.
   - q: Где хранятся мои записи?
-    a: 'Записи остаются на устройстве. iCloud необязателен: при включении используется
-      ваша частная база CloudKit.'
+    a: "Записи хранятся на устройстве. Если на нём выполнен вход в iCloud, записи препаратов также синхронизируются через вашу частную базу данных iCloud. Чтобы остановить синхронизацию, выключите «Хранить в iCloud» в Настройках Dial."
   - q: Что будет, если я сменю телефон?
     a: Если на обоих телефонах используется один и тот же Аккаунт Apple, Dial может
       синхронизировать через iCloud данные о препаратах, дозах, побочных эффектах и
@@ -679,8 +654,7 @@ uk:
       таблеток немає кривої рівня. Додатковий перетворювач одиниць лише рахує за введеними
       значеннями mg і mg/mL.
   - q: Де зберігаються мої записи?
-    a: 'Записи лишаються на пристрої. iCloud необов’язковий: якщо його увімкнути,
-      працює ваша приватна база CloudKit.'
+    a: "Записи зберігаються на пристрої. Якщо на ньому виконано вхід в iCloud, записи препаратів також синхронізуються через вашу приватну базу даних iCloud. Щоб зупинити синхронізацію, вимкніть «Зберігати в iCloud» у Параметрах Dial."
   - q: Що буде, якщо я зміню телефон?
     a: Якщо на обох телефонах використовується той самий обліковий запис Apple, Dial може
       синхронізувати через iCloud дані про ліки, дози, побічні ефекти й запаси, а також
@@ -707,8 +681,7 @@ ar:
       تلك الإدخالات للمستحضرات الحقنية المدعومة. لا منحنى مستوى للأقراص. محوّل الوحدات الاختياري
       لا يجري إلا حساباً على قيم mg وmg/mL التي تدخلها.
   - q: أين تُحفظ سجلاتي؟
-    a: تبقى السجلات على جهازك. iCloud اختياري، ويستخدم قاعدة CloudKit الخاصة بك عندما
-      تفعّله.
+    a: "تُحفظ السجلات على جهازك. إذا كنت قد سجّلت الدخول إلى iCloud، تتم أيضاً مزامنة سجلات الأدوية عبر قاعدة بياناتك الخاصة على iCloud. لإيقاف المزامنة، أوقف تشغيل «المزامنة مع iCloud» في إعدادات Dial."
   - q: ماذا يحدث إذا بدّلت الهاتف؟
     a: إذا استخدمت حساب Apple نفسه على الهاتفين، يمكن لتطبيق Dial مزامنة الأدوية والجرعات
       والآثار الجانبية والتذكيرات والمخزون عبر iCloud. تبقى قياسات الوزن وصور التقدّم على
@@ -734,8 +707,7 @@ he:
       מהרשומות האלה לתכשירים בהזרקה נתמכים. לטבליות אין עקומת רמה. ממיר היחידות האופציונלי עושה
       רק חשבון על ערכי ה-mg וה-mg/mL שאתם מזינים.
   - q: היכן הרשומות שלי נשמרות?
-    a: הרשומות נשארות במכשיר. iCloud הוא אופציונלי ומשתמש במסד CloudKit הפרטי שלכם
-      כשאתם מפעילים אותו.
+    a: "הרשומות נשמרות במכשיר. כשאתם מחוברים ל-iCloud, רשומות התרופות מסתנכרנות גם דרך מסד הנתונים הפרטי שלכם ב-iCloud. כדי להפסיק את הסנכרון, כבו את ״סנכרון iCloud״ בהגדרות של Dial."
   - q: מה קורה אם מחליפים טלפון?
     a: אם אתם משתמשים באותו חשבון Apple בשני הטלפונים, אפשר לסנכרן ב-Dial את התרופות,
       המינונים, תופעות הלוואי, התזכורות והמלאי דרך iCloud. מדידות המשקל ותמונות ההתקדמות
@@ -762,8 +734,7 @@ hi:
       गोलियों का स्तर-वक्र नहीं होता। वैकल्पिक यूनिट कनवर्टर केवल आपके दर्ज mg और mg/mL मानों पर
       अंकगणित करता है।
   - q: मेरे रिकॉर्ड कहाँ रहते हैं?
-    a: रिकॉर्ड आपके डिवाइस पर रहते हैं। अगर आप iCloud चालू करते हैं, तो मुख्य रिकॉर्ड आपके निजी
-      CloudKit डेटाबेस से सिंक हो सकते हैं।
+    a: "रिकॉर्ड आपके डिवाइस पर सेव होते हैं। अगर आप iCloud में साइन इन हैं, तो दवा से जुड़े रिकॉर्ड आपके अपने निजी iCloud डेटाबेस के ज़रिए सिंक भी होते हैं। सिंक रोकने के लिए Dial की सेटिंग्ज़ में “iCloud के साथ सिंक करें” को बंद करें।"
   - q: फोन बदलने पर क्या होता है?
     a: अगर दोनों फ़ोन पर आप एक ही Apple खाते का इस्तेमाल करते हैं, तो Dial दवाओं, खुराकों,
       दुष्प्रभावों, रिमाइंडर और दवाओं के स्टॉक का रिकॉर्ड iCloud के ज़रिए सिंक कर सकता है।
@@ -790,7 +761,7 @@ th:
       และสามารถวาดระดับโดยประมาณจากรายการเหล่านั้นสำหรับยาฉีดที่รองรับ ยาเม็ดไม่มีเส้นระดับ
       ตัวแปลงหน่วยที่เป็นตัวเลือกทำเพียงเลขคณิตจากค่า mg และ mg/mL ที่คุณใส่
   - q: บันทึกเก็บไว้ที่ไหน?
-    a: บันทึกอยู่บนเครื่อง iCloud เป็นตัวเลือก เมื่อเปิดจะใช้ฐานข้อมูล CloudKit ส่วนตัวของคุณ
+    a: "บันทึกของคุณเก็บไว้ในเครื่อง หากคุณลงชื่อเข้าใช้ iCloud อยู่ บันทึกเกี่ยวกับยาจะซิงค์ผ่านฐานข้อมูล iCloud ส่วนตัวของคุณด้วย หากต้องการหยุดซิงค์ ให้ปิด “ซิงค์กับ iCloud” ในการตั้งค่าของ Dial"
   - q: ถ้าเปลี่ยนเครื่องใหม่จะเกิดอะไรขึ้น?
     a: หากใช้บัญชี Apple เดียวกันทั้งสองเครื่อง Dial จะซิงค์ข้อมูลยา ขนาดยา ผลข้างเคียง การเตือน และยาคงเหลือผ่าน iCloud ได้ บันทึกน้ำหนักและรูปติดตามความเปลี่ยนแปลงจะอยู่ในเครื่องเดิม คุณใช้ Dial Pro ส่งออกบันทึกน้ำหนักเป็นไฟล์ CSV ได้ ทั้งรายงาน PDF และไฟล์ CSV จะไม่มีรูปภาพ
   - q: Dial Pro ราคาเท่าไร?
@@ -814,8 +785,7 @@ vi:
       mức. Bộ chuyển đổi đơn vị tùy chọn chỉ làm phép tính trên các giá trị mg và mg/mL bạn
       nhập.
   - q: Bản ghi lưu ở đâu?
-    a: Bản ghi ở lại trên máy. iCloud là tùy chọn, khi bật thì dùng cơ sở dữ liệu
-      CloudKit riêng của bạn.
+    a: "Bản ghi được lưu trên máy của bạn. Khi bạn đã đăng nhập iCloud, các bản ghi về thuốc cũng được đồng bộ qua cơ sở dữ liệu iCloud riêng của bạn. Để ngừng đồng bộ, hãy tắt “Đồng bộ với iCloud” trong phần Cài đặt của Dial."
   - q: Đổi điện thoại thì sao?
     a: Nếu bạn dùng cùng một Tài khoản Apple trên cả hai điện thoại, Dial có thể đồng bộ
       thuốc, liều dùng, tác dụng phụ, lời nhắc và lượng thuốc còn lại qua iCloud. Nhật ký
@@ -844,8 +814,7 @@ id:
       didukung. Tablet tidak punya kurva tingkat. Pengonversi unit opsional hanya berhitung
       dengan nilai mg dan mg/mL yang Anda masukkan.
   - q: Di mana catatan Anda disimpan?
-    a: Catatan tetap di perangkat. iCloud bersifat opsional, dan memakai basis data
-      CloudKit pribadi Anda ketika dinyalakan.
+    a: "Catatan disimpan di perangkat Anda. Jika Anda sudah masuk ke iCloud, catatan obat juga disinkronkan melalui basis data iCloud pribadi Anda. Untuk menghentikan sinkronisasi, matikan “Sinkronisasi iCloud” di Pengaturan Dial."
   - q: Apa yang terjadi jika Anda ganti ponsel?
     a: Jika Anda menggunakan Akun Apple yang sama di kedua ponsel, Dial dapat menyelaraskan
       data obat, dosis, efek samping, pengingat, dan stok obat melalui iCloud. Catatan
@@ -875,8 +844,7 @@ ms:
       Tablet tiada lengkung tahap. Penukar unit pilihan hanya membuat aritmetik dengan nilai mg
       dan mg/mL yang anda masukkan.
   - q: Di manakah rekod anda disimpan?
-    a: Rekod kekal pada peranti. iCloud adalah pilihan, dan menggunakan pangkalan
-      data CloudKit peribadi anda apabila dihidupkan.
+    a: "Rekod disimpan pada peranti anda. Jika anda sudah mendaftar masuk ke iCloud, rekod ubat turut disegerakkan melalui pangkalan data iCloud peribadi anda. Untuk menghentikan penyegerakan, matikan “Segerakkan dengan iCloud” dalam Tetapan Dial."
   - q: Apa jadi jika anda tukar telefon?
     a: Jika anda menggunakan Akaun Apple yang sama pada kedua-dua telefon, Dial boleh
       menyegerakkan rekod ubat, dos, kesan sampingan, peringatan dan stok ubat melalui
@@ -901,9 +869,9 @@ ja:
   - q: Dialは用量を計算しますか？
     a: Dialは用量を計算せず、次の用量も提案しません。記録した内容を残し、対応する注射薬についてはそこから推定レベルを描けます。錠剤にレベル曲線はありません。任意の単位換算は、入力したmgとmg/mLの値だけの算術です。
   - q: 記録はどこに保存されますか？
-    a: 記録は端末に残ります。iCloudは任意で、オンにすると自分のプライベートCloudKitデータベースを使います。
+    a: "記録は端末に保存されます。iCloudにサインインしている場合、薬に関する記録は自分のプライベートiCloudデータベースにも同期されます。同期を止めるには、Dialの設定で「iCloudと同期」をオフにしてください。"
   - q: 機種変更するとどうなりますか？
-    a: 両方のiPhoneで同じApple Accountを使い、Dialで「iCloudと同期」をオンにすると、薬、投与記録、副作用、リマインダー、在庫を同期できます。体重の記録と経過写真は元のiPhoneに残ります。Dial Proでは体重の記録をCSVで書き出せます。PDFレポートにもCSVファイルにも写真は含まれません。
+    a: "両方のiPhoneで同じApple Accountを使い、Dialの「iCloudと同期」をオンのままにしておくと、薬、投与記録、副作用、リマインダー、在庫を同期できます。体重の記録と経過写真は元のiPhoneに残ります。Dial Proでは体重の記録をCSVで書き出せます。PDFレポートにもCSVファイルにも写真は含まれません。"
   - q: Dial Proの料金はいくらですか？
     type: pricing
     a: ''
@@ -921,9 +889,9 @@ ko:
     a: Dial은 용량을 계산하지 않으며 다음 용량도 제안하지 않습니다. 남긴 내용을 기록하고, 지원되는 주사제에 한해 그 항목으로 추정 수준을 그릴 수 있습니다.
       알약에는 수준 곡선이 없습니다. 선택적 단위 변환기는 입력한 mg과 mg/mL 값으로만 산술합니다.
   - q: 기록은 어디에 저장되나요?
-    a: 기록은 기기에 남습니다. iCloud는 선택이며, 켜면 본인 비공개 CloudKit 데이터베이스를 씁니다.
+    a: "기록은 기기에 저장됩니다. iCloud에 로그인되어 있으면 약물 관련 기록은 본인의 비공개 iCloud 데이터베이스에도 동기화됩니다. 동기화를 중단하려면 Dial 설정에서 ‘iCloud와 동기화’를 끄세요."
   - q: 휴대폰을 바꾸면 어떻게 되나요?
-    a: 두 iPhone에서 같은 Apple 계정을 사용하고 Dial에서 iCloud 동기화를 켜면 약물, 투약 기록, 부작용, 알림, 재고를 동기화할 수 있습니다. 체중 기록과 경과 사진은 기존 iPhone에 남습니다. Dial Pro에서는 체중 기록을 CSV 파일로 내보낼 수 있습니다. PDF 보고서와 CSV 파일에는 사진이 포함되지 않습니다.
+    a: "두 iPhone에서 같은 Apple 계정을 사용하고 Dial에서 ‘iCloud와 동기화’를 계속 켜 두면 약물, 투약 기록, 부작용, 알림, 재고를 동기화할 수 있습니다. 체중 기록과 경과 사진은 기존 iPhone에 남습니다. Dial Pro에서는 체중 기록을 CSV 파일로 내보낼 수 있습니다. PDF 보고서와 CSV 파일에는 사진이 포함되지 않습니다."
   - q: Dial Pro는 얼마인가요?
     type: pricing
     a: ''
@@ -940,9 +908,9 @@ zh:
   - q: Dial 会计算剂量吗？
     a: Dial 不会计算剂量，也不建议下一剂。它保存你记下的内容，并可为支持的注射剂据此画出估计水平。片剂没有水平曲线。可选单位换算器只对你输入的 mg 和 mg/mL 做算术。
   - q: 我的记录存在哪里？
-    a: 记录留在设备上。iCloud 可选，打开后使用你自己的私人 CloudKit 数据库。
+    a: "记录保存在你的设备上。登录 iCloud 后，用药相关记录还会通过你自己的私人 iCloud 数据库同步。如果不想同步，在 Dial 的设置中关闭“与 iCloud 同步”即可。"
   - q: 换手机会怎样？
-    a: 在两部 iPhone 上使用同一个 Apple 账户，并在 Dial 中开启 iCloud 同步，即可同步药物、用药记录、副作用、提醒和库存。体重记录和进展照片保留在原设备上。使用 Dial Pro 可以将体重记录导出为 CSV 文件。PDF 报告和 CSV 文件中都没有照片。
+    a: "在两部 iPhone 上使用同一个 Apple 账户，并让 Dial 中的“与 iCloud 同步”保持开启，即可同步药物、用药记录、副作用、提醒和库存。体重记录和进展照片保留在原设备上。使用 Dial Pro 可以将体重记录导出为 CSV 文件。PDF 报告和 CSV 文件中都没有照片。"
   - q: Dial Pro 多少钱？
     type: pricing
     a: ''
@@ -959,9 +927,9 @@ zh-hant:
   - q: Dial 會計算劑量嗎？
     a: Dial 不會計算劑量，也不建議下一劑。它保存你記下的內容，並可為支援的注射劑據此繪出估計水平。錠劑沒有水平曲線。可選單位換算器只對你輸入的 mg 和 mg/mL 做算術。
   - q: 我的紀錄存在哪裡？
-    a: 紀錄留在裝置上。iCloud 可選，開啟後使用你自己的私人 CloudKit 資料庫。
+    a: "紀錄儲存在你的裝置上。登入 iCloud 後，用藥相關紀錄也會透過你自己的私人 iCloud 資料庫同步。如果不想同步，在 Dial 的設定中關閉「與 iCloud 同步」即可。"
   - q: 換手機會怎樣？
-    a: 兩支 iPhone 使用同一個 Apple 帳號，並在 Dial 開啟 iCloud 同步，就能同步藥物、用藥紀錄、副作用、提醒和庫存。體重紀錄和進展照片會留在原本的裝置上。你可以用 Dial Pro 將體重紀錄匯出成 CSV 檔。PDF 報告和 CSV 檔都不含照片。
+    a: "兩支 iPhone 使用同一個 Apple 帳號，並讓 Dial 的「與 iCloud 同步」保持開啟，就能同步藥物、用藥紀錄、副作用、提醒和庫存。體重紀錄和進展照片會留在原本的裝置上。你可以用 Dial Pro 將體重紀錄匯出成 CSV 檔。PDF 報告和 CSV 檔都不含照片。"
   - q: Dial Pro 多少錢？
     type: pricing
     a: ''

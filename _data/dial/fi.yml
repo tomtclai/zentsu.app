@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Tilit"
       detail: "Dial-tiliä ei tarvita, jotta voit alkaa kirjata."
-  body: "Lääke-, annos-, muistutus- ja varastotiedot voivat synkronoitua oman iCloudisi kautta, jos otat sen käyttöön. Paino jää erilliseen paikalliseen tallennukseen, ja kytkentä Terveys-appiin on valinnainen. Edistymiskuvatiedostot jäävät laitteelle."
+  body: "Lääke-, annos-, muistutus- ja varastotiedot voivat synkronoitua oman iCloudisi kautta. Paino jää erilliseen paikalliseen tallennukseen, ja kytkentä Terveys-appiin on valinnainen. Edistymiskuvatiedostot jäävät laitteelle."
   policy_link: "Lue Dialin tietosuojakäytäntö"
   policy_url: /fi/dial/privacy/
 

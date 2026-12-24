@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Akun"
       detail: "Tidak perlu akun Dial untuk mulai mencatat."
-  body: "Catatan obat, dosis, pengingat, dan stok dapat disinkronkan lewat iCloud Anda sendiri jika diaktifkan. Berat tetap di penyimpanan lokal terpisah, dengan integrasi app Kesehatan opsional. Berkas foto perkembangan tetap di perangkat."
+  body: "Catatan obat, dosis, pengingat, dan stok dapat disinkronkan lewat iCloud Anda sendiri. Berat tetap di penyimpanan lokal terpisah, dengan integrasi app Kesehatan opsional. Berkas foto perkembangan tetap di perangkat."
   policy_link: "Baca kebijakan privasi Dial"
   policy_url: /id/dial/privacy/
 

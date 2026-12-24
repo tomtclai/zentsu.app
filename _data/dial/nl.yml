@@ -181,7 +181,7 @@ privacy:
   specs:
     - term: Accounts
       detail: Je hebt geen Dial-account nodig om te beginnen.
-  body: "Medicatie-, dosis-, herinnerings- en voorraadgegevens kunnen via je eigen iCloud synchroniseren als je dat aanzet. Gewicht blijft in een aparte lokale opslag, met optionele koppeling met de Gezondheid-app. Voortgangsfoto's blijven op je apparaat."
+  body: "Medicatie-, dosis-, herinnerings- en voorraadgegevens kunnen via je eigen iCloud synchroniseren. Gewicht blijft in een aparte lokale opslag, met optionele koppeling met de Gezondheid-app. Voortgangsfoto's blijven op je apparaat."
   policy_link: Het Dial-privacybeleid lezen
   policy_url: /nl/dial/privacy/
 

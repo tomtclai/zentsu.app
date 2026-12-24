@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "账户"
       detail: "开始记录不需要 Dial 账号。"
-  body: "药物、剂量、提醒和库存记录可在开启后通过你自己的 iCloud 同步。体重留在单独的本地存储，并可选用 Apple 健康。进展照片文件留在设备上。"
+  body: "药物、剂量、提醒和库存记录可通过你自己的 iCloud 同步。体重留在单独的本地存储，并可选用 Apple 健康。进展照片文件留在设备上。"
   policy_link: "阅读 Dial 隐私政策"
   policy_url: /zh/dial/privacy/
 

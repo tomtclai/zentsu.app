@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Hesaplar"
       detail: "Kayda başlamak için Dial hesabı gerekmez."
-  body: "İlaç, doz, anımsatıcı ve stok kayıtları açıldığında kendi iCloud'unuz üzerinden senkronize olabilir. Kilo ayrı yerel depoda kalır; isteğe bağlı Sağlık uygulaması bağlantısı vardır. İlerleme fotoğrafı dosyaları cihazda kalır."
+  body: "İlaç, doz, anımsatıcı ve stok kayıtları kendi iCloud'unuz üzerinden senkronize olabilir. Kilo ayrı yerel depoda kalır; isteğe bağlı Sağlık uygulaması bağlantısı vardır. İlerleme fotoğrafı dosyaları cihazda kalır."
   policy_link: "Dial gizlilik politikasını okuyun"
   policy_url: /tr/dial/privacy/
 

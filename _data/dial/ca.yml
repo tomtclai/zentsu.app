@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Comptes"
       detail: "No cal cap compte Dial per començar a registrar."
-  body: "Els registres de medicament, dosi, recordatori i subministrament es poden sincronitzar amb el teu iCloud si l'actives. El pes queda en un magatzem local separat, amb integració opcional amb l'app Salut. Els fitxers de fotos de progrés queden al dispositiu."
+  body: "Els registres de medicament, dosi, recordatori i subministrament es poden sincronitzar amb el teu iCloud. El pes queda en un magatzem local separat, amb integració opcional amb l'app Salut. Els fitxers de fotos de progrés queden al dispositiu."
   policy_link: "Llegeix la política de privadesa de Dial"
   policy_url: /ca/dial/privacy/
 

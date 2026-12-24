@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Účty"
       detail: "Účet Dial k zahájení záznamu nepotřebuješ."
-  body: "Záznamy léků, dávek, připomínek a zásob se při zapnutí můžou synchronizovat přes tvé iCloud. Hmotnost zůstává v odděleném místním úložišti, s volitelnou vazbou na aplikaci Zdraví. Soubory fotek pokroku zůstávají v zařízení."
+  body: "Záznamy léků, dávek, připomínek a zásob se můžou synchronizovat přes tvé iCloud. Hmotnost zůstává v odděleném místním úložišti, s volitelnou vazbou na aplikaci Zdraví. Soubory fotek pokroku zůstávají v zařízení."
   policy_link: "Přečíst zásady ochrany osobních údajů Dial"
   policy_url: /cs/dial/privacy/
 

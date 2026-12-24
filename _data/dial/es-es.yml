@@ -177,7 +177,7 @@ privacy:
   specs:
     - term: Cuentas
       detail: No hace falta una cuenta de Dial para empezar a registrar.
-  body: "Puedes activar iCloud para sincronizar medicamentos, dosis, recordatorios e inventario en tu propia cuenta de Apple. El peso se guarda en local, con Salud de Apple como opción. Los archivos de las fotos de progreso permanecen en el dispositivo."
+  body: "Los registros de medicamentos, dosis, recordatorios e inventario pueden sincronizarse a través de tu propio iCloud. El peso se guarda en local, con Salud de Apple como opción. Los archivos de las fotos de progreso permanecen en el dispositivo."
   policy_link: Lee la política de privacidad de Dial
   policy_url: /es/dial/privacy/
 

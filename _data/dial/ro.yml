@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Conturi"
       detail: "Nu e nevoie de un cont Dial ca să începi să notezi."
-  body: "Înregistrările de medicament, doză, memento și stoc se pot sincroniza prin propriul tău iCloud dacă îl activezi. Greutatea rămâne într-un depozit local separat, cu integrare opțională cu aplicația Sănătate. Fișierele fotografiilor de progres rămân pe dispozitiv."
+  body: "Înregistrările de medicament, doză, memento și stoc se pot sincroniza prin propriul tău iCloud. Greutatea rămâne într-un depozit local separat, cu integrare opțională cu aplicația Sănătate. Fișierele fotografiilor de progres rămân pe dispozitiv."
   policy_link: "Citește politica de confidențialitate Dial"
   policy_url: /ro/dial/privacy/
 

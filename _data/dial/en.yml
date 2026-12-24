@@ -178,7 +178,7 @@ privacy:
   specs:
     - term: Accounts
       detail: No Dial account is required to start logging.
-  body: "Medication, dose, reminder, and supply records can sync through your own iCloud if enabled. Weight stays in a separate local store, with optional Apple Health integration. Progress photo files stay on your device."
+  body: "Medication, dose, reminder, and supply records can sync through your own iCloud. Weight stays in a separate local store, with optional Apple Health integration. Progress photo files stay on your device."
   policy_link: Read the Dial privacy policy
   policy_url: /dial/privacy/
 

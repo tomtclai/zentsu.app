@@ -39,6 +39,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Fixed
 
+- The Dial homepage says in all 34 languages that medication records sync through your own iCloud while you are signed in, and how to turn that off. It said records stayed on the device until you turned iCloud on.
 - Dial keeps approved referrals on linked blog posts and notes, and on internal links when session storage is unavailable. Notes use their own market campaigns. Support and privacy links use the Dial site campaign.
 
 - Dial explains which records sync when you switch phones and which files Dial Pro exports. Progress photos stay on the device. The dose log description now distinguishes injection sites from separate weight and side-effect entries.

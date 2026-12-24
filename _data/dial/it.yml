@@ -182,7 +182,7 @@ privacy:
   specs:
     - term: Account
       detail: Non serve un account Dial per iniziare a registrare.
-  body: "Farmaci, dosi, promemoria e scorte possono sincronizzarsi tramite il tuo iCloud se lo attivi. Il peso resta in un archivio locale separato, con integrazione opzionale con l'app Salute. I file delle foto dei progressi restano sul dispositivo."
+  body: "Farmaci, dosi, promemoria e scorte possono sincronizzarsi tramite il tuo iCloud. Il peso resta in un archivio locale separato, con integrazione opzionale con l'app Salute. I file delle foto dei progressi restano sul dispositivo."
   policy_link: Leggi l'informativa sulla privacy di Dial
   policy_url: /it/dial/privacy/
 

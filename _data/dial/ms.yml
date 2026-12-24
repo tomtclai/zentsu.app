@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Akaun"
       detail: "Akaun Dial tidak diperlukan untuk mula merekod."
-  body: "Rekod ubat, dos, peringatan dan bekalan boleh disegerakkan melalui iCloud anda sendiri jika dihidupkan. Berat kekal dalam storan setempat berasingan, dengan integrasi app Kesihatan pilihan. Fail foto perkembangan kekal pada peranti."
+  body: "Rekod ubat, dos, peringatan dan bekalan boleh disegerakkan melalui iCloud anda sendiri. Berat kekal dalam storan setempat berasingan, dengan integrasi app Kesihatan pilihan. Fail foto perkembangan kekal pada peranti."
   policy_link: "Baca dasar privasi Dial"
   policy_url: /ms/dial/privacy/
 

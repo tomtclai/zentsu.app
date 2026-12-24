@@ -155,7 +155,7 @@ privacy:
   specs:
     - term: "Računi"
       detail: "Dial račun nije potreban da počneš unositi."
-  body: "Zapisi lijeka, doze, podsjetnika i zalihe mogu se sinkronizirati preko tvog iClouda ako ga uključiš. Težina ostaje u odvojenoj lokalnoj pohrani, uz neobaveznu integraciju s aplikacijom Zdravlje. Datoteke fotografija napretka ostaju na uređaju."
+  body: "Zapisi lijeka, doze, podsjetnika i zalihe mogu se sinkronizirati preko tvog iClouda. Težina ostaje u odvojenoj lokalnoj pohrani, uz neobaveznu integraciju s aplikacijom Zdravlje. Datoteke fotografija napretka ostaju na uređaju."
   policy_link: "Pročitaj pravila privatnosti Diala"
   policy_url: /hr/dial/privacy/
 

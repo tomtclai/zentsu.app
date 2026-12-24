@@ -157,7 +157,7 @@ privacy:
   specs:
     - term: "帳號"
       detail: "開始記錄不需要 Dial 帳號。"
-  body: "藥物、劑量、提醒和庫存紀錄可在開啟後透過你自己的 iCloud 同步。體重留在單獨的本機儲存，並可選用 Apple 健康。進展照片檔案留在裝置上。"
+  body: "藥物、劑量、提醒和庫存紀錄可透過你自己的 iCloud 同步。體重留在單獨的本機儲存，並可選用 Apple 健康。進展照片檔案留在裝置上。"
   policy_link: "閱讀 Dial 隱私權政策"
   policy_url: /zh-hant/dial/privacy/
 
