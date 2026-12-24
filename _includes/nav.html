@@ -8,7 +8,7 @@
     <li class="anchor"><a href="#how-it-works">{{ copy.logging.kicker }}</a></li>
     <li class="anchor small"><a href="#plans">{{ copy.plans.kicker }}</a></li>
     <li class="anchor"><a href="#privacy-title">{{ copy.privacy.kicker }}</a></li>
-    <li class="anchor"><a href="#faq-title">FAQ</a></li>
+    <li class="anchor"><a href="#faq-title">{{ strings.nav.faq | default: "FAQ" }}</a></li>
     {%- else %}
     <li><a href="/" class="{% if page.url == '/' %}active{% endif %}">{{ strings.nav.home }}</a></li>
     <li>

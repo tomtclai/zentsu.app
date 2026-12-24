@@ -35,10 +35,12 @@
   const DAY = 864e5;
   const local = new Date();
   const today = Date.UTC(local.getFullYear(), local.getMonth(), local.getDate());
-  const locale = document.documentElement.lang;
+  const lang = document.documentElement.lang;
+  // The app’s Arabic captures use the Hijri calendar and Arabic digits. Browsers differ unless told.
+  const locale = lang.startsWith('ar') ? 'ar-SA-u-ca-islamic-umalqura-nu-arab' : lang;
   // A date the way the app writes it, counted from the visitor’s own today at nine.
   const written = (days, options) =>
-    new Intl.DateTimeFormat(locale.startsWith('ar') ? 'ar-SA' : locale, {
+    new Intl.DateTimeFormat(locale, {
       timeZone: 'UTC',
       ...options,
     }).format(today + days * DAY + 9 * 36e5);

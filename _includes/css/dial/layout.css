@@ -39,11 +39,11 @@
 }
 
 /* Scripts with tall marks or no letter case need room and no tight tracking. */
-.dial-landing:is(:lang(ar), :lang(he), :lang(hi), :lang(th)) :is(h1, h2, h3) {
+.dial-landing:is(:lang(ar), :lang(he), :lang(hi), :lang(th)) main :is(h1, h2, h3) {
   letter-spacing: 0;
   line-height: 1.3;
 }
-.dial-landing:is(:lang(ja), :lang(ko), :lang(zh), :lang(vi)) :is(h1, h2) {
+.dial-landing:is(:lang(ja), :lang(ko), :lang(zh), :lang(vi)) main :is(h1, h2) {
   letter-spacing: -0.02em;
   line-height: 1.2;
 }

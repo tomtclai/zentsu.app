@@ -668,10 +668,9 @@ void main() {
   }
   const ready = () => {
     if (gl === undefined) prepare();
-    return Boolean(gl);
+    return Boolean(gl) && !gl.isContextLost();
   };
   const material = (index) => (ctx, side, state) => {
-    if (gl.isContextLost()) return;
     const size = Math.round(side);
     if (gl.canvas.width !== size) Object.assign(gl.canvas, { width: size, height: size });
     gl.viewport(0, 0, size, size);

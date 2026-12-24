@@ -302,7 +302,8 @@ window.dialRings = (() => {
     let last = 0;
     let beat = 0;
 
-    rings = rings.filter(({ name }) => styles[name].ready?.() ?? true);
+    const drawable = ({ name }) => styles[name].ready?.() ?? true;
+    rings = rings.filter(drawable);
     if (!rings.length) return;
     const seen = new IntersectionObserver((entries) => {
       for (const { target, isIntersecting } of entries) {
@@ -322,6 +323,8 @@ window.dialRings = (() => {
     });
     // `fraction` is how much of the time between shots has passed.
     function render({ name, context: ctx, tint, scale, fraction, time, points, numeral, ...ring }) {
+      // A browser can take its WebGL context back at any time.
+      if (!drawable({ name })) return ring.host.classList.remove('live');
       const dark = ring.dark ?? night.matches;
       const { width, height } = ctx.canvas;
       const side = width * scale;
@@ -346,7 +349,8 @@ window.dialRings = (() => {
       toggle.hidden = still.matches;
       toggle.classList.toggle('playing', moving);
       toggle.setAttribute('aria-label', moving ? toggle.dataset.pause : playLabel);
-      for (const { host } of rings) host.classList.toggle('live', !still.matches);
+      for (const ring of rings)
+        ring.host.classList.toggle('live', !still.matches && drawable(ring));
       const run = moving && visible.size > 0;
       if (run && !frame) {
         last = performance.now();

@@ -160,6 +160,17 @@ test.describe('dates', () => {
     await expect(page.locator('.dial-face text')).toHaveText(['TUE', '9']);
     await expect(page.locator('.face-hour')).toHaveAttribute('style', /^--at: 0\.7916\d*turn;$/);
   });
+
+  test('the Arabic page writes today the same way on the phone, the watch and the chart', async ({
+    page,
+  }) => {
+    await page.clock.setFixedTime(new Date('2026-12-23T08:00:00Z'));
+    await page.goto('/ar/dial/');
+    await expect(page.locator('.phone-dates text').first()).toHaveText('الأربعاء، ١٤ رجب');
+    await expect(page.locator('.dial-face text').last()).toHaveText('١٤');
+    await expect(page.locator('.ribbon-reading')).toContainText('١٤ رجب');
+    await expect(page.locator('.ribbon-reading')).toContainText('٠٫٦٠');
+  });
 });
 
 for (const path of ['/dial/', '/ar/dial/']) {
@@ -318,6 +329,24 @@ for (const [path, rings] of [
     await expect(page.locator('.ring-toggle')).toBeHidden();
   });
 }
+
+test('a gallery ring goes back to its picture when the browser drops WebGL', async ({ page }) => {
+  await page.addInitScript(() => {
+    const { getContext } = HTMLCanvasElement.prototype;
+    HTMLCanvasElement.prototype.getContext = function (type, ...rest) {
+      const context = getContext.call(this, type, ...rest);
+      if (type === 'webgl2') window.shaders = context;
+      return context;
+    };
+  });
+  await page.goto('/dial/ring-styles/');
+  const ember = page.locator('[data-ring=ember]:visible').first();
+  await ember.scrollIntoViewIfNeeded();
+  await expect(ember).toHaveClass(/live/);
+  await page.evaluate(() => window.shaders.getExtension('WEBGL_lose_context').loseContext());
+  await expect(ember).not.toHaveClass(/live/);
+  await expect(ember.locator('img')).toHaveCSS('opacity', '1');
+});
 
 test('switching to Taiwan carries only the approved campaign and section', async ({ page }) => {
   await page.goto('/dial/?from=ig-week-c&ignored=private#sample');

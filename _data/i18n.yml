@@ -657,6 +657,7 @@ zh-hant:
     apps: App
     privacy: 隱私權
     terms: 條款
+    faq: 常見問題
     get_dial: "取得 Dial"
   plans_ui:
     plan_legend: "選擇 Dial Pro 方案"
