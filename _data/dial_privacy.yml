@@ -326,7 +326,7 @@ el:
         - "Επειδή η Εφαρμογή δεν στέλνει εγγραφές Dial στον Πάροχο υπηρεσίας, ο Πάροχος υπηρεσίας δεν έχει τέτοιες εγγραφές να μοιραστεί με τρίτους. Προαιρετικές αγορές και συνδρομές Dial Pro τις επεξεργάζεται η Apple μέσω StoreKit. Ο Πάροχος υπηρεσίας δεν λαμβάνει στοιχεία κάρτας πληρωμής από αυτές τις συναλλαγές."
     - heading: "Ποια δικαιώματα εξαίρεσης έχω και πώς διαγράφω τα δεδομένα;"
       paragraphs:
-        - "Σταματάτε κάθε αποθήκευση πληροφοριών από την Εφαρμογή διαγράφοντάς την. Χρησιμοποιήστε την τυπική απεγκατάσταση της συσκευής ή του καταστήματος. Η διαγραφή εγγραφής την αφαιρεί από την ενεργή αποθήκευση του Dial. Όταν ο διακόπτης iCloud στην εφαρμογή είναι ενεργός, η διαγραφή μπορεί να εφαρμοστεί στην ιδιωτική βάση CloudKit του λογαριασμού Apple. Μπορείτε να απενεργοποιήσετε τον διακόπτη στις ρυθμίσεις Dial. Μπορείτε να αλλάξετε οποτεδήποτε τις άδειες του Dial για την Υγεία στην εφαρμογή Υγεία ή στις Ρυθμίσεις. Τις τιμές βάρους που αποθήκευσε το Dial στην Υγεία μπορείτε να τις δείτε και να τις διαγράψετε στην εφαρμογή Υγεία. Αν διαγράψετε στο Dial ένα βάρος που καταχωρίσατε σε αυτό ενώ ο συγχρονισμός βάρους με την Υγεία είναι ενεργός, το Dial διαγράφει και το αντίγραφο που αποθήκευσε στην Υγεία. Οι φωτογραφίες προόδου μπορούν να διαγραφούν στο Dial."
+        - "Η διαγραφή της Εφαρμογής αφαιρεί τις εγγραφές που είναι αποθηκευμένες στη συγκεκριμένη συσκευή. Οι εγγραφές που έχουν ήδη συγχρονιστεί μέσω iCloud μπορεί να παραμείνουν στην ιδιωτική σας βάση CloudKit. Χρησιμοποιήστε την τυπική απεγκατάσταση της συσκευής ή του καταστήματος. Η διαγραφή εγγραφής την αφαιρεί από την ενεργή αποθήκευση του Dial. Όταν ο διακόπτης iCloud στην εφαρμογή είναι ενεργός, η διαγραφή μπορεί να εφαρμοστεί στην ιδιωτική βάση CloudKit του λογαριασμού Apple. Μπορείτε να απενεργοποιήσετε τον διακόπτη στις ρυθμίσεις Dial. Μπορείτε να αλλάξετε οποτεδήποτε τις άδειες του Dial για την Υγεία στην εφαρμογή Υγεία ή στις Ρυθμίσεις. Τις τιμές βάρους που αποθήκευσε το Dial στην Υγεία μπορείτε να τις δείτε και να τις διαγράψετε στην εφαρμογή Υγεία. Αν διαγράψετε στο Dial ένα βάρος που καταχωρίσατε σε αυτό ενώ ο συγχρονισμός βάρους με την Υγεία είναι ενεργός, το Dial διαγράφει και το αντίγραφο που αποθήκευσε στην Υγεία. Οι φωτογραφίες προόδου μπορούν να διαγραφούν στο Dial."
     - heading: "Παιδιά"
       paragraphs:
         - "Η Εφαρμογή δεν χρησιμοποιείται εν γνώσει μας για συλλογή δεδομένων από παιδιά κάτω των 13 ετών ούτε για διαφήμιση προς αυτά."
@@ -873,7 +873,7 @@ id:
         - "Jika Anda mematikan kontrol dalam aplikasi, catatan ini hanya disimpan di perangkat itu mulai saat Anda membuka Dial lagi. Pengaturan iCloud perangkat juga memengaruhi ketersediaan CloudKit. Ketentuan dan kebijakan privasi Apple mengatur penyimpanan dan transmisi iCloud."
     - heading: "Di mana data berat disimpan?"
       paragraphs:
-        - "Jurnal berat ada di penyimpanan terpisah, hanya lokal, di perangkat. Bukan bagian penyimpanan CloudKit opsional di atas dan tidak meninggalkan perangkat melalui Aplikasi. Jika Anda memakai Dial di lebih dari satu perangkat, entri berat di setiap perangkat tetap independen."
+        - "Jurnal berat ada di penyimpanan terpisah, hanya lokal, di perangkat. Bukan bagian penyimpanan CloudKit opsional di atas dan hanya meninggalkan perangkat melalui Aplikasi jika Anda membagikan ekspor dalam format CSV atau PDF. Jika Anda memakai Dial di lebih dari satu perangkat, entri berat di setiap perangkat tetap independen."
     - heading: "Di mana foto perkembangan disimpan?"
       paragraphs:
         - "Foto perkembangan dan tanggalnya disimpan di folder dokumen Aplikasi di perangkat. Mereka bukan bagian catatan CloudKit Dial. Jika Anda memakai pemindai label persediaan, Dial memproses gambar label yang dipilih atau diambil untuk mengisi bidang dan tidak menyimpan gambar itu sebagai catatan persediaan."
@@ -1086,7 +1086,7 @@ ms:
         - "Jika anda mematikan kawalan dalam aplikasi, rekod ini disimpan pada peranti itu sahaja mulai kali seterusnya anda membuka Dial. Tetapan iCloud peranti juga mempengaruhi sama ada CloudKit tersedia. Terma dan dasar privasi Apple mengawal storan dan penghantaran iCloud."
     - heading: "Di manakah data berat disimpan?"
       paragraphs:
-        - "Rekod berat berada dalam storan berasingan, hanya setempat, pada peranti. Ia bukan sebahagian storan CloudKit pilihan di atas dan tidak meninggalkan peranti melalui Aplikasi. Jika anda menggunakan Dial pada lebih daripada satu peranti, entri berat pada setiap peranti kekal bebas."
+        - "Rekod berat berada dalam storan berasingan, hanya setempat, pada peranti. Ia bukan sebahagian storan CloudKit pilihan di atas dan hanya meninggalkan peranti melalui Aplikasi jika anda berkongsi eksport dalam format CSV atau PDF. Jika anda menggunakan Dial pada lebih daripada satu peranti, entri berat pada setiap peranti kekal bebas."
     - heading: "Di manakah foto perkembangan disimpan?"
       paragraphs:
         - "Foto perkembangan dan tarikhnya disimpan dalam folder dokumen Aplikasi pada peranti. Ia bukan sebahagian rekod CloudKit Dial. Jika anda menggunakan pengimbas label bekalan, Dial memproses imej label yang dipilih atau diambil untuk mengisi medan dan tidak menyimpan imej itu sebagai rekod bekalan."
